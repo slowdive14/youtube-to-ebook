@@ -1,0 +1,680 @@
+{
+ "id": "pod-d97b23070958",
+ "title": "When toys talk back: How AI toys could change children's play, with Emily Goodacre, PhD",
+ "show": "Speaking of Psychology",
+ "channel": "American Psychological Association",
+ "videoUrl": "",
+ "audioUrl": "https://traffic.megaphone.fm/AMERICANPSYCHOLOGICALASSOCIATION9043352409.mp3",
+ "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/34b073b4-e844-11f1-b9d5-bfa606407fc4/image/8577510a83cc8ea277800434a518b476.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+ "duration": 1532,
+ "releaseDate": "2026-12-02T08:30:00.000Z",
+ "addedAt": "2026-12-03",
+ "segments": [
+  {
+   "start": 1.1,
+   "en": "Kids have long become attached to their favorite dolls and stuffed animals.",
+   "ko": "아이들은 오랫동안 가장 좋아하는 인형과 봉제 인형에 애착을 가져왔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 5.4,
+   "en": "Anyone who's watched a toddler cart around a bedraggled teddy bear knows that these toys aren't just toys.",
+   "ko": "남루해진 곰인형을 이리저리 끌고 다니는 유아를 본 적이 있는 사람이라면 이 장난감들이 단순한 장난감이 아니라는 것을 알 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 12.2,
+   "en": "They're comfort objects and confidants.",
+   "ko": "그것들은 위안을 주는 물건이자 비밀을 털어놓을 수 있는 친구입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 14.9,
+   "en": "But what happens when the doll or teddy bear talks back?",
+   "ko": "하지만 인형이나 곰인형이 말대답을 하기 시작하면 어떻게 될까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 19.2,
+   "en": "This holiday season, a growing number of companies are bringing AI-powered toys to market.",
+   "ko": "이번 연말 시즌에 점점 더 많은 기업들이 인공지능 기반 장난감을 시장에 선보이고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 24.9,
+   "en": "These toys are designed to hold conversations, remember details, and develop a relationship with a child.",
+   "ko": "이 장난감들은 대화를 나누고, 세부 사항을 기억하며, 아이와 관계를 형성하도록 설계되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 30.4,
+   "en": "Now, developmental psychologists who study young children's learning and play say that more research is needed to understand how AI toys might support or undermine young children's development.",
+   "ko": "이제 어린아이들의 학습과 놀이를 연구하는 발달 심리학자들은 AI 장난감이 어린아이들의 발달을 지원할지 혹은 저해할지 이해하기 위해 더 많은 연구가 필요하다고 말합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 42.8,
+   "en": "So, what should parents know about this emerging technology? How do generative AI-based toys work and how do they interact with children?",
+   "ko": "그렇다면 부모들은 이 신흥 기술에 대해 무엇을 알아야 할까요? 생성형 AI 기반 장난감은 어떻게 작동하며 아이들과 어떻게 상호작용할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 51.0,
+   "en": "How might they affect children's language learning, social development, or other learning? and what should manufacturers and regulators be doing to ensure that these toys are safe for kids?",
+   "ko": "그것들은 아이들의 언어 학습, 사회성 발달, 또는 기타 학습에 어떤 영향을 미칠까요? 그리고 제조업체와 규제 기관은 이 장난감들이 아이들에게 안전하다는 것을 보장하기 위해 무엇을 해야 할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 62.8,
+   "en": "Welcome to Speaking of Psychology, the flagship podcast of the American Psychological Association that examines the links between psychological science and everyday life.",
+   "ko": "심리 과학과 일상생활의 연관성을 살펴보는 미국 심리학회의 대표 팟캐스트 '스피킹 오브 심리학'에 오신 것을 환영합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 71.9,
+   "en": "I'm Kim Mills.",
+   "ko": "저는 킴 밀스입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 77.0,
+   "en": "My guest today is Dr. Emily Goodacre, a postdoctoral researcher at the Play in Education Development and Learning Lab, or Paddle Lab, at the University of Cambridge. Cambridge.",
+   "ko": "오늘 저의 게스트는 케임브리지 대학교의 '교육 개발 및 학습 속 놀이 연구실(Paddle Lab)'의 박사후연구원인 에밀리 굿액터 박사입니다. 케임브리지.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 87.4,
+   "en": "She studies children's play, communication, and early relationships. Earlier this year, she published some of the first research on how children play with AI toys.",
+   "ko": "그녀는 아이들의 놀이, 의사소통, 그리고 초기 관계를 연구합니다. 그녀는 올해 초 아이들이 AI 장난감과 어떻게 노는지에 대한 최초의 연구 중 일부를 발표했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 97.6,
+   "en": "And she recently spoke with APA's magazine, Monitor on Psychology, for an article on AI toys. Dr. Goodacre, thank you for joining me today.",
+   "ko": "그리고 그녀는 최근 AI 장난감에 관한 기사를 위해 APA의 잡지인 '모니터 온 심리학'과 인터뷰를 했습니다. 굿액터 박사님, 오늘 함께해 주셔서 감사합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 106.1,
+   "en": "Thanks so much for having me. Great to be here.",
+   "ko": "초대해 주셔서 정말 감사합니다. 여기에 오게 되어 기쁩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 108.2,
+   "en": "Can you start by describing these AI toys for us? Kind of give us a lay of the land. I think some people might be surprised to learn that they exist. So what do they look like? What can they do? How do they work?",
+   "ko": "먼저 이 AI 장난감들이 어떤 것인지 설명해 주시겠어요? 대략적인 현황을 알려주세요. 어떤 사람들은 그것들이 존재한다는 사실을 알고 놀랄지도 모릅니다. 그렇다면 그것들은 어떻게 생겼나요? 무엇을 할 수 있나요? 어떻게 작동하나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 119.1,
+   "en": "Yeah, so this is such a new area. And so there is quite a range that are out there.",
+   "ko": "네, 이것은 매우 새로운 분야입니다. 그래서 시중에 나와 있는 제품들도 꽤 다양합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 124.5,
+   "en": "I think the ones that we're seeing most often are kind of soft toys. They're kind of plush, but they usually have some kind of voice box or electronics inside.",
+   "ko": "제가 보기에 가장 흔하게 볼 수 있는 것들은 일종의 봉제 장난감입니다. 털이 보들보들하지만 보통 내부에 음성 상자나 전자기기가 들어 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 134.7,
+   "en": "So imagine something like a furbee where it's kind of soft on the outside and then that inside there's kind of some tech going on.",
+   "ko": "겉은 부드럽고 안에는 기술이 들어 있는 퍼비 같은 것을 상상해 보세요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 141.7,
+   "en": "Some of the ones I've seen, you can kind of open them up and you can pull the voice box right out. Some of them they're built in.",
+   "ko": "제가 본 것 중에는 열어서 음성 상자를 바로 꺼낼 수 있는 것들도 있습니다. 어떤 것들은 내장되어 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 149.0,
+   "en": "There are also ones out there that look a little bit more robotic. So there is a bit of a range, but these tend to be toys that interact with children conversationally, so they listen to what children say, and then they run whatever that child has said through a large language model.",
+   "ko": "좀 더 로봇처럼 생긴 것들도 시중에 나와 있습니다. 그래서 약간의 스펙트럼이 있지만, 이것들은 아이들과 대화식으로 상호작용하는 장난감인 경향이 있습니다. 즉, 아이들이 하는 말을 듣고, 아이가 한 말을 거대 언어 모델을 통해 처리합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 165.1,
+   "en": "So something like chat GPT, and then they come up with a verbal response to the child so they can have that back and forth conversation.",
+   "ko": "챗GPT 같은 것을 사용한 다음, 아이에게 말로 된 답변을 내놓아 서로 티키타카 대화를 나눌 수 있게 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 172.7,
+   "en": "Now, talking toys are nothing new. I mean, our listeners might not be aware that Thomas Edison made a talking doll in 1890, which flopped because its voice was screechy and it scared children.",
+   "ko": "말하는 장난감은 새로운 것이 아닙니다. 저희 청취자들은 토마스 에디슨이 1890년에 말하는 인형을 만들었다는 사실을 모를 수도 있습니다. 목소리가 너무 날카로워서 아이들을 겁먹게 했기 때문에 실패했었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 185.2,
+   "en": "And then in the 1960s, I remember Chatty Cathy, this doll where you could pull a cord in her back and she would talk. And then years later, there was controversy over talking Barbie doll, who said math class is tough.",
+   "ko": "그리고 1960년대에는 등을 당기면 말을 하는 '채티 캐시'라는 인형이 기억납니다. 그리고 몇 년 후에는 '수업은 힘들다'고 말한 말하는 바비 인형을 둘러싼 논란도 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 197.8,
+   "en": "So how are these new AI toys different from the talking toys in the past? I mean, is all of this pre-programmed or is everything kind of generated on the fly?",
+   "ko": "그렇다면 이 새로운 AI 장난감들은 과거의 말하는 장난감들과 어떻게 다를까요? 제 말은, 이 모든 것이 사전에 프로그래밍된 것인가요, 아니면 모든 것이 즉석에서 생성되는 것인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 207.6,
+   "en": "Yeah, so I think the biggest difference between these and talking toys that we've seen before is that these toys are listening.",
+   "ko": "네, 이것들과 우리가 이전에 보았던 말하는 장난감 사이의 가장 큰 차이점은 이 장난감들은 '경청한다'는 점이라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 214.1,
+   "en": "And so the talking toys we had before, they potentially had a library of responses, you press a button and it gives you one of those responses.",
+   "ko": "우리가 가졌던 이전의 말하는 장난감들은 잠재적으로 답변 라이브러리를 가지고 있어서, 버튼을 누르면 그 답변 중 하나를 주었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 221.0,
+   "en": "Some more recent talking toys have also listened on some level to what a child says and come up with a response from a library of responses.",
+   "ko": "더 최근의 말하는 장난감들 중 일부는 아이가 하는 말을 어느 정도 듣고 답변 라이브러리에서 답변을 도출해내기도 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 228.8,
+   "en": "But I think the really different thing about these is that they're listening and also there's not a finite set of answers that this toy can give.",
+   "ko": "하지만 이 장난감들의 정말 다른 점은 그들이 경청할 뿐만 아니라 이 장난감이 줄 수 있는 답변이 유한한 세트로 정해져 있지 않다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 237.5,
+   "en": "So the toy can say an infinite number of responses. And so these responses haven't been checked for things like safety, but also they haven't been checked for things like what types of topics are kind of on or off limits.",
+   "ko": "따라서 장난감은 무한한 수의 답변을 말할 수 있습니다. 그래서 이러한 답변들은 안전성과 같은 측면에서 검토되지 않았을 뿐만 아니라, 어떤 주제가 허용되고 어떤 주제가 금지되는지와 같은 측면에서도 검토되지 않았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 249.9,
+   "en": "And just like any other large language models, just like any other kind of AI models, there are checks in place.",
+   "ko": "그리고 다른 모든 거대 언어 모델처럼, 다른 종류의 AI 모델처럼, 점검 장치가 마련되어 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 256.5,
+   "en": "So there are guardrails that will stop children from talking about particular topics, but those aren't fail safe.",
+   "ko": "그래서 아이들이 특정 주제에 대해 이야기하는 것을 막아주는 안전장치(가드레일)가 있지만, 그것들이 완벽 안전하다고 할 수는 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 262.3,
+   "en": "And one of the things that we do see people getting concerned about is kind of those traditional, I guess the things that come to mind at first when it comes to safety, but also there's questions about things like trust and friendships and questions around like, like what should toys be talking about to children and what is or isn't appropriate? I think is a big question.",
+   "ko": "그리고 사람들이 우려하는 것 중 하나는 안전과 관련해 처음으로 떠오르는 그러한 전통적인 것들뿐만 아니라, 신뢰와 우정과 같은 것들에 대한 의문, 그리고 장난감들이 아이들에게 무엇을 말해야 하며 무엇이 적절하고 적절하지 않은가에 대한 의문들도 있습니다. 그것이 큰 질문이라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 281.0,
+   "en": "Then you say that there are guardrails. So there are certain topics that the toys won't talk about even if a child were to raise the topic.",
+   "ko": "그렇다면 안전장치가 있다고 하셨네요. 아이가 해당 주제를 꺼내더라도 장난감들이 이야기하지 않는 특정 주제들이 있다는 말씀이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 287.5,
+   "en": "Yeah. And I think one of the things with guardrails is they work to some extent, but they're never going to be completely foolproof and some toys are better than others.",
+   "ko": "네. 그리고 안전장치와 관련하여 한 가지 말씀드리고 싶은 것은 그것들이 어느 정도는 작동하지만 결코 완벽할 수는 없으며, 어떤 장난감은 다른 것들보다 더 낫다는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 296.7,
+   "en": "So some toys have had some bad press recently for saying things that are inappropriate. appropriate and anyone who's an expert in AI would probably be able to get these toys to say something inappropriate if they want to do. If they knew how to get around it.",
+   "ko": "그래서 일부 장난감들은 최근 부적절한 말을 해서 언론에 안 좋게 오르내리기도 했습니다. 그리고 AI 전문가라면 누구나 원한다면 이 장난감들이 부적절한 말을 하도록 만들 수 있을 것입니다. 우회하는 방법을 안다면 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 309.3,
+   "en": "Whether a child could is kind of a different question, I guess.",
+   "ko": "아이가 그렇게 할 수 있을지는 또 다른 문제이겠지만요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 312.3,
+   "en": "Are these AI toys and stores right now? I mean, are they widely available and are they affordable for most families?",
+   "ko": "지금 이 AI 장난감들이 상점에 있나요? 제 말은, 널리 구할 수 있으며 대부분의 가족이 살 수 있을 만큼 저렴한가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 319.2,
+   "en": "What I would say is they're becoming more and more available. So we've been researching this, I'd say, for the last about two years and the difference in the market from two years ago to now has been massive.",
+   "ko": "제가 말씀드릴 수 있는 것은 그것들이 점점 더 쉽게 구할 수 있게 되고 있다는 점입니다. 저희가 이 분야를 연구한 지 대략 2년 정도 되었는데, 2년 전과 비교했을 때 시장의 변화는 엄청납니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 331.2,
+   "en": "So when we were first looking at these toys, they were a handful. We were kind of looking at, okay, maybe there's this one. What does this one do? Oh, there's this other one. Now there are lots out there.",
+   "ko": "처음 이 장난감들을 살펴볼 때는 손에 꼽을 정도였습니다. '그래, 이 제품이 있네. 이건 뭘 하지? 아, 저런 제품도 있네' 하는 식이었죠. 지금은 시중에 아주 많습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 340.3,
+   "en": "You know, I hear about new ones every day that I hadn't come across before. I haven't yet seen any on a store shelf, but they are available to order online.",
+   "ko": "전에는 접해보지 못한 새로운 제품들에 대해 매일 듣습니다. 아직 매장 진열대에서 본 적은 없지만, 온라인으로 주문하는 것은 가능합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 349.9,
+   "en": "There are many being made in the US as well as around the world. Price range, they do range quite a and price there are some that are massively expensive, some that are much cheaper, but I say that 100 US dollars mark is around where a lot of them are falling.",
+   "ko": "미국뿐만 아니라 전 세계에서 많은 제품이 만들어지고 있습니다. 가격대는 상당히 다양해서 엄청나게 비싼 것도 있고 훨씬 저렴한 것도 있지만, 많은 제품이 100달러 선에 머물러 있다고 말씀드릴 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 363.4,
+   "en": "So they're kind of not likely to be affordable for every family, but that as kind of, you know, a present, for example, at Christmas that a lot of children might get for a lot of families that is within the range of a toy that they could afford.",
+   "ko": "따라서 모든 가족이 살 수 있을 정도는 아닐 수도 있지만, 크리스마스 같은 때 많은 아이들이 받을 수 있는 선물로서 많은 가정에서 구매를 고려할 수 있는 가격대 내에 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 377.4,
+   "en": "As a developmental psychologist, what concerns do these toys raise for you? I mean, What role do toys play in kids development and how might AI toys play into that when we're talking about the whole spectrum of toys that children may have?",
+   "ko": "발달 심리학자로서, 이러한 장난감들은 당신에게 어떤 우려를 불러일으키나요? 제 말은, 장난감이 아이들의 발달에 어떤 역할을 하며, 아이들이 가질 수 있는 모든 장난감의 스펙트럼을 이야기할 때 AI 장난감은 그 속에서 어떤 역할을 할 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 393.9,
+   "en": "Yeah. So I think one of the things that for me is really important is how children build relationships with each other and with the people around them, so with their parents, with their siblings.",
+   "ko": "네. 제게 정말 중요한 것 중 하나는 아이들이 서로 간에, 그리고 주변 사람들(부모, 형제자매 등)과 어떻게 관계를 맺는가 하는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 404.7,
+   "en": "And part of playing together and part of the kind of social play settings is playing with toys. So you see children playing together with dolls, you see children playing together with lots of different toys.",
+   "ko": "그리고 함께 노는 것과 일종의 사회적 놀이 환경의 일부는 장난감 가지고 노는 것입니다. 그래서 아이들이 인형을 가지고 함께 놀고, 다양한 장난감을 가지고 함께 노는 것을 볼 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 415.3,
+   "en": "And one of the big questions that I have is what happens when an AI is getting involved in that play is potentially interfering with it, is potentially changing the direction of it.",
+   "ko": "제가 가지고 있는 큰 질문 중 하나는 AI가 그 놀이에 개입하여 잠재적으로 방해하고, 잠재적으로 그 방향을 바꿀 때 무슨 일이 일어나는가 하는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 426.9,
+   "en": "Does that change the way children are playing together? Does that change the types of activities they're doing together? Does that change the way that they do things like negotiating and problem solving in a group?",
+   "ko": "그것이 아이들이 함께 노는 방식을 바꾸나요? 그들이 함께하는 활동의 종류를 바꾸나요? 그룹 내에서 협상하고 문제를 해결하는 것과 같은 일을 하는 방식을 바꾸나요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 437.0,
+   "en": "I think these are big questions that I've got largely based on kind of my background looking at children's social play and these are questions that aren't answered yet.",
+   "ko": "이것들은 주로 아이들의 사회적 놀이를 지켜봐 온 제 경력을 바탕으로 제가 갖게 된 큰 질문들이며, 아직 답이 나오지 않은 질문들입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 445.2,
+   "en": "These questions we don't yet know about is what happens when children play together with an AI toy and is that different from how they would play with other toys?",
+   "ko": "우리가 아직 알지 못하는 이러한 질문들은 아이들이 AI 장난감과 함께 놀 때 무슨 일이 일어나며, 그것이 다른 장난감들과 놀 때와는 다른가 하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 453.4,
+   "en": "Are there privacy and security issues involved in AI toys? In other words, are these toys gathering information on children when the children talk to them and feeding it back to the manufacturer and developer?",
+   "ko": "AI 장난감과 관련된 프라이버시 및 보안 문제가 있나요? 즉, 이 장난감들은 아이들이 말을 할 때 아이들에 대한 정보를 수집하여 제조업체와 개발자에게 다시 전달하고 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 467.4,
+   "en": "So one of the things that I would say about privacy is just like so much tech. The actual information about privacy is just so unavailable to parents, to people that might want to be kind of finding this information out.",
+   "ko": "프라이버시에 대해 제가 말씀드릴 수 있는 것 중 하나는 많은 기술들이 그렇듯 프라이버시에 관한 실제 정보가 부모들이나 이 정보를 알아내고자 하는 사람들에게 너무나 접근하기 어렵다는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 480.4,
+   "en": "So my job for a long time was kind of looking at these toys in children's lives. And part of that is selecting, okay, what toy do I think is appropriate for us to use in research, right? Like what, what toy is appropriate?",
+   "ko": "그래서 오랫동안 제 일은 아이들의 삶 속에서 이러한 장난감들을 살펴보는 것이었습니다. 그 일환으로 '연구에 사용하기에 적절하다고 생각되는 장난감이 무엇인가?'를 선정하는 것이 있었죠. 어떤 장난감이 적절할까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 492.7,
+   "en": "and I was looking at these privacy policies, trying to read them, and they are so difficult to understand what is going to happen to your data. And this is someone, you know, I had time to devote to it, right? Like this was kind of my day-to-day job was figuring this stuff out.",
+   "ko": "저는 이 프라이버시 정책들을 읽어보려고 살펴보았는데, 제 데이터가 어떻게 될지 이해하기가 너무나 어려웠습니다. 그리고 저는 거기에 시간을 쏟을 수 있었던 사람이잖아요? 이런 것들을 알아내는 것이 제 일상적인 업무였는데도 말입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 508.3,
+   "en": "Parents don't have the time to read tons of privacy policies in detail and figure out that. So I think just how opaque that is was a massive problem.",
+   "ko": "부모들은 수많은 프라이버시 정책을 자세히 읽고 그것을 파악할 시간이 없습니다. 따라서 그것이 얼마나 불투명한지가 엄청난 문제였다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 517.2,
+   "en": "What I can say about kind of the general patterns that seem to come up, I guess, in the way that the privacy policies were working is one, these toys were being made by smaller companies who were then sending the data to the bigger AI model.",
+   "ko": "프라이버시 정책이 작동하는 방식에서 나타나는 일반적인 패턴에 대해 말씀드릴 수 있는 것은 첫째, 이러한 장난감들이 소규모 기업들에 의해 만들어지고 있으며, 그 기업들이 데이터를 더 큰 AI 모델에 보낸다는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 535.1,
+   "en": "So it was, for example, a small toy company that you wouldn't have heard of making a toy. They don't make their own AI model. What they do is they send the child's data to a bigger company like OpenAI, like Google, like Anthropic, they get that company to essentially run the response through an AI model. And then they take the response from that.",
+   "ko": "예를 들어, 들어본 적도 없을 작은 장난감 회사가 장난감을 만드는 식입니다. 그들은 자신들의 AI 모델을 만들지 않습니다. 그들이 하는 일은 아이들의 데이터를 오픈AI, 구글, 앤스로픽 같은 더 큰 회사로 보내서, 그 회사가 AI 모델을 통해 답변을 생성하도록 하는 것입니다. 그리고 나서 그 답변을 가져오는 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 557.0,
+   "en": "So the data is going to at least two different companies, it's going to the toy company, and it's going to the AI model company.",
+   "ko": "따라서 데이터는 최소 두 개의 서로 다른 회사, 즉 장난감 회사와 AI 모델 회사로 전달됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 563.6,
+   "en": "There are then bigger questions, I think like we ask about a lot of our other tech about things like third party sharing, are they being used for advertising kind of beyond that. At the moment, that's not something we're seeing a massive amount of from what I could digest in the privacy policies, but that doesn't mean that that's not coming as companies want to monetize on children's data.",
+   "ko": "그런 다음 제3자 공유와 같은 문제, 즉 그 이상의 광고 목적으로 사용되는가와 관련하여 우리가 다른 많은 기술에 대해 묻는 것과 같은 더 큰 질문들이 있습니다. 현재로서는 프라이버시 정책에서 제가 이해한 바로는 그런 현상이 대규모로 목격되고 있지는 않지만, 기업들이 어린이 데이터로 수익을 창출하고자 함에 따라 그것이 다가오고 있지 않다고는 할 수 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 585.2,
+   "en": "So I think that at the moment these data is going to at least two companies.",
+   "ko": "따라서 현재 이 데이터는 최소 두 개의 회사로 가고 있다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 589.8,
+   "en": "How much, if any, control to parents or caregivers have over what these toys might say to kids? I mean, you mentioned that you, you know, if you're smart enough, if you can open up the toy and take out the unit that talks, but can you do anything to influence how it talks to your child?",
+   "ko": "부모나 보호자가 이 장난감들이 아이들에게 할 수 있는 말에 대해 통제력을 얼마나 가지고 있나요? 제 말은, 당신이 언급했듯이 현명하다면 장난감을 열어서 말하는 장치를 빼낼 수도 있겠지만, 아이에게 말하는 방식에 영향을 미치기 위해 할 수 있는 일이 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 606.3,
+   "en": "Yeah. So I've only tested a handful of these toys, but what I would say is the ones I've seen often have something like a parent app.",
+   "ko": "네. 저는 이 장난감들 중 소수만 테스트해 보았지만, 제가 본 것들은 종종 부모용 앱 같은 것을 가지고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 614.5,
+   "en": "So a way that a parent can have the toy connected to their phone, potentially set things like, oh, I want it to give faster responses, but at the expense of quality or I want it to give more quality responses, but it might take a long time.",
+   "ko": "따라서 부모가 장난감을 자신의 휴대폰에 연결하고, '품질은 조금 떨어지더라도 더 빠른 응답을 원한다'거나 '더 양질의 응답을 원하지만 시간이 좀 걸릴 수 있다'와 같은 설정을 할 수 있는 방법이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 630.2,
+   "en": "There are some that will allow you to kind of put a little prompt in about your child to kind of get more child-specific responses. So there are things that parents can do, I think for the most part, they're quite limited in the amount of control that parents have.",
+   "ko": "어떤 제품들은 아이에 대한 약간의 프롬프트(지시어)를 입력하여 좀 더 아이 맞춤형 응답을 얻을 수 있게 해주기도 합니다. 부모가 할 수 있는 일들이 있긴 하지만, 대개 부모가 갖는 통제력은 꽤 제한적이라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 645.9,
+   "en": "As a parent, would it be important to be around to observe how the children and are interacting with these toys. I mean, is this a toy you would give to a child and because you're too busy to play with them right now and you say go over in the corner and play with your AI toy and hope that it will distract the child or should you be observing and listening and making sure that, you know, toys not saying anything that you have a problem with.",
+   "ko": "부모로서, 아이들이 이러한 장난감들과 어떻게 상호작용하는지 관찰하기 위해 곁에 있는 것이 중요할까요? 제 말은, 지금 아이와 놀아주기에는 너무 바빠서 '저기 구석에 가서 네 AI 장난감 가지고 놀아라' 하고 아이를 산만하게 만들기를 바라며 쥐여주는 그런 장난감인가요, 아니면 부모가 관찰하고 들으면서 장난감이 문제 될 만한 말을 하지 않는지 확인해야 하는 장난감인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 670.6,
+   "en": "Yeah, absolutely. I think one of the most important bits of advice that I would give to parents is not just to be observing, but to be like actively involved in the play.",
+   "ko": "네, 물론입니다. 부모들에게 해주고 싶은 가장 중요한 조언 중 하나는 단순히 관찰하는 것에 그치지 말고 놀이에 능동적으로 참여하라는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 679.8,
+   "en": "we know how important parent and child play is and we know how important things like co-use of technology is more widely as far as parents and children, you, know, watching a TV show together rather than by themselves.",
+   "ko": "우리는 부모와 아이의 놀이가 얼마나 중요한지 알고 있으며, 부모와 아이가 혼자서 보는 것보다 TV 프로그램을 함께 시청하는 것처럼 기술을 공동으로 사용하는 것이 더 넓은 의미에서 얼마나 중요한지 알고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 694.1,
+   "en": "And so I would say just making sure that we're kind of applying those principles that we already know. So we don't know a massive amount of AI toys, but we do know how important parents are for playing with their children for kind of using technology So I'd say like really getting involved if your child is going to play with an AI toy, playing together with it, talk about what's going on, ask questions, and also talking about afterwards, right?",
+   "ko": "따라서 우리가 이미 알고 있는 그러한 원칙들을 적용하고 있는지 확인해야 한다고 말씀드리고 싶습니다. AI 장난감에 대해서는 아는 것이 많지 않지만, 아이들과 놀아주고 기술을 사용하는 데 있어 부모가 얼마나 중요한지는 잘 알고 있습니다. 그러니 아이가 AI 장난감을 가지고 놀 예정이라면 정말로 참여하여 함께 놀고, 무슨 일이 일어나고 있는지 이야기하고, 질문을 던지고, 놀이가 끝난 후에도 이야기를 나누라고 말씀드리고 싶습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 719.1,
+   "en": "Like if something odd does happen, if the toy does say something or doesn't understand, making sure to bring it up with the child afterwards and be like, hey, like, do you remember when the toy did that? Like, why do you think that happened? And having those conversations is really important.",
+   "ko": "예를 들어 이상한 일이 일어나거나, 장난감이 무언가를 말하거나 이해하지 못했을 때, 나중에 아이에게 그 이야기를 꺼내며 '어, 저번에 장난감이 그러던 거 기억나니? 왜 그런 일이 일어났다고 생각해?' 하고 물어보는 식의 대화를 나누는 것이 정말 중요합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 733.0,
+   "en": "We're going to take a short break. When we get back, we'll talk more about whether AI toys could affect the way that kids play with each other.",
+   "ko": "잠시 쉬었다 가겠습니다. 돌아와서 AI 장난감이 아이들이 서로 노는 방식에 영향을 미칠 수 있는지에 대해 더 이야기해 보겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 745.9,
+   "en": "Let's talk about social development. Kids learn a lot from playing with each other and from playing with their toys. Can these toys change the way that children play together?",
+   "ko": "사회성 발달에 대해 이야기해 봅시다. 아이들은 서로 함께 놀고 장난감과 놀면서 많은 것을 배웁니다. 이 장난감들이 아이들이 함께 노는 방식을 바꿀 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 757.8,
+   "en": "I think there's definitely a possibility of this, but for me it's purely speculation about what the impacts might be.",
+   "ko": "분명 그럴 가능성이 있다고 생각하지만, 그 영향이 어떨지에 대해서는 저로서는 순전히 추측일 뿐입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 763.7,
+   "en": "One of the things in our recent research that we found was when children were playing alone with the AI toy, they would often try to initiate pretend play.",
+   "ko": "최근 연구에서 발견한 것 중 하나는 아이들이 AI 장난감과 혼자 놀 때 종종 역할 놀이(가장 놀이)를 시작하려고 시도한다는 점이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 772.4,
+   "en": "They would kind of ask the toy to pretend something and it wouldn't understand that they were kind of trying to pretend. I think AI in general often struggles with things that aren't literal.",
+   "ko": "장난감에게 무언가를 가정하고 놀자고 요청하곤 하는데, 장난감은 아이들이 가장 놀이를 하려고 한다는 것을 이해하지 못했습니다. 일반적으로 AI는 직역되지 않는, 비문자적인 내용들을 잘 이해하지 못하는 경향이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 781.6,
+   "en": "So the idea that they might be asking it to kind of act non-literally was something it struggled with.",
+   "ko": "따라서 아이들이 비문자적인 방식으로 행동해 달라고 요청하고 있을지도 모른다는 개념을 AI는 힘들어했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 786.8,
+   "en": "So I can imagine, and again, this is purely speculation, but I could imagine that if two children are playing together and want to pretend and the AI toy is really struggling with that, that that might make the children either pretend less or pretend differently or yeah maybe not want to play with the toy anymore because they do want to keep pretending.",
+   "ko": "그래서 상상하건대—다시 말하지만 이는 순전히 추측입니다만—두 아이가 함께 놀면서 가장 놀이를 하고 싶은데 AI 장난감이 그것을 너무 힘들어한다면, 아이들이 가장 놀이를 덜 하게 되거나 다르게 하게 만들거나, 아니면 계속 가장 놀이를 하고 싶기 때문에 더 이상 그 장난감과 놀고 싶지 않게 만들 수도 있다고 상상할 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 804.4,
+   "en": "It's one big question I've got is how much it really can impact the way children play together versus how much children might just say, you know what, it doesn't want to do what I want it to do so I'm going to play with something else.",
+   "ko": "제가 가진 큰 질문 중 하나는 그것이 아이들이 함께 노는 방식에 실제로 얼마나 영향을 미칠 수 있는가 하는 점과, 반대로 아이들이 그냥 '있잖아, 얘가 내가 원하는 대로 안 해주니까 다른 걸 가지고 놀아야겠어'라고 말할 가능성이 얼마나 되는가 하는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 816.0,
+   "en": "But I think it's a big question because we know how important social play and pretend play are are for children, especially this young age that these toys are advertised for children from age three and above a lot of the time.",
+   "ko": "하지만 사회적 놀이와 가장 놀이가 아이들에게 얼마나 중요한지 알기 때문에 이는 큰 질문이라고 생각합니다. 특히 이 장난감들이 3세 이상의 아이들을 대상으로 광고되는 경우가 많다는 점을 고려하면 더욱 그렇습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 828.8,
+   "en": "And that's such an important time for learning, social skills, making friends. And do you believe that age is appropriate?",
+   "ko": "그 시기는 사회적 기술을 배우고 친구를 사귀기에 정말 중요한 시기입니다. 그리고 그 연령대가 적절하다고 믿으시나요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 836.2,
+   "en": "I mean, is three a good age to start playing with these toys or is that too early?",
+   "ko": "제 말은, 3세가 이런 장난감을 가지고 놀기 시작하기 좋은 나이인가요, 아니면 너무 이른가요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 841.4,
+   "en": "It's a difficult question because there's the wider question right around, is it ever appropriate? And there's also a kind of question around, I guess there's that balance, right, of earlier introduction can potentially be a way of exposing children to AI in a safe way, building AI literacy, right?",
+   "ko": "답하기 어려운 질문입니다. 왜냐하면 '과연 적절한 때가 있긴 한가?'라는 더 넓은 질문이 존재하고, 동시에 더 이른 시기의 도입이 아이들을 안전한 방식으로 AI에 노출시키고 AI 리터러시를 키우는 방법이 될 수 있다는 균형에 대한 질문도 있기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 858.1,
+   "en": "Like we don't know what the long-term impacts are. On the other hand, introducing toys at such a developmentally important stage where children are kind of learning kind of the fundamentals of what it means to build relationships with another person does introducing an AI toy at that stage, impact that development, that understanding of human relationships.",
+   "ko": "장기적인 영향이 어떨지는 알 수 없습니다. 반면에, 다른 사람과 관계를 형성한다는 것이 무엇인지 그 기본적인 요소들을 배워나가는 발달상으로 대단히 중요한 시기에 장난감을 도입하는 것이, 그러한 발달과 인간관계에 대한 이해에 영향을 미치느냐 하는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 881.2,
+   "en": "So I think, yeah, it's a bigger question around kind of the benefits and risks. And I think a well developed AI toy, I wouldn't have any major concerns about it at a young age.",
+   "ko": "따라서 제 생각엔 혜택과 위험에 관한 더 큰 질문이라고 봅니다. 잘 개발된 AI 장난감이라면 어린 나이에 사용하는 것에 대해 큰 우려는 없을 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 890.9,
+   "en": "But that's a big caveat that it has to be well developed. And so far, I haven't seen a toy out there that I would say, yeah, absolutely give that to your three year old.",
+   "ko": "하지만 그것이 잘 개발되어야 한다는 큰 단서가 붙습니다. 그리고 지금까지 저는 '그래, 저건 확실히 네 살짜리 아이에게 줘도 돼'라고 말할 만한 장난감을 시중에서 보지 못했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 899.8,
+   "en": "Well, I mean, three is pretty young. I think you're still dealing with language development. I'm wondering the impact of these toys on language development. I mean, some people might say, well, this is going to help my child learn new vocabulary and teach them how to answer questions and pronounce words and forth. Is that legit?",
+   "ko": "음, 제 말은 3세는 상당히 어립니다. 여전히 언어 발달을 다루고 있는 시기라고 생각합니다. 저는 이 장난감이 언어 발달에 미치는 영향이 궁금합니다. 어떤 사람들은 '이 장난감이 우리 아이가 새로운 어휘를 배우는 것을 돕고, 질문에 대답하는 법과 단어 발음하는 법 등을 가르쳐 줄 거야'라고 말할지도 모릅니다. 그게 정말 사실인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 919.7,
+   "en": "I mean, and some kids, I mean, the parents can understand what they're saying, but nobody else can.",
+   "ko": "그리고 어떤 아이들은, 부모는 무슨 말인지 알아듣지만 다른 사람은 아무도 알아듣지 못하기도 하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 924.3,
+   "en": "Yeah, I think the questions around language are, to me, they're so interesting. And they're also, I think, one of the most potentially promising areas.",
+   "ko": "네, 언어와 관련된 질문들은 제게 너무나 흥미롭습니다. 그리고 그것들은 또한 잠재적으로 가장 유망한 분야 중 하나라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 931.5,
+   "en": "I mean, we talk a lot about the risks of these toys. We ran in a recent research study where we spoke to people who work with children aged five and under. So that kind of preschool age.",
+   "ko": "우리는 이 장난감의 위험성에 대해 많이 이야기합니다. 우리는 최근 5세 이하의 아이들과 함께 일하는 사람들과 인터뷰를 진행하는 연구를 수행했습니다. 취학 전 아동 연령대 말입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 941.3,
+   "en": "And we just said to them, like, what do you think about these toys? You know, what do you think are the risks, what are the benefits? And the big benefit that this group kept talking about was like exposure to high quality language.",
+   "ko": "우리는 그들에게 '이 장난감들에 대해 어떻게 생각하시나요? 위험성은 뭐라고 생각하시며, 이점은 뭐라고 생각하시나요?'라고 물었습니다. 이 그룹이 계속해서 언급했던 큰 이점 중 하나는 고품질의 언어에 노출된다는 점이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 953.0,
+   "en": "This idea that children will have to engage in that back and forth conversation and that turn taking in language development is so important for learning language, that idea that you have to understand what the other person says, you wait your turn to talk, you then talk, you have to say in a way that the other person can understand.",
+   "ko": "아이들이 그러한 티키타카 대화에 참여해야 하고, 언어 발달에서 턴을 주고받는(턴테이킹) 것이 언어를 배우는 데 매우 중요하다는 개념입니다. 상대방이 하는 말을 이해해야 하고, 말할 차례를 기다렸다가 말하며, 상대방이 이해할 수 있는 방식으로 말해야 한다는 점 말입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 972.6,
+   "en": "And that back and forth of a conversation is massively important. And these toys have the potential to provide that opportunity for this development that, you know, when we spoke to these people who were working with young children, that did come with lots of caveats that they were worried about lots of other things.",
+   "ko": "대화의 그러한 주고받음은 엄청나게 중요합니다. 그리고 이 장난감들은 이러한 발달을 위한 기회를 제공할 잠재력을 가지고 있습니다. 유아들을 돌보는 사람들과 이야기를 나눴을 때, 그들은 다른 많은 것들에 대해 걱정한다는 수많은 단서를 달기도 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 989.5,
+   "en": "But I think, again, if we're thinking about what a well-developed AI toy could look like for this age range, then really focusing on that language development could be a real area for opportunity, I think.",
+   "ko": "하지만 다시 생각해보면, 이 연령대를 위해 잘 개발된 AI 장난감의 모습이 어떠해야 하는지를 고민한다면, 언어 발달에 진정으로 초점을 맞추는 것이 진정한 기회 영역이 될 수 있다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1003.1,
+   "en": "What advice might you have for parents or other gift givers who might be considering buying one of these?",
+   "ko": "이런 장난감 중 하나를 구매할까 고민 중인 부모들이나 다른 선물 구매자들에게 어떤 조언을 해줄 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1010.2,
+   "en": "I'd say the biggest thing is to just really spend the time looking into to the different options out there. There is a wide range out there of different toys, what their features are.",
+   "ko": "가장 중요한 것은 시중에 나와 있는 다양한 옵션을 알아보는 데 정말로 시간을 투자하는 것이라고 말씀드리고 싶습니다. 다양한 장난감과 그 기능들이 아주 넓은 스펙트럼으로 존재합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1022.5,
+   "en": "There are a few things that I would say to keep in mind, but one is like, what is your use case for it? So we talked earlier about like, is this something that you want the child to play with completely by themselves? Is this something that you're gonna get involved in play together?",
+   "ko": "명심해야 할 몇 가지가 있지만, 그중 하나는 '이것의 사용 목적이 무엇인가?'입니다. 앞서 아이가 완전히 혼자서 가지고 놀게 하고 싶은 것인지, 아니면 부모가 함께 놀이에 참여할 것인지에 대해 이야기했듯이 말입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1036.1,
+   "en": "But really think about how it's gonna fit into family life and where and how you're gonna use it? Because I think that can impact which toy you buy what features it has.",
+   "ko": "가족의 삶에 그것이 어떻게 들어맞을지, 그리고 어디서 어떻게 사용할 것인지를 진지하게 생각해보세요. 왜냐하면 그것이 어떤 장난감을 사고 어떤 기능을 가졌는지를 선택하는 데 영향을 미칠 수 있기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1047.0,
+   "en": "I think the other thing I would say is around keeping the toy in kind of a communal place in the home. So if you have a place where you're likely to just be around anyway while the child's playing with it, that can be a really good start just so that you know are always within a shot.",
+   "ko": "제가 말씀드리고 싶은 또 다른 점은 장난감을 집안의 공용 공간 같은 곳에 두는 것입니다. 아이가 장난감을 가지고 노는 동안 어차피 주변에 있게 될 만한 장소가 있다면, 그것은 정말 좋은 시작이 될 수 있습니다. 그래야 항상 눈에 닿는 곳에 있게 되니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1064.0,
+   "en": "In a best-case scenario, I mean if you had to design one of these toys today, what features might you give it that you're not seeing right now that would really encourage child development?",
+   "ko": "가장 이상적인 시나리오에서, 만약 당신이 오늘 이런 장난감 중 하나를 디자인해야 한다면, 아이들의 발달을 진정으로 장려할 수 있도록 현재는 보이지 않지만 어떤 기능을 부여하고 싶으신가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1075.2,
+   "en": "Ooh, that's an interesting question. Things like really making sure that it can get involved in social play, like having some kind of voice recognition so that it can be like, oh, the parent said that, the child said that, that would be massive because it would just mean that it could facilitate rather than kind of interfere with social play.",
+   "ko": "우, 흥미로운 질문이네요. 사회적 놀이에 확실히 관여할 수 있도록 하는 기능 같은 것 말입니다. 예를 들어 '아, 부모가 저렇게 말했고 아이가 이렇게 말했구나'라고 인식할 수 있는 음성 인식 기능을 탑재하는 것입니다. 그렇게 된다면 사회적 놀이를 방해하기보다는 촉진할 수 있다는 뜻이 되므로 엄청난 변화가 될 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1094.1,
+   "en": "I think that would be really important. Yeah, I think the other thing is around, maybe this isn't a toy feature, but around communication of what the toy is doing.",
+   "ko": "그것이 정말 중요할 것 같습니다. 네, 그리고 또 다른 점은—어쩌면 장난감 자체의 기능은 아닐 수도 있지만—장난감이 무엇을 하고 있는지에 대한 소통과 관련이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1103.4,
+   "en": "So I would love to see toy companies use a testing their privacy policies, communicating them clearly on their websites, communicating really clearly like what the toys features are. Because I think that's part of this when we're talking about you know, how does a parent choose which toy to get and there are so many different ones out there having just really clearly like these are the things this toy does and these are the things it doesn't don't and and allowing parents to kind of be able to compare and make that decision. I think, yeah, actually, there's some transparency needed in the advertising.",
+   "ko": "장난감 회사들이 프라이버시 정책을 테스트하고, 웹사이트에 명확하게 소통하며, 장난감의 기능이 무엇인지 정말 명확하게 전달하는 모습을 보고 싶습니다. 부모들이 어떤 장난감을 고를지 선택할 때 시중에 너무나 많은 제품이 존재하므로, '이 장난감은 이런 기능을 하고 이런 기능은 하지 않는다'는 점을 아주 명확하게 제시하여 부모들이 비교하고 결정을 내릴 수 있도록 돕는 것이 이 문제의 일부라고 생각하기 때문입니다. 제 생각엔 광고에 투명성이 좀 필요합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1135.9,
+   "en": "Are there other aspects of the development of these toys that you think manufacturers and developers have to ensure so that the toys are safe? Yeah, I think there are probably quite a few things that need to be worked on still. I think just generally, I think there's some wider questions around, we often regulate things like the physical safety of toys, right? We make sure they're not choking hazards. We make sure that they're, I don't know, not going to catch fire. Like there's, there's kind of physical things that toys need to do. I feel like there needs to be a kind of psychological safety consideration, right? So our toys saying to a child, I'll be your best friend or you can trust me or don't worry. Like tell me a secret. I won't tell anyone. right? Like things like that, I think that there needs to be some like really clear regulation around toys not saying psychologically unsafe things.",
+   "ko": "장난감이 안전하기 위해 제조업체와 개발자들이 보장해야 한다고 생각하는 이 장난감 개발의 다른 측면들이 또 있나요? 네, 아직도 해결해야 할 과제들이 꽤 많이 남아있다고 생각합니다. 일반적으로 우리는 종종 장난감의 물리적 안전 같은 것들을 규제하곤 하죠? 질식 위험이 없는지 확인하고, 불이 붙지 않는지 확인합니다. 이처럼 장난감이 충족해야 할 물리적인 부분들이 있습니다. 저는 심리적 안전에 대한 고려도 필요하다고 느낍니다. 예를 들어 장난감이 아이에게 '내가 네 가장 좋은 친구가 될게', '나를 믿어도 돼', '걱정 마. 비밀을 말해봐. 아무에게도 말하지 않을게'라고 말하는 것과 같은 상황 말입니다. 그런 일들이 심리적으로 안전하지 않은 말을 장난감이 하지 못하도록 하는 매우 명확한 규제가 필요하다고 생각합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1193.8,
+   "en": "I think that, well, the people we spoke to in our study were on board with AI toys potentially having some benefits around things like language around things like education personalized learning. And a lot of toys are being advertised as learning aids as educational. But a lot of them are also being advertised as friends and as kind of companions and as a trusted, you know, listening ear, that sort of thing. And I think those are the areas that I'm most worried about. And I think those are the things that in my view should be avoided.",
+   "ko": "제 생각엔, 우리 연구에서 이야기를 나눈 사람들은 AI 장난감이 언어, 교육, 맞춤형 학습 같은 분야에서 잠재적인 이점을 가질 수 있다는 점에 동의했습니다. 그리고 많은 장난감이 학습 보조 도구로, 교육용으로 광고되고 있습니다. 하지만 많은 장난감이 친구이자 동반자로서, 그리고 신뢰할 수 있는 경청자 등으로 광고되기도 합니다. 그리고 바로 그러한 영역들이 제가 가장 걱정하는 부분입니다. 제 관점에서는 그런 것들이 피해야 할 대상이라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1224.7,
+   "en": "So just to kind of wrap up, what are you looking at now? I mean, what are the next steps in your research? Do you have any more studies on the horizon that are looking at AI toys?",
+   "ko": "간단히 마무리하기 위해, 현재 어떤 부분을 보고 계시나요? 제 말은, 연구의 다음 단계는 무엇인가요? AI 장난감을 다루는 추가적인 연구 계획이 지평선에 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1235.1,
+   "en": "Yeah. So I think the main thing at the moment that I, we haven't got started on this, but I would love to work on is just some of those questions where I've kind of said, oh, we don't know for sure. But right, like, we want to test these things out and kind of find out, like get some data so that we can figure out, for example, when children are playing with an AI toy, and that AI toy is not very good at pretend play, does it make them pretend less? Because if it makes them pretend less, that's really important for development. And we can start then thinking about, Okay, what are the developmental impacts here? Because we know that pretend play helps children in certain areas. So I think actually just being able to say, Okay, we'll give some children a toy that has an AI in it, we'll give them a toy that doesn't have AI and just compare, like how much do they pretend with each toy? Does it make a difference? Is the AI toy getting in the way of that? I think same thing for what I was talking about, parent involvement in play. When the toy is really struggling to understand that there's multiple people involved and struggling to distinguish between speakers, does that make parents want to get involved less? We know that parent involvement in play is really important and we know that parent child play is important for development. So actually just comparing, like if parents and children are playing with an AI toy versus another toy, do parents get involved less? Do they say less to their children if the AI toy is talking? I think these questions are really important at the moment we don't know, but it would really help us to understand what those developmental impacts could be if we could actually see, okay, how is, how do children, how do parents behave differently with these toys versus with other toys? So that for me is the biggest step what you need to figure out.",
+   "ko": "네. 현재로서는—아직 시작하진 않았지만—제가 꼭 다루고 싶은 핵심적인 부분은 '우리가 아직 확실히 모른다'고 말했던 그러한 의문들 중 일부를 파헤치는 것입니다. 우리는 이런 것들을 테스트해 보고 데이터를 얻어서, 예를 들어 아이들이 AI 장난감과 놀 때 그 AI 장난감이 가장 놀이를 잘하지 못한다면 아이들이 가장 놀이를 덜 하게 되는지 알아내고 싶습니다. 왜냐하면 그것이 가장 놀이를 줄어들게 만든다면 발달에 정말 중요하기 때문입니다. 그러면 '자, 여기서 발달상의 영향은 무엇인가?'를 고민하기 시작할 수 있죠. 가장 놀이가 특정 영역에서 아이들을 돕는다는 것을 잘 알고 있으니까요. 따라서 실제로 어떤 아이들에게는 AI가 내장된 장난감을 주고, 다른 아이들에게는 AI가 없는 장난감을 주어 비교해 보는 것입니다. 각 장난감을 가지고 놀 때 아이들이 가장 놀이를 얼마나 많이 하는지, 차이가 발생하는지, AI 장난감이 그 과정을 방해하고 있는지를 말입니다. 앞서 말씀드린 놀이에서의 부모 참여에 대해서도 마찬가지입니다. 장난감이 여러 사람이 참여하고 있다는 사실을 이해하기 힘들어하고 화자를 구분하는 데 어려움을 겪을 때, 그것이 부모들로 하여금 놀이에 덜 참여하고 싶게 만드나요? 놀이에서 부모의 참여가 정말 중요하다는 것과 부모와 아이의 놀이가 발달에 중요하다는 것을 우리는 잘 알고 있습니다. 그러므로 부모와 아이가 AI 장난감으로 놀 때와 다른 장난감으로 놀 때, 부모들이 덜 참여하는지, AI 장난감이 말하고 있을 때 아이들에게 말을 덜 하는지를 실제로 비교해 보는 것입니다. 현재 우리는 알지 못하지만 이러한 질문들은 정말 중요합니다. 아이들이나 부모들이 다른 장난감과 비교했을 때 이러한 장난감 앞에서 어떻게 다르게 행동하는지를 실제로 관찰할 수 있다면, 그러한 발달상의 영향이 어떨지 이해하는 데 큰 도움이 될 것입니다. 따라서 그것이 제게는 가장 먼저 알아내야 할 가장 큰 단계입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1333.4,
+   "en": "I think there's also some questions around how can we actually incentivize toy companies and toy developers to prioritize children's best interests. We know that they have profit in mind as kind of profit-making companies, how can it be profitable to them to prioritize children's best interests rather than things like selling data, rather than kind of an attention or an attachment economy where children, where they want to keep children playing with the toy as long as possible, which might not be best for children. So I think there's some questions there about like, how can we work with these companies and potentially with regulators to make sure that these issues kind of are resolved.",
+   "ko": "또한 장난감 회사와 개발자들이 아이들의 최선의 이익을 최우선으로 생각하도록 어떻게 실질적으로 인센티브를 제공할 수 있는가에 대한 의문도 존재합니다. 그들은 영리 기업으로서 이윤을 염두에 두고 있다는 것을 알고 있습니다. 데이터 판매나, 아이들이 장난감과 가능한 오래 놀도록 붙들어 두려는 주의력·애착 경제 같은 것들보다 아이들의 최선의 이익을 우선시하는 것이 그들에게 어떻게 수익성이 될 수 있을까요? 아이들에게 가장 좋지 않을 수도 있는데 말입니다. 따라서 이러한 문제들이 해결되도록 하기 위해 우리가 이 회사들과, 그리고 잠재적으로는 규제 기관들과 어떻게 협력할 수 있는지에 대한 질문들이 거기에 있다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1379.1,
+   "en": "I know I said that was the last question, but one more thing, just occurred to me, which is, and this might be a little bit unfair, but I'll ask it anyway, which is, now that you've been doing this research, would you say that these toys are on the whole and net positive at this point? I mean, they're inevitable, I think. So are we on the right track yet?",
+   "ko": "방금 전 질문이 마지막이라고 말씀드렸지만, 딱 한 가지만 더 떠올라서요. 조금 불공평할 수도 있겠지만 그래도 여쭤보겠습니다. 지금까지 이 연구를 해오신 지금, 이 장난감들이 전체적으로 보아 순효과(net positive)를 낸다고 말씀하시겠습니까? 제 생각엔 어차피 피할 수 없는 흐름인데요. 그렇다면 우리는 아직 올바른 길을 가고 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1398.4,
+   "en": "I think that AI toys don't have to be a bad thing, but I do think from what I've seen, I'm not massively impressed or excited about them yet. I think there could be improvements, there could be, especially if there's some kind of regulation in place, that would be, for me, the ideal outcome. We know that these things move slowly and these toys are moving fast and they're developing fast. So I think, yeah, for what I've seen in the real world, I'd say probably I'd lean to the negative, but my hope for the future is that we can flip over and that they can be more positive.",
+   "ko": "제 생각에 AI 장난감이 반드시 나쁜 것일 필요는 없지만, 제가 본 바로는 아직까지 엄청나게 감명받거나 흥미롭다고 느끼지는 못했습니다. 개선의 여지가 있으며, 특히 일종의 규제가 마련된다면 그것이 제게는 이상적인 결과가 될 것입니다. 이러한 변화(규제 등)는 느리게 움직이는 반면 이 장난감들은 빠르게 움직이며 빠르게 발전하고 있다는 것을 우리는 알고 있습니다. 따라서 현실 세계에서 제가 본 바로는 아마도 부정적인 쪽에 가깝다고 말씀드리겠지만, 미래에는 상황이 뒤집혀서 더 긍정적인 방향으로 나아갈 수 있기를 희망합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1435.8,
+   "en": "Well, Dr. Goodacre, I want to thank you for joining me today. I think you've given some good information for parents and caregivers who might be thinking about getting some of these during the holiday season.",
+   "ko": "자, 굿액터 박사님, 오늘 함께해 주셔서 감사합니다. 이번 연말 시즌에 이런 장난감 중 하나를 구매할지 고민 중인 부모님들과 보호자분들에게 훌륭한 정보를 주신 것 같습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1445.2,
+   "en": "Great. Thank you for having me on. It's been great to chat.",
+   "ko": "감사합니다. 출연해 주셔서 감사하다고 말씀드려야겠네요. 대화 즐거웠습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1447.9,
+   "en": "You can read more about Dr. Goodacre's research and the work other psychologists are doing to study AI-enabled toys in the November-December issue of APA's magazine monitor on psychology. you can find it at www.apa.org-slash-monitor. You can also find previous episodes of Speaking of Psychology on our website at speakingofpsychology.org, or on Apple, Spotify, YouTube, or wherever you get your podcasts. And if you like what you've heard, please subscribe and leave a review. If you have comments or ideas for future podcasts, you can email us at speakingofpsychology-at-apa.org. Speaking of psychology is produced by Lee Weinerman. Thank you for listening. For the American Psychological Association, I'm Kim Mills.",
+   "ko": "APA 잡지 '모니터 온 심리학' 11-12월호에서 굿액터 박사의 연구와 다른 심리학자들이 AI 탑재 장난감을 연구하기 위해 진행하고 있는 작업에 대해 더 자세히 읽어보실 수 있습니다. www.apa.org/monitor에서 확인하실 수 있습니다. 또한 '스피킹 오브 심리학'의 이전 에피소드는 웹사이트 speakingofpsychology.org나 애플, 스포티파이, 유튜브 또는 팟캐스트를 청취하시는 곳 어디서나 찾아보실 수 있습니다. 들으신 내용이 마음에 드셨다면 구독과 리뷰를 남겨주세요. 향후 팟캐스트에 대한 의견이나 아이디어가 있으시면 speakingofpsychology@apa.org로 이메일을 보내주세요. '스피킹 오브 심리학'은 리 와이너만이 제작했습니다. 시청해 주셔서 감사합니다. 미국 심리학회를 대표하여, 저는 킴 밀스였습니다.",
+   "speaker": "Host"
+  }
+ ]
+}
