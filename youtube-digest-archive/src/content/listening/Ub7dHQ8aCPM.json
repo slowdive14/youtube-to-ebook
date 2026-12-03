@@ -1,0 +1,1124 @@
+{
+ "id": "Ub7dHQ8aCPM",
+ "title": "The Woman at the Center of the Nvidia Spy Saga",
+ "show": "The Daily",
+ "channel": "New York Times Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=Ub7dHQ8aCPM",
+ "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/504cd8cb-f020-4a7d-8dc1-84e6c3140276/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=504cd8cb-f020-4a7d-8dc1-84e6c3140276&feed=Sl5CSM3S",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/c3/44/1bc344aa-0720-8b56-82ca-df50c6b13e63/mza_15901093055656549887.jpg/600x600bb.jpg",
+ "duration": 1600,
+ "releaseDate": "2026-12-03T10:45:00Z",
+ "addedAt": "2026-12-03",
+ "segments": [
+  {
+   "start": 0.8,
+   "en": "I'm Jonathan Knight and I'm the general manager of New York Times Games. Our puzzles are human-made every day with the standards you'd expect from the New York Times.",
+   "ko": "저는 뉴욕 타임즈 게임즈의 총괄 매니저인 조나단 나이트입니다. 저희 퍼즐은 매일 여러분이 뉴욕 타임즈에 기대하시는 수준에 맞춰 사람이 직접 만듭니다.",
+   "speaker": "Jonathan Knight",
+   "ad": true
+  },
+  {
+   "start": 10.3,
+   "en": "And this matters because when you choose to spend time with our games, it should be time well spent solving puzzles handcrafted for you.",
+   "ko": "이는 여러분이 저희 게임과 함께 시간을 보내기로 선택했을 때, 여러분을 위해 수작업으로 제작된 퍼즐을 풀며 보람찬 시간을 보내야 하기 때문에 중요합니다.",
+   "speaker": "Jonathan Knight",
+   "ad": true
+  },
+  {
+   "start": 18.2,
+   "en": "We think that's something worth investing in and something worth paying for. Subscribe now for a special offer on all of our games at nytimes.com slash join games.",
+   "ko": "저희는 이것이 투자할 가치가 있고 돈을 지불할 가치가 있는 것이라고 생각합니다. 지금 nytimes.com/joingames에서 모든 게임에 대한 특별 혜택을 받고 구독하세요.",
+   "speaker": "Jonathan Knight",
+   "ad": true
+  },
+  {
+   "start": 29.3,
+   "en": "From The New York Times, I'm Natalie Kitrof. This is The Daily.",
+   "ko": "뉴욕 타임즈에서 전해드리는 나탈리 키트로프의 '더 데일리'입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 42.8,
+   "en": "Today, for the first time, NVIDIA CEO Jensen Huang will publicly testify before Congress.",
+   "ko": "오늘 엔비디아의 CEO 젠슨 황이 처음으로 의회에서 공개 증언을 할 예정입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 50.0,
+   "en": "At the heart of that hearing is the woman he's admitted to having an affair with, and who officials believe was spying for China. Alice Huang.",
+   "ko": "이번 청문회의 핵심은 그가 불륜 사실을 인정한 여성이자, 당국이 중국을 위해 스파이 활동을 했다고 믿는 인물인 앨리스 황입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 60.1,
+   "en": "Lawmakers want to know how much Jensen knew about her, what Beijing may have gotten out of their relationship, and whether the NVIDIA CEO may have actually helped Alice illegally smuggle chips into China.",
+   "ko": "의원들은 젠슨이 그녀에 대해 얼마나 알고 있었는지, 중국 정부가 그들의 관계를 통해 무엇을 얻었는지, 그리고 엔비디아 CEO가 실제로 앨리스의 불법 칩 밀반입을 도왔는지 알고 싶어 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 74.2,
+   "en": "So today, my colleague Paul Moser explains what we know about Alice Huang and what still remains a mystery. It's Thursday, December 3rd.",
+   "ko": "그래서 오늘, 제 동료 폴 모저 기자가 우리가 앨리스 황에 대해 알고 있는 것과 여전히 미스터리로 남아 있는 것에 대해 설명합니다. 12월 3일 목요일입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 97.2,
+   "en": "Paul Moser, I am so happy to have you here. Welcome to the show.",
+   "ko": "폴 모저 기자님, 여기 모시게 되어 정말 기쁩니다. 쇼에 오신 것을 환영합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 100.8,
+   "en": "Thank you. Glad to be here again.",
+   "ko": "감사합니다. 다시 나오게 되어 기쁘네요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 102.5,
+   "en": "I have been following, as I think many people have, you're reporting from Asia where you've been investigating Alice Huang for more than a year.",
+   "ko": "많은 분이 그러하듯, 저도 당신이 1년 넘게 앨리스 황을 조사해 온 아시아발 보도를 계속 지켜보고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 111.2,
+   "en": "And you are obviously the right man for that job as our longtime cybersecurity state surveillance covering all the shadowy quarters of global tech correspondent based for a while in China.",
+   "ko": "당신은 한동안 중국에 머물며 글로벌 기술 산업의 어두운 구석구석을 취재해 온 사이버 보안 및 국가 감시 전문 특파원으로서 이 일에 적임자임이 분명합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 123.8,
+   "en": "Then you were kicked out of China. Now you're in Taiwan. Did I get all that right?",
+   "ko": "그러다 중국에서 쫓겨났고, 지금은 대만에 계시죠. 제가 제대로 알고 있는 게 맞나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 128.4,
+   "en": "That is correct.",
+   "ko": "맞습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 129.4,
+   "en": "We are speaking to you on Wednesday on the eve of Jensen Huang's public testimony before Congress.",
+   "ko": "저희는 지금 젠슨 황의 의회 공개 증언 전날인 수요일에 이야기하고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 135.7,
+   "en": "We know from what's come out about his closed-door testimony from earlier this week that legislators are very eager to learn more about Alice Huang. So just start by stating really clearly why we should all care about Alice Huang.",
+   "ko": "이번 주 초 비공개 증언에서 나온 내용을 보면 의원들이 앨리스 황에 대해 더 알고 싶어 한다는 것을 알 수 있습니다. 그러니 왜 우리가 앨리스 황에 관심을 가져야 하는지 아주 명확하게 말씀해 주시는 것부터 시작해 보죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 150.7,
+   "en": "Yeah, I mean, she's the most important mover in all of this, right? I mean, Jensen was already a big deal. We know about Jensen. We know who he is.",
+   "ko": "네, 제 말은 그녀가 이 모든 일에서 가장 중요한 핵심 인물이라는 겁니다. 젠슨은 이미 거물이었고, 우리는 그가 누구인지 잘 알고 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 158.9,
+   "en": "She's the person who comes out of nowhere, out of obscurity, reels him in and turns him into something completely different, you know, a potential national security threat, a target.",
+   "ko": "그녀는 어디선가 갑자기 나타나 무명에서 벗어나 그를 끌어들였고, 그를 잠재적인 국가 안보 위협이나 타겟 같은 완전히 다른 존재로 바꿔 놓은 인물입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 169.1,
+   "en": "She takes one of the most powerful men in the world and turns them into basically something that is useful to her. How often do you see the dynamics reversed like that?",
+   "ko": "그녀는 세계에서 가장 강력한 남성 중 한 명을 자신에게 유용한 존재로 만들어 버렸습니다. 이런 역학 관계가 뒤바뀌는 걸 얼마나 자주 보겠어요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 177.7,
+   "en": "And, you know, as Jensen faces Congress this week and has to go before them and talk about what happened, you know, a lot of questions are about his behavior and what happened. But a heck of a lot of them are about her.",
+   "ko": "이번 주 젠슨이 의회에 출석해 무슨 일이 있었는지 이야기해야 하는 상황에서, 그의 행동과 사건에 대한 질문도 많겠지만, 상당 부분은 그녀에 관한 것들입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 188.0,
+   "en": "People want to know what she got, what she knew, and what the repercussions of that are. What are the consequences of that for the United States, for national security, for this race with AI, and for the future of what technology will look like?",
+   "ko": "사람들은 그녀가 무엇을 얻었는지, 무엇을 알고 있었는지, 그리고 그 여파가 무엇인지 알고 싶어 합니다. 미국과 국가 안보, AI 경쟁, 그리고 미래 기술 지형에 어떤 결과를 초래할까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 199.6,
+   "en": "I mean, it's incredible. And her background becomes even more remarkable when you realize that she comes from just incredibly obscure origins. She comes from nothing.",
+   "ko": "정말 놀랍네요. 그녀가 정말 보잘것없는 출신이라는 것을 알게 되면 그녀의 배경은 더욱 놀랍게 느껴집니다. 그녀는 아무것도 없는 상태에서 시작했거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 208.1,
+   "en": "And just quickly talk about how you went about trying to figure out who this person is, actually getting to the bottom of her roots.",
+   "ko": "이 사람이 누구인지 알아내기 위해, 즉 그녀의 뿌리를 파헤치기 위해 어떤 과정을 거쳤는지 간단히 말씀해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 215.2,
+   "en": "Yeah, it's not easy to try and track down an intelligence asset. And so we started in Singapore and Malaysia, where her companies were and talked to people there.",
+   "ko": "네, 정보 자산을 추적하는 것은 쉽지 않습니다. 그래서 저희는 그녀의 회사들이 있었던 싱가포르와 말레이시아에서 시작해 그곳 사람들과 이야기를 나눴습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 225.0,
+   "en": "We sent reporters to her hometown in China. We dug through sourcing in Shanghai, trying to find people who knew her in the investor class.",
+   "ko": "중국에 있는 그녀의 고향에 기자들을 보냈고, 상하이에서는 소식통을 뒤져 투자자 계층에서 그녀를 아는 사람들을 찾으려 노력했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 232.7,
+   "en": "We talked to her old classmates in Hong Kong. We even found some people went to nursing school with her in Hunan and talked to them.",
+   "ko": "홍콩에 있는 그녀의 옛 동창들과 대화했고, 후난성에서 그녀와 함께 간호학교를 다녔던 사람들도 찾아내어 이야기를 나눴습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 239.1,
+   "en": "So just from every side, we were trying to get as many different angles on her as possible.",
+   "ko": "그렇게 모든 방면에서 가능한 한 다양한 각도로 그녀에 대한 정보를 얻으려고 노력했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 244.3,
+   "en": "And what is the picture that emerges of this person's trajectory, of how she got from the humble beginnings to where she ends up.",
+   "ko": "그렇다면 보잘것없는 시작부터 지금에 이르기까지, 이 인물의 궤적에서 어떤 모습이 드러나나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 252.3,
+   "en": "The picture is of somebody who starts the very little, but very quickly rises. So the story starts in a tiny town in Hunan in southern China called Nanjushan.",
+   "ko": "가진 것 없이 시작했지만 아주 빠르게 올라간 인물의 모습입니다. 이야기는 중국 남부 후난성의 난쥐산이라는 아주 작은 마을에서 시작됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 265.5,
+   "en": "And it's kind of this old classic factory town. And the little alley that her family owns a house in, it's called Patriotic Village Number Five.",
+   "ko": "그곳은 일종의 전형적인 오래된 공장 마을입니다. 그녀의 가족이 집을 소유했던 작은 골목의 이름은 '애국촌 5호'였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 274.3,
+   "en": "These four-story buildings all painted yellow, rose and rose of them. This is sort of factory-laborer housing. her father seems to have clerical work at the factory.",
+   "ko": "노란색으로 칠해진 4층 건물들이 즐비한데, 일종의 공장 노동자 숙소입니다. 그녀의 아버지는 그 공장에서 사무직 일을 했던 것으로 보입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 284.5,
+   "en": "And this factory makes weapons for the people's liberation army. But those types of towns, by the time she's born in the 80s, are slowly dying.",
+   "ko": "그리고 이 공장은 인민해방군을 위한 무기를 만드는 곳이었죠. 하지만 그녀가 태어난 80년대 무렵 그런 마을들은 서서히 죽어가고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 294.7,
+   "en": "And so she comes out of this little town, and her path looks a lot like a lot of people in her generation. Her first move is to the big city nearby, to Xiangtan.",
+   "ko": "그래서 그녀는 이 작은 마을을 떠났고, 그녀의 행보는 그 세대 많은 사람과 비슷했습니다. 그녀의 첫 이동지는 근처의 대도시인 샹탄이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 302.8,
+   "en": "And there she goes to nursing school. And then from nursing school, there's a kind of remarkable leap.",
+   "ko": "그곳에서 간호학교를 다녔죠. 그리고 간호학교 이후에는 일종의 놀라운 도약이 일어납니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 307.5,
+   "en": "You know, we know she goes to a local TV station for a little while, but very quickly she goes to CCTV in Beijing.",
+   "ko": "그녀가 잠시 지역 TV 방송국에 다녔다는 건 알지만, 아주 빠르게 베이징에 있는 CCTV로 갑니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 314.6,
+   "en": "And CCTV is the central broadcaster, the state-run television. It runs the news every night at seven. It's one of the most important parts of the propaganda apparatus in China.",
+   "ko": "CCTV는 중국의 국영 중앙 방송국입니다. 매일 밤 7시에 뉴스를 방송하며, 중국 선전 기구의 가장 중요한 부분 중 하나입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 324.5,
+   "en": "And she's an anchor?",
+   "ko": "그녀가 앵커였나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 325.7,
+   "en": "We think she's in, it was an intern, some kind of low-level employee. We don't, we're not sure.",
+   "ko": "인턴이나 낮은 직급의 직원이었던 것으로 보이지만, 확실하지는 않습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 330.3,
+   "en": "Just the fact that she kind of gets there is surprising in a way, because here she is in Beijing at one of the most politically connected television stations in the country making relationships and meeting people who come from the elite.",
+   "ko": "단지 그곳에 갔다는 사실 자체가 놀라운데, 왜냐하면 그녀가 베이징에서 가장 정치적으로 연줄이 닿아 있는 방송국 중 하나에 있으면서 엘리트 출신들과 인맥을 쌓고 사람들을 만났기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 343.7,
+   "en": "And that kind of leap is pretty surprising.",
+   "ko": "그런 종류의 도약은 꽤 놀라운 일이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 352.2,
+   "en": "You're saying this is an odd jump in someone's career in China that isn't completely explained. Like, this isn't just a standard path for somebody who's incredibly talented to end up somewhere like this without connections.",
+   "ko": "연줄 없이는 아무리 재능 있는 사람이라도 이런 곳에 가는 게 일반적인 경로는 아니라는 말씀이시군요. 중국에서의 커리어에서 완전히 설명되지 않는 기묘한 점프라는 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 367.6,
+   "en": "Yeah, it's a bizarre jump. But then the next jump is almost just as surprising in a way, she ends up down in Hong Kong.",
+   "ko": "네, 기이한 점프입니다. 하지만 그다음 점프도 어떤 면에서는 그만큼 놀라운데, 그녀는 홍콩으로 가게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 375.3,
+   "en": "And this is about 2006, 2007. And she goes to Baptist University, very famous for its journalism program. And she's doing a master's in media management.",
+   "ko": "2006년에서 2007년경의 일입니다. 그녀는 저널리즘 프로그램으로 매우 유명한 침례 대학교에 가서 미디어 경영 석사 과정을 밟습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 385.2,
+   "en": "We talked to her classmates, and one of them who knew her pretty well, said she didn't get along that well with the other students because she was very flashy.",
+   "ko": "저희는 그녀의 동창들과 이야기를 나눴는데, 그녀를 꽤 잘 알던 한 명은 그녀가 너무 화려해서 다른 학생들과 잘 어울리지 못했다고 말했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 394.0,
+   "en": "She liked to wear the designer clothes and have very expensive things. And she showed it off. She wasn't sort of embarrassed about it. She was proud of it.",
+   "ko": "그녀는 명품 옷을 입고 값비싼 물건을 갖는 것을 좋아했습니다. 그리고 그걸 뽐냈죠. 전혀 부끄러워하지 않았고 오히려 자랑스러워했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 401.3,
+   "en": "Do we know where these flashy outfits came from? I mean, she had these humble beginnings, right? How did this happen?",
+   "ko": "그 화려한 옷들이 어디서 났는지 아나요? 제 말은, 그녀는 가난한 집안 출신이었잖아요? 어떻게 이런 일이 가능했을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 408.4,
+   "en": "Right. Where does the money for these clothes come from? Where does the money for the school come from? And she's also not showing up that much. She skips class sometimes.",
+   "ko": "그렇죠. 옷값이며 학비는 어디서 났을까요? 게다가 그녀는 학교에도 잘 나타나지 않았습니다. 가끔 수업을 빼먹기도 했고요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 416.3,
+   "en": "When classmate described her actually skipping an exam, at one point in the teacher calling her to make her come to the exam, not just sort of failing her as would be the normal thing.",
+   "ko": "한 동창은 그녀가 시험을 빼먹었을 때 선생님이 그녀에게 전화해서 시험을 보러 오라고 했다고 하더군요. 보통 같으면 그냥 낙제시켰을 텐데 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 425.4,
+   "en": "So there's a perception of exceptional treatment there from the students who kind of feel this is what's going on.",
+   "ko": "그래서 학생들 사이에는 그녀가 특별 대우를 받고 있다는 인식이 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 429.9,
+   "en": "And so the question becomes, where is all this money coming from? Where is this sort of, you know, benefactor coming from her, this person who's helping her? Why do the rules not apply to her in the same way?",
+   "ko": "그래서 이 모든 돈이 어디서 나오는지, 그녀를 돕는 은인이 누구인지 의문이 생깁니다. 왜 그녀에게만 규칙이 다르게 적용되는 걸까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 440.4,
+   "en": "Yeah, it sounds like there are a few unanswered questions here. First, there's this jump from nursing school to suddenly one of the biggest TV stations in Beijing, right?",
+   "ko": "네, 해결되지 않은 의문이 몇 가지 있네요. 먼저 간호학교에서 갑자기 베이징의 대형 방송국 중 한 곳으로 도약한 점이 그렇고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 450.9,
+   "en": "Then she's in Hong Kong, seemingly living this now rather charmed life. What's the next beat here? What is the next thing that happens in her trajectory?",
+   "ko": "그다음엔 홍콩에서 소위 잘나가는 삶을 살고 있고요. 그 이후엔 어떤 일이 일어났나요? 그녀의 행보에서 다음 단계는 무엇인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 461.3,
+   "en": "So the improbable rise continues after school. And actually, I was a journalist at a tabloid in Hong Kong at the time, and I knew a lot of friends who went to Baptist.",
+   "ko": "졸업 후에도 믿기지 않는 상승세는 계속됩니다. 사실 당시 저는 홍콩 타블로이드지의 기자였고, 침례 대학교에 다니던 친구들이 많았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 470.2,
+   "en": "And they did not do what she did, which is she leaps to HSBC, this massive British bank.",
+   "ko": "제 친구들은 그녀와 같은 길을 걷지 못했습니다. 그녀는 영국의 대형 은행인 HSBC로 자리를 옮겼거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 476.3,
+   "en": "And she ends up in a position where she's working with very wealthy individuals, doing investments.",
+   "ko": "그녀는 결국 부유한 개인들을 상대로 투자 업무를 하는 자리에 앉게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 482.8,
+   "en": "This is not what you go to media management master's degree for, but here she is with this position.",
+   "ko": "미디어 경영 석사 학위를 따고 갈만한 곳은 아니지만, 그녀는 그 자리에 있었던 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 489.0,
+   "en": "And what do we know about how Alice is operating in these rooms, how she's kind of navigating these spaces?",
+   "ko": "앨리스가 그런 곳에서 어떻게 행동했는지, 그런 공간들을 어떻게 헤쳐 나갔는지에 대해 알려진 게 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 495.7,
+   "en": "So we get more detail when she moves down to Shanghai and kind of starts entering the world of finance there. We know she's a tremendously good host.",
+   "ko": "그녀가 상하이로 옮겨가 그곳 금융계에 발을 들여놓으면서 더 자세한 내용이 나옵니다. 그녀는 사교 모임의 주최자로서 굉장히 뛰어났던 것으로 알려져 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 504.2,
+   "en": "She's very capable of hosting these dinners around round tables that are so critical for raising money or hosting officials. She can keep social graces up and keep everything very pleasant in a way.",
+   "ko": "자금 조달이나 고위직 접대에 매우 중요한 원탁 저녁 식사를 주최하는 능력이 탁월했습니다. 사교적 예의를 갖추고 분위기를 아주 유쾌하게 유지할 수 있었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 515.8,
+   "en": "And what's interesting is around this time she emerges with this man, Conway. This is the guy that eventually becomes her husband, right?",
+   "ko": "흥미로운 점은 이 무렵 그녀가 콩웨이라는 남자와 함께 나타났다는 겁니다. 이 사람이 결국 그녀의 남편이 되는 사람이죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 524.2,
+   "en": "For those of us who've been following the coverage obsessively, that's who he is.",
+   "ko": "이 보도를 끈질기게 추적해 온 저희에게는 바로 그 인물이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 527.3,
+   "en": "Exactly. This is the man who we know she introduced as her husband, but we haven't confirmed that they're actually married.",
+   "ko": "정확합니다. 그녀가 남편이라고 소개한 인물이지만, 실제로 결혼했는지는 확인되지 않았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 533.3,
+   "en": "And Conway is a bit of a wonder-kind in the Shanghai finance world. He's young, he's up and coming.",
+   "ko": "콩웨이는 상하이 금융계에서 일종의 신동 같은 존재였습니다. 젊고 유망한 인재였죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 538.6,
+   "en": "We also know that he's had these longstanding ties to MSS, the Ministry of State Security, the Chinese intelligence apparatus.",
+   "ko": "우리는 그가 중국의 정보 기관인 국가안전부(MSS)와 오랫동안 연계되어 있었다는 사실도 알고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 546.0,
+   "en": "But the two of them have similarities. They both come from pretty humble origins. And so the two of them end up together.",
+   "ko": "하지만 두 사람에게는 공통점이 있습니다. 둘 다 매우 비천한 출신이라는 것이죠. 그렇게 두 사람은 함께하게 되었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 551.9,
+   "en": "And what happens is they start spinning up these companies together. And they kind of trace this arc of the Chinese economy of the moment.",
+   "ko": "그리고 그들은 함께 회사를 차리기 시작합니다. 당시 중국 경제의 흐름을 그대로 따라갔죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 559.4,
+   "en": "They're, at first they're into finance, then they start following tech, then they jump to video games, online gaming, and then to ride hailing, kind of Uber-like services.",
+   "ko": "처음에는 금융에 뛰어들었다가 기술 분야로 옮겨갔고, 비디오 게임과 온라인 게임을 거쳐 우버 같은 차량 공유 서비스까지 손을 댔습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 569.4,
+   "en": "And then finally, they land on this kind of new thing that looks like it'll be pretty big data centers.",
+   "ko": "그러다 마침내 꽤 큰 사업이 될 것 같은 새로운 분야인 데이터 센터에 안착하게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 574.6,
+   "en": "which will be this huge play that they make in the coming years and we'll bring them into contact with Jensen Huang and into all of this sort of spy storm that we are sort of consuming today.",
+   "ko": "이것이 향후 몇 년 동안 그들이 벌인 거대한 도박이 되었고, 이로 인해 젠슨 황과 접촉하게 되었으며 오늘날 우리가 지켜보고 있는 스파이 폭풍 속으로 휘말리게 된 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 586.2,
+   "en": "Let me just pause you quickly because you have described this woman's rapid rise from Patriotic Village number five to this new world of Shanghai finance. She eventually gets connected to this other striver, Kong Wei.",
+   "ko": "잠시 멈춰보겠습니다. 당신은 이 여성이 애국촌 5호에서 상하이 금융계라는 새로운 세계로 급부상한 과정을 설명했습니다. 그녀는 결국 또 다른 야심가인 콩웨이와 연결되죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 601.4,
+   "en": "I think there's a lot about this that has been mysterious and unexplained. And I think the thing people are gonna be wondering is at what point does Alice Huang become connected to spying, to China's intelligence apparatus? What do we know about that?",
+   "ko": "신비롭고 설명되지 않은 부분이 많은 것 같습니다. 사람들이 궁금해할 점은, 앨리스 황이 어느 시점부터 스파이 활동, 즉 중국의 정보 기구와 연결되었느냐 하는 것입니다. 그에 대해 무엇을 알고 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 617.3,
+   "en": "It's a really good question. We don't know the exact timing. It's very difficult to know. And that's partially because of the way Chinese spying works.",
+   "ko": "정말 좋은 질문입니다. 정확한 시점은 알 수 없습니다. 알기가 매우 어렵죠. 부분적으로는 중국의 스파이 활동 방식 때문이기도 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 626.0,
+   "en": "The Ministry of State Security is a lot bigger than something like the CIA. I mean, hundreds of thousands of employees compared to maybe 20,000 of the CIA.",
+   "ko": "국가안전부(MSS)는 CIA 같은 곳보다 훨씬 큽니다. CIA 직원이 2만 명 정도라면, 이곳은 수십만 명에 달하죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 634.7,
+   "en": "So they're operating on a much broader base and they're pulling in a lot more people from different walks of life. And in particular in the business world, they're very active.",
+   "ko": "그래서 훨씬 더 넓은 기반에서 활동하며 각계각층의 훨씬 더 많은 사람을 끌어들입니다. 특히 비즈니스 세계에서 매우 활발하게 활동합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 644.9,
+   "en": "And so, you know, there's a lot of different moments that they could have reached out or met both Conway, Alice's husband or Alice Huang herself, when they're in Shanghai before, or even once they start making these connections into the tech world as they build their data centers.",
+   "ko": "따라서 그들이 상하이에 있었을 때나 데이터 센터를 구축하며 기술 업계와 인맥을 쌓기 시작했을 때 등, 앨리스의 남편 콩웨이나 앨리스 황 본인에게 접근하거나 접촉했을 가능성이 있는 순간은 매우 많습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 661.9,
+   "en": "And do we know what the MSS's priorities are? You've described this as this sprawling agency that's pulling in a bunch of different people. What are they focusing on?",
+   "ko": "MSS의 우선순위가 무엇인지 아나요? 당신은 이곳을 다양한 사람들을 끌어들이는 거대 기관으로 묘사했는데요. 그들이 무엇에 집중하고 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 670.9,
+   "en": "Yeah, we do, and it might seem strange that we do, but they actually write about it. They publish full kind of essays about what are their targets and priorities.",
+   "ko": "네, 알고 있습니다. 좀 이상하게 들릴 수도 있겠지만, 그들이 실제로 그것에 대해 글을 씁니다. 자신들의 목표와 우선순위가 무엇인지에 대해 상세한 수필 같은 글을 발표하거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 680.4,
+   "en": "And the leader of the MSS, who's an old pal of Xi's, from his days in Zhejiang province.",
+   "ko": "그리고 시진핑 주석의 저장성 시절부터 오랜 친구인 MSS의 수장이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 686.3,
+   "en": "He writes a long essay about AI and he's concerned because he knows that AI is going to be critical to the future of the military, the future of the economy, the future of competition, especially with the United States.",
+   "ko": "그는 AI에 대한 긴 글을 썼는데, AI가 군사, 경제, 그리고 특히 미국과의 경쟁의 미래에 결정적인 역할을 할 것이라는 점을 알기에 우려하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 698.6,
+   "en": "And the United States has instituted export controls. And so all of a sudden China can't get the chips it needs to build these data centers.",
+   "ko": "그런데 미국이 수출 규제를 시행했습니다. 그래서 갑자기 중국이 데이터 센터 구축에 필요한 칩을 구할 수 없게 되었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 710.9,
+   "en": "And it's here where the interests of the MSS and the interests of Alice Huang and Conway start to align, because at the same moment that chips are becoming this national priority for the MSS...",
+   "ko": "바로 이 지점에서 MSS의 이해관계와 앨리스 황 및 콩웨이의 이해관계가 일치하기 시작합니다. 칩이 MSS의 국가적 우선순위가 된 바로 그 시점에...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 722.1,
+   "en": "...these two entrepreneurs are striking out on their own and getting into business figuring out a way around US export controls to get Chinese companies access to the most advanced AI chips in the world.",
+   "ko": "이 두 기업가는 독자적으로 사업에 뛰어들어 중국 기업들이 세계에서 가장 진보된 AI 칩을 확보할 수 있도록 미국 수출 규제를 우회하는 방법을 찾아내고 있었기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 747.3,
+   "en": "We'll be right back.",
+   "ko": "잠시 후에 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 751.6,
+   "en": "Hi, I'm Niroz Skrum, Madison, Wisconsin. I would like to share my subscription for NY Times with my family members.",
+   "ko": "안녕하세요, 위스콘신주 매디슨에 사는 니로즈 스크럼입니다. 저는 제 뉴욕 타임즈 구독권을 가족들과 공유하고 싶습니다.",
+   "speaker": "Niroz Skrum",
+   "ad": true
+  },
+  {
+   "start": 759.6,
+   "en": "I should be able to share recipes from NYT Cooking, wirecutter articles, or athletic articles. We are a family of four. I would like them to have access to the subscription too. Thank you.",
+   "ko": "NYT 쿠킹의 레시피나 와이어커터 기사, 또는 애슬레틱 기사들을 공유할 수 있어야 한다고 생각해요. 저희는 4인 가족입니다. 그들도 구독 혜택을 누릴 수 있으면 좋겠습니다. 감사합니다.",
+   "speaker": "Niroz Skrum",
+   "ad": true
+  },
+  {
+   "start": 771.1,
+   "en": "Niroz, we heard you. It's why we created the New York Times Family Subscription, one subscription up to four separate logins for anyone in your life.",
+   "ko": "니로즈 님, 의견 감사합니다. 그래서 저희가 뉴욕 타임즈 패밀리 구독 서비스를 만들었습니다. 구독권 하나로 최대 4명의 가족이나 지인이 각자의 아이디로 이용할 수 있습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 779.5,
+   "en": "Find out more at nytimes.com. All right, Paul, explain how Alice Huang ends up getting that access to these top line AI chips.",
+   "ko": "nytimes.com에서 더 자세히 알아보세요. 자, 폴, 앨리스 황이 어떻게 그 최첨단 AI 칩들에 접근할 수 있게 되었는지 설명해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 791.4,
+   "en": "How she and Conway get involved with Nvidia and Jensen Huang specifically.",
+   "ko": "그녀와 콩웨이가 어떻게 엔비디아, 특히 젠슨 황과 엮이게 되었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 797.8,
+   "en": "Yeah, so it all seems to happen as a part of this big data center push that she and her husband, Conway, are making.",
+   "ko": "네, 그건 그녀와 남편 콩웨이가 추진하던 대규모 데이터 센터 사업의 일환으로 일어난 일로 보입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 804.4,
+   "en": "And they've been successful once. So in 2020 during the height of COVID, they built this very large AI data center in Shanghai with the help of the local government.",
+   "ko": "그들은 이미 한 번 성공한 적이 있습니다. 2020년 코로나가 한창일 때, 지방 정부의 도움을 받아 상하이에 대규모 AI 데이터 센터를 구축했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 813.9,
+   "en": "And it's been very successful. They were able to sell a chunk of it off for a lot of money and they've done well.",
+   "ko": "그 사업은 매우 성공적이었습니다. 지분 일부를 비싼 값에 팔아 큰 수익을 남겼죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 819.7,
+   "en": "And so now they have this new idea. They're expanding this data center operation to other parts of China.",
+   "ko": "그래서 이제 새로운 아이디어를 냈습니다. 이 데이터 센터 운영을 중국의 다른 지역으로 확장하는 것이었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 825.1,
+   "en": "But at the same time, they have their eyes on kind of a bigger target. And that's overseas. They want to build data centers abroad.",
+   "ko": "하지만 동시에 그들은 더 큰 목표를 노리고 있었습니다. 바로 해외입니다. 해외에 데이터 센터를 짓고 싶어 했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 832.2,
+   "en": "Right. Because as you said at this point, the US has these export controls on chips that go directly into China. The way around that, as we've said on the show, is to build a data center in a third-party country. Right.",
+   "ko": "그렇죠. 말씀하신 대로 당시 미국은 중국으로 직접 유입되는 칩에 대해 수출 규제를 하고 있었으니까요. 저희 방송에서도 언급했듯이, 이를 우회하는 방법은 제3국에 데이터 센터를 짓는 것입니다. 맞죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 844.3,
+   "en": "Right, and so their pitch is kind of a simple one in a way. You know, they're saying we're going out to help Chinese companies get these chips.",
+   "ko": "맞습니다. 그래서 그들의 사업 제안은 어떤 면에서는 단순했습니다. 중국 기업들이 이 칩들을 구할 수 있도록 돕겠다는 것이었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 853.0,
+   "en": "And it's not anything about smuggling at this point, it's just we're going to build this huge data center in Malaysia.",
+   "ko": "이 시점에서는 밀수 같은 게 아니라, 그냥 말레이시아에 이 거대한 데이터 센터를 짓겠다는 것이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 858.4,
+   "en": "And once we set up this data center in Malaysia, we can buy all the most advanced chips and put them there because it's not China.",
+   "ko": "말레이시아에 데이터 센터를 세우면, 중국이 아니기 때문에 가장 진보된 모든 칩을 사서 그곳에 둘 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 865.7,
+   "en": "And then Chinese companies can connect to that data center and use it to, for instance, train a model.",
+   "ko": "그러면 중국 기업들이 그 데이터 센터에 접속해 가령 모델을 훈련하는 데 사용할 수 있는 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 870.6,
+   "en": "And that's legal at this point, right? This is like a loophole that is in the law.",
+   "ko": "당시에는 그것이 합법이었나요? 법의 허점 같은 거였겠네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 875.3,
+   "en": "Correct. There's a question around whether if you know that Chinese companies are doing this, you know, whether you should do that or not as NVIDIA sell to those companies.",
+   "ko": "맞습니다. 중국 기업들이 이런 일을 하고 있다는 것을 알면서도 엔비디아가 그 기업들에 판매를 해야 하느냐 마느냐의 문제가 있긴 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 883.2,
+   "en": "But if you can create a plausible separation between the Chinese money and the company, then it's fine.",
+   "ko": "하지만 중국 자본과 회사 사이에 그럴싸한 분리 장치를 만들 수 있다면 괜찮았던 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 892.6,
+   "en": "So in Shanghai, they're tapping their network of really wealthy, well connected individuals, and they're saying, hey, do you want to invest?",
+   "ko": "그래서 상하이에서 그들은 정말 부유하고 연줄이 좋은 사람들의 네트워크를 활용해 투자를 제안했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 900.8,
+   "en": "And then in 2023, there's a bit of a shift. Because now Alice is talking about this connection she has to Jensen Huang.",
+   "ko": "그러다 2023년에 변화가 생깁니다. 앨리스가 젠슨 황과의 인맥을 이야기하기 시작했거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 910.3,
+   "en": "And we know a bit more about how they met because in his closed door testimony earlier this week, Jensen reportedly said that, you know, it was through NVIDIA's sales team that he actually met Alice around that time.",
+   "ko": "이번 주 초 비공개 증언에 따르면, 젠슨은 당시 엔비디아 영업팀을 통해 실제로 앨리스를 만났다고 말한 것으로 알려졌습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 920.7,
+   "en": "And in meetings with prospective investors, Alice and Conway are talking this up.",
+   "ko": "그리고 잠재적 투자자들과의 회의에서 앨리스와 콩웨이는 이 점을 강조했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 925.0,
+   "en": "And in particular, they note that Alice has these really close ties with Jensen, and they believe this is going to open up the flow of chips for their data center projects.",
+   "ko": "특히 앨리스가 젠슨과 아주 긴밀한 관계를 맺고 있다는 점을 언급하며, 이것이 자신들의 데이터 센터 프로젝트를 위한 칩 공급을 원활하게 해줄 것이라고 믿었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 933.4,
+   "en": "Is what's happening there that Alice and her husband are kind of in on this?",
+   "ko": "그러니까 앨리스와 그녀의 남편이 이 일에 함께 가담하고 있었다는 건가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 941.2,
+   "en": "I mean, I don't understand how you explain this part where he's kind of bragging about his partner being very, very close to this man. I mean, they're married, right? Right?",
+   "ko": "남편이 자신의 파트너가 이 남자와 매우 긴밀하다는 걸 자랑하고 다녔다는 부분을 어떻게 설명해야 할지 모르겠네요. 두 사람은 부부잖아요, 그렇죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 954.8,
+   "en": "Yeah, there's different takes on this and different people have different ideas about it who are close to them or around there in their circles.",
+   "ko": "네, 이에 대해서는 그들과 가깝거나 주변 지인들 사이에서도 의견이 분분합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 961.6,
+   "en": "They certainly seem to be married. They're constantly introduced as being married. They have kids. He had a picture of her on his desk.",
+   "ko": "그들은 확실히 결혼한 사이처럼 보였습니다. 항상 부부로 소개되었고, 아이들도 있었죠. 그의 책상에는 그녀의 사진도 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 970.2,
+   "en": "So everything you would see in interacting with them, they seem like a pretty normal married couple.",
+   "ko": "그래서 그들과 교류할 때 보이는 모든 모습은 평범한 부부 같았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 976.7,
+   "en": "But at the same time, they are both talking about it and they're actually bragging about relationship that we now know is intimate, seemingly as a part of a business strategy to bring in investors.",
+   "ko": "하지만 동시에 두 사람 모두 이를 언급했고, 투자자를 유치하기 위한 비즈니스 전략의 일환으로 현재 우리가 친밀한 사이라고 알고 있는 그 관계를 실제로 자랑하고 다녔습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 987.2,
+   "en": "In fact, they did end up getting a lot of chips, right? In that sense, the bragging wasn't empty.",
+   "ko": "사실 결과적으로 그들은 많은 칩을 확보했죠? 그런 의미에서 그 자랑이 빈말은 아니었던 셈입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 994.0,
+   "en": "Right, exactly. I mean, and in a very short amount of time.",
+   "ko": "네, 정확합니다. 그것도 아주 짧은 시간 안에 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 997.5,
+   "en": "So she sets up this company, Megaspeed, in 2023. And by 2024, the chips are flowing to the tune of billions and billions of dollars of these things, and they're the most advanced as well.",
+   "ko": "그녀는 2023년에 메가스피드라는 회사를 설립했고, 2024년이 되자 수십억 달러 규모의 칩들이 공급되기 시작했습니다. 그것도 가장 최첨단 제품들로 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1008.5,
+   "en": "Well, and my understanding as you're reporting is also revealed that some of them may be sent directly to China, correct?",
+   "ko": "당신의 보도에 따르면 그중 일부는 중국으로 직접 보내졌을 수도 있다는 거죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1016.3,
+   "en": "Right. So within a year, the Commerce Department starts getting concerned about these chip flows.",
+   "ko": "맞습니다. 그래서 1년 이내에 상무부가 이러한 칩의 흐름에 대해 우려하기 시작했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1021.8,
+   "en": "I mean, they're one of the largest customers of NVIDIA in the region at this point, and they didn't exist a year before. So there's some reasons to be a little bit alarmed, at least to ask some questions.",
+   "ko": "1년 전에는 존재하지도 않았던 회사가 이 지역에서 엔비디아의 가장 큰 고객 중 하나가 되었으니까요. 적어도 몇 가지 질문을 던져야 할 만큼 경각심을 가질 만한 이유가 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1032.0,
+   "en": "And so we know that in 2025, commerce goes and visits Megaspeed along with a Singaporean police to ask some questions of Alice. And she talks to them.",
+   "ko": "그래서 2025년에 상무부가 싱가포르 경찰과 함께 메가스피드를 방문해 앨리스에게 몇 가지 질문을 던졌다는 사실을 알고 있습니다. 그녀는 그들과 대화를 나눴죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1044.2,
+   "en": "And from what we know, she tries to distance herself from Megaspeed. She says that, you know, she's not that connected to Megaspeed, she's not such an important figure in Megaspeed.",
+   "ko": "우리가 아는 바로는, 그녀는 메가스피드와 거리를 두려고 했습니다. 자신은 메가스피드와 큰 관련이 없으며, 그렇게 중요한 인물도 아니라고 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1054.1,
+   "en": "But the Singapore police aren't really satisfied with this answer because they can see what her status is. And, you know, commerce also doesn't buy it. And so they take her passport.",
+   "ko": "하지만 싱가포르 경찰은 그녀의 지위를 알고 있었기에 그 답변에 만족하지 않았습니다. 상무부 또한 믿지 않았고요. 그래서 그녀의 여권을 압수했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1062.6,
+   "en": "And what's interesting is kind of leading up to the trouble that she gets into in Singapore. Her relationship with Jensen appears to be kind of getting closer and closer.",
+   "ko": "흥미로운 점은 그녀가 싱가포르에서 곤경에 처하기까지 젠슨과의 관계가 점점 더 가까워진 것처럼 보인다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1071.0,
+   "en": "And just, you know, we track this through the photos we see from her social media that we verified.",
+   "ko": "우리가 확인한 그녀의 소셜 미디어 사진들을 통해 이를 추적할 수 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1075.6,
+   "en": "We see her and Jensen, you know, swilling wine at a country club in California. She visits the NVIDIA offices.",
+   "ko": "캘리포니아의 한 컨트리클럽에서 그녀와 젠슨이 와인을 마시는 모습도 보이고, 그녀가 엔비디아 사무실을 방문하기도 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1083.1,
+   "en": "They're there at this dinner he's having with these incredibly important Taiwanese tech titans and she's smiling and taking photos.",
+   "ko": "젠슨이 대만의 매우 중요한 기술 업계 거물들과 저녁 식사를 하는 자리에 그녀가 함께 있었고, 웃으며 사진을 찍고 있었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1088.8,
+   "en": "And then she gets in the back of the car with him and they leave together. And then the next month, she goes to Singapore and she gets grabbed.",
+   "ko": "그리고 그녀는 그와 함께 차 뒷좌석에 올라타 함께 떠났습니다. 그리고 다음 달에 그녀는 싱가포르에 갔다가 붙잡혔죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1095.6,
+   "en": "And now we know inside Jensen's calendar, there's actually a scheduled event where he's supposed to meet with her the next month in Beijing.",
+   "ko": "그리고 이제 우리는 젠슨의 일정표에 다음 달 베이징에서 그녀를 만나기로 한 일정이 실제로 있었다는 사실을 압니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1103.2,
+   "en": "And she's described still as the chairwoman of Megaspeed.",
+   "ko": "거기서 그녀는 여전히 메가스피드의 회장으로 기재되어 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1106.2,
+   "en": "And it shows that Jensen doesn't just have this personal relationship with her. He's also very aware and very a part of the business she's doing.",
+   "ko": "이는 젠슨이 그녀와 단순히 개인적인 관계만 맺고 있는 것이 아님을 보여줍니다. 그는 그녀가 하는 사업을 아주 잘 알고 있었고 깊이 관여하고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1113.6,
+   "en": "Okay, and here you're getting at this big question about what Jensen knew about Alice and about what Mega speed was up to.",
+   "ko": "네, 여기서 젠슨이 앨리스에 대해, 그리고 메가스피드가 무엇을 꾸미고 있었는지에 대해 무엇을 알고 있었느냐는 큰 질문에 도달하게 되네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1124.2,
+   "en": "We don't obviously know what he's going to say publicly about that when he goes before the Senate on Thursday, but we do have information about what he said behind closed doors to lawmakers.",
+   "ko": "목요일 상원 출석에서 그가 공개적으로 무엇을 말할지는 알 수 없지만, 의원들에게 비공개로 말한 내용에 대한 정보는 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1134.5,
+   "en": "We know he said that he did not believe that Alice Huang was spying in her interactions with him.",
+   "ko": "그는 앨리스 황이 자신과의 교류에서 스파이 활동을 하고 있다고 믿지 않는다고 말한 것으로 알려졌습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1140.5,
+   "en": "And he apparently told lawmakers he does not believe that Megaspeed diverted chips to China. What do you make of those claims, Paul?",
+   "ko": "그리고 그는 메가스피드가 중국으로 칩을 전용했다고 믿지 않는다고 의원들에게 말했습니다. 폴, 이런 주장에 대해 어떻게 생각하시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1151.1,
+   "en": "So the spying part I could see, I mean, it's hard to believe a romantic partner is betraying you like that.",
+   "ko": "스파이 부분은 이해가 갑니다. 연인이 자신을 그렇게 배신하고 있다고 믿기는 힘드니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1157.0,
+   "en": "And I mean, he said he left his phone and computer open with her around when he was out. So that's not the kind of thing you would do if you had suspicions.",
+   "ko": "그는 외출할 때 그녀가 있는 곳에 휴대폰과 컴퓨터를 켜둔 채로 두었다고 말했습니다. 의심이 있었다면 할 수 없는 행동이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1166.4,
+   "en": "On the part about Megaspeed, In 2025, when the Singapore police stop Alice, the US Commerce Department opens up its own investigation into whether they're smuggling chips.",
+   "ko": "메가스피드에 관해서는, 2025년 싱가포르 경찰이 앨리스를 저지했을 때 미 상무부가 칩 밀수 여부에 대한 자체 조사를 시작했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1178.1,
+   "en": "That investigation is ongoing and has been passed off to the DOJ. The US government has been looking into this for more than a year.",
+   "ko": "그 조사는 현재 진행 중이며 법무부로 넘겨졌습니다. 미국 정부는 1년 넘게 이 사건을 조사해 오고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1185.7,
+   "en": "He may not believe that there's smuggling chips, but he certainly has to be aware of the suspicions because it's been there and it's been a part of the story since we first started talking about it over a year ago.",
+   "ko": "그는 칩 밀수가 없다고 믿을지 모르지만, 우리가 1년여 전 처음 이야기를 시작했을 때부터 의혹이 제기되어 왔기에 그 사실을 인지하고 있을 수밖에 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1195.0,
+   "en": "All right, I want to just turn back to the spying and to the role that Chinese intelligence may have played in all this because it does seem from everything that you've said that in many ways what she ended up accomplishing was very good for her business.",
+   "ko": "좋습니다. 스파이 활동과 그 과정에서 중국 정보부가 수행했을 역할로 돌아가 보고 싶은데요. 당신의 말을 종합해 보면 그녀가 결국 성취한 것들이 여러모로 그녀의 사업에 아주 좋았다는 생각이 듭니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1211.8,
+   "en": "So were her spying connections decisive or do you think she was just doing all this for her own gains?",
+   "ko": "그녀의 스파이 인맥이 결정적이었을까요, 아니면 단지 자신의 이익을 위해 이 모든 일을 한 걸까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1219.4,
+   "en": "Yeah, it's I mean, it's a good question. They certainly align, right?",
+   "ko": "네, 좋은 질문입니다. 그 둘은 확실히 일치합니다, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1223.3,
+   "en": "And that's maybe the best type of asset, right? Somebody who's interests align perfectly with their goals for the intelligence agency.",
+   "ko": "어쩌면 그것이 정보 기관에 가장 좋은 자산일지도 모릅니다. 개인의 이익이 정보 기관의 목표와 완벽하게 일치하는 인물 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1231.1,
+   "en": "You know, and China loves to say win-win and this is a very win-win in a lot of ways.",
+   "ko": "중국은 '윈-윈'이라는 말을 즐겨 쓰는데, 이것은 여러모로 전형적인 윈-윈 상황입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1236.2,
+   "en": "But at the same time, what we know from, you know, the US Intel briefings and memos that we've reported on is that there's a lot of smoke there.",
+   "ko": "하지만 동시에 우리가 보도한 미국 정보 보고와 메모를 통해 알 수 있는 사실은 의심스러운 정황이 아주 많다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1245.7,
+   "en": "You know, this goes back. Conway in particular, her husband, you know, has a number of ties to MSS going back a while.",
+   "ko": "이건 꽤 오래전으로 거슬러 올라갑니다. 특히 그녀의 남편인 콩웨이는 오랫동안 MSS와 여러 연계를 맺어왔습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1253.0,
+   "en": "She's been in contact with agents for quite a while. She's passed information back and forth to them.",
+   "ko": "그녀도 꽤 오랫동안 요원들과 접촉해 왔습니다. 그들과 정보를 주고받기도 했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1258.2,
+   "en": "And so the U.S. intel spells pretty clearly out that there is a lot of spying happening.",
+   "ko": "그래서 미국 정보 당국은 상당한 수준의 스파이 활동이 벌어지고 있음을 분명히 밝히고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1263.8,
+   "en": "And again, I think how much of it was sort of happenstance that she sort of lucked into this relationship that was the perfect business relationship and it became a mission or how much she sort of set out to do it, is going to be something that is going to be debated for a long time.",
+   "ko": "그녀가 완벽한 비즈니스 관계였던 이 관계를 우연히 맺게 되어 임무가 된 것인지, 아니면 처음부터 의도한 것인지는 오랫동안 논란이 될 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1280.4,
+   "en": "and I think even the intelligence may not speak too immediately.",
+   "ko": ""
+  },
+  {
+   "start": 1284.3,
+   "en": "Paul, you haven't interviewed Jensen Huang, right?",
+   "ko": "폴, 젠슨 황을 직접 인터뷰한 적은 없으시죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1287.6,
+   "en": "I used to interview him 20 years ago almost when he would come to Taiwan to pitch his video game chips in like 2009 or 10, but not since then.",
+   "ko": "거의 20년 전인 2009년이나 2010년경 그가 비디오 게임 칩을 홍보하러 대만에 왔을 때 인터뷰하곤 했지만, 그 이후로는 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1295.9,
+   "en": "So, okay, if you were a senator at this hearing today, what would you ask?",
+   "ko": "그렇군요. 그럼 당신이 오늘 청문회의 상원 의원이라면 무엇을 묻겠습니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1304.2,
+   "en": "I mean, I think I would want to know where this relationship started, how it gained momentum, and how real it was in some ways.",
+   "ko": "이 관계가 어디서 시작되었는지, 어떻게 진전되었는지, 그리고 어떤 면에서 얼마나 진실했는지 알고 싶을 것 같습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1313.5,
+   "en": "You know, one of the amazing things about it is the photos and the videos, they look very happy together. Like, it looks like a real relationship. It does not look faked.",
+   "ko": "놀라운 점 중 하나는 사진과 영상 속의 그들이 함께 있는 모습이 매우 행복해 보인다는 것입니다. 가짜가 아닌 진짜 관계처럼 보입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1322.3,
+   "en": "And maybe that's just the whole point. And you know, I'm completely naive about this.",
+   "ko": "어쩌면 그것이 핵심일 수도 있겠죠. 제가 이 부분에 대해 완전히 순진하게 생각하는 것일 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1326.4,
+   "en": "But part of me wonders whether the background that Jensen himself had, also connected to her in a way.",
+   "ko": "하지만 젠슨 자신의 배경 역시 어떤 방식으로든 그녀와 연결되었던 것은 아닐까 하는 생각도 듭니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1337.0,
+   "en": "I would wanna know that, and I would wanna know what he talked to her about, what he gave her, what assurances he gave her.",
+   "ko": "그 점을 알고 싶고, 그가 그녀와 무엇을 논의했는지, 그녀에게 무엇을 주었는지, 어떤 확신을 주었는지 알고 싶습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1342.9,
+   "en": "Did he tell her what was going on when he's in the room with President Trump watching Fox News and talking about whatever, AI.",
+   "ko": "그가 트럼프 대통령과 함께 방에서 폭스 뉴스를 보며 AI 같은 것에 대해 이야기할 때, 그 내용을 그녀에게 말했는지 같은 것들요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1350.4,
+   "en": "All these questions are sort of mingled in my mind as I think about it. And I guess I would want to, a little bit of the personal as well as the political mixed together and trying to understand this story.",
+   "ko": "생각하다 보니 이런 모든 질문이 제 머릿속에 뒤섞이네요. 개인적인 부분과 정치적인 부분이 섞인 이 이야기를 이해하려고 노력하게 될 것 같습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1360.4,
+   "en": "Yeah, it sounds like what you really want to know is how vulnerable did you become, Jensen Huang, to this person?",
+   "ko": "네, 당신이 정말 알고 싶은 것은 '젠슨 황, 당신은 이 사람에게 얼마나 취약해졌던 것인가?'인 것 같네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1369.0,
+   "en": "Yeah, and it seems a weird question to ask because these other questions have such profound geopolitical import.",
+   "ko": "네, 다른 질문들이 워낙 중대한 지정학적 의미를 담고 있어서 좀 이상한 질문처럼 보일 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1376.3,
+   "en": "I mean, they're about this race for AI, you know, and this sort of clash with China over tech supremacy.",
+   "ko": "AI 경쟁이나 기술 패권을 둘러싼 중국과의 충돌에 관한 것들이니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1382.8,
+   "en": "But at the end of the day, a lot of it comes down to, you know, a simple human relationship and what drove it and why did it happen and what was exchanged through it.",
+   "ko": "하지만 결국 많은 것이 단순한 인간관계로 귀결됩니다. 무엇이 그 관계를 이끌었는지, 왜 그런 일이 일어났는지, 그리고 그 관계를 통해 무엇이 오갔는지 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1394.0,
+   "en": "And that keeps me more riveted than almost anything else.",
+   "ko": "그 점이 그 어떤 것보다 저를 매료시킵니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1407.1,
+   "en": "Well, Paul, thank you so much for coming on the show. We really appreciate it.",
+   "ko": "폴 기자님, 오늘 출연해 주셔서 정말 감사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1411.7,
+   "en": "Thank you.",
+   "ko": "감사합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1433.2,
+   "en": "We'll be right back.",
+   "ko": "잠시 후 다시 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1444.9,
+   "en": "I'm Gilbert Cruz. And this week on the Book Review podcast, we are revealing our 10 best books of 2026.",
+   "ko": "길버트 크루즈입니다. 이번 주 북 리뷰 팟캐스트에서는 2026년 최고의 책 10권을 공개합니다.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  },
+  {
+   "start": 1451.7,
+   "en": "I think this is the first book in our years of voting that had unanimous votes behind it. This is a maximalist's delight.",
+   "ko": "수년간의 투표 중 만장일치를 얻은 첫 번째 책인 것 같습니다. 맥시멀리스트의 즐거움이라 할 수 있죠.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  },
+  {
+   "start": 1459.0,
+   "en": "I mean, there's violent psychopathic hitmen. There are suitcases full of cash. There's six-year-olds having a knife fight in the apartment kitchen.",
+   "ko": "폭력적인 사이코패스 암살자, 현금이 가득 든 가방, 아파트 주방에서 칼싸움을 벌이는 6살짜리 아이들이 등장합니다.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  },
+  {
+   "start": 1467.1,
+   "en": "Listen to the book review wherever you get your podcast.",
+   "ko": "어디서든 팟캐스트를 통해 북 리뷰를 들어보세요.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  },
+  {
+   "start": 1474.7,
+   "en": "Here's what else you need to know today. We will hear argument this morning in case 25-238.",
+   "ko": "오늘 전해드릴 다른 소식입니다. 오늘 아침 대법원은 사건 번호 25-238의 변론을 진행합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1480.3,
+   "en": "In one of its most anticipated cases this term, the Supreme Court heard arguments on whether states and localities can ban AR-15-style semi-automatic rifles.",
+   "ko": "이번 회기 가장 기대되는 사건 중 하나로, 대법원은 주 및 지방 정부가 AR-15 스타일의 반자동 소총을 금지할 수 있는지에 대한 변론을 들었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1491.4,
+   "en": "A majority of the justices seemed skeptical of the constitutionality of those bans.",
+   "ko": "다수의 대법관은 이러한 금지 조치의 위헌성에 대해 회의적인 반응을 보였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1497.1,
+   "en": "If the court decides to strike down the laws that it's considering, which are in Cook County, Illinois, and in Connecticut, it would also affect similar laws in about 10 other jurisdictions.",
+   "ko": "대법원이 일리노이주 쿡 카운티와 커네티컷주의 법률을 무효화하기로 결정하면, 다른 10개 관할 구역의 유사한 법률에도 영향을 미치게 됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1509.4,
+   "en": "And independent scientists say they detected no lead contamination in areas downwind of last week's explosion in Iowa, when the Army destroyed nearly five tons of toxic explosives the day before Thanksgiving.",
+   "ko": "독립 과학자들은 지난주 추수감사절 전날 육군이 5톤 가까운 독성 폭발물을 폐기했던 아이오와 폭발 현장의 풍하측 지역에서 납 오염이 감지되지 않았다고 밝혔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1524.6,
+   "en": "Their findings are consistent with early reports from the EPA, which also did not find elevated levels of lead.",
+   "ko": "이러한 결과는 납 농도 상승을 발견하지 못한 환경보호청(EPA)의 초기 보고와 일치합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1535.0,
+   "en": "Today's episode was produced by Michael Simon Johnson, Ricky Novetsky, and Shannon Lynn. It was edited by Annie Minnoff with help from Paige Cowett.",
+   "ko": "오늘 에피소드는 마이클 사이먼 존슨, 리키 노베츠키, 섀넌 린이 제작했습니다. 애니 미노프가 편집하고 페이지 코윗이 도왔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1544.0,
+   "en": "It contains music by Chelsea Daniel, Rowan Nemesto, Dan Powell, and Marion Lozano, and was engineered by Chris Wood.",
+   "ko": "첼시 다니엘, 로완 네메스토, 댄 파월, 매리언 로자노의 음악이 포함되었고 크리스 우드가 엔지니어링을 맡았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1552.8,
+   "en": "Our theme music is by Wonderly. That's it for the Daily, I'm Natalie Kitrof. See you tomorrow.",
+   "ko": "시그널 음악은 Wonderly가 제작했습니다. '더 데일리'의 나탈리 키트로프였습니다. 내일 뵙겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1571.8,
+   "en": "I'm Christine Cierclissette, and this week on The Wirecutter Show, we've got advice on how to prepare for a power outage.",
+   "ko": "크리스틴 시어클리세트입니다. 이번 주 와이어커터 쇼에서는 정전 대비 방법에 대한 조언을 준비했습니다.",
+   "speaker": "Christine Cierclissette",
+   "ad": true
+  },
+  {
+   "start": 1578.8,
+   "en": "We have just seen, in covering this category, recently just so much growth in batteries and especially in that sort of middle ground where it's bigger than a phone bank for a phone, but not quite a whole house generator.",
+   "ko": "최근 배터리 분야에서 큰 성장을 목격했는데, 특히 보조 배터리보다는 크지만 주택 전체용 발전기보다는 작은 중간 규모 제품군이 그렇습니다.",
+   "speaker": "Christine Cierclissette",
+   "ad": true
+  },
+  {
+   "start": 1591.3,
+   "en": "Listen to the Wirecutter Show on the New York Times app or wherever you listen to podcasts.",
+   "ko": "뉴욕 타임즈 앱이나 팟캐스트를 통해 와이어커터 쇼를 들어보세요.",
+   "speaker": "Christine Cierclissette",
+   "ad": true
+  }
+ ]
+}
