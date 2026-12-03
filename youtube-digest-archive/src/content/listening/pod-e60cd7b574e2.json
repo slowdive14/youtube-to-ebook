@@ -1,0 +1,2386 @@
+{
+ "id": "pod-e60cd7b574e2",
+ "title": "697. Whose Game Are You Playing?",
+ "show": "Freakonomics Radio",
+ "channel": "Freakonomics Radio + Stitcher",
+ "videoUrl": "",
+ "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/9eaecef9-93dd-42c7-b931-4f06bb173eaf/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=9eaecef9-93dd-42c7-b931-4f06bb173eaf&feed=Y8lFbOT4",
+ "imageUrl": "https://image.simplecastcdn.com/images/2be48404-a43c-4fa8-a32c-760a3216272e/fab1584e-8ea9-4efa-9650-5e595861b2cd/3000x3000/image.jpg?aid=rss_feed",
+ "duration": 3603,
+ "releaseDate": "2026-11-27T11:00:00.000Z",
+ "addedAt": "2026-12-03",
+ "segments": [
+  {
+   "start": 7.1,
+   "en": "Last week saw the release of Grand Theft Auto 6, the latest installment of one of the biggest video game franchises in history.",
+   "ko": "지난주에는 역사상 가장 큰 비디오 게임 프랜차이즈 중 하나인 '그랜드 테프트 오토 6'가 출시되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 14.6,
+   "en": "It did nearly $4 billion in first day sales. In this week, it's Thanksgiving, which means you will likely play some kind of game with someone, maybe poker, twister, could be Catan, or maybe Go.",
+   "ko": "출시 첫날 매출만 거의 40억 달러에 달했습니다. 그리고 이번 주는 추수감사절입니다. 즉, 포커, 트위스터, 세틀러 오브 카탄, 혹은 바둑 같은 게임을 누군가와 함께 즐기게 될 가능성이 높다는 뜻이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 29.5,
+   "en": "How do you feel about the time spent playing games? A lot of people see it as frivolous as something you might do once in a while between real things.",
+   "ko": "게임을 하며 보내는 시간에 대해 어떻게 생각하시나요? 많은 사람들은 이를 시시한 일로, 진짜 중요한 일들 사이사이에 가끔씩이나 하는 일로 여깁니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 39.8,
+   "en": "Do you remember Aesop's fable about the ant and the grasshopper? The ant works hard all summer to put away food for the winter.",
+   "ko": "개미와 베짱이에 대한 이솝 우화를 기억하시나요? 개미는 겨울에 대비해 식량을 저장하느라 여름 내내 열심히 일합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 47.4,
+   "en": "The grasshopper spends the summer just playing. When winter comes, the grasshopper is starving and asks the ant for some food.",
+   "ko": "베짱이는 여름을 그냥 놀면서 보내죠. 겨울이 오자 베짱이는 굶주린 채 개미에게 먹을 것을 좀 달라고 부탁합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 54.9,
+   "en": "No way, the ant says, you had your chance. The lesson of the story is clear: If you waste your time at play, you will suffer the consequences.",
+   "ko": "개미는 \"안 돼, 너한테도 기회가 있었잖아\"라고 말합니다. 이야기의 교훈은 명확합니다. 놀면서 시간을 낭비하면 그 대가를 치르게 된다는 것이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 65.9,
+   "en": "Poor grasshopper. But what if that lesson is wrong? What if there's an entirely different lesson to be learned?",
+   "ko": "불쌍한 베짱이네요. 하지만 만약 그 교훈이 틀렸다면 어떨까요? 배워야 할 완전히 다른 교훈이 있다면요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 72.5,
+   "en": "Play is the point. Play is the meaning of life.",
+   "ko": "놀이가 핵심입니다. 놀이가 삶의 의미입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 74.8,
+   "en": "That is Thi Nguyen. I am associate professor of philosophy at University of Utah.",
+   "ko": "저분은 씨 티 응우옌(Thi Nguyen)입니다. 저는 유타 대학교의 철학 부교수입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 79.9,
+   "en": "And what makes Nguyen think that play is the meaning of life? Another philosopher, Bernard Suits, made that argument years ago in a book called The Grasshopper: Games, Life, and Utopia.",
+   "ko": "응우옌 교수는 왜 놀이가 삶의 의미라고 생각하는 걸까요? 수년 전 베르나르 쉬츠(Bernard Suits)라는 또 다른 철학자가 '베짱이: 게임, 삶, 그리고 유토피아'라는 책에서 그 주장을 펼쳤습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 93.1,
+   "en": "His argument is, if we were in utopia and we'd solved all our practical problems, what would we do with our time?",
+   "ko": "그의 주장은 이렇습니다. 만약 우리가 유토피아에 있고 모든 현실적인 문제들을 해결했다면, 우리는 시간을 어떻게 보낼까요?",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 100.6,
+   "en": "He says, we would play games or we would be bored out of our skulls, so games must be the point of life.",
+   "ko": "그는 우리가 게임을 하거나, 아니면 지루해 죽을 지경이 될 것이라고 말합니다. 그러니 게임이 삶의 핵심임에 틀림없다는 것이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 108.0,
+   "en": "Over the past few months, we've been running an occasional series about games. We looked at how The New York Times used Wordle and other games to supercharge its digital growth.",
+   "ko": "지난 몇 달 동안 저희는 게임에 관한 비정기 시리즈를 진행해 왔습니다. 뉴욕 타임스가 '워들(Wordle)'과 다른 게임들을 어떻게 디지털 성장의 원동력으로 활용했는지 살펴보았죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 118.0,
+   "en": "The idea that The New York Times is actually one of the world's biggest publishers of games is not a sentence that one would have thought to say 20 years ago.",
+   "ko": "뉴욕 타임스가 실제로는 세계 최대의 게임 퍼블리셔 중 하나라는 말은 20년 전에는 누구도 상상하지 못했을 문장입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 125.4,
+   "en": "We took a long look at one of my favorite games, Backgammon. I haven't met a human being yet that plays Backgammon that the game doesn't get under their skin.",
+   "ko": "제가 가장 좋아하는 게임 중 하나인 백개먼에 대해서도 자세히 살펴보았습니다. 백개먼을 하면서 그 게임에 매료되지 않은 사람을 아직 만나보지 못했거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 134.4,
+   "en": "But the thing that got all this started was a new book by Thi Nguyen called The Score: How To Stop Playing Somebody Else's Game.",
+   "ko": "하지만 이 모든 것을 시작하게 만든 것은 씨 티 응우옌의 신간 '더 스코어: 어떻게 타인의 게임을 그만둘 것인가'였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 143.0,
+   "en": "His main argument is deceptively simple. Games themselves can indeed be great, but the gamification of modern life, where nearly every activity has some kind of scoring metric attached to it—",
+   "ko": "그의 핵심 주장은 놀라울 정도로 간단합니다. 게임 그 자체는 정말 훌륭할 수 있지만, 거의 모든 활동에 일종의 점수 측정 기준이 붙어 있는 현대 삶의 '게임화'는—",
+   "speaker": "Host"
+  },
+  {
+   "start": 156.3,
+   "en": "Oh no, he is not a fan of that.",
+   "ko": "아, 그는 그것을 전혀 좋아하지 않습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 158.7,
+   "en": "Metrics are very good at collecting true information about real things. It just focuses our attention on what's easy to count.",
+   "ko": "지표는 실제 사물에 대한 진실된 정보를 수집하는 데 매우 유용합니다. 다만 우리가 세기 쉬운 것에만 주의를 집중하게 만들 뿐이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 168.9,
+   "en": "Games versus gamification, playing for pleasure versus playing for performance, the difference between a life well lived and life well measured, all that is coming up in my conversation with Thi Nguyen starting now.",
+   "ko": "게임 대 게임화, 즐거움을 위한 놀이 대 성과를 위한 놀이, 잘 산 삶과 잘 측정된 삶의 차이까지. 씨 티 응우옌과의 대화에서 이 모든 이야기를 지금 바로 시작합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 198.0,
+   "en": "This is Freakonomics Radio, the podcast that explores the hidden side of everything with your host, Stephen Dubner.",
+   "ko": "모든 것의 숨겨진 이면을 탐구하는 팟캐스트, 프리코노믹스 라디오입니다. 저는 호스트 스티븐 더브너입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 215.9,
+   "en": "A lot of the experts we hear from on the show are economists, people who use data to study work, incentives, productivity, and things as Aesop might call them. Thi Nguyen is more into grasshopper things.",
+   "ko": "이 방송에 출연하는 전문가들 중 다수는 경제학자입니다. 데이터를 사용하여 업무, 인센티브, 생산성 등 이솝이 부를 법한 것들을 연구하는 사람들이죠. 씨 티 응우옌은 베짱이 같은 일들에 더 관심이 많습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 230.8,
+   "en": "Being a philosophy professor is great because you basically get to talk to students and other philosophers about weirdly interesting stuff all the time.",
+   "ko": "철학 교수가 된다는 건 정말 멋진 일입니다. 기본적으로 학생들과 다른 철학자들과 함께 항상 묘하게 흥미로운 주제들에 대해 이야기할 수 있거든요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 240.3,
+   "en": "For instance, I was always interested in questions like, why do we do any of this stuff? Like, why do we play games? Why are we interested in art? What makes a fulfilling life?",
+   "ko": "예를 들어, 저는 항상 '우리는 왜 이런 일을 하는가?'와 같은 질문들에 관심이 있었습니다. '우리는 왜 게임을 하는가? 왜 예술에 관심을 갖는가? 무엇이 충만한 삶을 만드는가?' 같은 질문들 말이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 252.4,
+   "en": "You want to just describe your particular areas of interest?",
+   "ko": "본인의 특별한 관심 분야에 대해 설명해 주시겠어요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 256.1,
+   "en": "I work on games and art and the way that we make knowledge together in a social context.",
+   "ko": "저는 게임과 예술, 그리고 우리가 사회적 맥락 속에서 지식을 함께 만들어가는 방식에 대해 연구합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 262.6,
+   "en": "Once upon a time when I didn't understand how all these things connected, another philosopher casually said, everything you work on is connected. It's all about how social design and technology changes how we value and how we reason.",
+   "ko": "예전에 제가 이 모든 것들이 어떻게 연결되는지 이해하지 못했을 때, 다른 철학자가 무심코 이렇게 말했습니다. 당신이 연구하는 모든 것은 연결되어 있습니다. 사회적 설계와 기술이 우리가 가치를 부여하고 추론하는 방식을 어떻게 바꾸는지에 관한 것이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 276.9,
+   "en": "And I was like, you have explained me to myself.",
+   "ko": "저는 \"당신이 저를 저 자신에게 설명해 주셨군요\"라고 생각했죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 280.4,
+   "en": "When I first heard about your work, I assumed it was just an extension of some academic writing, I remember reading maybe, I don't know, 15, 20 years ago, which was about the value of play.",
+   "ko": "처음 교수님의 연구에 대해 들었을 때, 저는 그것이 한 15~20년 전쯤 읽었던 놀이의 가치에 관한 학술적인 글의 연장선일 뿐이라고 생각했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 294.0,
+   "en": "And it made this argument essentially that children play organically, it's incredibly fruitful, and that play leads to all kinds of amazing joy and that it's terrible that we don't continue to play as we get older, which is a philosophy that I firmly embrace and I think you do too.",
+   "ko": "그 글은 기본적으로 아이들이 본능적으로 놀이를 하고 그것이 믿을 수 없을 만큼 유익하며, 놀이가 온갖 놀라운 기쁨으로 이어지는데 우리가 나이가 들면서 놀이를 계속하지 않는 것이 끔찍하다는 주장을 펼쳤죠. 저도 확고하게 동의하는 철학이고 교수님도 그러실 거라 생각합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 313.0,
+   "en": "A lot of that literature about play that you're talking about, I know that literature and one of the more frustrating things for me is a literature about play that demands that for play to be justified. It has to pay off in some kind of self-improvement that translates to work.",
+   "ko": "말씀하신 놀이에 관한 문헌들을 저도 잘 알고 있습니다. 저에게 있어 가장 답답한 것 중 하나는, 놀이가 정당화되려면 업무에 도움이 되는 어떤 종류의 자기 계발로 보답해야 한다고 요구하는 문헌들입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 329.4,
+   "en": "This to me is very frustrating. It's good to play.",
+   "ko": "저에게 이것은 매우 불만스러운 일입니다. 그냥 노는 것 자체가 좋은 것이니까요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 332.1,
+   "en": "If you develop grit or you learn teamwork or you get better at math, play the center of a good life and not like something you can do to relax yourself, to go back to work more because that's the only place where good things happen.",
+   "ko": "끈기를 기르거나 팀워크를 배우거나 수학을 더 잘하게 된다고 해도, 놀이는 좋은 삶의 중심이지 그저 일을 더 많이 하기 위해 휴식을 취하는 수단 같은 것이 아닙니다. 좋은 일은 오직 일터에서만 일어나는 게 아니니까요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 345.3,
+   "en": "Let's go back to you for a bit. I've read that when you were a kid, your dad brought home these refrigerator-sized computers.",
+   "ko": "잠시 교수님의 이야기로 돌아가 보죠. 어렸을 때 아버님께서 냉장고 크기만 한 컴퓨터를 집에 가져오셨다고 읽었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 353.4,
+   "en": "So tell me about that. Tell me where you grew up, what your parents did, etc.",
+   "ko": "그 이야기에 대해 들려주세요. 어디서 자랐는지, 부모님은 어떤 일을 하셨는지 등에 대해서요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 358.2,
+   "en": "There's two ways to tell my story. One way is, my Vietnamese immigrant kid. My parents had nothing and then I fought my way to going to Harvard and then, here's another way to tell the story.",
+   "ko": "제 이야기를 하는 두 가지 방법이 있습니다. 하나는 베트남 이민자의 자식으로, 부모님은 아무것도 없으셨지만 제가 고군분투해서 하버드에 갔다는 식의 이야기죠. 그리고—다른 방법은 이렇습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 371.1,
+   "en": "In Saigon, my dad was a math professor. Then in 1975, a math professor from Vietnam lands. He lands in San Jose.",
+   "ko": "사이공에서 아버지는 수학 교수셨습니다. 그러다 1975년, 베트남에서 온 수학 교수가 산호세에 도착하게 되죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 379.1,
+   "en": "Huh. Just in time.",
+   "ko": "허, 딱 맞춰서 오셨네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 381.3,
+   "en": "Just in time. He quickly gets a Masters in Computer Science and ended up being one of the architects of Intel's software system for the 8086 chip.",
+   "ko": "정말 딱 맞춰서였죠. 아버지는 빠르게 컴퓨터 공학 석사 학위를 받으셨고, 결국 인텔의 8086 칩용 소프트웨어 시스템 설계자 중 한 명이 되셨습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 393.4,
+   "en": "And if you're a kid of a person working at Intel, you get Intel castoffs. So our first computer, I think he bought it at one of Intel's internal garage sales.",
+   "ko": "인텔에서 일하는 사람의 자녀라면 인텔의 폐기물들을 얻게 됩니다. 그래서 저희의 첫 번째 컴퓨터도 아버지가 인텔의 내부 벼룩시장에서 사 오신 것 같아요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 402.2,
+   "en": "The first computer I had was literally the size of a refrigerator. I played the first text adventure game, Colossal Cave, where you're typing in words like, pick up lantern, turn on lantern.",
+   "ko": "제가 가진 첫 번째 컴퓨터는 말 그대로 냉장고 크기였습니다. 저는 '랜턴을 집어라', '랜턴을 켜라' 같은 단어를 입력하는 최초의 텍스트 어드벤처 게임인 '콜로살 케이브'를 플레이하며 자랐죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 415.2,
+   "en": "I've been playing games my entire life.",
+   "ko": "저는 평생 게임을 해왔습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 418.7,
+   "en": "And what purposes did games serve for you then looking back?",
+   "ko": "되돌아보면 당시 게임은 교수님께 어떤 목적이었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 423.7,
+   "en": "I mean, they were just fascinating. One of the things I realized about games is you can tell a lot about someone's character through the choice of games.",
+   "ko": "그저 매혹적이었다고 말하고 싶네요. 제가 게임에 대해 깨달은 것 중 하나는 게임 선택을 통해 그 사람의 성격을 많이 알 수 있다는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 431.8,
+   "en": "Every game I like is some kind of puzzle solving and involves some kind of focus.",
+   "ko": "제가 좋아하는 모든 게임은 일종의 퍼즐 풀기이며 어느 정도의 집중력을 필요로 합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 438.0,
+   "en": "All the games that are like marathon running where you tune out and zen out or enter a long repetitive low state, boring to me.",
+   "ko": "마라톤처럼 정신을 놓고 멍하게 있거나 길고 반복적인 저강도 상태에 들어가는 모든 게임은 저에게 지루합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 445.1,
+   "en": "Any game that just flushes new puzzles to me like to solve them as fast as I can. Often before I fall off a cliff, that's awesome.",
+   "ko": "제가 벼랑 끝에서 떨어지기 전까지 최대한 빨리 풀어야 하는 새로운 퍼즐들을 쏟아내는 게임이라면 무엇이든 최고입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 452.7,
+   "en": "Take me between your like 10, 12 year old gaming self and philosophy professor. What did you do in the interim?",
+   "ko": "10살, 12살 때 게임하던 소년과 지금의 철학 교수 사이의 이야기를 들려주세요. 그사이에 무엇을 하셨나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 458.7,
+   "en": "Let's see. I quickly moved through about three or four majors in college before discovering that philosophy was the one.",
+   "ko": "어디 보자면, 대학에서 철학이 내 길이라는 걸 깨닫기 전까지 서너 개의 전공을 빠르게 거쳤습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 464.9,
+   "en": "I went to grad school and accidentally became a food writer for the LA Times by drunk posting online until the LA Times editor decided that my drunk posts were good enough that he hired me as a food writer.",
+   "ko": "대학원에 갔고, 온라인에 술 취해 올린 글들 덕분에 우연히 LA 타임스의 음식 칼럼니스트가 되었습니다. 편집장이 제 글이 훌륭하다고 판단해서 저를 고용했죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 479.0,
+   "en": "Then I thought I was going to be a novelist for a while. It took me 11 years to get my PhD in part because I spent five of the years doing food writing novels.",
+   "ko": "그러고는 한동안 소설가가 될 줄 알았습니다. 박사 학위를 받는 데 11년이 걸렸는데, 부분적으로는 그중 5년을 음식 칼럼과 소설을 쓰는 데 보냈기 때문이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 488.4,
+   "en": "By the time you get your PhD, I assume by then you were committed to or at least deeply interested in joining academia and teaching, yes?",
+   "ko": "박사 학위를 받을 때쯤에는 학계에 남아서 가르치는 일에 전념하거나 최소한 깊은 관심을 갖게 되셨을 텐데, 맞나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 495.1,
+   "en": "Yeah, I think along the way I discovered that teaching is like the single best thing I can do. It's thrilling.",
+   "ko": "네, 그 과정을 통해 가르치는 것이 제가 할 수 있는 가장 최고의 일이라는 걸 깨달았습니다. 정말 짜릿하거든요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 500.3,
+   "en": "In your teaching or in your writing, how do you define what a game is and what it's not?",
+   "ko": "교수님의 강의나 글에서 게임인 것과 게임이 아닌 것을 어떻게 정의하시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 505.8,
+   "en": "Bernard Suits is a great place to start. His definition of a game is playing a game is voluntarily taking on unnecessary obstacles to create the possibility of struggling to overcome them.",
+   "ko": "베르나르 쉬츠가 시작하기 좋은 지점입니다. 그의 게임에 대한 정의는 이렇습니다. 게임을 한다는 것은 이를 극복하기 위해 분투할 가능성을 만들기 위해 불필요한 장애물을 자발적으로 떠안는 것이다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 519.1,
+   "en": "I just find this so interesting. It's very beautiful too.",
+   "ko": "저는 이게 정말 흥미롭네요. 매우 아름답기도 하고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 523.0,
+   "en": "I'm glad you said that because I found it strikingly beautiful and a lot of people just give me this weird look. Do you find it beautiful? Why?",
+   "ko": "그렇게 말씀해 주시니 기쁘네요. 저도 그것이 놀랍도록 아름답다고 생각했는데, 많은 사람들은 저를 이상한 눈으로 쳐다보거든요. 왜 아름답다고 생각하시나요?",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 531.1,
+   "en": "Because why on earth would you take on something that's unnecessary unless there's a part of you that deeply craves it, even if you don't know you crave it.",
+   "ko": "도대체 왜 자신도 모르는 깊은 갈망이 있지 않고서야 불필요한 것을 떠맡겠느냐는 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 540.2,
+   "en": "One way he puts it is that games are taking the long way, or games are taking the inefficient way.",
+   "ko": "쉬츠가 표현하는 한 가지 방식은 게임은 '먼 길로 돌아가는 것' 혹은 '비효율적인 길을 택하는 것'이라는 점입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 545.2,
+   "en": "That there's something that you're aiming for in a game. You're trying to get to a particular point of space in a marathon. You're trying to get the ball through the hoop in basketball.",
+   "ko": "게임에는 당신이 목표로 하는 무언가가 있습니다. 마라톤에서는 공간의 특정 지점에 도달하려고 하고, 농구에서는 공을 골대 안으로 집어넣으려고 하죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 553.4,
+   "en": "And in a game, that thing you're aiming at can't be valuable in and of itself. Because if it were there, you would take the most efficient path.",
+   "ko": "그런데 게임에서 당신이 목표로 하는 그 일 자체는 본질적으로 가치 있는 것일 수가 없습니다. 만약 가치 있는 것이라면 당신은 가장 효율적인 경로를 택했을 테니까요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 560.6,
+   "en": "Right. Like you say, you can't bring a step ladder onto a basketball court. Exactly. And just drop the ball through and count it.",
+   "ko": "맞아요. 말씀하신 것처럼 농구장에 사다리를 가져와서 공을 그냥 떨어뜨리고 득점으로 인정받을 수는 없죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 566.2,
+   "en": "Well, you could. You could do it. And if passing the ball through the hoop were actually the valuable thing, that would be the only reasonable and rational thing to do.",
+   "ko": "물론 그렇게 할 수도 있겠죠. 만약 공을 골대 안으로 통과시키는 것 자체가 정말로 가치 있는 일이라면, 그렇게 하는 것이 유일하게 합리적이고 이성적인 행동이겠죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 577.1,
+   "en": "Sure. But then he says, to give yourself the possibility of struggling to overcome those obstacles, the normal person thought would be, why on earth do you want to take something something as difficult, as unpredictable, as challenging as life, and introduce into it voluntarily these unnecessary obstacles so that you can struggle to overcome them.",
+   "ko": "그렇죠. 하지만 그는 그러한 장애물을 극복하기 위해 분투할 가능성을 스스로에게 부여하기 위해서라고 말합니다. 보통 사람들은 인생만큼이나 어렵고 예측 불가능하며 도전적인 일에 자발적으로 불필요한 장애물을 도입해서 그것을 극복하려고 애쓰는가라고 생각할 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 601.7,
+   "en": "I personally, that resonates with me a great deal because that's kind of what it is to be a human, which is to figure yourself out what you're made of or what you want to be made of and you try to challenge your mind and your body to do things you haven't done before.",
+   "ko": "개인적으로 그 말은 제게 큰 울림을 줍니다. 왜냐하면 그것이 인간이 된다는 것의 본질 같거든요. 자신이 무엇으로 이루어져 있는지 혹은 무엇이 되고 싶은지 알아내고, 이전에는 해보지 않았던 일을 하기 위해 자신의 정신과 육체에 도전하는 것 말입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 614.5,
+   "en": "That's kind of the point, but maybe we're in a deep minority.",
+   "ko": "그것이 핵심인 것 같지만, 아마 우리는 아주 소수일지도 모르겠네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 617.3,
+   "en": "I don't think we're a deep minority because I think almost everyone plays games. Under this definition, hiking is a game.",
+   "ko": "저는 우리가 아주 소수라고 생각하지 않습니다. 거의 모든 사람이 게임을 한다고 생각하거든요. 이 정의에 따르면 하이킹도 게임입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 626.4,
+   "en": "You can tell hiking is a game because you don't want to take a helicopter ride to the top. Gardening is a game.",
+   "ko": "정상까지 헬리콥터를 타고 가고 싶어 하지 않는다는 점을 보면 하이킹이 게임이라는 걸 알 수 있죠. 정원 가꾸기도 게임입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 632.6,
+   "en": "My spouse is a PhD in chemistry. She loves gardening. She could get better vegetables faster by working more and spending that money at the the farmer's market, what Suits is pointing out is that either game activity is totally crazy, either you're adding difficulty and just putting stuff in your way, or if it's reasonable, the only reason it's reasonable is because doing things a particular way, a particular kind of action, a particular method is valuable.",
+   "ko": "제 배우자는 화학 박사인데 정원 가꾸기를 아주 좋아합니다. 일을 더 많이 해서 그 돈으로 농부 시장에서 채소를 사는 게 훨씬 빠르고 좋은 채소를 얻는 방법이겠죠. 쉬츠가 지적하는 것은 게임 활동이 완전히 미친 짓이거나, 혹은 그것이 합리적이라면 그 유일한 이유는 특정 방식으로 일을 하는 것, 즉 특정한 종류의 행동이나 방식 자체가 가치 있기 때문이라는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 663.4,
+   "en": "In the background, the geeky big zoom out is that this is Aristotle. Aristotle, Suits was an Aristotle scholar who was really open about this.",
+   "ko": "배경을 좀 더 거시적으로 보자면 이것은 아리스토텔레스의 생각입니다. 쉬츠는 아리스토텔레스 학자였고 이에 대해 매우 개방적이었죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 671.1,
+   "en": "What Aristotle says is that the meaning of human life is rich activity, that in most cases when we're working to do something, the thing that makes it valuable is the quality of the action.",
+   "ko": "아리스토텔레스는 인간 삶의 의미가 풍요로운 활동에 있으며, 우리가 무언가를 하려고 노력할 때 대부분의 경우 그것을 가치 있게 만드는 것은 행동의 질이라고 말합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 683.7,
+   "en": "For Aristotle, what's important is you're doing difficult things and complex things, Suits is adding something super interesting.",
+   "ko": "아리스토텔레스에게 중요한 것은 어렵고 복잡한 일을 하는 것입니다. 쉬츠는 여기에 아주 흥미로운 점을 추가합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 691.2,
+   "en": "Suits' idea of a game is pretty close to Aristotle's idea of the meaning of life, But to add one thing, he says that it's voluntary. That's nowhere in Aristotle.",
+   "ko": "쉬츠의 게임에 대한 생각은 아리스토텔레스의 삶의 의미에 대한 생각과 매우 가깝습니다. 하지만 한 가지 덧붙이자면, 그는 그것이 자발적이라고 말합니다. 아리스토텔레스에게는 없는 내용이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 700.2,
+   "en": "I think one of the things this reveals is that Suits is really interested that in games, you get to pick which struggle you want. You get to pick which method you want, and you have a choice.",
+   "ko": "이것이 시사하는 바 중 하나는, 쉬츠가 게임에서 당신이 어떤 투쟁을 원하는지 직접 선택할 수 있다는 점에 정말 관심이 많았다는 것입니다. 어떤 방식을 원하는지 고를 수 있고 선택권이 있다는 것이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 710.1,
+   "en": "The voluntariness is so important for me. Like, I tried running. I hate running. I tried trail-running. A little bit better, a little interesting. Then I tried climbing, and it was like God had injected pure joy going to my brain in veins with games, I get to not only do difficult things.",
+   "ko": "저에게 자발성은 매우 중요합니다. 예를 들어 달리기를 해봤는데 정말 싫더라고요. 트레일 러닝도 해봤는데 그건 좀 낫고 흥미로웠습니다. 그러다 클라이밍을 해봤는데, 마치 신이 제 뇌와 혈관에 순수한 즐거움을 주입한 것 같았어요. 게임을 통해서 저는 어려운 일을 할 수 있을 뿐만 아니라,",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 727.9,
+   "en": "I get to choose the ones of the exact flavor I want. In many cases, if I don't like this exact flavor, I can modify it a little. I can house-rule it. I can shift it.",
+   "ko": "제가 원하는 정확한 취향의 것들을 선택할 수 있습니다. 많은 경우 그 취향이 마음에 들지 않으면 조금 수정할 수도 있죠. 나만의 규칙을 만들거나 바꿀 수 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 739.6,
+   "en": "Is there a good data on what share of people habitually play games and or how many hours a week, et cetera, et cetera?",
+   "ko": "얼마나 많은 사람들이 습관적으로 게임을 하는지, 혹은 일주일에 몇 시간이나 하는지 등에 대한 좋은 데이터가 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 749.1,
+   "en": "Yeah, I don't know. I mean, I think part of the problem is it's easy to gather data on video games. We already know a huge number of people play video games.",
+   "ko": "글쎄요, 잘 모르겠습니다. 제 생각에 문제 중 하나는 비디오 게임에 대한 데이터는 수집하기 쉽다는 점입니다. 우리는 이미 엄청나게 많은 사람들이 비디오 게임을 한다는 것을 알고 있죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 759.1,
+   "en": "By the time you're including mobile games, it's like the majority of the world already. The problem is the Suits view is really hard to capture information about partially because Suits thinks two people next to each other can be doing the same thing physically and one of them is playing.",
+   "ko": "모바일 게임까지 포함하면 이미 전 세계 대다수가 즐기고 있다고 볼 수 있죠. 문제는 쉬츠의 관점에서는 정보를 포착하기가 정말 어렵다는 점입니다. 쉬츠는 옆에 있는 두 사람이 물리적으로 같은 행동을 하고 있더라도 한 명은 게임을 하는 중일 수 있다고 생각하기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 777.6,
+   "en": "Like gardening, for instance. Yeah, one person can be gardening because they need to do it to feed themselves and another person can be gardening in order to have this interesting struggle.",
+   "ko": "예를 들어 정원 가꾸기처럼요. 한 명은 먹고살기 위해 정원을 가꿀 수 있고, 다른 한 명은 이 흥미로운 투쟁을 즐기기 위해 정원을 가꿀 수 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 787.3,
+   "en": "It looks from the outside like the same thing. That's a really hard thing to detect.",
+   "ko": "겉으로 보기에는 똑같아 보이죠. 그것을 감지해 내는 것은 정말 어려운 일입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 792.1,
+   "en": "I would be surprised if almost everybody weren't playing some kind of game and a lot of people are playing a lot of games.",
+   "ko": "거의 모든 사람이 어떤 종류의 게임이든 하고 있지 않다면 오히려 놀랄 일이고, 실제로 많은 사람들이 수많은 게임을 즐기고 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 802.5,
+   "en": "Do you maintain, however, that people should be playing more or different games?",
+   "ko": "하지만 사람들이 더 많은 게임 혹은 다른 종류의 게임을 해야 한다고 생각하시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 810.7,
+   "en": "My worry is that there are a lot of people playing games, but if the full option space of games, I think what makes them incredible is this free ability to leap out and find the one that fits you the most in your peculiar awareness, a lot of people are not taking advantage of games in that way.",
+   "ko": "제 걱정은 많은 사람이 게임을 하고 있지만, 게임이 가진 모든 선택의 영역을 활용하지 못하고 있다는 점입니다. 게임이 대단한 이유는 자신의 독특한 인식 속에서 자신에게 가장 잘 맞는 것을 찾아 뛰어들 수 있는 자유로운 능력이기 때문입니다. 많은 사람이 그런 방식으로 게임을 활용하지 못하고 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 831.1,
+   "en": "Not all games are good and not all games are good for everybody. I'm happy with most of the games I've played, but I lost maybe a year of my life to a computer game called Civilization.",
+   "ko": "모든 게임이 좋은 것도 아니고, 모든 게임이 누구에게나 다 좋은 것도 아닙니다. 제가 해본 대부분의 게임에 만족하지만, '문명(Civilization)'이라는 컴퓨터 게임 때문에 인생의 1년 정도를 허비했습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 841.2,
+   "en": "Describe the game and what was the problem for you?",
+   "ko": "그 게임이 어떤 게임인지, 교수님께 어떤 문제가 있었는지 설명해 주시겠어요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 843.5,
+   "en": "It's a computer game. You erect a civilization. The first few moves are super interesting for me. It's one of the first games that created tech trees and you have to optimize all your cities.",
+   "ko": "컴퓨터 게임입니다. 문명을 세우는 게임이죠. 처음 몇 수는 제게 정말 흥미로웠습니다. 테크 트리를 만든 최초의 게임 중 하나이며 모든 도시를 최적화해야 하죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 854.8,
+   "en": "You have to make sure all your railway networks are proceeding efficiently. For some people, I think, genuinely love it.",
+   "ko": "모든 철도망이 효율적으로 운영되도록 해야 합니다. 어떤 사람들은 이를 진심으로 좋아한다고 생각합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 861.9,
+   "en": "For me, the game has a structure where the first little bit is interesting, and then I fall into this sorrow patch of sweaty micro-optimization that is, I think, joyless.",
+   "ko": "저에게 이 게임은 초반은 흥미롭지만 그 이후로는 기쁨이 없는, 고된 마이크로 최적화라는 슬픈 수렁에 빠지게 되는 구조였습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 873.3,
+   "en": "But this is the thing. I don't know if you have this experience in your life. One of the things I find striking is you can be wrong about whether you're having fun.",
+   "ko": "하지만 바로 이 점입니다. 살면서 이런 경험을 해보셨는지 모르겠지만, 제가 놀랍다고 생각하는 것 중 하나는 자신이 즐거운지에 대해 스스로 착각할 수 있다는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 878.9,
+   "en": "You can tell yourself you're having fun. This is a soft target. But the first Star Wars prequel movie, I was so excited about it that I convinced myself I was having fun.",
+   "ko": "스스로 즐겁다고 말할 수 있지만 이건 쉬운 속임수입니다. 첫 번째 스타워즈 프리퀄 영화를 봤을 때 저는 너무 흥미진진해서 스스로 즐겁다고 믿게 만들었죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 888.5,
+   "en": "It took a week to realize that I've been kind of sad and bored.",
+   "ko": "제가 사실은 슬프고 지루했다는 것을 깨닫는 데 일주일이나 걸렸습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 893.7,
+   "en": "I'm laughing at your example here because, I mean, it's entertaining from the outside, but it's also entertaining because it's a version of a game that you play with yourself about the thing.",
+   "ko": "교수님의 예시 때문에 웃음이 나네요. 겉으로 보기에도 재미있지만, 그것에 대해 스스로와 벌이는 일종의 게임 버전 같아서 더 재미있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 903.6,
+   "en": "I mean, deciding whether it was a good game or a bad game is itself a pretty decent game, isn't it?",
+   "ko": "제 말은, 그것이 좋은 게임이었는지 나쁜 게임이었는지 결정하는 것 자체가 꽤 괜찮은 게임이지 않냐는 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 908.2,
+   "en": "The boring game scholar here wants to say, I don't think that's a game, but I think that's the essence of play.",
+   "ko": "지루한 게임 학자로서 말씀드리자면, 그것은 게임은 아니라고 생각하지만 놀이의 본질이라고는 생각합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 912.7,
+   "en": "It's not a game in my sense because it's not carefully structured with a preset goal, but what play is, is the ability to transition between different mindsets, perspective sets, rule sets.",
+   "ko": "정해진 목표와 함께 정교하게 구성된 게 아니기에 제가 말하는 의미의 게임은 아니지만, 놀이란 서로 다른 사고방식, 관점, 규칙들 사이를 전환하는 능력입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 926.6,
+   "en": "One of my favorite philosophers, María Lugones, says playfulness is the ability to move between rule worlds, different worlds telling you what to do.",
+   "ko": "제가 가장 좋아하는 철학자 중 한 명인 마리아 루고네스(María Lugones)는 놀이성이란 무엇을 해야 할지 지시하는 서로 다른 규칙의 세계들 사이를 이동하는 능력이라고 말합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 935.7,
+   "en": "And the thing you're talking about, stepping back and deciding whether you want to play a game or not and deciding whether you like it and reflecting on it and being like, okay, I tried that game and that sucked. That I think is the heart of playfulness.",
+   "ko": "그리고 당신이 말한 것, 즉 한 발 물러나서 게임을 할지 말지 결정하고, 그것을 좋아하는지 판단하고 성찰하며 \"좋아, 그 게임 해봤는데 엉망이었어\"라고 말하는 것, 그것이 바로 놀이성의 핵심이라고 생각합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 952.5,
+   "en": "About 15, 18 years ago, I became a golfer. I'd never planned to be. Like most golfers, I love it a lot and then sometimes I'll hate it and then love it a lot.",
+   "ko": "15~18년 전쯤 골프를 시작하게 되었습니다. 그럴 계획은 없었지만요. 대부분의 골퍼들처럼 저도 골프를 아주 좋아하다가도 가끔은 싫어하고, 다시 아주 좋아하게 됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 961.2,
+   "en": "I do think, though, when I'm playing with my more philosophically or aesthetically inclined friends, and we do talk about the fact that we call this, that we're going to go play golf.",
+   "ko": "하지만 좀 더 철학적이거나 미학적인 성향의 친구들과 게임을 할 때면, 우리가 이것을 '골프를 치러 간다'라고 부르는 사실에 대해 이야기를 나누곤 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 971.2,
+   "en": "But if you were to fly a drone camera over us for the four hours, you would think that it was a death march of some kind.",
+   "ko": "그런데 만약 4시간 동안 우리 머리 위로 드론 카메라를 띄워 관찰한다면, 당신은 그것이 일종의 죽음의 행진이라고 생각할 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 978.6,
+   "en": "Everything about us looks miserable and under compulsion to do this thing that we're not as good at as we'd like to be. And therefore, it just snowballs into a misery. Can you solve that for me?",
+   "ko": "우리의 모든 모습이 비참해 보이고, 원하는 만큼 잘하지 못하는 이 일을 억지로 하고 있는 것처럼 보이거든요. 그래서 그것은 눈덩이처럼 불어나는 불행이 됩니다. 이것을 좀 해결해 주실 수 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 992.9,
+   "en": "You've just laid on the table like three or four of the most interesting things to talk about. specifically about the difference between thinking about games as a shaped form of play and this love of pure play.",
+   "ko": "지금 가장 흥미로운 주제 세네 가지를 꺼내 주셨네요. 특히 놀이의 구체적인 형태로서의 게임에 대한 생각과 순수한 놀이에 대한 사랑 사이의 차이에 대해서요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1005.4,
+   "en": "When I started working on this, I was reading a bunch of stuff and it got it something, but it missed to me the heart of what I loved about games.",
+   "ko": "이 연구를 시작했을 때 많은 자료를 읽었고 그것들이 무언가를 건드리기는 했지만, 제가 게임에 대해 사랑하는 핵심적인 부분은 놓치고 있었습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1015.2,
+   "en": "And I've played every kind of game. I grew up playing video games. I played the first text adventure games. I got obsessed with Go. I got obsessed with poker. I play role-playing games. I'm a rock climber.",
+   "ko": "저는 온갖 종류의 게임을 해왔습니다. 비디오 게임을 하며 자랐고 최초의 텍스트 어드벤처 게임도 했죠. 바둑에도 빠졌었고 포커에도 매료됐었습니다. 롤플레잉 게임도 하고 암벽 등반가이기도 합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1024.9,
+   "en": "I love games and there are two directions that I felt this profound miss from one direction was reading About there are all these people defending video games and they're like it's good because it's like a movie They point to the cutscenes and the cinema and the dialogue and the stuff. That's not actually a game.",
+   "ko": "저는 게임을 사랑하지만, 제가 깊은 결여를 느꼈던 두 가지 방향이 있습니다. 한 가지는 비디오 게임을 옹호하는 사람들이 \"영화 같아서 좋다\"라고 말하는 글들을 읽는 것이었습니다. 그들은 컷신, 영상미, 대화 같은 것들을 지적하죠. 하지만 그것들은 실제로는 게임이 아닙니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1045.0,
+   "en": "That's a kind of miss and then there's another kind of miss that I think is is closer to your question. There's this really long literature that thinks that play is beautiful, play is delightful, and it centers on unstructured play.",
+   "ko": "일종의 오해죠. 그리고 당신의 질문에 더 가까운 또 다른 종류의 오해가 있습니다. 놀이는 아름답고 즐거운 것이라고 생각하며 구조화되지 않은 놀이에 초점을 맞추는 아주 오랜 문헌들이 있죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1059.3,
+   "en": "And what you get out of that view is something like, okay, the height of play is totally unrulebound imagination.",
+   "ko": "그런 관점에서 보면 놀이의 정점은 규칙에 전혀 얽매이지 않는 상상력 같은 것이 됩니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1065.8,
+   "en": "There's a long tradition of people saying things like, games are bad, games are fallen play, games are capitalism, games are competition, games are missing out in the spirit of freedom.",
+   "ko": "게임을 한다는 것은 이를 극복하기 위해 분투할 가능성을 만들기 위해 불필요한 장애물을 자발적으로 떠안는 것이다. \"게임은 나쁘다, 게임은 타락한 놀이다, 게임은 자본주의고 경쟁이며 자유의 정신을 잃어버린 것이다\"라고 말하는 사람들의 오랜 전통이 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1075.7,
+   "en": "And Thi Nguyen says to that, what?",
+   "ko": "그리고 씨 티 응우옌은 그 말에 \"뭐라고요?\"라고 대답하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1078.5,
+   "en": "That you're missing what games do, that games are a halfway point between stability and structure and freedom.",
+   "ko": "당신들은 게임이 무엇을 하는지 놓치고 있다고요. 게임은 안정성과 구조, 그리고 자유 사이의 중간 지점입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1086.7,
+   "en": "I think they're more like a kind of toy government, right? There are governments. They're rule systems that we make to structure how agents move, but instead of doing them to keep us from killing each other, we're like structuring how we kill each other for fun.",
+   "ko": "저는 게임이 일종의 장난감 정부 같다고 생각합니다. 정부가 있듯이, 게임도 행위자들이 어떻게 움직일지 구조화하기 위해 우리가 만든 규칙 시스템이죠. 다만 서로 죽이지 못하게 하려는 게 아니라 재미를 위해 서로 어떻게 죽일지를 구조화하는 식이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1102.6,
+   "en": "Some people argue that football, American football, is like the perfect proxy for war.",
+   "ko": "어떤 사람들은 풋볼, 즉 미식축구가 전쟁의 완벽한 대리물이라고 주장합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1108.8,
+   "en": "That's a classic. Norbert Elias is an old sociologist. His answer to why are sports so violent is because it's like a way we ground out our homicidal impulses and it's like better than war.",
+   "ko": "고전적인 이야기죠. 노르베르트 엘리아스(Norbert Elias)라는 원로 사회학자가 있습니다. '스포츠가 왜 그렇게 폭력적인가'에 대한 그의 답변은, 그것이 우리의 살인 충동을 해소하는 방식이며 전쟁보다는 낫기 때문이라는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1119.3,
+   "en": "You like that idea or no?",
+   "ko": "그 생각이 마음에 드시나요, 아니면 아니신가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1120.8,
+   "en": "I think it's plausible, but it's a little bit reductive. It's a quick cleanse for your anger. Done.",
+   "ko": "그럴듯하다고는 생각하지만 약간 환원주의적입니다. 분노를 빠르게 씻어내고 끝내는 식이니까요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1126.3,
+   "en": "It doesn't have the possibility of shaping a game to find action and choices and skills that are beautiful.",
+   "ko": "그것에는 아름다운 행동과 선택, 기술을 찾기 위해 게임을 형성할 가능성이 없습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1135.8,
+   "en": "A lot of the German board games of the 90s, they're like incentive structures, but for art and they're some of the most interesting ones. Have you played Imperial?",
+   "ko": "90년대 독일 보드게임들의 상당수는 인센티브 구조 같으면서도 예술을 지향하는데, 그게 가장 흥미로운 점 중 하나입니다. '임페리얼(Imperial)'이라는 게임을 해보셨나요?",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1145.0,
+   "en": "No.",
+   "ko": "아니요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1145.7,
+   "en": "Imperial is a game in which it's World War I and all the nations are fighting and you play them, you play investors changing investments in the countries and controlling the war for profit.",
+   "ko": "임페리얼은 제1차 세계 대전을 배경으로 모든 국가가 싸우는 게임입니다. 당신은 그들을 플레이하는 게 아니라, 국가에 대한 투자를 변경하고 이익을 위해 전쟁을 통제하는 투자자를 플레이합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1159.3,
+   "en": "Wow. That really is the toy government game.",
+   "ko": "와, 정말로 장난감 정부 게임이네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1161.9,
+   "en": "And it's a game where you win not by fighting it out, but by changing incentive structures.",
+   "ko": "그리고 그것은 싸워서 이기는 게 아니라 인센티브 구조를 바꿔서 이기는 게임입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1167.5,
+   "en": "If they're going to attack your country, you give them some cheap stocks or now you're co-invested.",
+   "ko": "만약 그들이 당신의 나라를 공격하려 하면 값싼 주식을 좀 주거나 공동 투자를 하는 식이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1171.3,
+   "en": "It's an alternate economic structure that changes how we interact, but it's tuned for Interestingness and it's disattached from people's actual lives.",
+   "ko": "이것은 우리가 상호작용하는 방식을 바꾸는 대안적인 경제 구조이지만 흥미로움에 맞춰져 있고 사람들의 실제 삶과는 분리되어 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1180.4,
+   "en": "The value of being disattached from people's lives is what in your view?",
+   "ko": "사람들의 삶과 분리되어 있다는 것의 가치는 교수님의 관점에서 무엇인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1185.3,
+   "en": "That's central. That's crucial because why? Because it gives us the freedom to sculpt the game and then the freedom to move between the games.",
+   "ko": "그것이 핵심입니다. 왜냐하면 그것이 우리에게 게임을 조각할 자유와 게임들 사이를 이동할 자유를 주기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1194.7,
+   "en": "I will defend the value of games in and of themselves to death, but simultaneously. I've learned most of the important life skills I have through games, like straight straightforwardly, it's not accidental that if games plunge you into action, that's both valuable and developmental and those go hand in hand.",
+   "ko": "저는 게임 그 자체의 가치를 죽을 때까지 옹호하겠지만, 동시에... 제가 가진 중요한 삶의 기술 중 대부분을 게임을 통해 배웠습니다. 아주 솔직하게 말해서요. 게임이 당신을 행동으로 몰아넣는다면, 그것이 가치 있고 발전적인 것은 우연이 아니며 그 두 가지는 함께 가는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1213.2,
+   "en": "Give me an example.",
+   "ko": "예를 하나 들어주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1214.4,
+   "en": "Let's see. From Imperial, I've learned how to do academic politics because it teaches you sometimes you don't fight, sometimes you co-incentivize.",
+   "ko": "글쎄요. 임페리얼을 통해 학계 정치를 하는 법을 배웠습니다. 때로는 싸우지 않고 때로는 공동의 인센티브를 제공해야 한다는 것을 가르쳐 주거든요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1223.4,
+   "en": "From rock climbing, I've learned not to hate my body and that absorption in the body is interesting and good. I was really clumsy before climbing and climbing taught me, no, sometimes the exact millimeter angle that your ankle is at really matters.",
+   "ko": "암벽 등반을 통해서는 제 몸을 미워하지 않는 법과 신체에 몰입하는 것이 흥미롭고 좋은 일이라는 것을 배웠습니다. 저는 등반을 하기 전에는 정말 서툴렀는데, 등반은 제게 \"아니, 가끔은 발목의 정확한 밀리미터 각도가 정말 중요하다\"는 것을 가르쳐 주었습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1239.1,
+   "en": "If you tune in and you have to tune in an integrated way across your whole body, that matters.",
+   "ko": "몸 전체에 걸쳐 통합된 방식으로 조율해야 한다면, 그것은 중요합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1244.5,
+   "en": "And it both makes me slightly less of a clumsy normal life and also just able to simultaneously find pleasure and interesting movement everywhere.",
+   "ko": "그것은 저를 평범한 삶에서 덜 서투르게 만들 뿐만 아니라 모든 곳에서 즐거움과 흥미로운 움직임을 동시에 발견할 수 있게 해줍니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1256.5,
+   "en": "So how do you feel about the word escapism when people attach it to a game?",
+   "ko": "그렇다면 사람들이 게임에 '도피주의(escapism)'라는 단어를 붙이는 것에 대해 어떻게 생각하시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1260.5,
+   "en": "That's a really good question. He says, knowing the answer. I actually don't know.",
+   "ko": "정말 좋은 질문이네요. 답을 알고 있는 것처럼 말하시네요. 사실 저도 잘 모르겠습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1265.1,
+   "en": "There's a sense in which escapism is a deeply true way to describe true play of games, and there's a sense in which it gets everything wrong.",
+   "ko": "도피주의가 게임의 진정한 놀이를 설명하는 매우 정확한 방식인 측면도 있고, 모든 것을 틀리게 설명하는 측면도 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1273.1,
+   "en": "Can I just say, we would never have an economist or a sociologist or an anthropologist give that kind of answer on this show, but a philosopher seems to make perfect sense somehow.",
+   "ko": "말씀드리자면, 저희 방송에 출연하는 경제학자나 사회학자, 인류학자들은 절대 그런 식의 대답을 하지 않을 텐데, 철학자에게는 왠지 그게 완벽하게 말이 되는 것 같네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1283.1,
+   "en": "What kind of answer?",
+   "ko": "어떤 대답 말인가요?",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1283.9,
+   "en": "They're like, yes and no profoundly.",
+   "ko": "\"네, 아니오 둘 다입니다, 심오하게도 말이죠\" 같은 대답이요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1288.8,
+   "en": "Coming up after the break, if games are so good, why is gamification so bad? I'm Stephen Dubner, this is Freakonomics Radio, we will be right back.",
+   "ko": "잠시 쉬어가는 시간 이후에, 게임이 그렇게 좋다면 왜 게임화는 그렇게 나쁜 것인지 알아봅니다. 저는 스티븐 더브너이고, 여기는 프리코노믹스 라디오입니다. 곧 돌아오겠습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1314.9,
+   "en": "Since we started this occasional series on games, we have heard from a lot of you about the games that you play.",
+   "ko": "게임에 관한 비정기 시리즈를 시작한 이후, 여러분이 즐기는 게임에 대해 많은 이야기를 들었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1321.2,
+   "en": "Super popular ones like Wordle and Uno and Magic, the Gathering, lesser known games like Love Letter, a 16 card game of bluffing and deduction, and Spirit Island, where you are a nature spirit defending your island from colonizers and Twilight Imperium, a space opera strategy game that can easily last six hours.",
+   "ko": "워들, 우노, 매직 더 개더링 같은 아주 인기 있는 게임들부터, 블러핑과 추리 능력을 겨루는 16장 카드 게임인 러브 레터, 식민지 개척자들로부터 섬을 지키는 자연의 정령이 되어 플레이하는 스피릿 아일랜드, 그리고 6시간은 족히 걸리는 스페이스 오페라 전략 게임인 트와일라잇 임페리움 같은 것들 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1342.6,
+   "en": "Then of course, there are the video games, big ones like the Legend of Zelda and Elden Ring and indie games like Getting Over It, Gris, and Chants of Sennaar.",
+   "ko": "물론 비디오 게임도 있습니다. 젤다의 전설이나 엘든 링 같은 대작부터 게팅 오버 잇, 그리스, 챈츠 오브 세나르 같은 인디 게임까지 다양하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1352.7,
+   "en": "And why are all of you playing these games? Maybe you play just for fun, or maybe you play to win, or maybe you play to set a new scoring record.",
+   "ko": "그런데 여러분은 왜 이 게임들을 하시나요? 그저 재미로 할 수도 있고, 이기기 위해 할 수도 있으며, 혹은 새로운 점수 기록을 세우기 위해 할 수도 있겠죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1362.7,
+   "en": "We humans do like to keep score. And if you look across the range of human activity, you'll see that we have attached scores to pretty much everything.",
+   "ko": "우리 인간은 점수 매기기를 참 좋아합니다. 인간 활동의 범위를 살펴보면 거의 모든 것에 점수를 붙여 놓았다는 것을 알 수 있을 겁니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1371.7,
+   "en": "Your GPA, your credit score, your step count, your social media likes, your Uber rating, your net worth.",
+   "ko": "학점, 신용 점수, 걸음 수, 소셜 미디어 좋아요, 우버 평점, 순자산까지 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1378.6,
+   "en": "The philosopher Thi Nguyen takes issue with this in his new book called The Score. How to stop playing somebody else's game.",
+   "ko": "철학자 씨 티 응우옌은 그의 신간 '더 스코어'에서 이 문제를 제기합니다. 어떻게 타인의 게임을 그만둘 것인가라는 책이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1386.6,
+   "en": "A lot of this book is just about this puzzle of scoring systems.",
+   "ko": "이 책의 많은 부분은 점수 체계라는 이 퍼즐에 관한 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1389.8,
+   "en": "For me, a scoring system is a way to evaluate things, and a metric is a scoring system that's been made in a distant and central place, and then enforced as fixed at scale.",
+   "ko": "저에게 점수 체계란 사물을 평가하는 방식이며, 지표(metric)란 멀리 떨어진 중앙에서 만들어져 대규모로 고정되어 강제되는 점수 체계를 말합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1400.1,
+   "en": "The thing that makes it powerful is that you can't screw with it. The path I started with asking, like, why are they so fun in games and so not fun in metrics?",
+   "ko": "그것을 강력하게 만드는 것은 당신이 그것을 마음대로 바꿀 수 없다는 점입니다. 제가 처음 시작한 질문은 '왜 게임 속 점수는 그렇게 재미있는데 지표는 그렇지 않은가?'였습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1409.2,
+   "en": "Once you have a system that has a metric that targets page views, student graduation rates. Once that becomes the primary center in an institutional system, you don't have a perspective outside that from which to step back and say, are we missing what's actually important?",
+   "ko": "페이지 뷰나 학생 졸업률을 목표로 하는 지표가 있는 시스템을 갖게 되면, 즉 그것이 제도적 시스템의 주된 중심이 되면, 그 밖의 관점에서 한 발 물러나 우리가 정말 중요한 것을 놓치고 있는 건 아닐까라고 말할 수 없게 됩니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1427.3,
+   "en": "In games, the scoring system is hyper-clear, but you have the ability to step back and say, that's not fun.",
+   "ko": "게임에서는 점수 체계가 매우 명확하지만, 당신에게는 한 발 물러나 이건 재미없어라고 말할 수 있는 능력이 있습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1434.9,
+   "en": "I don't know how fully you understand how well you articulate your point in this book, which is that the difference between metrics or measuring something and games or playing something is very profound.",
+   "ko": "교수님이 이 책에서 자신의 주장을 얼마나 잘 설명하고 있는지 스스로 충분히 알고 계신지 모르겠지만, 지표나 측정을 하는 것과 게임이나 놀이를 하는 것 사이의 차이는 매우 심오합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1450.0,
+   "en": "Even though they often look very similar, I love that every answer of yours in this conversation is a great illustration of how kind of devious that gap is.",
+   "ko": "비록 그것들이 종종 매우 비슷해 보일지라도, 이번 대화에서 보여주신 교수님의 모든 답변이 그 간극이 얼마나 기만적인지를 아주 잘 보여주고 있어서 정말 좋습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1461.7,
+   "en": "You have no idea how happy it makes me for you to say that because I will say half of this book book is talking about the limitations on large-scale data collection and the limitations on a certain kind of economic analysis.",
+   "ko": "그렇게 말씀해 주시니 얼마나 기쁜지 모릅니다. 왜냐하면 이 책의 절반은 대규모 데이터 수집의 한계와 특정 종류의 경제 분석이 가진 한계에 대해 이야기하고 있거든요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1478.3,
+   "en": "Nobody has ever hated me more than some audiences of economists. Never have I gotten the feel-the-ear looks.",
+   "ko": "일부 경제학자 청중들만큼 저를 미워했던 사람들은 없었습니다. 그런 따가운 눈총을 받아본 적이 없었죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1484.9,
+   "en": "Part of the core of what makes metrics metrics is their kind of cross-cutting stabilizing function.",
+   "ko": "지표를 지표답게 만드는 핵심 요소 중 하나는 일종의 횡단적인 안정화 기능입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1491.7,
+   "en": "Theodore Porter, this historian of science and quantification culture that I found so enlightening. One of the things he says is that qualitative information, the kind of ways we talk and explain things.",
+   "ko": "제가 매우 고무적이라고 생각한 과학 및 수량화 문화 사학자인 시어도어 포터(Theodore Porter)는, 질적 정보, 즉 우리가 대화하고 설명하는 방식에 대해 이야기합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1504.8,
+   "en": "It's really open-ended and dynamic, but it doesn't travel well across scale because it requires a lot of shared background information to understand, and it doesn't aggregate precisely because it's so open-ended.",
+   "ko": "그것이 매우 개방적이고 역동적이지만, 이해하기 위해 많은 배경 정보가 필요하기 때문에 규모가 커지면 잘 전달되지 않는다는 것입니다. 그리고 너무 개방적이기 때문에 정확하게 집계되지도 않습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1516.0,
+   "en": "If everyone is reporting something different from other students, you just can't add that up. Quantitative information works by fixing a context invariant kernel.",
+   "ko": "모든 학생이 서로 다른 내용을 보고한다면, 그것들을 합산할 수가 없죠. 양적 정보는 맥락에 구애받지 않는 핵심 요소를 고정함으로써 작동합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1524.7,
+   "en": "A little bit that everyone agrees on, like meaning of an A to the meaning of a B, the meaning of a C in a university.",
+   "ko": "대학에서의 A의 의미, B의 의미, C의 의미처럼 모든 사람이 동의하는 작은 조각 말이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1530.1,
+   "en": "And once we have that stable, everyone can understand it, it can cross context and we can all aggregate.",
+   "ko": "그것이 안정화되면 누구나 이해할 수 있고, 맥락을 넘나들 수 있으며 우리 모두가 집계할 수 있게 됩니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1536.2,
+   "en": "The thing that Porter is saying, which I find so fascinating and so terrifying is the reason metrics are so socially powerful as communication devices is essentially that they have been stripped of context and then stabilized and had that little context invariant kernel held fixed at scale.",
+   "ko": "포터가 말하는 것 중에서 제가 매우 매혹적이면서도 두렵게 느끼는 점은, 지표가 의사소통 수단으로서 사회적으로 그토록 강력한 이유가 본질적으로 맥락이 제거되고 안정화되었으며, 맥락에 구애받지 않는 그 작은 핵심 요소가 대규모로 고정되어 유지되기 때문이라는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1555.5,
+   "en": "The reason they're so powerful is exactly because we can't modify them, because we're all locked in.",
+   "ko": "그것들이 그토록 강력한 이유는 바로 우리가 그것들을 수정할 수 없기 때문이며, 우리 모두가 그 안에 갇혀 있기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1561.0,
+   "en": "I experienced this in the classrooms. I think grading is terrible, but if I try to remove grading from my classrooms, my students not only are demotivated, if I don't give them grades, they can't carry something onwards into the reporting system to get hired.",
+   "ko": "저는 교실에서 이것을 경험합니다. 저는 성적 매기기가 끔찍하다고 생각하지만, 만약 제 수업에서 성적을 없애려 한다면 제 학생들은 의욕을 잃을 뿐만 아니라, 제가 성적을 주지 않으면 그들은 취업을 위해 성적 보고 시스템에 무언가를 가져갈 수 없게 됩니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1576.1,
+   "en": "The communicative function requires a kind of lock-in. What games are is an escape from that lock-in.",
+   "ko": "의사소통 기능은 일종의 고착화(lock-in)를 필요로 하죠. 게임이란 바로 그 고착화로부터의 탈출입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1582.0,
+   "en": "Do you see games as an escape from reality?",
+   "ko": "게임에서 현실로부터의 도피라고 보시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1586.6,
+   "en": "They're an environment in which we're permitted and typically encouraged to move around to create new systems and to modify them.",
+   "ko": "게임은 우리가 새로운 시스템을 만들고 수정하기 위해 이리저리 움직이는 것이 허용되고, 보통은 권장되는 환경입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1594.1,
+   "en": "We can do that precisely because we are not held to the requirement of interoperation, of translatability.",
+   "ko": "우리가 그렇게 할 수 있는 이유는 상호 운용성이나 번역 가능성이라는 요구 사항에 얽매이지 않기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1603.3,
+   "en": "A lot of my favorite games that I'm playing right now are indie role-playing games happening because a bunch of people play Dungeons and Dragons.",
+   "ko": "제가 지금 즐기고 있는 많은 선호 게임들은 많은 사람들이 '던전 앤 드래곤'을 플레이하기 때문에 생겨난 인디 롤플레잉 게임들입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1609.5,
+   "en": "Some people love Dungeons & Dragons, it works for them. And then some people played it and were like, this game makes me simulate killing and shopping and nothing else. And so they hacked the system and created systems where you get experience points for getting trouble in character and generating shared backstory in character.",
+   "ko": "어떤 사람들은 던전 앤 드래곤을 사랑하고 그들에게는 잘 맞습니다. 하지만 어떤 사람들은 그것을 해보고 이 게임은 살육과 쇼핑만 시뮬레이션하게 만들고 그 외엔 아무것도 없어라고 생각했죠. 그래서 그들은 시스템을 해킹해서 캐릭터로서 곤경에 처하거나 캐릭터들 간의 공유된 배경 이야기를 만들어낼 때 경험치를 얻는 시스템을 만들었습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1627.3,
+   "en": "And that's completely different. What's interesting is those experience points, you can't quickly compare them against Dungeons & Dragons experience points. The skills don't connect.",
+   "ko": "그리고 그것은 완전히 다릅니다. 흥미로운 점은 그 경험치들을 던전 앤 드래곤의 경험치와 바로 비교할 수 없다는 것입니다. 기술들이 서로 연결되지 않죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1635.9,
+   "en": "That lack of a demand for connection connection is precisely what permits this kind of freeform tailoring of activity.",
+   "ko": "그러한 연결에 대한 요구가 없다는 점이 바로 이런 자유로운 형태의 활동 맞춤화를 가능하게 합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1643.3,
+   "en": "So that's exactly the sense in which I think escape is the right term because it's escape from this kind of like totalizing view.",
+   "ko": "그래서 저는 '도피'가 적절한 용어라고 생각합니다. 이런 종류의 전체주의적인 관점으로부터의 도피니까요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1649.8,
+   "en": "When people say it's escapism, they're saying there's real life, which is important. And real life is important because you're making money, you're accumulating stuff, you're improving your CrossFit numbers, you're doing something real.",
+   "ko": "사람들이 그것을 도피주의라고 말할 때, 그들은 중요한 진짜 삶이 있다고 말하는 것입니다. 그리고 진짜 삶은 돈을 벌고, 물건을 쌓고, 크로스핏 수치를 높이는 등 실제적인 일을 하기 때문에 중요하다고 하죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1662.0,
+   "en": "then there's this other stuff that you do, that you really had to do once in a while as an escape from real life, but that's not really the important part. And that's the sense in which I think the idea of escapism is exactly wrong.",
+   "ko": "그리고 당신이 하는 또 다른 일들, 즉 진짜 삶으로부터 도피하기 위해 가끔씩 해야만 하는 일들이 있지만 그것은 정말 중요한 부분이 아니라고들 합니다. 바로 그런 의미에서 저는 도피주의라는 생각이 완전히 틀렸다고 생각합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1676.3,
+   "en": "Okay, let me make sure I follow the Daisy chain here. If playing games are the meaning of life, then life is essentially a game. Therefore, how do you know if you've won or lost? Or are you not supposed to care?",
+   "ko": "좋습니다, 제가 이 논리적 흐름을 잘 따라가고 있는지 확인해 보죠. 게임을 하는 것이 삶의 의미라면, 삶은 본질적으로 게임이라는 것이군요. 그렇다면, 당신이 이겼는지 졌는지 어떻게 알 수 있나요? 아니면 아예 신경 쓰지 말아야 하는 건가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1692.2,
+   "en": "No, life is not a game. That is the wrong way.",
+   "ko": "아니요, 삶은 게임이 아닙니다. 그건 잘못된 방향입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1695.0,
+   "en": "So why isn't life a game?",
+   "ko": "그렇다면 왜 삶은 게임이 아닌가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1696.5,
+   "en": "Because a lot of times you have to do stuff you don't want, because a lot of the obstacles in life aren't voluntary.",
+   "ko": "왜냐하면 살다 보면 원하지 않는 일을 해야 할 때가 많고, 삶의 많은 장애물들이 자발적인 것이 아니기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1701.0,
+   "en": "A meaningful life is one in which you have managed to choose and sculpt the kind of activities that you want, but that's not how it always is. Sometimes you do crap to survive.",
+   "ko": "의미 있는 삶이란 당신이 원하는 종류의 활동을 스스로 선택하고 빚어낸 삶이지만, 항상 그럴 수는 없습니다. 가끔은 생존을 위해 하기 싫은 일도 해야 하니까요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1712.6,
+   "en": "When I was trying to figure out all the stuff in the book, one of the biggest ideas came to me from the historian of science, Lorraine Daston, who says that there are different kinds of rules.",
+   "ko": "책의 내용을 구상할 때 가장 큰 영감을 준 생각 중 하나는 과학 사학자인 로레인 다스톤(Lorraine Daston)에게서 왔습니다. 그녀는 규칙에는 여러 종류가 있다고 말합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1722.1,
+   "en": "And one kind of rule you can have is a principle. The principle is like a general abstraction, but admits of all kinds of exceptions. You have to use your judgment.",
+   "ko": "한 가지 종류는 '원칙'입니다. 원칙은 일반적인 추상화와 같지만 온갖 종류의 예외를 허용하죠. 당신은 자신의 판단력을 발휘해야 합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1731.3,
+   "en": "You have to use your discernment, like the rule. Show, don't tell. Good writers don't follow that rule strictly. They follow it generally.",
+   "ko": "당신은 자신의 통찰력을 발휘해야 합니다. \"보여주되, 말하지 마라\"라는 규칙처럼요. 좋은 작가들은 그 규칙을 엄격하게 따르지 않습니다. 일반적으로 따를 뿐이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1738.9,
+   "en": "But then a mechanical rule is something that everyone follows automatically. She says, what makes a rule mechanical is that anybody can apply it, no matter their background or experience, and so you can swap out workers. You can give that to anybody.",
+   "ko": "하지만 '기계적 규칙'은 모든 사람이 자동으로 따르는 것입니다. 그녀는 규칙을 기계적으로 만드는 것은 배경이나 경험에 상관없이 누구나 적용할 수 있다는 점이며, 그래서 노동자를 교체할 수 있게 된다고 말합니다. 누구에게나 맡길 수 있는 것이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1753.9,
+   "en": "The thing that this makes me think is so much of what's important, so much of what we care about is weird, internal, and peculiar, and that doesn't translate well.",
+   "ko": "이것을 통해 제가 생각하게 된 것은, 중요한 것들의 상당수와 우리가 관심을 갖는 많은 것들이 기묘하고 내면적이며 독특하다는 점입니다. 그리고 그것들은 잘 번역되지 않죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1765.0,
+   "en": "The force on the other side, the metric-y force, is a force that drags our attention in valuing towards the kinds of things that anyone can notice without any sensitivity or discernment.",
+   "ko": "그 반대편에 있는 힘, 즉 '지표 지향적인 힘'은 우리의 관심과 가치 부여를 어떤 감수성이나 통찰력 없이도 누구나 알아챌 수 있는 종류의 것들로 끌고 가는 힘입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1776.8,
+   "en": "It sounds as though you're making a moral judgment in favor of principles versus algorithms, essentially. If indeed you are, what's your evidence that one is better than the other?",
+   "ko": "본질적으로 알고리즘보다는 원칙을 지지하는 도덕적 판단을 내리고 계신 것처럼 들리네요. 정말 그렇다면, 한쪽이 다른 쪽보다 낫다는 증거는 무엇인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1789.7,
+   "en": "Because I'm guessing there are a lot of people listening to this who might say, you know what? I think he's totally full of in that beauty and art and aesthetics and the way something feels. They might be nice, but those are on the margin.",
+   "ko": "왜냐하면 이 방송을 듣는 많은 분들이 이렇게 말할 것 같거든요. 이봐요, 내 생각에 그건 순 헛소리에요. 아름다움이나 예술, 미학, 느낌 같은 것들... 다 좋긴 하겠지만 그런 건 지엽적인 것들이라고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1801.5,
+   "en": "What really matters is, do I earn enough money to support my family and have the things I want. Do I accomplish enough of X to get the Y? So persuade me that you are right for more people than just you and me.",
+   "ko": "정말로 중요한 건 가족을 부양하고 원하는 것을 가질 만큼 돈을 충분히 버느냐 하는 거예요. Y를 얻기 위해 X를 충분히 달성했느냐 하는 거죠. 그러니 저와 교수님뿐만 아니라 더 많은 사람들에게 당신의 말이 옳다는 것을 설득해 보세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1817.8,
+   "en": "So the quick version is, of course, you need money to get the things you want. But what is filling out that bucket of what you want? Is it just money?",
+   "ko": "짧게 말씀드리자면, 물론 당신이 원하는 것을 얻기 위해서는 돈이 필요합니다. 하지만 당신이 원하는 것들의 바구니를 채우고 있는 것은 무엇인가요? 그게 단지 돈뿐인가요?",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1828.6,
+   "en": "The thing I really worry about is when your values get supplanted by metrics, then the book I call this value capture.",
+   "ko": "제가 정말로 걱정하는 것은 당신의 가치가 지표에 의해 대체될 때입니다. 책에서 저는 이것을 '가치 포섭(value capture)'이라고 부릅니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1834.5,
+   "en": "It's totally plausible in the world that we have that you fight to get resources that are easily measured like money, as long as you understand that you retain the ability to conceive of what's important to yourself outside of that shared metric.",
+   "ko": "돈처럼 쉽게 측정되는 자원을 얻기 위해 싸우는 것은 우리가 사는 세상에서 충분히 그럴 수 있는 일입니다. 다만 그 공유된 지표 밖에서 자신에게 중요한 것이 무엇인지 생각할 수 있는 능력을 유지하고 있다는 전제하에 말이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1849.6,
+   "en": "The thing that's worrisome is when you have to retranslate your values into a metrified form, and so they're limited to what transmits quickly.",
+   "ko": "걱정스러운 점은 당신의 가치를 지표화된 형태로 다시 번역해야 할 때이며, 그렇게 되면 가치는 빠르게 전달되는 것들로만 제한됩니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1858.6,
+   "en": "The chunk in your introduction about value capture just astonished me. I read it over and over again. Let's just spend a couple minutes on it. I also want to know if that's your phrase originally.",
+   "ko": "교수님의 서문에 나온 '가치 포섭'에 관한 부분은 정말 저를 놀라게 했습니다. 몇 번이고 다시 읽었죠. 그 부분에 대해 몇 분만 더 이야기해 봅시다. 그리고 그게 원래 교수님이 만든 표현인지도 알고 싶네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1868.9,
+   "en": "Value capture for me is any case in which your values are rich or subtle or open-ended or dynamic or developing and you get put in a social setting, in an institution or next to a technology that gives you clear and simple, quantified renditions of that, like step counts or page views.",
+   "ko": "저에게 가치 포섭이란 당신의 가치가 풍부하거나 미묘하거나 개방적이거나 역동적이거나 발전하고 있는 상황에서 사회적 환경에 처하게 되는 모든 경우를 말합니다. 걸음 수나 페이지 뷰처럼 명확하고 단순하며 수량화된 해석을 제공하는 기술 옆이나 기관 속에 놓이게 될 때를 말하죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1889.9,
+   "en": "Or as a philosophy professor, what would the version be?",
+   "ko": "혹은 철학 교수로서의 버전은 무엇일까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1892.7,
+   "en": "citation rates and as a scientist, grant numbers.",
+   "ko": "인용 지수, 그리고 과학자라면 연구비 수주액 같은 것이겠죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1897.2,
+   "en": "Value capture is one of those take over your values. I think because this is an economics podcast, a lot of people immediately want to talk about good heart's law. When a measure becomes an incentive, it seems to be a good measure.",
+   "ko": "가치 포섭은 그런 것들 중 하나가 당신의 가치를 점령해 버릴 때 일어납니다. 여기가 경제 팟캐스트인 만큼 많은 분들이 즉시 굿하트의 법칙(Goodhart's Law)에 대해 이야기하고 싶어 하실 것 같네요. 어떤 척도가 유인책이 되면, 그것은 더 이상 좋은 척도가 아니게 된다는 법칙이죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1907.3,
+   "en": "That's true. That's in the background. But that's just about incentives. The thing about incentives is you can always say no if you remember that something else is important. The thing that I'm worried about is when you forget that anything else is important.",
+   "ko": "맞는 말입니다. 그것이 배경에 깔려 있죠. 하지만 그것은 단지 인센티브에 관한 이야기일 뿐입니다. 인센티브에 있어서는 다른 무언가가 중요하다는 사실을 기억한다면 언제든지 거절할 수 있습니다. 제가 걱정하는 것은 다른 어떤 것도 중요하다는 사실 자체를 잊어버리게 될 때입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1919.5,
+   "en": "It's about the transition from an incentive into your core values.",
+   "ko": "그것은 인센티브가 당신의 핵심 가치로 변이되는 과정에 관한 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1924.7,
+   "en": "Can you tell me what you found in that?",
+   "ko": "거기서 무엇을 발견하셨는지 말씀해 주시겠어요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1926.8,
+   "en": "When you wrote about value capture, and I was imagining a young philosopher who gets involved in an academic setting where all of a sudden you're paying way more attention to the metrics of your field than you ever thought you would, I could imagine a young person getting their first job out of college and they're a fully formed young person and they go to work for a firm.",
+   "ko": "교수님이 가치 포섭에 대해 쓰셨을 때, 저는 학문적 환경에 뛰어들어 갑자기 생각지도 못하게 자신의 분야 지표에 훨씬 더 많은 주의를 기울이게 된 젊은 철학자를 상상했습니다. 대학을 졸업하고 첫 직장을 구한 젊은이가 어떤 기업에 취업하는 상황을 상상할 수도 있겠죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1946.4,
+   "en": "It could be a finance firm, marketing firm, whatever. And all of a sudden, there's a way of thinking there that may go against their whole family system grain, but over time they come to adopt those values or maybe if they have a different orientation, they may leave that place.",
+   "ko": "금융권일 수도, 마케팅 회사일 수도, 무엇이든 될 수 있습니다. 그리고 갑자기 자신의 가족 시스템이 가진 결과는 반대되는 사고방식을 마주하게 되지만, 시간이 지나면서 그 가치관을 받아들이게 되거나, 혹은 지향점이 다르다면 그곳을 떠나게 될 수도 있죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1964.0,
+   "en": "But when you call it value capture, it made me feel that there are many, many, many people, probably me, maybe not you, who fall prey to that without even realizing without even recognizing, right?",
+   "ko": "하지만 교수님이 그것을 '가치 포섭'이라고 부르니, 저를 포함해 정말 많은 사람들이—교수님은 아닐지 몰라도요—자신도 모르는 사이에, 인식조차 하지 못한 채 그 희생양이 되고 있다는 생각이 들었습니다. 맞나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1975.8,
+   "en": "Yeah. That's exactly the thing I'm talking about. And I think there are cases where you're exposed to some really hostile metric and it like really hooks into you eventually you get kind of brainwashed.",
+   "ko": "네, 바로 제가 말하고자 하는 것이 그것입니다. 매우 적대적인 지표에 노출되어 그것이 당신을 낚아채고, 결국 일종의 세뇌를 당하게 되는 경우들이 있다고 생각합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1988.8,
+   "en": "But the really insidious cases are the ones in which the metric is sort of close. And you don't even realize the transfer.",
+   "ko": "하지만 정말 교활한 경우는 지표가 어느 정도 그럴싸해 보이는 경우입니다. 그러면 가치가 전이되고 있다는 사실조차 깨닫지 못하죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 1999.9,
+   "en": "I think social media is such a good example because you want to connect you want to communicate and then it's not like likes are completely unrelated to that, but they're measuring an incredibly narrow slice of that.",
+   "ko": "소셜 미디어가 아주 좋은 예라고 생각합니다. 당신은 연결되고 싶고 소통하고 싶은데, '좋아요'가 그것과 완전히 무관한 건 아니지만 아주 좁은 단면만을 측정하고 있거든요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2011.2,
+   "en": "What they're measuring is in particular, they binarize it, they turn it into whether someone had a positive or negative reaction and they highlight that.",
+   "ko": ""
+  },
+  {
+   "start": 2021.0,
+   "en": "At that exact moment.",
+   "ko": "바로 그 순간에 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2023.3,
+   "en": "At that exact moment. So they cut off long-term effects, but they also just cut off intensity.",
+   "ko": "바로 그 순간에요. 그래서 장기적인 효과를 차단할 뿐만 아니라 그 강도 또한 차단해 버립니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2027.4,
+   "en": "The stuff that the historians of data really taught me is that every data capture involves some kind of classification scheme and classification schemes always focus your attention on one thing and delete something else.",
+   "ko": "데이터 사학자들이 제게 가르쳐 준 것은, 모든 데이터 포착에는 일종의 분류 체계가 포함되며 분류 체계는 항상 한 가지에 주의를 집중시키는 동시에 다른 무언가를 삭제한다는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2044.2,
+   "en": "A like on social media, for example, delete whether or not it was deeply impactful. It doesn't distinguish between whether someone was moved deeply or whether they looked at a half or a second. It forgets depth. It forgets deep connection just because it doesn't pick it up. It's not designed to pick it up.",
+   "ko": "예를 들어 소셜 미디어의 '좋아요'는 그것이 얼마나 깊은 영향을 주었는지를 삭제합니다. 누군가가 깊은 감동을 받았는지 아니면 0.5초 동안 쳐다봤을 뿐인지를 구분하지 않죠. 그것은 단지 포착하지 못한다는 이유로 깊이를 잊고, 깊은 연결을 잊어버립니다. 애초에 그것을 포착하도록 설계되지 않았으니까요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2066.4,
+   "en": "Social media may be a prime example of how gamification changes in underlying activity, but you don't have to look far for more examples. Apps like Robinhood, Calm, Waze, and Uber are all designed to make different aspects of the world feel more like a game.",
+   "ko": "소셜 미디어는 게임화가 근본적인 활동을 어떻게 변화시키는지 보여주는 주요 사례일 수 있지만, 더 많은 사례를 찾기 위해 멀리 갈 필요도 없습니다. 로빈후드, 캄(Calm), 웨이즈(Waze), 우버와 같은 앱들은 모두 세상의 서로 다른 측면들을 좀 더 게임처럼 느끼게 하도록 설계되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2082.9,
+   "en": "Wall Street trading firms like Jane Street and Susquehanna use games to evaluate new traders. So I asked Thi Nguyen what happens as the distinction between games and real life keeps getting blurrier.",
+   "ko": "제인 스트리트나 서스퀘하나 같은 월스트리트 거래 회사들은 신입 트레이더를 평가하기 위해 게임을 사용합니다. 그래서 저는 씨 티 응우옌에게 게임과 실제 삶의 구분이 점점 더 모호해지면 어떤 일이 일어나는지 물었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2095.8,
+   "en": "If there's a bad side to games, it's going to be something like it encourages people to hyper-narrow on one single quantified evaluative system and think I can do anything in the world. I can use any resource. Everything is justified if I make that number go up.",
+   "ko": "게임의 나쁜 면이 있다면, 그것은 사람들이 하나의 수량화된 평가 시스템에 과도하게 집중하게 만들고 세상의 무엇이든 할 수 있다라고 생각하게 만드는 것일 겁니다. 어떤 자원이든 사용할 수 있다. 저 숫자를 올릴 수만 있다면 모든 것이 정당화된다라고요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2113.1,
+   "en": "I think it was the all-instrumental attitude. You don't have to worry about other people. You don't have to worry about using other people. This is okay in games precisely because games are disattached from ordinary life.",
+   "ko": "그것은 모든 것을 도구화하는 태도라고 생각합니다. 다른 사람들에 대해 걱정할 필요도 없고, 타인을 이용하는 것에 대해서도 걱정할 필요가 없습니다. 이것이 게임에서 괜찮은 이유는 정확히 게임이 일상생활과 분리되어 있기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2125.0,
+   "en": "When I play a board game with my spouse, the reason I can go all out to destroy her, and the reason she can go all out to destroy me, is that nothing in our larger lives hinges on the points of the game.",
+   "ko": "제가 배우자와 보드게임을 할 때 제가 아내를 무너뜨리기 위해 총력을 다할 수 있고 아내도 저를 이기기 위해 필사적일 수 있는 이유는, 우리의 더 큰 삶에서 그 게임 점수에 달려 있는 게 아무것도 없기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2138.0,
+   "en": "The weird isolation of games, The disconnectedness of points in games to the outside of life is what ethically permits this kind of all-out total destructive hyper-competitive attitude But it's really dangerous to try to import that into the real world",
+   "ko": "게임의 묘한 고립성, 게임 속 점수와 삶의 외부가 단절되어 있다는 점이 바로 이런 전면적이고 파괴적인 초경쟁적 태도를 윤리적으로 허용해 주는 것입니다. 하지만 그것을 실제 세상으로 가져오려 하는 것은 정말 위험한 일입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2155.5,
+   "en": "The worst possible thing you do the worst outcome of games is if you export this like all-out attitude from the very isolated context of the game to the Context of the financial market. This is what we're seeing people are treating that as a game.",
+   "ko": "게임을 통해 할 수 있는 최악의 행동, 즉 게임의 최악의 결과는 게임이라는 매우 고립된 맥락의 이런 전면적인 태도를 금융 시장의 맥락으로 수출하는 것입니다. 이것이 우리가 보고 있는 현상입니다. 사람들은 그것을 게임으로 취급합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2170.3,
+   "en": "They're treating it as a place where it's okay to go all out and do anything you can as long as your number goes up. That's terrifying because there's actual real people's resources and lives on the line.",
+   "ko": "숫자가 올라가기만 한다면 전력을 다해 무엇이든 해도 괜찮은 곳으로 취급하는 것이죠. 그것은 무서운 일입니다. 왜냐하면 거기에는 실제 사람들의 자산과 삶이 달려 있기 때문입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2183.3,
+   "en": "The whole point of real games of play is that they are in altered imaginary spaces where if you rip someone's economy apart the game ends.",
+   "ko": "놀이로서의 진정한 게임의 핵심은 그것이 변형된 가상의 공간에 있다는 것이며, 거기서는 누군가의 경제를 박살 낸다 해도 그냥 게임이 끝날 뿐이라는 점입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2192.8,
+   "en": "Talk about how My friend Matt Strohl was another philosopher of art that I've written some stuff with. He's this beautiful piece called Against Rotten Tomatoes.",
+   "ko": "맷 스트롤(Matt Strohl)에 대해 이야기해 보죠. 제 친구 맷 스트롤은 저와 함께 글을 몇 번 썼던 또 다른 예술 철학자입니다. 그는 '로튼 토마토에 반대하며'라는 멋진 글을 썼죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2207.6,
+   "en": "If you look at the history of great movies, great movies and great art usually lead to mass descent. Some people love David Lynch. Some people are nauseated by David Lynch.",
+   "ko": "위대한 영화의 역사를 보면, 위대한 영화와 예술은 보통 대중적인 반감을 불러일으킵니다. 어떤 사람들은 데이비드 린치를 사랑하지만, 어떤 사람들은 그의 영화에 메스꺼움을 느끼죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2218.1,
+   "en": "If you actually read the reviews, then you'll see somebody be like, oh, there's a repellent. Other people are like, this stuck with me. But if you put that through the filter of Rotten Tomatoes, what you get is, oh, that's 50%.",
+   "ko": "실제 리뷰를 읽어보면 어떤 사람은 \"정말 역겨워요\"라고 하고, 어떤 사람은 \"이 영화가 계속 머릿속에 남네요\"라고 하는 것을 볼 수 있습니다. 하지만 그것을 로튼 토마토라는 필터에 통과시키면 당신이 얻는 결과는 \"오, 저건 50%짜리네\"가 됩니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2227.3,
+   "en": "There's a flattening in the transition between rich responses and the kind of simple data that's easily capturable at scale. You asked me where that term value capture comes from.",
+   "ko": "풍부한 반응들과 대규모로 쉽게 포착되는 단순한 데이터 사이의 전환 과정에서 평탄화 작업이 일어나는 것이죠. 아까 '가치 포섭'이라는 용어가 어디서 왔는지 물으셨죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2239.2,
+   "en": "I made up that term, but what I was inspired by was I think a planet money episode about regulatory capture.",
+   "ko": "제가 만든 용어인데, '플래닛 머니(Planet Money)'의 규제 포섭(regulatory capture)에 관한 에피소드에서 영감을 받았습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2250.1,
+   "en": "And regulatory capture is any case in which, say, an FDA regulator who's supposed to represent the public interest starts representing, say, the pharmaceutical company's interest that he's supposed to regulate because he spends more time with them or his interests align.",
+   "ko": "규제 포섭이란, 예를 들어 공공의 이익을 대변해야 할 FDA 규제 당국자가 더 많은 시간을 함께 보내거나 이해관계가 일치한다는 이유로 자신이 규제해야 할 제약 회사의 이익을 대변하기 시작하는 모든 경우를 말합니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2263.6,
+   "en": "What regulatory capture is about is about a shift of interests. And originally, I thought it was like, oh, this is about consent. Like people are forcing this on you. But like a Fitbit or Duolingo, these are fully consensual cases.",
+   "ko": "규제 포섭은 이해관계의 전이에 관한 것입니다. 원래 저는 그것이 동의의 문제라고 생각했습니다. 사람들이 당신에게 이것을 강요하는 것처럼요. 하지만 핏빗(Fitbit)이나 듀오링고(Duolingo)처럼 이것들은 완전히 자발적인 동의에 의한 경우들입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2277.9,
+   "en": "What I started thinking was the heart of it was that you were aligning your your values to something that had been designed by somebody else and not tailored to your particular interests.",
+   "ko": "제가 생각하기 시작한 핵심은 당신이 자신의 가치를 타인에 의해 설계되고 당신의 특별한 관심사에 맞춰지지 않은 무언가에 일치시키고 있다는 점이었습니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2288.4,
+   "en": "Doesn't that describe religion also?",
+   "ko": "종교도 그렇게 설명할 수 있지 않을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2291.7,
+   "en": "Yeah, I mean, I'm just saying that they're not all but many cases where our religion or culture gives you your value, but it gives you your value in an open-ended way. It says, seek honor, seek dignity, seek community. Those are things that we can reinterpret to ourselves. These are flexible concepts.",
+   "ko": "네, 제 말은 전부는 아니지만 많은 경우 종교나 문화가 가치를 부여하더라도 그것을 개방적인 방식으로 준다는 것입니다. \"명예를 구하고, 존엄을 구하고, 공동체를 구하라\"라고 말하죠. 그것들은 우리가 스스로 재해석할 수 있는 것들이며 유연한 개념들입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2307.7,
+   "en": "The interesting thing about metrics is when you pre-specify a clear evaluative procedure, what you do is you fix and make non-negotiable how we count it. A super interesting example here is screen time.",
+   "ko": "지표의 흥미로운 점은 명확한 평가 절차를 미리 규정할 때, 우리가 그것을 어떻게 측정할지를 고정하고 협상 불가능하게 만든다는 점입니다. 여기서 매우 흥미로운 예는 '스크린 타임'입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2322.0,
+   "en": "I think about this a lot because I'm a parent. Screen time is a measure that's become really important for people, but notice all that it doesn't capture.",
+   "ko": "제가 부모이다 보니 이 생각을 많이 하는데요. 스크린 타임은 사람들에게 정말 중요한 척도가 되었지만, 그것이 포착하지 못하는 모든 것들을 주목해 보세요.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2331.2,
+   "en": "One of my kids technically spends less time on screens. He likes to play Legos, but when he's on screen, he's almost always watching really cruddy YouTube videos My other kid spends a lot more what would register screen time and he spends a little time watching YouTube, but mostly he's Building games. He's building his own Roblox games.",
+   "ko": "제 아이 중 한 명은 엄밀히 말하면 스크린 앞에서 보내는 시간이 적습니다. 레고 놀이를 좋아하거든요. 하지만 화면을 볼 때는 거의 항상 질 낮은 유튜브 영상을 봅니다. 다른 아이는 스크린 타임으로 기록될 시간을 훨씬 많이 보냅니다. 유튜브를 보는 시간은 짧지만 대부분 게임을 만들죠. 자신만의 로블록스 게임을 만듭니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2352.0,
+   "en": "He's designing architecture in Minecraft He's watching YouTube videos that teach chest strategy and then he's trying it out online and the interesting thing about screen time is again Again, it collapses all of that.",
+   "ko": "마인크래프트에서 건축물을 설계하기도 하고요. 체스 전략을 가르쳐 주는 유튜브 영상을 보고 온라인에서 직접 해보기도 합니다. 스크린 타임의 흥미로운 점은 다시 한번 말씀드리지만 이 모든 것을 하나로 뭉뚱그린다는 것입니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2363.5,
+   "en": "The reason it collapses all of that is because it is keyed to a kind of measurement that's easy to mechanize. The problem if I say something like, well, what I really care about is that he's engaged in creative things versus non-creative things.",
+   "ko": "그것이 이 모든 것을 뭉뚱그리는 이유는 기계화하기 쉬운 종류의 측정 방식에 맞춰져 있기 때문입니다. 만약 제가 \"글쎄요, 제가 정말 중요하게 생각하는 건 아이가 창의적인 활동을 하느냐 비창의적인 활동을 하느냐 하는 거예요\"라고 말한다면 문제가 생깁니다.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2378.8,
+   "en": "We would have to have a conversation or a complicated thought process about whether each particular act that he was engaging in counted as creative. And screen time is not that.",
+   "ko": "아이가 하는 각각의 행동이 창의적인지에 대해 대화를 나누거나 복잡한 사고 과정을 거쳐야 할 것입니다. 하지만 스크린 타임은 그런 게 아니죠.",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2389.7,
+   "en": "Because it's mechanical metrics are very good at collecting true information about real things It just focuses our attention on what's easy to count. Do I think metrics are all bad? Are they the bad guy?",
+   "ko": "지표는 기계적이기 때문에 실제 사물에 대한 진실된 정보를 수집하는 데는 매우 유용합니다. 다만 우리가 세기 쉬운 것에만 주의를 집중하게 만들 뿐이죠. 제가 지표가 모두 나쁘다고 생각할까요? 지표가 악당일까요?",
+   "speaker": "Thi Nguyen"
+  },
+  {
+   "start": 2403.2,
+   "en": "I don't think so at all. Every time we talk about metrics and every time I carp on metrics, I should also say I'm alive because of large-scale data.",
+   "ko": "전혀 그렇게 생각하지 않습니다. 지표에 관해 이야기하고 제가 지표를 비판할 때마다, 대규모 데이터 덕분에 제가 살고 있다는 사실도 말해야 할 것 같습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2411.6,
+   "en": "What do you mean?",
+   "ko": "무슨 뜻인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2412.6,
+   "en": "I am an asthmatic. My life has been saved by antibiotics like 15 times; my child would have died twice by now without large-scale data collection.",
+   "ko": "저는 천식 환자입니다. 항생제 덕분에 제 목숨을 15번 정도 구했고, 대규모 데이터 수집이 없었다면 제 아이는 지금까지 두 번은 죽었을 겁니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2423.8,
+   "en": "And large-scale data collection is incredibly good at finding and identifying correlations towards things that are easy to measure at scale.",
+   "ko": "대규모 데이터 수집은 규모 있게 측정하기 쉬운 것들 사이의 상관관계를 찾아내고 식별하는 데 매우 능숙합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2433.9,
+   "en": "One of my worries about public health measures is not that they're not measuring real things.",
+   "ko": "공중 보건 조치에 대한 제 걱정 중 하나는 그것들이 실제적인 것을 측정하지 못한다는 점이 아닙니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2438.3,
+   "en": "A lot of public health measures target things like heart attack rates or life expectancy.",
+   "ko": "많은 공중 보건 조치는 심장마비 발생률이나 기대 수명 같은 것을 목표로 삼습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2443.1,
+   "en": "And those are real and it is completely true that a very large amount of saturated fat will decrease certain of these measures.",
+   "ko": "그것들은 실제적인 지표이며, 아주 많은 양의 포화 지방이 이러한 측정값 중 일부를 감소시킨다는 것도 전적으로 사실입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2451.0,
+   "en": "I'm not saying ignore metrics. I'm saying, look, you have a choice to make about whether you want to continue eating brie or not eating brie.",
+   "ko": "지표를 무시하라는 말이 아닙니다. 제 말은, 브리 치즈를 계속 먹을지 말지에 대해 여러분이 선택할 수 있다는 것입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2458.6,
+   "en": "Life expectancy, the science of how it impacts your heart. That is all true.",
+   "ko": "기대 수명이나 그것이 심장에 미치는 영향에 대한 과학은 모두 사실입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2465.2,
+   "en": "There is another thing to consider, a lot of other things to consider about joy, and deliciousness, and beauty, and community.",
+   "ko": "하지만 기쁨, 맛, 아름다움, 공동체 등 고려해야 할 다른 많은 것들도 있습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2472.4,
+   "en": "The thing I'm just saying is don't let the clear measure automatically win out without thought and don't let the other stuff just sink away because it's hard to count and lockstep.",
+   "ko": "제가 말하고자 하는 바는 명확한 지표가 생각 없이 자동으로 승리하게 두지 말고, 수치화하기 어렵다는 이유로 다른 요소들이 그냥 사라지게 두지 말라는 것입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2487.2,
+   "en": "After the break, we will finish up our conversation with the Games Philosopher, T. Nguyen. I'm Stephen Dubner and you are listening to Freakonomics Radio.",
+   "ko": "잠시 후, 게임 철학자 T. 응우옌과의 대화를 마무리하겠습니다. 저는 스티븐 더브너이고, 여러분은 지금 프리코노믹스 라디오를 듣고 계십니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2509.6,
+   "en": "T. Nguyen, the University of Utah philosophy professor and author of the book, Games: Agency as Art, acknowledges that standardized metrics can be incredibly useful when you're trying to organize a sprawling society like ours, but there is a trade-off.",
+   "ko": "유타 대학교 철학과 교수이자 'Games: Agency as Art'의 저자인 T. 응우옌은 표준화된 지표가 우리처럼 거대한 사회를 조직하려 할 때 매우 유용할 수 있다는 점을 인정하지만, 거기에는 대가가 따른다고 말합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2525.1,
+   "en": "Instead of having multiple, flexible systems tuned to serve many different interests, he writes, we have a single system tuned to serve a single monolith of interests.",
+   "ko": "그는 다양한 이해관계에 맞게 조정된 유연하고 다각적인 시스템 대신, 단일한 거대 이익 집단을 위해 조정된 하나의 시스템만을 갖게 되었다고 씁니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2536.9,
+   "en": "One clean example of this, and one that Nguyen knows particularly well, is the university system.",
+   "ko": "이에 대한 명확한 예시이자 응우옌이 특히 잘 알고 있는 분야가 바로 대학 시스템입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2543.7,
+   "en": "Part of where this book comes from is watching philosophy departments get cut and humanities departments get cut because they don't visibly and obviously lead immediately to fast student worth.",
+   "ko": "이 책을 쓰게 된 계기 중 일부는 철학과와 인문학부들이 학생들의 가시적이고 즉각적인 경제적 가치로 이어지지 않는다는 이유로 축소되는 것을 지켜보았기 때문입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2554.4,
+   "en": "I used to teach a philosophy and game design course with another game designer. It was the most beautiful course of my life and I can't teach anymore because it fails to meet the metric of faculty and student ratio.",
+   "ko": "저는 다른 게임 디자이너와 함께 철학 및 게임 디자인 과정을 가르치곤 했습니다. 제 인생에서 가장 아름다운 강의였지만, 교수 대 학생 비율 지표를 충족하지 못해 더 이상 가르칠 수 없게 되었습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2564.7,
+   "en": "Meaning just not enough people sign up for it you're saying?",
+   "ko": "수강 신청 인원이 충분하지 않았다는 말씀인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2567.6,
+   "en": "No we can't do co-taught classes because it doesn't optimize for student throughput for the classrooms.",
+   "ko": "아니요, 강의실당 학생 처리량을 최적화하지 못하기 때문에 공동 강의를 할 수 없다는 뜻입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2573.6,
+   "en": "That sounds like some serious metric-driven behavior.",
+   "ko": "정말 전형적인 지표 중심적 행동으로 들리네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2576.7,
+   "en": "Oh, yeah, yeah, yeah. Also, my department is being defunded because the measure of success is now grants. Philosophers don't actually need grants.",
+   "ko": "네, 맞습니다. 또한 이제는 연구비 수주가 성공의 척도가 되었기 때문에 저희 학과는 예산이 삭감되고 있습니다. 철학자들은 사실 연구비가 필요 없는데 말이죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2585.6,
+   "en": "So what happens when you say your department is being defunded? What does that mean exactly? Is it going to go away?",
+   "ko": "학과 예산이 삭감된다는 게 무슨 뜻인가요? 정확히 어떤 의미죠? 학과가 사라지게 되나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2590.7,
+   "en": "We're losing a lot.",
+   "ko": "많은 것을 잃고 있습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2591.8,
+   "en": "Let's say there was a big bipartisan congressional inquiry into the defunding of humanities programs. What's your argument for why it doesn't make sense?",
+   "ko": "인문학 프로그램의 예산 삭감에 대해 초당적인 의회 조사가 열렸다고 가정해 봅시다. 그것이 왜 말이 안 되는지에 대한 당신의 논거는 무엇인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2601.2,
+   "en": "Because they're incredibly important things that aren't easily counted.",
+   "ko": "쉽게 수치화할 수 없지만 엄청나게 중요한 것들이 있기 때문입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2605.9,
+   "en": "I don't know if I should say this, but a lot of measures are about increasing productivity.",
+   "ko": "이런 말을 해도 될지 모르겠지만, 많은 지표는 생산성을 높이는 데 초점이 맞춰져 있습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2610.8,
+   "en": "Do you know what happens if you teach ethics? You get people to slow down and worry about whether they're doing the right thing.",
+   "ko": "윤리학을 가르치면 어떤 일이 일어나는지 아시나요? 사람들이 속도를 늦추고 자신이 옳은 일을 하고 있는지 고민하게 만듭니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2616.4,
+   "en": "If you get people to worry about whether the technologies they're making are actually helping or hurting people, they will be slightly less productive because they have to worry.",
+   "ko": "만약 사람들이 자신이 만드는 기술이 실제로 사람들에게 도움이 되는지 해가 되는지 고민하게 된다면, 그들은 고민해야 하기 때문에 생산성이 약간 떨어질 것입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2625.5,
+   "en": "You're also just talking about the difference in short-term and long-term thinking. Do you design games or have you?",
+   "ko": "단기적 사고와 장기적 사고의 차이에 대해서도 말씀하시는 거군요. 게임을 직접 디자인하시나요, 아니면 해보신 적이 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2631.0,
+   "en": "I don't design games exactly, but a lot of what I've learned about game design and about play has shown up in my classroom.",
+   "ko": "게임을 직접 디자인하는 것은 아니지만, 게임 디자인과 놀이에 대해 배운 많은 것들이 제 수업에서 나타납니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2640.5,
+   "en": "In the way that you teach, there's a sense in which classroom design is another case where you're playing around with an incentive structure, and you're playing around with constraint structures to get people to do something.",
+   "ko": "가르치는 방식에 있어서, 수업 설계는 사람들이 무언가를 하도록 인센티브 구조와 제약 구조를 활용하는 또 다른 사례라고 할 수 있습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2651.7,
+   "en": "I think, what games teach you is that you don't get someone to do something just by forcing them to do it and incentivize it.",
+   "ko": "제 생각에 게임이 가르쳐 주는 것은, 단순히 강요하거나 인센티브를 준다고 해서 누군가에게 무언가를 시킬 수 있는 것이 아니라는 점입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2658.8,
+   "en": "You get them to do it in really clever and interesting ways. Like, party games don't get people to relax by giving people relaxation points.",
+   "ko": "정말 영리하고 흥미로운 방식으로 하게 만들어야 합니다. 예를 들어 파티 게임에서 사람들에게 휴식 점수를 준다고 해서 휴식이 되는 건 아니죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2666.8,
+   "en": "That will kill a party. You have to be clever about how you do it.",
+   "ko": "그건 파티 분위기를 망칠 뿐입니다. 어떻게 할지 영리하게 생각해야 하죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2672.1,
+   "en": "Thinking about game design has made me think a lot about how you make students feel free engaged and able to pursue their own interests while still giving them a structure that steers them.",
+   "ko": "게임 디자인에 대해 고민하면서, 학생들에게 가이드를 주는 구조를 제공하면서도 어떻게 하면 학생들이 자유롭게 참여하고 자신의 관심사를 추구하게 할 수 있을지 많이 생각하게 되었습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2686.2,
+   "en": "Here are two dumb thoughts that the opposite ends of classroom design. One is I want students to read and think so I'll give them points for reading and thinking that doesn't immediately work.",
+   "ko": "수업 설계의 양극단에 있는 두 가지 어리석은 생각이 있습니다. 하나는 학생들이 책을 읽고 생각하기를 원해서 그에 대해 점수를 주는 것인데, 이는 즉각적으로 효과가 없습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2697.0,
+   "en": "But another thing that I think is problematic is I'm worried that these systems are authoritarian so students do whatever you want.",
+   "ko": "하지만 제가 문제라고 생각하는 또 다른 점은 이러한 시스템이 권위주의적이라 학생들이 하라는 대로만 하게 될까 봐 걱정하는 것입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2702.8,
+   "en": "No rules, no incentives, and then people tend to do what they've always done.",
+   "ko": "규칙도 없고 인센티브도 없으면, 사람들은 늘 하던 대로만 하는 경향이 있습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2708.8,
+   "en": "We have measures of how well students do on their tests and what student evaluation rates are. This doesn't measure education at all, by the way.",
+   "ko": "우리에게는 학생들이 시험을 얼마나 잘 치는지, 강의 평가 점수가 어떤지에 대한 지표가 있습니다. 그런데 이건 교육을 전혀 측정하지 못합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2716.2,
+   "en": "Let me tell you the easiest way to max out both of your scores on that. Have really easy tests.",
+   "ko": "그 두 가지 점수를 모두 최대치로 올리는 가장 쉬운 방법을 알려드리죠. 시험을 아주 쉽게 내는 겁니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2721.6,
+   "en": "Your students will do great, and they will give you really high student evaluation marks. That does not capture the important thing at all.",
+   "ko": "그러면 학생들의 성적은 좋을 것이고, 학생들은 여러분에게 높은 강의 평가 점수를 줄 것입니다. 하지만 그것은 중요한 것을 전혀 포착하지 못합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2729.4,
+   "en": "I want to ask you about AI, and especially AI Slop, which I think is a really great phrase.",
+   "ko": "AI에 대해 묻고 싶은데, 특히 정말 멋진 표현이라고 생각하는 'AI 슬롭(AI Slop)'에 대해 질문하겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2735.7,
+   "en": "I'm thinking of how you wrote at one point about sitting with some computer scientists who were creating AI art or what the AI would think was good art.",
+   "ko": "AI 예술을 만들거나 AI가 무엇을 좋은 예술이라고 생각할지에 대해 연구하는 컴퓨터 과학자들과 함께 앉아 있었던 일에 대해 쓰셨던 게 기억납니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2746.0,
+   "en": "I'd like you to describe what they were using as their benchmark or their foundation. What I really want to know is whether AI slop is a result of a metric-driven approach?",
+   "ko": "그들이 벤치마크나 토대로 무엇을 사용하고 있었는지 설명해 주셨으면 합니다. 제가 정말 알고 싶은 것은 AI 슬롭이 지표 중심적 접근 방식의 결과인가 하는 점입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2757.1,
+   "en": "There's two levels to thinking about AI for me. One of the foundational moments for this book was when I was invited as a philosopher of art to go to a conference about building creative AI.",
+   "ko": "저에게 AI에 대한 생각은 두 가지 층위가 있습니다. 이 책을 쓰게 된 근본적인 계기 중 하나는 예술 철학자로서 창의적인 AI 구축에 관한 컨퍼런스에 초대받았을 때였습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2770.4,
+   "en": "This is before the current range of art making AI.",
+   "ko": "이것은 현재와 같은 다양한 예술 창작 AI가 나오기 전의 일입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2772.6,
+   "en": "And I got to sit with a bunch of cognitive scientists and philosophers were working on this stuff and they just kept talking about optimizing AI and training AI and evolving AI that could make better art.",
+   "ko": "거기서 이 분야를 연구하는 인지 과학자 및 철학자들과 함께 앉아 있었는데, 그들은 계속해서 더 나은 예술을 만들 수 있도록 AI를 최적화하고 훈련하고 진화시키는 것에 대해서만 이야기했습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2783.8,
+   "en": "I finally had to be like, how are you operationalizing good art? Like what's your measure of good art?",
+   "ko": "저는 결국 참다못해 '좋은 예술을 어떻게 정의하고 있나요? 좋은 예술을 측정하는 척도가 무엇인가요?'라고 물어야 했습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2788.1,
+   "en": "And they were like, we're using the Netflix database on engagement hours.",
+   "ko": "그러자 그들은 넷플릭스의 시청 시간 데이터베이스를 사용하고 있다고 답하더군요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2793.2,
+   "en": "I quietly lost my mind, and it took me a while to not just scream and curse.",
+   "ko": "저는 조용히 경악했고, 소리를 지르거나 욕을 하지 않으려고 마음을 가라앉히는 데 한참 걸렸습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2798.5,
+   "en": "I was just like, that's not good art. That's a measure of addiction.",
+   "ko": "저는 '그건 좋은 예술이 아니라 중독의 척도일 뿐입니다'라고 생각했습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2803.5,
+   "en": "Good art often makes you sit and step back and have to turn off the TV, because you have to think about it and absorb it. It's difficult.",
+   "ko": "좋은 예술은 종종 여러분을 자리에 앉게 하고, 뒤로 물러나 생각하고 흡수해야 하기 때문에 TV를 끄게 만듭니다. 그 과정은 어렵습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2811.0,
+   "en": "And they were like, well, show us another large-scale, massive database with a measure of good art.",
+   "ko": "그러자 그들은 '그럼 좋은 예술을 측정하는 다른 대규모 데이터베이스를 보여달라'고 하더군요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2816.3,
+   "en": "I was like, there's not going to be one because that's not the kind of thing that we get large scale institutional data about for all the reasons we've talked about.",
+   "ko": "저는 '그런 건 존재하지 않을 겁니다. 왜냐하면 우리가 지금까지 논의한 이유들 때문에 그것은 대규모 기관 데이터를 얻을 수 있는 성격의 것이 아니기 때문입니다'라고 답했습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2823.3,
+   "en": "I have to be careful at what I say about AI. I've said some dumb stuff because I don't know a lot about machine learning.",
+   "ko": "AI에 대해서는 조심스럽게 말해야 합니다. 머신러닝에 대해 잘 모르기 때문에 어리석은 말을 한 적도 있거든요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2829.1,
+   "en": "One thing I can say though is that in many algorithmic training processes, machine learning algorithms are trained to hit a target.",
+   "ko": "하지만 제가 말할 수 있는 한 가지는, 많은 알고리즘 훈련 과정에서 머신러닝 알고리즘이 특정 목표를 달성하도록 훈련된다는 점입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2837.7,
+   "en": "For everything else we do, they're constrained by what kind of data we have and which we've captured at scale, which is constrained by all the other stuff we've just talked about.",
+   "ko": "그 외의 모든 작업에서 알고리즘은 우리가 보유하고 대규모로 캡처한 데이터의 종류에 의해 제약을 받으며, 이는 우리가 방금 논의한 다른 모든 요소에 의해 제약을 받습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2850.5,
+   "en": "To me, the most interesting point about your AI story is it goes back to the central notion of most institutions and employers have a really hard time acting on something that cannot be measured.",
+   "ko": "저에게 있어 당신의 AI 이야기에서 가장 흥미로운 점은, 대부분의 기관과 고용주가 측정할 수 없는 것에 근거해 행동하는 것을 매우 힘들어한다는 핵심 개념으로 돌아간다는 것입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2866.2,
+   "en": "The thing that is measured is often, let's just call it wildly imprecise.",
+   "ko": "측정되는 것들은 종종, 아주 부정확하다고 표현해도 무방할 정도입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2871.3,
+   "en": "Here's another way to put it. There's a natural response like, oh, get this out of here.",
+   "ko": "다른 방식으로 표현해 보겠습니다. 보통 '오, 이건 치워버려' 같은 자연스러운 반응이 나오죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2874.9,
+   "en": "But if you actually study the history of art, the history of art is often a history of optimism about technology.",
+   "ko": "하지만 실제 예술사를 공부해보면, 예술의 역사는 종종 기술에 대한 낙관주의의 역사이기도 합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2881.2,
+   "en": "A new technology shows up and everyone's like, oh, photographs are going to ruin art. Oh, film is going to ruin art. Oh, drum machines are going to ruin art.",
+   "ko": "새로운 기술이 나타나면 사람들은 '사진이 예술을 망칠 거야', '영화가 예술을 망칠 거야', '드럼 머신이 예술을 망칠 거야'라고 말하곤 합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2888.9,
+   "en": "There's a book I love called Dilla Time about the incredible hip hop producer, J Dilla.",
+   "ko": "제가 좋아하는 'Dilla Time'이라는 책이 있는데, 전설적인 힙합 프로듀서 제이 딜라에 관한 책입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2893.3,
+   "en": "It's about a history of drum machines and how people thought, oh, drum machines are going to replace and automate and kill drumming.",
+   "ko": "그 책은 드럼 머신의 역사와, 사람들이 어떻게 드럼 머신이 드럼 연주를 대체하고 자동화하며 죽일 것이라고 생각했는지에 대해 다룹니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2898.5,
+   "en": "and instead, Dilla found ways to create incredibly new and intricate forms of beatmaking.",
+   "ko": "하지만 그 대신, 딜라는 놀랍도록 새롭고 복잡한 형태의 비트 메이킹을 창조하는 방법을 찾아냈습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2906.0,
+   "en": "Since I move around the game design space, I've seen indie game designers starting to use LLMs to like hyper train NPCs in their games with weird personalities.",
+   "ko": "저는 게임 디자인 분야에서 활동하면서 인디 게임 디자이너들이 거대언어모델(LLM)을 사용해 게임 속 NPC에게 독특한 성격을 부여하기 위해 고도로 훈련시키는 것을 보았습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2916.0,
+   "en": "It's fascinating, but that is completely different. That is a tool being used for an artistic purpose that is not reducible to a metric.",
+   "ko": "흥미로운 일이지만, 그것은 완전히 다른 문제입니다. 그것은 지표로 환원될 수 없는 예술적 목적을 위해 사용되는 도구니까요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2924.0,
+   "en": "It's super important in those cases that someone is using the tool, retraining the tool, tuning the tool with some oddball purpose in mind.",
+   "ko": "이런 경우 누군가가 도구를 사용하고, 재교육하며, 어떤 독특한 목적을 염두에 두고 조정한다는 사실이 매우 중요합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2932.9,
+   "en": "And that is completely different from a large scale corporation tuning in LLM to hit a generic target.",
+   "ko": "그리고 그것은 대규모 기업이 일반적인 목표를 달성하기 위해 LLM을 조정하는 것과는 완전히 다릅니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2939.8,
+   "en": "The best answer I've heard, I heard just a couple of days ago at a book event I did with another philosopher, Samantha Matherne.",
+   "ko": "제가 들은 가장 좋은 답변은 며칠 전 다른 철학자인 사만다 매턴과 함께한 북 이벤트에서 나왔습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2946.5,
+   "en": "Someone asked this AI question. Her answer was, I've incredible faith in the creativity of artists to use powerful tools in new and creative ways,",
+   "ko": "누군가 AI에 대해 질문하자 그녀는 이렇게 대답했습니다. '저는 강력한 도구를 새롭고 창의적인 방식으로 사용하는 예술가들의 창의성을 전적으로 신뢰합니다.'",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2956.3,
+   "en": "and I have incredible faith in the ability for large, uncaring institutions to use incredible tools to further degrade humanity beyond measure.",
+   "ko": "'또한 저는 거대하고 냉담한 기관들이 대단한 도구들을 사용하여 인간성을 측정할 수 없을 정도로 더욱 타락시킬 능력 또한 전적으로 믿습니다.'",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2965.7,
+   "en": "That's a better answer than I could have ever given.",
+   "ko": "제가 할 수 있었던 그 어떤 대답보다 훌륭한 답변이네요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2967.9,
+   "en": "If that answer is true, that sounds like actual humans don't stand much of a chance, do we? I mean, do you believe that to be true enough to the point where you're existentially concerned?",
+   "ko": "그 답변이 사실이라면 실제 인간에게는 가망이 별로 없는 것처럼 들리는데요. 제 말은, 존재론적 위기감을 느낄 만큼 그것이 사실이라고 믿으시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2977.3,
+   "en": "I'm concerned that you're laughing at my existential angst here.",
+   "ko": "제가 여기서 느끼는 존재론적 불안을 보고 웃으시는 것 같아 걱정되는군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2981.7,
+   "en": "There's an argument in the book. It's the argument for something I'm calling value-collapse. It's the worst version of value-capture.",
+   "ko": "책에 논증이 하나 있습니다. 제가 '가치 붕괴'라고 부르는 것인데, 이는 '가치 포착'의 최악의 형태입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 2987.1,
+   "en": "If our large-scale institutions tend to reward with power and resources, people that exclusively aim for the metric and ignore everything else, the value-capture people, then those people will rise in power and increase the grip of metrics.",
+   "ko": "만약 대규모 기관들이 오직 지표만을 목표로 하고 다른 모든 것을 무시하는 '가치 포착' 성향의 사람들에게 권력과 자원을 보상하는 경향이 있다면, 그들이 권력을 잡게 되고 지표의 영향력은 더욱 강해질 것입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3003.4,
+   "en": "So we're just in this horrific feedback loop where power tends to collect in people who are willing to burn out of themselves a sense of what's important beyond the easy measure.",
+   "ko": "그래서 우리는 권력이 쉬운 측정값 너머의 중요한 가치들을 스스로 지워버리려는 사람들에게 집중되는 끔찍한 피드백 루프에 갇히게 됩니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3018.3,
+   "en": "That's the terrifying version of the story.",
+   "ko": "그것이 이 이야기의 무시무시한 버전이죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3020.3,
+   "en": "One of my favorite things about your book is it has two endings. There's literally an ending A and B. Ending A is a cynical sad one, you call it, and ending B is called the one with a little measure of hope.",
+   "ko": "제가 당신의 책에서 가장 좋아하는 점 중 하나는 결말이 두 개라는 것입니다. 말 그대로 결말 A와 B가 있죠. 결말 A는 당신이 냉소적이고 슬픈 것이라 부르는 것이고, 결말 B는 작은 희망이 섞인 것이라 불립니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3032.9,
+   "en": "My first thought was, did your editor and or publisher try to talk you out of having that pair of endings?",
+   "ko": "제가 처음 든 생각은 편집자나 출판사가 결말을 두 개로 내는 것을 반대하지 않았나 하는 것이었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3039.0,
+   "en": "Originally, I just had the sad ending.",
+   "ko": "원래는 슬픈 결말만 있었습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3041.1,
+   "en": "I'm not surprised to hear that, I don't know why.",
+   "ko": "왜 그런지 모르겠지만 그 말을 들어도 놀랍지 않네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3043.6,
+   "en": "Yeah, and then my publisher and a few other people were like, this is so depressing, it makes me wanna die, can you find a happier ending?",
+   "ko": "네, 그랬더니 출판사와 다른 몇몇 분들이 '너무 우울해서 죽고 싶을 정도다, 좀 더 행복한 결말을 찾아줄 수 없느냐'라고 하더군요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3051.4,
+   "en": "I have a chapter back, I've already written a good happy ending. And I was like, I actually like both of these equally.",
+   "ko": "이전 장에 행복한 결말을 이미 잘 써두었거든요. 그래서 저는 '사실 저는 이 두 가지가 똑같이 좋습니다'라고 말했죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3056.9,
+   "en": "At first, I created the two part ending as a joke to myself. I was like, ha, ha, ha, it's a games book with a choose-your-own-adventure.",
+   "ko": "처음에는 저 자신을 위한 농담으로 두 부분으로 된 결말을 만들었습니다. '하하하, 게임에 관한 책이니 '당신의 선택' 같은 형식이네'라고 생각했죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3063.5,
+   "en": "And once I'd written it, I was like, oh, this is an entire book about how some infrastructures offer choice, and some structures are subtly authoritarian,",
+   "ko": "막상 다 쓰고 나니, 이 책 전체가 어떤 사회 기반 시설은 선택권을 제공하고 어떤 구조는 미묘하게 권위주의적인지에 관한 것이라는 생각이 들었습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3074.0,
+   "en": "and a philosophy book that ends by telling you what the meaning of life is, and whether you should be happy or sad about it is actually the thing I've been and argue against the whole time, would be incredibly hypocritical to have a sum up and say like, and this is how you should live your life.",
+   "ko": "인생의 의미가 무엇인지, 그에 대해 기뻐해야 할지 슬퍼해야 할지 답을 내려주며 끝나는 철학 책은 사실 제가 내내 반대해 온 방식입니다. 요약해서 '이렇게 살아야 한다'라고 말하는 것은 매우 위선적인 일이 될 겁니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3091.8,
+   "en": "You write that the world makes it extremely hard to be playful, and I too find this to be true.",
+   "ko": "당신은 세상이 장난스러워지는 것을 매우 어렵게 만든다고 썼는데, 저 역시 그것이 사실이라고 생각합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3099.0,
+   "en": "I happen to spend a lot of energy, at least trying to be playful only because it's a way that I enjoy living life. It doesn't always work.",
+   "ko": "저는 단지 인생을 즐겁게 사는 방식이기 때문에 장난스럽게 행동하려고 많은 에너지를 씁니다. 항상 잘되는 건 아니지만요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3108.4,
+   "en": "Do you have advice for people who hear you and say, oh my gosh, yes, I do believe he's got a really valid and deep point here, but I don't know how to be more playful.",
+   "ko": "당신의 말을 듣고 '세상에, 정말 타당하고 깊이 있는 지적이네요. 하지만 어떻게 더 유쾌하게 살 수 있을지 모르겠어요'라고 말하는 사람들에게 해줄 조언이 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3117.8,
+   "en": "I have this job where if I even crack a smile, people think I'm not working hard enough.",
+   "ko": "'저는 미소만 지어도 사람들이 제가 열심히 일하지 않는다고 생각하는 직업을 갖고 있거든요'라고 하는 분들 말입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3123.0,
+   "en": "It's so hard. This is the hardest question because it's true that the world we are surrounded by is one in which power and resources tend to be connected towards things that are very easy to measure.",
+   "ko": "참 어렵네요. 우리를 둘러싼 세상이 권력과 자원이 측정하기 매우 쉬운 것들과 연결되는 경향이 있는 곳이라는 점이 사실이기 때문에 가장 어려운 질문입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3135.8,
+   "en": "That's an incredibly powerful pull. The first thing to say is the world is powerful in that way, but you don't have to let it all the way in.",
+   "ko": "그것은 엄청나게 강력한 인력입니다. 먼저 드리고 싶은 말은 세상이 그런 식으로 강력할지라도, 그것을 여러분의 내면 끝까지 받아들일 필요는 없다는 것입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3144.0,
+   "en": "And I think there's a thing you can do, or that might be true of your job, that might be true of your institution, right? You don't have to let it in every way.",
+   "ko": "여러분이 할 수 있는 일이 있다고 생각합니다. 여러분의 직업이나 기관에서도 마찬가지일 겁니다. 모든 면에서 그것을 허용할 필요는 없습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3152.3,
+   "en": "There are different ways to fly fish, some of them are more fun, some of them are more productive.",
+   "ko": "플라이 낚시를 하는 데는 여러 방법이 있습니다. 어떤 방법은 더 재미있고, 어떤 방법은 더 생산적이죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3158.1,
+   "en": "I remember being on the river once and running into this guy that was fly fishing in a very specific way. It's called Euro nymphing. Some people love it, some people don't.",
+   "ko": "한번은 강가에서 '유로 님핑'이라는 아주 특수한 방식으로 플라이 낚시를 하는 사람을 만난 기억이 납니다. 좋아하는 사람도 있고 그렇지 않은 사람도 있죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3166.6,
+   "en": "Euro nymphing.",
+   "ko": "유로 님핑이요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3167.8,
+   "en": "Yeah, this is a long geeky conversation we could have. But I love a kind of fly fishing.",
+   "ko": "네, 이에 대해서는 아주 길고 매니아적인 대화를 나눌 수도 있습니다. 하지만 전 한 종류의 플라이 낚시를 정말 좋아합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3173.5,
+   "en": "It's called dry fly fishing where you delicately float this floating insect onto the top of the water and you get to see the trout take it.",
+   "ko": "'드라이 플라이 낚시'라는 건데, 물 위에 떠 있는 곤충을 아주 정교하게 띄워서 송어가 그것을 낚아채는 모습을 보는 낚시입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3180.1,
+   "en": "But it's very hard and it's very inefficient and you don't catch many trout.",
+   "ko": "하지만 이건 매우 어렵고 비효율적이며 송어를 많이 잡지도 못합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3184.0,
+   "en": "There are other kinds where you drag a heavier fly along the bottom. Some people like it. I don't.",
+   "ko": "무거운 플라이를 바닥 쪽으로 끌어당기는 다른 방식들도 있습니다. 어떤 사람들은 좋아하지만 저는 아닙니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3190.5,
+   "en": "And what's interesting to me is there are some people who don't like it but think they have to do it because you catch more fish.",
+   "ko": "저에게 흥미로운 점은, 그것을 좋아하지 않으면서도 물고기를 더 많이 잡을 수 있기 때문에 그렇게 해야 한다고 생각하는 사람들이 있다는 것입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3198.3,
+   "en": "The object is to win by catching fish.",
+   "ko": "물고기를 잡는 것이 이기는 게 목적이니까요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3200.6,
+   "en": "Because you have to catch more fish. That's the thing, we're like, now you've let the external meter inside.",
+   "ko": "더 많이 잡아야만 하니까요. 바로 그게 문제입니다. 이제 외부의 측정기를 내면으로 들여보낸 것이죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3205.6,
+   "en": "Like what is the point where you're letting the fish go? Is it catch and release fishing?",
+   "ko": "물고기를 놓아주는 지점이 어디인가요? 잡았다가 놓아주는 낚시인가요?",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3210.5,
+   "en": "Now you're talking about what you write about a good bit, which is process versus outcome, which as a golfer, I'm very familiar with this construct because there are many golfers who argue that you shouldn't think about outcome at all because if your process is good, then your outcome will take care of itself.",
+   "ko": "당신이 책에서 자주 언급하는 '과정 대 결과'에 대해 말씀하시는군요. 골퍼로서 저는 이 구조에 매우 익숙합니다. 많은 골퍼들이 과정이 좋으면 결과는 알아서 따라오기 때문에 결과에 대해 전혀 생각하지 말아야 한다고 주장하거든요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3227.9,
+   "en": "A lot of people argue about that in a lot of different ways in art making of all sorts and so on.",
+   "ko": "모든 종류의 예술 창작 분야에서도 많은 사람이 다양한 방식으로 그에 대해 논쟁합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3232.8,
+   "en": "But we do live in a world where outcome writes the headlines, pays the bills.",
+   "ko": "하지만 우리는 결과가 헤드라인을 장식하고 청구서를 지불해 주는 세상에 살고 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3239.9,
+   "en": "So let me ask for a piece of advice on that. How would you advise that the median person direct more of their energy or enthusiasm toward process versus the outcome?",
+   "ko": "그래서 그 점에 대해 조언을 구하고 싶습니다. 보통 사람이 결과보다는 과정에 더 많은 에너지나 열정을 쏟도록 어떻게 조언하시겠습니까?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3251.5,
+   "en": "One of the reasons that I find thinking about games really productive is it highlights for me and it makes clear to me why I'm doing the thing.",
+   "ko": "제가 게임에 대해 생각하는 것을 정말 생산적이라고 느끼는 이유 중 하나는, 제가 왜 그 일을 하는지를 명확하게 보여주기 때문입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3258.7,
+   "en": "It's easier to think like, well, I'm not good at this thing. I'm not producing a lot of outcomes. So I shouldn't do it.",
+   "ko": "보통 사람들은 '난 이걸 잘 못해. 결과가 별로 안 나오니 하지 말아야겠다'라고 생각하기 쉽죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3265.2,
+   "en": "I'm also worried about the thought that, oh, the reason you want to focus on the process is because that's a way to get you better outcomes.",
+   "ko": "저는 또한 '과정에 집중해야 하는 이유는 그것이 더 나은 결과를 얻는 방법이기 때문이다'라는 생각도 우려합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3272.3,
+   "en": "I've been rock climbing for 15 years. I'm terrible at it. I am sub-mediocre.",
+   "ko": "저는 15년 동안 암벽 등반을 해왔지만, 정말 못합니다. 평균 이하예요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3277.5,
+   "en": "And yet, you said it feels like God is reaching down and injecting joy into your body here.",
+   "ko": "그럼에도 불구하고 당신이 말했듯이, 마치 신이 손을 뻗어 제 몸에 기쁨을 불어넣어 주는 것 같은 기분을 느낍니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3283.1,
+   "en": "I think if you remember that the world may force you around a lot of the times, it doesn't force you everywhere.",
+   "ko": "세상이 많은 경우 당신을 휘두를지 몰라도, 모든 곳에서 그러지는 않는다는 점을 기억하면 좋을 것 같습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3290.9,
+   "en": "At least those of us who have the luck to have some degree of control of our lives. We have chunks of our lives that are free so that we can tailor our activity to what actually we find satisfying and interesting.",
+   "ko": "적어도 자신의 삶을 어느 정도 통제할 행운이 있는 우리에게는, 우리가 정말 만족스럽고 흥미롭다고 느끼는 활동에 맞출 수 있는 자유로운 삶의 부분들이 있습니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3306.1,
+   "en": "If you believe me, one thing you should expect is a lot of the people who are living life right will be completely unrecognizable as people that are making a productive contribution.",
+   "ko": "제 말을 믿으신다면, 삶을 제대로 살고 있는 많은 사람이 생산적인 기여를 하는 사람으로 전혀 보이지 않을 수도 있다는 점을 예상하셔야 합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3318.7,
+   "en": "That kind of life where you get to be part of a community, where everyone is in the process of creation or in the process of interesting motion, those are usually dismissed as wastes of life by important, serious people.",
+   "ko": "모두가 창작의 과정이나 흥미로운 움직임의 과정에 있는 공동체의 일원이 되는 그런 삶은, 보통 '중요하고 진지한' 사람들에 의해 인생 낭비로 치부되곤 합니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3330.8,
+   "en": "There's like so many interesting people and designers and vibrant weirdo communities. There are geniuses out there.",
+   "ko": "정말 흥미로운 사람들과 디자이너들, 그리고 활기 넘치는 별난 공동체들이 많습니다. 그곳에 천재들이 있죠.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3345.7,
+   "en": "The historical record shows that these geniuses have been around for a long time, these vibrant weirdos, a counterweight, perhaps, to all the important, serious people.",
+   "ko": "역사적 기록에 따르면 이런 천재들, 즉 활기 넘치는 괴짜들은 오래전부터 존재해 왔으며, 아마도 모든 '중요하고 진지한' 사람들에 대한 균형추 역할을 해왔을 것입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3357.6,
+   "en": "Archaeologists who study ancient Rome have described a robust and sophisticated gaming including tabletop games that would be familiar to anyone who's ever played chess or backgammon or tic-tac-toe.",
+   "ko": "고대 로마를 연구하는 고고학자들은 체스나 백개먼, 틱택토를 해본 사람이라면 누구나 익숙할 만한 보드게임을 포함하여 탄탄하고 정교한 게임 문화를 묘사해 왔습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3369.6,
+   "en": "They also found remnants of Roman trash talk as Franz Lidz recently reported in the New York Times, like \"Idiota, recede!\", which is Latin for you idiot, get lost.",
+   "ko": "또한 최근 프란츠 리츠가 뉴욕 타임스에 보도한 바와 같이, 'Idiota, recede!', 즉 라틴어로 '이 바보야, 저리 가!'와 같은 로마식 트래시 토크의 흔적도 발견되었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3381.2,
+   "en": "It seems that in every community of ants there are at least some grasshoppers.",
+   "ko": "모든 개미 공동체에는 적어도 몇 마리의 베짱이가 있는 것 같습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3386.3,
+   "en": "For what it's worth, I have come to believe, thanks in part to today's conversation with T. Nguyen, that playing games is simply good for the soul.",
+   "ko": "어쨌든 저는 오늘 T. 응우옌과의 대화 덕분에 게임을 하는 것이 단순히 영혼에 좋다는 것을 믿게 되었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3395.6,
+   "en": "Why? There are a few reasons. I like the idea that games reflect the real world, but don't try to mimic it.",
+   "ko": "왜일까요? 몇 가지 이유가 있습니다. 저는 게임이 현실 세계를 반영하면서도 그것을 흉내 내려고 애쓰지 않는다는 아이디어가 좋습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3403.6,
+   "en": "I like that games depend on rules that are often, let's be honest, arbitrary and bizarre.",
+   "ko": "솔직히 말해서 종종 자의적이고 기괴한 규칙에 의존하는 게임의 특성도 마음에 듭니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3410.1,
+   "en": "And yet, we accept these rules, along with the commensurate rewards and punishments, and the luck too.",
+   "ko": "그럼에도 불구하고 우리는 그에 상응하는 보상과 처벌, 그리고 운까지 포함하여 이러한 규칙들을 받아들입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3416.8,
+   "en": "Dealing with luck, good and bad luck is... I'm not sure what to call it, but maybe a character builder.",
+   "ko": "좋든 나쁘든 운을 다루는 것은... 뭐라고 불러야 할지 모르겠지만, 아마도 인격 형성의 한 과정일 것입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3423.8,
+   "en": "But the biggest reason I think it's good for the soul to play games is simple logic.",
+   "ko": "하지만 게임을 하는 것이 영혼에 좋다고 생각하는 가장 큰 이유는 단순한 논리 때문입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3429.0,
+   "en": "Think about children and how naturally they play, how much fun they have playing, and how much they learn about themselves and the world through play.",
+   "ko": "아이들과 그들이 얼마나 자연스럽게 노는지, 놀면서 얼마나 즐거워하는지, 그리고 놀이를 통해 자신과 세상에 대해 얼마나 많이 배우는지 생각해 보세요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3437.4,
+   "en": "It's pretty much a universal characteristic. Children, when given the chance, will play.",
+   "ko": "그것은 거의 보편적인 특징입니다. 아이들은 기회가 주어지면 놀 것입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3442.4,
+   "en": "And if something is so central to the human experience during our developmental phase, why should we do away with it entirely just because you turn 48 or 108?",
+   "ko": "만약 우리 성장기에 그토록 인간 경험의 중심적인 무언가가 있다면, 왜 48세나 108세가 되었다는 이유만으로 그것을 완전히 없애야 할까요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3456.1,
+   "en": "There's a famous line in the Bible from a letter by Paul to the Corinthians, \"When I became a man I put away childish things.\"",
+   "ko": "성경의 고린도전서에는 사도 바울이 쓴 유명한 구절이 있습니다. '내가 장성한 사람이 되어서는 어린아이의 일을 버렸노라.'",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3464.9,
+   "en": "I understand that impulse, but I'm not sure I agree with the sentiment.",
+   "ko": "그런 충동은 이해하지만, 그 정서에 동의하는지는 잘 모르겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3468.7,
+   "en": "A world with a few more childish things, with a more generous embrace of games and play.",
+   "ko": "어린아이 같은 것들이 조금 더 많고, 게임과 놀이를 더 너그럽게 포용하는 세상.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3475.5,
+   "en": "That strikes me as a world where both the grasshopper and the ant could thrive. Who's with me?",
+   "ko": "그런 세상은 베짱이와 개미 모두가 번성할 수 있는 세상처럼 느껴집니다. 저와 같은 생각이신 분 계신가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3486.8,
+   "en": "My thanks to T. Nguyen for today's conversation, and thanks to you as always for listening.",
+   "ko": "오늘 대화를 나눠주신 T. 응우옌에게 감사드리며, 항상 들어주시는 여러분께도 감사드립니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3493.1,
+   "en": "Coming up next time on the show, a pioneer of behavioral economics has come to the conclusion that humans are inclined not to be playful, but to be miserable.",
+   "ko": "다음 시간에는 행동경제학의 한 선구자가 내린 결론, 즉 인간은 즐겁기보다는 불행해지기 쉽다는 이야기에 대해 다뤄보겠습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3504.2,
+   "en": "Evolution designed us not to be happy to experience a lot of different miseries just to improve our evolutionary fitness.",
+   "ko": "진화는 우리가 행복해지기 위해서가 아니라, 단지 진화적 적합성을 향상시키기 위해 수많은 다양한 고통을 겪도록 우리를 설계했습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 3513.4,
+   "en": "Well, that doesn't sound very pleasant. Is there an alternative?",
+   "ko": "별로 즐거운 소리는 아니군요. 대안이 있을까요?",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3517.8,
+   "en": "I don't really have a lot of insights into how to reduce misery.",
+   "ko": "불행을 줄이는 방법에 대해서는 저도 통찰이 많지 않습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 3523.1,
+   "en": "But some people do. People talking to the general purpose chatbot about mental health conditions, The Economist always asks relative to what?",
+   "ko": "하지만 어떤 이들은 알고 있습니다. 정신 건강 상태에 대해 범용 챗봇과 대화하는 사람들에 대해 이코노미스트지는 항상 '무엇에 비해?'라고 묻습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3531.5,
+   "en": "A two-part series on misery, the state of psychotherapy, and how technology is changing that state. That's next time on the show.",
+   "ko": "고통, 심리 치료의 현황, 그리고 기술이 그 상황을 어떻게 바꾸고 있는지에 대한 2부작 시리즈입니다. 다음 주에 방송됩니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3541.0,
+   "en": "Until then, take care of yourself. And if you can, someone else too.",
+   "ko": "그때까지 몸 건강히 계세요. 여유가 된다면 주변 사람들도 챙겨주시고요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3545.1,
+   "en": "Freakonomics Radio is produced by Renbud Radio. You can find our entire archive on any podcast app.",
+   "ko": "프리코노믹스 라디오는 Renbud Radio에서 제작합니다. 팟캐스트 앱 어디에서나 저희의 전체 아카이브를 찾아보실 수 있습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3550.9,
+   "en": "It's also at freakonomics.com, where we publish transcripts and show notes.",
+   "ko": "또한 freakonomics.com에서 스크립트와 쇼 노트를 게시하고 있습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3554.4,
+   "en": "This episode was produced by Theo Jacobs and it was edited by Ellen Frankman.",
+   "ko": "이번 에피소드는 테오 제이콥스가 제작했고, 엘렌 프랭크먼이 편집했습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3559.0,
+   "en": "It was mixed by Jake Loomis with help from Jeremy Johnston.",
+   "ko": "제레미 존스턴의 도움으로 제이크 루미스가 믹싱을 담당했습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3562.1,
+   "en": "The Freakonomics radio staff also includes Claire McInerny, Keenan Kurgan, Dalvin Aboagye, Eleanor Osborne, Elsa Hernandez, Emma Tyrrell, Pete Madden, and Tess Terwilleger.",
+   "ko": "프리코노믹스 라디오 스태프에는 클레어 맥이너니, 키넌 커건, 달빈 아보아제, 엘리너 오즈번, 엘사 에르난데스, 엠마 티렐, 피트 매든, 그리고 테스 터윌리거가 포함됩니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3571.2,
+   "en": "Our theme song is Mr. Fortune by the Hitchhikers and our composer is Luis Guerra.",
+   "ko": "주제곡은 히치하이커스의 'Mr. Fortune'이며, 작곡가는 루이스 게라입니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3580.8,
+   "en": "The thing that I'm worried about is that it's auto-beating. Other things that are also important.",
+   "ko": "제가 걱정하는 것은 그것이 다른 중요한 것들을 자동으로 이겨버린다는 점입니다.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3585.3,
+   "en": "What was that word used? Automatically beating?",
+   "ko": "어떤 단어를 쓰셨죠? 자동으로 이긴다(Automatically beating)고요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 3589.0,
+   "en": "Automatically vanquishing. I just made that up like right now.",
+   "ko": "자동으로 제압한다(Automatically vanquishing)는 겁니다. 방금 지어낸 말이에요.",
+   "speaker": "T. Nguyen"
+  },
+  {
+   "start": 3596.2,
+   "en": "The Freakonomics Radio Network. The hidden side of everything.",
+   "ko": "프리코노믹스 라디오 네트워크. 모든 것의 숨겨진 이면.",
+   "speaker": "Network Voice",
+   "ad": true
+  }
+ ]
+}
