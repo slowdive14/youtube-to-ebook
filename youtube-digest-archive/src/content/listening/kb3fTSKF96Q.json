@@ -1,0 +1,536 @@
+{
+ "id": "kb3fTSKF96Q",
+ "title": "We’re on the edge of the greatest discovery in history | Michelle Thaller, Brian Cox, David Kipping",
+ "show": "The Big Think Interview",
+ "channel": "Big Think",
+ "videoUrl": "https://www.youtube.com/watch?v=kb3fTSKF96Q",
+ "audioUrl": "https://traffic.megaphone.fm/APO6898957734.mp3",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/82/7b/fc/827bfc8f-b7d0-a456-0f66-53cc2e463fd7/16a437b0-08c5-44c5-9e09-6251d7b70e08.jpg/600x600bb.jpg",
+ "duration": 1131,
+ "releaseDate": "2026-12-04T05:00:00Z",
+ "addedAt": "2026-12-04",
+ "segments": [
+  {
+   "start": 1.2,
+   "en": "It is the most important and oldest scientific question I think that we have. Are we alone? Are we unique? Are we one of many?",
+   "ko": "우리가 가진 가장 중요하고도 오래된 과학적 질문이라고 생각합니다. 우리는 혼자인가? 우리는 특별한가? 아니면 수많은 존재 중 하나일 뿐인가?",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 17.2,
+   "en": "What we're doing right now is a bit like being the map makers.",
+   "ko": "지금 우리가 하고 있는 일은 마치 지도 제작자가 되는 것과 비슷합니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 20.4,
+   "en": "If you go back 400, 500 years, we really didn't know what the shape of the globe was or where the continents were, and people were voyaging out into the unknown and drawing the first maps of what might be out there.",
+   "ko": "400~500년 전으로 거슬러 올라가면, 우리는 지구가 어떤 모양인지, 대륙이 어디에 있는지 정말 몰랐고, 사람들은 미지의 세계로 항해를 떠나 그곳에 무엇이 있을지 첫 지도를 그렸습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 31.3,
+   "en": "We're beginning to take our first steps out into the cosmic ocean. Maybe the first evidence will have that there really is life outside the Earth won't be in our own solar system.",
+   "ko": "우리는 이제 우주라는 바다로 첫발을 내딛기 시작했습니다. 어쩌면 지구 밖에 정말로 생명체가 존재한다는 첫 증거는 우리 태양계 안이 아닐 수도 있습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 42.3,
+   "en": "It'll be on a planet around a distant star. What is remarkable about the moment that we live in is that we are within 10, 20 or 30 years of actually getting data that answers that question.",
+   "ko": "그것은 멀리 떨어진 별 주위의 행성에 있을 것입니다. 우리가 살고 있는 이 시점이 놀라운 이유는 그 질문에 답해줄 데이터를 실제로 얻기까지 10년, 20년, 혹은 30년밖에 남지 않았다는 점입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 68.6,
+   "en": "This is our home in the universe, the Milky Way Galaxy. Our star sits about 26,000 light years out from the Galactic Center, roughly halfway to the end of the disk.",
+   "ko": "이곳은 우주에 있는 우리의 고향인 은하수 은하입니다. 우리 태양은 은하 중심에서 약 2만 6천 광년 떨어져 있으며, 원반의 끝자락까지 거의 중간 지점에 위치해 있습니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 84.6,
+   "en": "The Milky Way galaxy has something like 400 billion suns, and we now know that most of those suns have planetary systems around them, so trillions of planets.",
+   "ko": "은하수 은하에는 약 4,000억 개의 태양이 있으며, 이제 우리는 그 태양들 대부분이 행성계를 가지고 있다는 것을 알고 있습니다. 즉, 수조 개의 행성이 있다는 뜻이죠.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 98.2,
+   "en": "The galaxy has been around for pretty much the age of the universe, 10 billion years plus. And so there's a lot of real estate and there's been plenty of time for civilizations to develop.",
+   "ko": "우리 은하는 우주의 나이와 거의 비슷한 100억 년 이상의 세월 동안 존재해 왔습니다. 그래서 수많은 터전이 있고 문명이 발달할 시간도 충분했습니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 113.8,
+   "en": "The Fermi Paradox, at its heart, is the statement that notwithstanding the fact that there have been billions of years on billions of worlds for civilizations to arise, we see no evidence of any of them in the galaxy at all.",
+   "ko": "페르미 역설의 핵심은 수십억 개의 세계에서 문명이 발생할 수 있는 수십억 년의 시간이 있었음에도 불구하고, 우리 은하 어디에서도 그들의 증거를 전혀 볼 수 없다는 진술입니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 136.3,
+   "en": "So the paradox is why.",
+   "ko": "그래서 역설은 '왜'라는 질문으로 귀결됩니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 139.9,
+   "en": "In the summer of 1950, four physicists walked to lunch at Los Alamos, arguing about flying saucers, halfway through the meal, apropos to nothing, Enrico Fermi asked a question. But where is everybody?",
+   "ko": "1950년 여름, 네 명의 물리학자가 로스앨러모스에서 비행접시에 대해 논쟁하며 점심을 먹으러 가던 중, 식사 도중 갑자기 엔리코 페르미가 질문을 던졌습니다. '그런데 다들 어디 있지?'",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 157.8,
+   "en": "When we're looking for aliens, of course, the question is the Fermi Paradox. Enrico Fermi asked this question, look, if there's so many good arguments as to why life should be out there, how come we don't see any evidence for them?",
+   "ko": "외계인을 찾을 때 당연히 제기되는 의문은 페르미 역설입니다. 엔리코 페르미는 이렇게 물었죠. 생명체가 저 밖에 존재해야 한다는 타당한 논거가 그렇게 많다면, 어째서 우리는 그 증거를 전혀 보지 못하는 걸까요?",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 168.8,
+   "en": "And the Fermi Paradox has puzzled us for a long time, and it has a huge number of possible solutions.",
+   "ko": "페르미 역설은 오랫동안 우리를 당혹스럽게 했으며, 수많은 가능한 해결책들이 존재합니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 174.6,
+   "en": "We now know that the Soviet Union has decided to transfer on Cuba into a base for putting all of the Americas under the nuclear gun.",
+   "ko": "우리는 이제 소련이 쿠바를 아메리카 대륙 전체를 핵 위협 아래 두기 위한 기지로 전환하기로 결정했다는 사실을 알고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 186.4,
+   "en": "If you go back to the 1960s, the most common explanation for the Fermi Paradox was nuclear annihilation, because that was the concern that the world had at the time.",
+   "ko": "1960년대로 거슬러 올라가면, 페르미 역설에 대한 가장 흔한 설명은 핵 절멸이었습니다. 당시 전 세계가 가졌던 우려가 바로 그것이었기 때문입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 195.6,
+   "en": "Another possible resolution to the Fermi Paradox is just that the galaxy is so big, the distances between stars are so great that if you imagine there's another civilization, let's say on the other side of our galaxy, then it may just be that the signals are diluted, that we can't detect them because they're too weak.",
+   "ko": "페르미 역설의 또 다른 가능한 해결책은 은하가 너무 거대하고 별 사이의 거리가 너무 멀어서, 예를 들어 우리 은하 반대편에 다른 문명이 있다고 상상하더라도 그 신호가 희석되어 너무 약하기 때문에 우리가 탐지하지 못하는 것일 뿐이라는 것입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 218.0,
+   "en": "One of the primary tools that astronomers use to think about the abundance of life in the universe is the famous Drake equation, first written down by Frank Drake.",
+   "ko": "천문학자들이 우주 생명체의 풍부함을 생각할 때 사용하는 주요 도구 중 하나는 프랭크 드레이크가 처음 작성한 유명한 드레이크 방정식입니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 227.1,
+   "en": "It is essentially the number of stars in the galaxy multiplied by a long list of possible factors such as how often do you have planets, how often are those planets Earth-like, how often does life begin on those planets and so on and so on.",
+   "ko": "이것은 기본적으로 은하계 별의 수에 행성이 존재할 확률, 그 행성이 지구와 비슷할 확률, 그 행성에서 생명체가 탄생할 확률 등 일련의 가능한 요인들을 곱한 것입니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 239.0,
+   "en": "And you can imagine adding on hundreds, even thousands of extra parameters onto the Drake equation which get ever, ever narrower. And of course if you multiply a very large number of fractions together, you'll eventually get zero.",
+   "ko": "그리고 드레이크 방정식에 수백, 수천 개의 추가 매개변수를 더해가는 것을 상상할 수 있는데, 이는 범위가 점점 더 좁아지게 합니다. 물론 아주 큰 숫자의 분수들을 계속 곱하다 보면 결국 영에 수렴하게 될 것입니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 251.2,
+   "en": "Another explanation for the Fermi Paradox might be that civilizations live and die.",
+   "ko": "페르미 역설의 또 다른 설명은 문명이 태어나고 사라진다는 것일 수 있습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 258.0,
+   "en": "I once had the great pleasure of meeting Frank Drake, and I arrived at his house just coincidentally on the day that this rare orchid flowers, and it flowers for one or two days, and then goes away again for the year, and then flowers again the next year for one or two days.",
+   "ko": "저는 한때 프랭크 드레이크를 만나는 큰 기쁨을 누렸는데, 우연히도 일 년 중 단 하루나 이틀만 피었다가 사라지고 다음 해에 다시 피는 희귀한 난초가 꽃을 피운 날 그의 집에 도착했습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 275.4,
+   "en": "And he used it as an analogy, he said, well, maybe civilizations are like that. They rise and then they fall.",
+   "ko": "그는 그것을 비유로 들며, 어쩌면 문명도 그럴지 모른다고 말했습니다. 흥했다가 곧 쇠퇴하는 것이죠.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 283.1,
+   "en": "And because of the sheer timescales, and the sheer size of the galaxy no two civilizations ever overlap. So maybe civilizations are like rare orchids and so they flower and die and flower and die.",
+   "ko": "방대한 시간의 규모와 은하의 엄청난 크기 때문에 두 문명이 겹치는 일은 결코 없습니다. 그래서 어쩌면 문명은 희귀한 난초와 같아서 피고 지고를 반복하는 것일지도 모릅니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 299.0,
+   "en": "And so there could be the wreckage, the ashes, the fossils of civilizations out there. But of course we'd have no way of knowing until we explore the galaxy and maybe find the ruins of these other civilizations.",
+   "ko": "그래서 저 밖에는 문명의 잔해나 재, 화석이 있을 수도 있습니다. 하지만 물론 은하를 탐험하여 다른 문명의 유적을 발견하기 전까지는 알 방법이 없겠죠.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 313.4,
+   "en": "Despite the various explanations for the Fermi Paradox, there is one explanation that is more intriguing than others. The idea that we have already been visited by advanced civilizations.",
+   "ko": "페르미 역설에 대한 다양한 설명에도 불구하고, 다른 것들보다 더 흥미로운 설명이 하나 있습니다. 바로 우리가 이미 고등 문명의 방문을 받았다는 생각입니다.",
+   "speaker": "Narrator"
+  },
+  {
+   "start": 331.0,
+   "en": "Another possibility with the Fermi Paradox is that it's not a paradox, they are here.",
+   "ko": "페르미 역설의 또 다른 가능성은 그것이 역설이 아니라는 것입니다. 그들은 이미 여기에 있습니다.",
+   "speaker": "Michio Kaku"
+  },
+  {
+   "start": 336.5,
+   "en": "It could be that the technology of a sufficiently advanced alien civilization is so beyond anything we can comprehend or detect that we haven't seen it and we've been fooled into thinking that there are no apparent civilizations in the galaxy.",
+   "ko": "충분히 진보된 외계 문명의 기술이 우리가 이해하거나 탐지할 수 있는 수준을 훨씬 뛰어넘어서 우리가 보지 못하는 것일 수도 있고, 우리 은하에 눈에 띄는 문명이 없다고 착각하게 만든 것일 수도 있습니다.",
+   "speaker": "Michio Kaku"
+  },
+  {
+   "start": 353.8,
+   "en": "If there's a size of an iPhone, then we'd have no way of detecting them. There could be probes all over the place in the solar system. And that's certainly possible.",
+   "ko": "만약 아이폰 정도의 크기라면 우리가 그것들을 탐지할 방법은 전혀 없을 것입니다. 태양계 곳곳에 무인 탐사선이 있을 수도 있습니다. 그리고 그것은 분명 가능성 있는 이야기입니다.",
+   "speaker": "Michio Kaku"
+  },
+  {
+   "start": 368.2,
+   "en": "Flying saucers have invaded our planet, Washington, London, Paris, Moscow are key targets. The whole world is under attack.",
+   "ko": "비행접시들이 우리 행성을 침공했습니다. 워싱턴, 런던, 파리, 모스크바가 주요 목표물입니다. 전 세계가 공격을 받고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 377.2,
+   "en": "Few ideas have taken hold of us like the thought that we've had visitors from other worlds. It runs through our movies, our shows, our headlines, the sense that the proof is out there and maybe already here.",
+   "ko": "우리가 다른 세계에서 온 방문객들을 맞이했다는 생각만큼 우리를 사로잡은 아이디어는 드뭅니다. 영화, 드라마, 뉴스 헤드라인에는 증거가 저 밖에, 어쩌면 이미 여기에 있다는 느낌이 흐르고 있습니다.",
+   "speaker": "Narrator"
+  },
+  {
+   "start": 392.7,
+   "en": "It's kind of a terrifying thought that we truly could be alone. This drives us, it inspires us, but it's always a risk that we could go too far into that temptation and see aliens where there's none really there, and we have fallen prey to that trap many times in the past.",
+   "ko": "우리가 정말로 혼자일 수도 있다는 생각은 일종의 공포입니다. 이것이 우리를 추동하고 영감을 주기도 하지만, 그 유혹에 너무 깊이 빠져 실제로 존재하지 않는 곳에서 외계인을 보게 될 위험이 항상 있으며, 우리는 과거에 여러 번 그 함정에 빠졌습니다.",
+   "speaker": "Michelle Thaller"
+  },
+  {
+   "start": 410.4,
+   "en": "The first really popular sighting of UFOs, the one that drove the idea into people's imagination, was in 1947 when Kenneth Arnold was flying his small plane and he saw a bunch of lights in the sky that were moving in ways that seemed really unusual to him.",
+   "ko": "UFO 목격담 중 사람들의 상상력을 자극하며 처음으로 대중적인 인기를 끌었던 것은 1947년 케네스 아놀드가 소형 비행기를 조종하던 중 하늘에서 정말 특이해 보이는 방식으로 움직이는 빛 무리를 보았을 때였습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 427.7,
+   "en": "They looked like they were moving as if a saucer got skipped over the water. But when the story finally made it to the national press, there was a misprint. He got misquoted as saying, flying saucers.",
+   "ko": "그것들은 마치 물 위를 튀어가는 접시처럼 움직이는 것처럼 보였습니다. 하지만 그 이야기가 마침내 전국 언론에 보도되었을 때 오보가 있었습니다. 그가 '비행접시'라고 말했다고 잘못 인용된 것입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 440.4,
+   "en": "Within months, there had been 800 sightings of flying saucers, even though Kenneth Arnold never saw a flying saucer.",
+   "ko": "케네스 아놀드는 비행접시를 본 적이 없음에도 불구하고, 몇 달 만에 800건의 비행접시 목격담이 쏟아졌습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 448.0,
+   "en": "Since Arnold's 1947 sighting, claims of people seeing UFOs or UAPs have skyrocketed, and they haven't slowed down. Just look at this map of the US.",
+   "ko": "1947년 아놀드의 목격 이후, UFO나 UAP를 보았다는 사람들의 주장은 급증했으며 수그러들지 않았습니다. 이 미국 지도를 보세요.",
+   "speaker": "Narrator"
+  },
+  {
+   "start": 459.3,
+   "en": "Every dot you see is a moment someone looked up, saw something they couldn't explain, and reported it.",
+   "ko": "여러분이 보는 모든 점은 누군가가 하늘을 올려다보았고, 설명할 수 없는 무언가를 보았으며, 그것을 보고한 순간들입니다.",
+   "speaker": "Narrator"
+  },
+  {
+   "start": 466.5,
+   "en": "When you look at evidence surrounding UFOs, there's two things you get. You get fuzzy blob photos or fuzzy blob videos, and then you get personal testimony.",
+   "ko": "UFO를 둘러싼 증거들을 살펴보면 두 가지를 얻게 됩니다. 형체가 불분명한 사진이나 영상, 그리고 개인적인 증언입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 477.6,
+   "en": "In 2004, I was scheduled for a 2v2-hour day of training with the USS Princeton as our control. As we looked around, we noticed that we saw some white tic-tac object with a longitudinal axis pointing north-south and moving very abruptly over the water, like a ping-pong ball.",
+   "ko": "2004년에 저는 USS 프린스턴호를 관제소로 하여 2대 2 훈련을 할 예정이었습니다. 주위를 둘러보던 중 우리는 남북으로 긴 축을 가진 하얀색 티랙 형태의 물체가 수면 위에서 탁구공처럼 아주 갑작스럽게 움직이는 것을 발견했습니다.",
+   "speaker": "David Fravor"
+  },
+  {
+   "start": 491.5,
+   "en": "There were no rotors, no rotor wash.",
+   "ko": "로터도 없었고, 로터의 흐름도 없었습니다.",
+   "speaker": "David Fravor"
+  },
+  {
+   "start": 493.9,
+   "en": "You have pilots who I think are being very honest about what they're reporting, but here's the problem. Lots of evidence shows that personal testimony is the worst form of evidence.",
+   "ko": "조종사들은 자신이 보고하는 내용에 대해 매우 정직하다고 생각하지만, 여기에 문제가 있습니다. 수많은 증거가 개인적인 증언이 가장 신뢰할 수 없는 형태의 증거임을 보여줍니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 503.8,
+   "en": "Personal testimony is bad evidence for one primary reason. Our brains are not memory machines, and we don't have to take a physicist's word for it.",
+   "ko": "개인적 증언이 좋지 않은 증거인 한 가지 주요 이유는 우리 뇌가 기억 기계가 아니기 때문입니다. 물리학자의 말을 빌릴 필요도 없습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 513.2,
+   "en": "Your memory is not a video camera recording a constant stream of every sight and sound you encounter. Every time we recall a memory for something that happened, we have the opportunity to change it, often not consciously.",
+   "ko": "여러분의 기억은 여러분이 마주치는 모든 광경과 소리를 끊임없이 기록하는 비디오카메라가 아닙니다. 어떤 일에 대한 기억을 떠올릴 때마다, 종종 무의식적으로 그 기억을 바꿀 기회가 생깁니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 528.6,
+   "en": "With each retelling, the memory for what happened has the possibility of drifting further and further away from what you actually paid attention to and stored as memory to begin with.",
+   "ko": "이야기를 반복할 때마다 일어난 일에 대한 기억은 처음에 실제로 주의를 기울여 기억으로 저장했던 내용으로부터 점점 더 멀어질 가능성이 있습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 541.2,
+   "en": "And then there's the fuzzy blob videos. We have 70 years of fuzzy blob videos.",
+   "ko": "그리고 형체가 불분명한 영상들이 있습니다. 우리는 70년 동안이나 그런 불분명한 영상들을 보아왔습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 548.4,
+   "en": "The modern era of UFOs began really in 2017 when The New York Times published this front-page article about a pentagon study of UAPs unidentified aerial phenomena.",
+   "ko": "현대 UFO 시대는 뉴욕타임스가 펜타곤의 미확인 항공 현상(UAP) 연구에 관한 1면 기사를 보도한 2017년에 본격적으로 시작되었습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 564.2,
+   "en": "And it was accompanied by these three videos that were taken by Navy fighter jets. And there was one of them called Go Fast, which appears to be zooming right over the surface of the water.",
+   "ko": "그리고 그 기사에는 해군 전투기가 촬영한 세 편의 영상이 포함되어 있었습니다. 그중 하나는 'Go Fast'라고 불렸는데, 수면 바로 위를 질주하는 것처럼 보였습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 576.1,
+   "en": "You can hear the pilot as they're trying to get the camera to focus on it. And people were making all kinds of claims that it's actually dipping under the water, it's moving at impossible speeds.",
+   "ko": "조종사가 카메라의 초점을 맞추려고 애쓰는 소리를 들을 수 있습니다. 그리고 사람들은 그것이 실제로 물속으로 들어갔다거나 불가능한 속도로 움직이고 있다는 온갖 주장을 했습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 585.5,
+   "en": "Turns out that on the screen, there's actually some numbers that you can do simple trigonometry to figure out where is this thing and how fast is it moving.",
+   "ko": "알고 보니 화면에는 간단한 삼각법을 사용하여 이 물체가 어디에 있고 얼마나 빨리 움직이는지 계산할 수 있는 숫자가 있었습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 593.8,
+   "en": "Turns out it's moving about 40 miles per hour at about 13,000 feet or so. And so there's a word for that. It's called a balloon. It was basically moving with the winds.",
+   "ko": "조사 결과, 그것은 약 13,000피트 상공에서 시속 40마일 정도로 움직이고 있었습니다. 그런 것을 부르는 단어가 있죠. 바로 '풍선'입니다. 기본적으로 바람을 따라 움직이고 있었던 것입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 603.1,
+   "en": "So it just goes to show you that the problem with what we have with UFOs now and UAPs is there's a lot of hype and there's very rarely any solid evidence that a scientist can do anything with.",
+   "ko": "이것은 현재 우리가 접하는 UFO와 UAP의 문제가 과장된 홍보만 많고, 과학자가 활용할 수 있는 확실한 증거는 매우 드물다는 점을 보여줍니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 616.5,
+   "en": "And that really leads us to the good place, the right place to look for alien life, which is alien planets. So how would you look for life on a planet?",
+   "ko": "그리고 이것은 우리를 외계 생명체를 찾기에 적절하고 올바른 장소인 외계 행성으로 인도합니다. 그렇다면 행성에서 생명체를 어떻게 찾을 수 있을까요?",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 630.9,
+   "en": "Well, some of it has to do with how we find these planets in the first place. There are two basic strategies which we might attempt to search for life in the universe.",
+   "ko": "글쎄요, 그중 일부는 우리가 처음에 이 행성들을 어떻게 찾느냐와 관련이 있습니다. 우리가 우주에서 생명체를 찾기 위해 시도할 수 있는 두 가지 기본 전략이 있습니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 639.2,
+   "en": "One is with a so-called biosignature that is a signature of biochemistry essentially on another planet, and a second is a technosignature, the signature of technology.",
+   "ko": "하나는 소위 생체 신호(biosignature)로, 본질적으로 다른 행성에 있는 생화학의 흔적이고, 두 번째는 기술 신호(technosignature)로, 기술의 흔적입니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 651.7,
+   "en": "And for the most part we find them using something called a transit. A transit is planets that are blocking out a tiny little bit of light from the stars they pass by.",
+   "ko": "그리고 대부분의 경우 우리는 '트랜짓(transit, 통과)'이라는 현상을 이용해 행성을 찾습니다. 트랜짓은 행성이 별 앞을 지나갈 때 별빛의 아주 미세한 부분을 가리는 현상입니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 662.4,
+   "en": "Right at the start of that eclipse and right at the end, as the planet just begins to go in front of the star, the light of the star actually shines through the atmosphere of the planet. What that tells us amazingly is the chemistry of the atmosphere.",
+   "ko": "그 식이 시작될 때와 끝날 때, 행성이 별 앞을 막 지나가기 시작하면 별빛이 실제로 행성의 대기를 통과하게 됩니다. 놀랍게도 그것이 우리에게 알려주는 것은 그 대기의 화학적 성분입니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 680.6,
+   "en": "The problem is it's very difficult to find gases which are indeed uniquely produced by life. Lots of gases can produce through geological processes as a side product and so that can become a false positive to our search efforts.",
+   "ko": "문제는 오직 생명체에 의해서만 고유하게 생성되는 가스를 찾기가 매우 어렵다는 점입니다. 많은 가스가 지질학적 과정의 부산물로 생성될 수 있으며, 이는 우리의 탐색 노력에 가짜 양성(오류)이 될 수 있습니다.",
+   "speaker": "Brian Cox"
+  },
+  {
+   "start": 697.6,
+   "en": "This is K2-18b, a planet 120 light years away from Earth. Because of its distance from Earth, no telescope can take a photograph.",
+   "ko": "이것은 지구에서 120광년 떨어진 행성 K2-18b입니다. 지구와의 거리 때문에 어떤 망원경으로도 사진을 찍을 수 없습니다.",
+   "speaker": "Narrator"
+  },
+  {
+   "start": 709.2,
+   "en": "But that doesn't stop scientists from being able to determine if the planet is teeming with life.",
+   "ko": "하지만 그것이 과학자들이 그 행성에 생명체가 가득한지 판단하는 것을 막지는 못합니다.",
+   "speaker": "Narrator"
+  },
+  {
+   "start": 716.8,
+   "en": "The interesting thing about K2-18b is it's a new class of planet, what is called a hycean world. It's a planet that's quite large, maybe eight times the mass of the Earth, and it's got a thick hydrogen atmosphere that keeps water in the inner parts of the planet warm and liquid.",
+   "ko": "K2-18b의 흥미로운 점은 이것이 소위 '하이세안(hycean)' 행성이라는 새로운 등급의 행성이라는 것입니다. 지구 질량의 8배 정도 되는 꽤 큰 행성으로, 두꺼운 수소 대기가 행성 내부의 물을 따뜻한 액체 상태로 유지해 줍니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 737.1,
+   "en": "And what was proposed was that the James Webb Space Telescope had actually found evidence of dimethyl sulfide, which is a chemical that algae on Earth pumps into the atmosphere.",
+   "ko": "그리고 제임스 웹 우주 망원경이 실제로 디메틸 설파이드의 증거를 발견했다는 가설이 제기되었는데, 이것은 지구의 조류가 대기 중으로 배출하는 화학 물질입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 749.4,
+   "en": "What was so exciting about K2-18b was that here it was for the first time we actually had a sophisticated enough instrument, the James Webb Space Telescope, to even get us to the point where we had a spectra of a planet's atmosphere where we could think we were finding the right wiggle, the right signature of something like dimethyl sulfide.",
+   "ko": "K2-18b가 그토록 흥미로웠던 이유는 제임스 웹 우주 망원경이라는 충분히 정교한 장비를 처음으로 갖게 되어, 행성 대기의 스펙트럼에서 디메틸 설파이드 같은 물질의 적절한 파형, 즉 적절한 신호를 찾고 있다고 생각할 수 있는 지점까지 도달했기 때문입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 769.4,
+   "en": "I would never have thought that our first proof of life would be on a planet light years away from us. And it's too soon now, it's going to take other telescopes to follow up on.",
+   "ko": "우리의 첫 번째 생명체 증거가 수광년 떨어진 행성에서 발견될 것이라고는 생각지도 못했습니다. 지금은 너무 이른 단계이고, 다른 망원경들이 추가 조사를 진행해야 할 것입니다.",
+   "speaker": "Michelle Thaller"
+  },
+  {
+   "start": 779.7,
+   "en": "But what happens if we really do identify a molecule that the only way we know to get that molecule is through life, through biology processing something? We'll know that trillions and trillions of miles away, there very likely is a planet with life on it.",
+   "ko": "하지만 만약 우리가 오직 생명체를 통해서만, 즉 생물학적 처리 과정을 통해서만 얻을 수 있다고 알려진 분자를 실제로 확인하게 된다면 어떻게 될까요? 우리는 수조 마일 떨어진 곳에 생명체가 살고 있는 행성이 존재할 가능성이 매우 높다는 것을 알게 될 것입니다.",
+   "speaker": "Michelle Thaller"
+  },
+  {
+   "start": 794.4,
+   "en": "We won't be able to go there, but we'll be able to look up into the sky and say, yes, around this star, there's a planet that shows signs of biology. I think that's beautiful.",
+   "ko": "우리가 그곳에 직접 갈 수는 없겠지만, 밤하늘을 올려다보며 '그래, 저 별 주위에는 생물학적 징후를 보이는 행성이 있어'라고 말할 수 있게 될 것입니다. 저는 그것이 아름답다고 생각합니다.",
+   "speaker": "Michelle Thaller"
+  },
+  {
+   "start": 811.2,
+   "en": "Now the biosignature case certainly has had, I'd say, greater attention from entities like NASA and government funding agencies, because after all, you don't require all this evolutionary complexity.",
+   "ko": "현재 생체 신호(biosignature) 사례는 NASA나 정부 기금 기관들로부터 더 많은 관심을 받고 있는데, 결국 이는 고도의 진화적 복잡성을 필요로 하지 않기 때문입니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 822.8,
+   "en": "Techno-signatures obviously require us that not only do you have life, that an advanced civilization also developed on those planets. and so that naturally seems like a smaller piece of the pie to look at.",
+   "ko": "기술 신호(techno-signatures)는 당연히 생명체가 있을 뿐만 아니라 그 행성에서 고등 문명이 발달했어야 함을 전제로 하기에, 자연스럽게 탐색 대상으로서 더 작은 비중을 차지하는 것처럼 보입니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 835.4,
+   "en": "While biosignature research may be on the cusp of making discoveries, the field of techno-signature research has not been considered serious science. Thanks in part to UFOs.",
+   "ko": "생체 신호 연구는 발견의 문턱에 와 있을지 모르지만, 기술 신호 연구 분야는 진지한 과학으로 여겨지지 않아 왔습니다. 부분적으로는 UFO 덕분(?)이었죠.",
+   "speaker": "Narrator"
+  },
+  {
+   "start": 847.4,
+   "en": "That kind of wacky culture associated with UFOs was used to paint SETI, the search for extraterrestrial intelligence by some people in Congress looking to score political points",
+   "ko": "정치적 득점을 노리는 일부 의원들은 UFO와 관련된 그런 괴짜 같은 문화를 이용해 외계 지적 생명체 탐사(SETI)를 부정적으로 묘사했습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 858.7,
+   "en": "And so a couple times in the 80s and 90s, when NASA tried to fund SETI efforts, real radio telescopes looking for signals, Congressmen stood up and said, we shouldn't be spending precious dollars to look for a little green men with misshapen heads. And that killed it.",
+   "ko": "그래서 80년대와 90년대에 몇 번 NASA가 신호를 찾는 실제 전파 망원경인 SETI 노력에 예산을 지원하려 했을 때, 국회의원들이 나서서 기형적인 머리를 가진 작은 초록색 외계인을 찾는 데 소중한 돈을 써서는 안 된다고 말했습니다. 그리고 그것이 계획을 무산시켰죠.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 877.0,
+   "en": "But then in 2018, NASA hosted a meeting to establish its first grant to study atmospheric technosignatures. And this is incredibly exciting, because in some ways, technosignatures would be easier to find.",
+   "ko": "하지만 2018년에 NASA는 대기 기술 신호를 연구하기 위한 첫 번째 보조금을 마련하기 위해 회의를 열었습니다. 이는 매우 흥미로운 일인데, 어떤 면에서는 기술 신호가 더 찾기 쉬울 수도 있기 때문입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 891.8,
+   "en": "So our group started creating a library that we characterized of each different kind of technosignature that could be detected. Like let's say there's a civilization that is purposely putting chlorofluorocarbons, CFCs, into its atmosphere.",
+   "ko": "그래서 우리 그룹은 탐지 가능한 각기 다른 종류의 기술 신호를 특성화한 라이브러리를 만들기 시작했습니다. 예를 들어 어떤 문명이 의도적으로 대기 중에 염화불화탄소(CFC)를 배출하고 있다고 가정해 봅시다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 909.2,
+   "en": "Chlorofluorocarbons are great greenhouse gases. And if you wanted to purposely warm up your planet, you might pump chlorofluorocarbons into the atmosphere.",
+   "ko": "염화불화탄소는 강력한 온실가스입니다. 만약 여러분이 의도적으로 행성을 따뜻하게 만들고 싶다면, 대기 중에 염화불화탄소를 주입할 수도 있을 것입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 918.3,
+   "en": "We showed that it would be pretty easy for the James Webb Space Telescope to find chlorofluorocarbons in an atmosphere.",
+   "ko": "우리는 제임스 웹 우주 망원경이 대기 중에서 염화불화탄소를 찾는 것이 꽤 쉬울 것이라는 점을 보여주었습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 926.8,
+   "en": "And the next big space telescope that we're going to be building over the next 10 or 20 years is something called the Habitable Worlds Observatory. And that one is specifically designed to find biosignatures and technosignatures.",
+   "ko": "그리고 우리가 향후 10년에서 20년에 걸쳐 건설할 다음 대형 우주 망원경은 '거주 가능 세계 천문대(Habitable Worlds Observatory)'라고 불리는 것입니다. 그것은 생체 신호와 기술 신호를 찾기 위해 특별히 설계되었습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 941.8,
+   "en": "And so we're really going to have the data to tell us whether life is common or whether it's rare.",
+   "ko": "그래서 우리는 마침내 생명체가 흔한지 아니면 희귀한지 알려줄 데이터를 실제로 갖게 될 것입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 952.6,
+   "en": "While we're inching ever closer to an answer, the truth of the matter is we may never find one. The truth is that space is just a very, very huge expanse to try and explore and have conclusive answers on.",
+   "ko": "우리가 해답에 조금씩 더 가까워지고는 있지만, 사실 우리는 영원히 답을 찾지 못할 수도 있습니다. 진실은 우주가 탐험하고 결론적인 답을 얻기에 너무나도 거대한 공간이라는 점입니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 970.2,
+   "en": "This means this is a challenge that maybe we should be patient. I mean, I hope we hear an answer in my lifetime.",
+   "ko": "이는 우리가 인내심을 가져야 할 도전일 수도 있음을 의미합니다. 제 생애에 답을 들을 수 있기를 바라며,",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 975.7,
+   "en": "I would love to know the answer in my lifetime, but this may be a journey that humanity undertakes over not just centuries, but maybe millennia into the future.",
+   "ko": "제 생애에 그 답을 알고 싶지만, 이것은 인류가 수 세기뿐만 아니라 수천 년에 걸쳐 수행해야 할 여정일 수도 있습니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 985.5,
+   "en": "Most people think of scientists as being very logical and linear and not very emotional, and that's just completely untrue. We were all kind of science fiction geeks as kids. We love this stuff.",
+   "ko": "대부분의 사람들은 과학자가 매우 논리적이고 선형적이며 별로 감정적이지 않다고 생각하지만, 그것은 전혀 사실이 아닙니다. 우리 모두는 어릴 적 SF 괴짜들이었습니다. 우리는 이런 것들을 정말 좋아합니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 996.8,
+   "en": "We love the idea that there's a possibility of life outside the earth.",
+   "ko": "우리는 지구 밖에 생명체가 존재할 가능성이 있다는 아이디어를 사랑합니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 999.9,
+   "en": "As a scientist, you sort of get then directed into what evidence do you have? What experiment could we do? What spacecraft could we send out that we get real evidence of life?",
+   "ko": "과학자로서 우리는 어떤 증거가 있는지, 어떤 실험을 할 수 있는지, 생명체의 확실한 증거를 얻기 위해 어떤 우주선을 보낼 수 있는지에 집중하게 됩니다.",
+   "speaker": "Michelle Thaller"
+  },
+  {
+   "start": 1013.1,
+   "en": "In the similar way that Galileo 400 years ago was first starting astronomy and couldn't have imagined how the discovery of exoplanets and cosmology would be born from his creation of the telescope.",
+   "ko": "400년 전 갈릴레오가 처음 천문학을 시작했을 때 자신의 망원경 제작으로부터 외계 행성의 발견과 우주론이 어떻게 탄생할지 상상할 수 없었던 것과 비슷합니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 1024.2,
+   "en": "We have a long journey ahead of us on astronomy too to answer this question about life in the universe. but it is the great question and a question which I think many of our future descendants will be inspired to continue studying.",
+   "ko": "우주 생명체에 대한 이 질문에 답하기 위해 천문학에서도 갈 길이 멉니다. 하지만 이것은 위대한 질문이며, 우리 후손들이 계속해서 연구하도록 영감을 줄 질문이라고 생각합니다.",
+   "speaker": "David Kipping"
+  },
+  {
+   "start": 1036.6,
+   "en": "For me, the real reason to work on this question is to know whether it's possible for us to have a long future. There are so many challenges on this planet today that would indicate that maybe, maybe, maybe our future is not very long.",
+   "ko": "저에게 있어 이 질문을 연구하는 진짜 이유는 우리에게 긴 미래가 가능한지 알기 위해서입니다. 오늘날 이 행성에는 어쩌면, 어쩌면 우리의 미래가 그리 길지 않을 수도 있음을 암시하는 수많은 도전 과제들이 있습니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 1060.5,
+   "en": "However, if we detect a signal, then we know it is possible to have a long future.",
+   "ko": "하지만 만약 우리가 신호를 감지한다면, 우리는 긴 미래를 갖는 것이 가능하다는 것을 알게 될 것입니다.",
+   "speaker": "Adam Frank"
+  },
+  {
+   "start": 1069.5,
+   "en": "I don't care if it's a microbe. It's important to know we're not alone. As humans, as life on this planet that we're not alone, there are others out there, there other places that life started, because then your imagination can just take off from there.",
+   "ko": "그것이 미생물이라 할지라도 상관없습니다. 우리가 혼자가 아니라는 사실을 아는 것이 중요합니다. 인간으로서, 이 행성의 생명체로서 우리가 혼자가 아니며, 저 밖에 다른 존재들이 있고 생명이 시작된 다른 곳들이 있다는 것을 아는 것이죠. 그러면 여러분의 상상력은 거기서부터 마음껏 펼쳐질 수 있기 때문입니다.",
+   "speaker": "Michelle Thaller"
+  },
+  {
+   "start": 1087.0,
+   "en": "And we find ourselves, I think, in a much brighter universe.",
+   "ko": "그렇게 되면 우리는 훨씬 더 밝은 우주에 있다는 것을 깨닫게 될 것이라고 생각합니다.",
+   "speaker": "Michelle Thaller"
+  }
+ ]
+}
