@@ -1,0 +1,625 @@
+{
+ "id": "xc-VPQ7hNuc",
+ "title": "Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers",
+ "show": "The Headlines",
+ "channel": "New York Times Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=xc-VPQ7hNuc",
+ "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/6be9f004-3e81-4fb7-9ff7-a70c01563962/episodes/a43a7b83-7c3e-4c1b-bc4e-dee7b524ba79/audio/128/default.mp3?aid=rss_feed&awCollectionId=6be9f004-3e81-4fb7-9ff7-a70c01563962&awEpisodeId=a43a7b83-7c3e-4c1b-bc4e-dee7b524ba79&feed=ydACIPHO",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fc/8a/52/fc8a527d-8979-adf2-977b-06304a816969/mza_684749869280596722.jpg/600x600bb.jpg",
+ "duration": 1037,
+ "releaseDate": "2026-12-04T10:54:14Z",
+ "addedAt": "2026-12-05",
+ "segments": [
+  {
+   "start": 0.0,
+   "en": "33 presidents. I called the president at 3:00 in the morning and he answered.",
+   "ko": "33명의 대통령. 저는 새벽 3시에 대통령에게 전화를 걸었고 그는 전화를 받았습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 4.3,
+   "en": "Seven decades in space. We want to see what's beyond the next star.",
+   "ko": "우주에서의 70년. 우리는 다음 별 너머에 무엇이 있는지 보고 싶어 합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 7.9,
+   "en": "60 Super Sundays. They were probably the best team in the league every single year.",
+   "ko": "60번의 슈퍼 선데이. 그들은 아마 매년 리그 최고의 팀이었을 것입니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 11.7,
+   "en": "53,500 puzzles. I use a different starting word every day.",
+   "ko": "53,500개의 퍼즐. 저는 매일 다른 시작 단어를 사용합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 16.4,
+   "en": "25,000 recipes. And I love a one-pan recipe because I don't love washing pans.",
+   "ko": "25,000개의 레시피. 그리고 저는 냄비 씻는 걸 좋아하지 않기 때문에 원팬 레시피를 좋아합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 21.7,
+   "en": "The New York Times, celebrating 175 years of helping you understand the world. Subscribe now for a special offer at nytimes.com/subscribe",
+   "ko": "여러분의 세상 이해를 돕기 위한 175주년을 기념하는 뉴욕 타임즈. 지금 nytimes.com/subscribe에서 특별 혜택으로 구독하세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 33.5,
+   "en": "From the New York Times, it's the headlines. I'm Tracy Mumford, today's Friday, December 4th. Here's what we're covering.",
+   "ko": "뉴욕 타임즈의 헤드라인입니다. 저는 트레이시 멈포드이고, 오늘은 12월 4일 금요일입니다. 오늘 다룰 내용은 다음과 같습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 45.0,
+   "en": "We have an attractive Chinese business woman 20 years your junior who's buying billions of dollars worth of NVIDIA chips and technology and on top of that, she wants to have sex with you.",
+   "ko": "당신보다 20살 어린 매력적인 중국인 여성 사업가가 수십억 달러 상당의 엔비디아 칩과 기술을 사들이고 있으며, 게다가 그녀는 당신과 성관계를 맺고 싶어 합니다.",
+   "speaker": "Senator"
+  },
+  {
+   "start": 61.7,
+   "en": "That didn't raise any red flags?",
+   "ko": "그것이 전혀 위험 신호가 되지 않았나요?",
+   "speaker": "Senator"
+  },
+  {
+   "start": 65.0,
+   "en": "No red flags from our work with Megvii.",
+   "ko": "메그비와 협력하면서 어떤 위험 신호도 없었습니다.",
+   "speaker": "Jensen Huang"
+  },
+  {
+   "start": 69.2,
+   "en": "Senators on Capitol Hill grilled NVIDIA CEO Jensen Huang yesterday, and they did not hold back.",
+   "ko": "어제 미 의회 상원의원들이 엔비디아 CEO 젠슨 황을 강하게 몰아세웠으며, 그들은 거침이 없었습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 76.7,
+   "en": "You said, 'I counted every one of those chips, and I know where they went.' You are under oath, I remind you. Was that a true statement?",
+   "ko": "당신은 '그 칩들을 하나하나 다 세었고 어디로 갔는지 알고 있다'고 말했습니다. 당신은 선서 중임을 상기시켜 드립니다. 그것은 진실이었습니까?",
+   "speaker": "Senator"
+  },
+  {
+   "start": 87.5,
+   "en": "Huang was questioned aggressively about potential national security threats related to how some of NVIDIA's chips have ended up in China, and about his affair with a tech executive, Alice Huang, who the U.S. government believes is a Chinese intelligence asset.",
+   "ko": "황은 엔비디아의 일부 칩이 중국으로 유입된 경로와 관련된 잠재적 국가 안보 위협, 그리고 미국 정부가 중국 정보 자산으로 믿고 있는 기술 경영자 앨리스 황과의 불륜 관계에 대해 공격적인 질문을 받았습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 102.6,
+   "en": "I gotta tell you, you don't have credibility here. I don't believe a single word that you say.",
+   "ko": "분명히 말씀드리지만, 당신은 여기서 신뢰를 잃었습니다. 나는 당신이 하는 말을 한 마디도 믿지 않습니다.",
+   "speaker": "Senator"
+  },
+  {
+   "start": 107.3,
+   "en": "Both Democrats and Republicans tore into him, calling him arrogant, a liar, and questioning his judgment.",
+   "ko": "민주당과 공화당 양측 모두 그를 오만하고 거짓말쟁이라 부르며 그의 판단력에 의문을 제기하며 맹비난했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 114.6,
+   "en": "I think you sold out your country. You sold us out just to keep that stock market high.",
+   "ko": "당신은 나라를 팔아먹었다고 생각합니다. 주가를 높게 유지하기 위해 우리를 팔아넘긴 겁니다.",
+   "speaker": "Senator"
+  },
+  {
+   "start": 120.8,
+   "en": "They also questioned his close relationship with President Trump, who owns millions in NVIDIA stock and was Huang's number one cheerleader pushing for him to get his job back.",
+   "ko": "그들은 또한 수백만 달러 상당의 엔비디아 주식을 소유하고 있으며 황의 복직을 추진했던 최고의 지지자였던 트럼프 대통령과의 긴밀한 관계에 대해서도 의문을 제기했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 131.9,
+   "en": "The president never acknowledged that, 'Gosh Jensen, I believe so much in you. I'm investing with you. I believe in your company. I've put my own capital behind you.' He never mentioned that. Not one time, sir.",
+   "ko": "대통령은 '세상에 젠슨, 나는 당신을 아주 신뢰해요. 나는 당신에게 투자하고 있어요. 당신의 회사를 믿습니다. 내 자본을 당신 뒤에 투입했어요'라고 인정한 적이 없습니다. 단 한 번도 언급하지 않았습니다.",
+   "speaker": "Jensen Huang"
+  },
+  {
+   "start": 143.5,
+   "en": "Over the course of the roughly three-hour televised hearing, two new notable details emerged. One, it became clear that Huang continued his affair with Alice Huang even as suspicions were mounting that her company was involved with diverting advanced chips to China.",
+   "ko": "약 3시간 동안 TV로 중계된 청문회 과정에서 두 가지 눈에 띄는 새로운 세부 사항이 드러났습니다. 첫째, 앨리스 황의 회사가 첨단 칩을 중국으로 빼돌리는 데 관여했다는 의혹이 커지는 와중에도 황이 그녀와의 불륜 관계를 지속했다는 사실이 명확해졌습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 162.0,
+   "en": "The affair lasted from 2024 to early this year. And two, Huang publicly acknowledged for the first time that he has held a federal security clearance.",
+   "ko": "그 불륜은 2024년부터 올해 초까지 이어졌습니다. 둘째, 황은 자신이 연방 보안 인가를 보유했었다는 사실을 처음으로 공개적으로 인정했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 171.9,
+   "en": "And when you've received that security clearance, it comes with a security briefing on your obligations to protect classified information, correct?",
+   "ko": "그리고 보안 인가를 받았을 때 기밀 정보를 보호해야 할 의무에 대한 보안 브리핑이 수반되는데, 맞습니까?",
+   "speaker": "Senator"
+  },
+  {
+   "start": 180.6,
+   "en": "I did not feel it. I don't recall filling out the form. I believe somebody in the company...",
+   "ko": "저는 인지하지 못했습니다. 양식을 작성한 기억이 없습니다. 회사 사람 중 누군가가...",
+   "speaker": "Jensen Huang"
+  },
+  {
+   "start": 184.2,
+   "en": "It's not uncommon for tech execs who work with the government to have clearance, but it typically would have required him to report contacts with foreign nationals that are not just casual interactions.",
+   "ko": "정부와 일하는 기술 경영진이 보안 인가를 받는 것은 드문 일이 아니지만, 보통의 경우라면 단순한 일상적 상호작용이 아닌 외국인과의 접촉을 보고해야 했을 것입니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 195.5,
+   "en": "He testified that he did not do that for Alice Huang.",
+   "ko": "그는 앨리스 황에 대해 그렇게 하지 않았다고 증언했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 198.8,
+   "en": "But this is exactly why the people of the United States believe that you and the other tech giants should not be left in charge of investigating yourselves when things go wrong.",
+   "ko": "하지만 바로 이 점 때문에 미국 국민들은 문제가 생겼을 때 당신과 다른 기술 대기업들이 스스로를 조사하도록 내버려 두어서는 안 된다고 믿는 것입니다.",
+   "speaker": "Senator"
+  },
+  {
+   "start": 211.4,
+   "en": "The hearing closed out with Senator Elizabeth Warren promising that this was only the beginning. When Democrats take control of Congress in January, they've promised even more investigations into NVIDIA and Huang's behavior.",
+   "ko": "청문회는 엘리자베스 워런 상원의원이 이것은 시작일 뿐이라고 약속하며 마무리되었습니다. 1월에 민주당이 의회를 장악하면, 그들은 엔비디아와 황의 행태에 대해 더 많은 조사를 하겠다고 약속했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 223.8,
+   "en": "It is appalling and it is outrageous and Congress is going to stop your company from endangering our national security. Thank you, Mr. Chairman.",
+   "ko": "이것은 소름 끼치고 어처구니없는 일이며, 의회는 당신의 회사가 우리 국가 안보를 위험에 빠뜨리는 것을 막을 것입니다. 감사합니다, 위원장님.",
+   "speaker": "Elizabeth Warren"
+  },
+  {
+   "start": 234.2,
+   "en": "We know President Trump pays close attention to how anyone performs on TV. It's been one of the things that dictates how he fills his cabinet, right? So we know he was watching this.",
+   "ko": "우리는 트럼프 대통령이 TV에 나오는 사람들의 모습에 세심한 주의를 기울인다는 점을 알고 있습니다. 그것은 그가 내각을 구성하는 방식을 결정하는 요소 중 하나였죠? 그래서 우리는 그가 이것을 지켜보고 있었다는 것을 압니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 244.1,
+   "en": "Times Tech reporter Tripp Mickel is on The Daily today with more about the hearing and how it's landing with the president.",
+   "ko": "타임스 기술 분야 기자 트립 미클이 오늘 데일리(The Daily)에 출연하여 청문회에 대한 더 자세한 내용과 대통령이 이를 어떻게 받아들이고 있는지 전해드립니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 250.1,
+   "en": "When he was reached today by colleagues in Washington and asked about this, he basically suggested that his support of Jensen has its limits.",
+   "ko": "오늘 워싱턴의 동료들이 그에게 연락하여 이에 대해 물었을 때, 그는 기본적으로 젠슨에 대한 자신의 지지에 한계가 있음을 시사했습니다.",
+   "speaker": "Tripp Mickel"
+  },
+  {
+   "start": 260.5,
+   "en": "He encouraged Republican senators to continue to pursue the truth, and whatever the truth is, he is prepared for that to come out.",
+   "ko": "그는 공화당 상원의원들이 계속해서 진실을 추구하도록 독려했으며, 진실이 무엇이든 그것이 밝혀질 준비가 되어 있다고 말했습니다.",
+   "speaker": "Tripp Mickel"
+  },
+  {
+   "start": 281.5,
+   "en": "This week, some of the world's biggest tech companies, Apple, Microsoft, Google, and others, around the world to upgrade their digital security, as fears grow about the hacking capabilities of AI.",
+   "ko": "이번 주, 애플, 마이크로소프트, 구글 등 세계 최대 기술 기업들이 AI의 해킹 능력에 대한 우려가 커짐에 따라 디지털 보안을 업그레이드하기 위해 움직였습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 299.6,
+   "en": "The National Security Agency also issued its own warning. A lot of the concern is over recent AI advances in mathematical problem solving.",
+   "ko": "국가안보국(NSA)도 자체 경고를 발표했습니다. 우려의 많은 부분은 수학적 문제 해결 능력에서의 최근 AI 발전과 관련이 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 309.8,
+   "en": "Complex math underpins encryption algorithms, which keep a lot of the world's data secure. With current technology, cracking something like that could take trillions of years.",
+   "ko": "복잡한 수학은 전 세계의 많은 데이터를 안전하게 유지하는 암호화 알고리즘의 기초가 됩니다. 현재 기술로는 그런 암호를 푸는 데 수조 년이 걸릴 수 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 320.7,
+   "en": "But the fear is that AI is getting so good so fast that that won't be the case for long. Rumors had even been swirling that Anthropic had already cracked an encryption system that's widely used.",
+   "ko": "하지만 공포는 AI가 너무 빠르고 훌륭하게 발전하고 있어 조만간 상황이 달라질 것이라는 점입니다. 심지어 앤스로픽이 널리 사용되는 암호화 시스템을 이미 뚫었다는 소문까지 돌았습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 333.4,
+   "en": "to secure everything from bank accounts to password managers.",
+   "ko": ""
+  },
+  {
+   "start": 336.8,
+   "en": "Though the company later clarified that hasn't happened. With all of these alarm bells ringing, some cryptocurrencies have taken an enormous hit.",
+   "ko": "비록 나중에 그 회사 측에서 그런 일은 일어나지 않았다고 해명했지만요. 이런 모든 경고음이 울리자 일부 암호화폐는 엄청난 타격을 입었습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 345.6,
+   "en": "It, one of the key appeals of crypto, has been that it relies on encryption, and",
+   "ko": ""
+  },
+  {
+   "start": 350.7,
+   "en": "The announcement by the NSA and others conjured nightmarish visions of AI-powered hacks that could quickly drain people's crypto holdings.",
+   "ko": "NSA 등의 발표는 사람들의 암호화폐 보유 자산을 순식간에 고갈시킬 수 있는 AI 기반 해킹이라는 악몽 같은 환상을 불러일으켰습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 359.4,
+   "en": "Those fears sent the value of Bitcoin plunging more than 10% at one point yesterday, hitting its lowest price in more than two years. And Ether, another popular digital currency, also tumbled.",
+   "ko": "그러한 공포로 인해 어제 한때 비트코인 가치가 10% 이상 폭락하며 2년 만에 최저치를 기록했습니다. 또 다른 인기 디지털 통화인 이더(Ether)도 급락했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 371.8,
+   "en": "In Germany, the country is grappling with a contentious, complex question. What happens when an extreme far-right party gets into the government?",
+   "ko": "독일에서는 논쟁적이고 복잡한 문제로 고심하고 있습니다. 극우 정당이 정부에 입성하면 어떤 일이 벌어질까요?",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 393.4,
+   "en": "For years, the AfD party has been under intense scrutiny for resurfacing Nazi slogans and minimizing the Holocaust. It's also been accused of trying to turn ethnic minorities into second-class citizens.",
+   "ko": "수년 동안 AfD(독일을 위한 대안)당은 나치 슬로건을 부활시키고 홀로코스트를 축소했다는 이유로 집중 조사를 받아왔습니다. 또한 소수 민족을 2등 시민으로 전락시키려 한다는 비난을 받아왔습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 406.0,
+   "en": "One AfD chapter in particular, in the eastern state of Saxony-Anhalt, has even been designated a confirmed extremist group by Germany's Federal Intelligence Agency.",
+   "ko": "특히 동부 작센안할트주의 한 AfD 지부는 독일 연방 정보국에 의해 확정된 극단주의 단체로 지정되기도 했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 417.8,
+   "en": "and has been under investigation by state intelligence services too.",
+   "ko": ""
+  },
+  {
+   "start": 421.9,
+   "en": "But now, after winning big in recent elections, an AfD member is expected to become governor of that state as soon as next week.",
+   "ko": "그러나 최근 선거에서 큰 승리를 거둔 후, 이르면 다음 주에 AfD 당원이 해당 주의 주지사가 될 것으로 예상됩니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 431.0,
+   "en": "Meaning he'll be able to effectively oversee some of the officials who've been investigating his party and other far-right groups.",
+   "ko": "즉, 그는 자신의 정당과 다른 극우 단체들을 조사해 온 관리들 중 일부를 사실상 감독할 수 있게 된다는 의미입니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 438.7,
+   "en": "So my colleagues and I have been talking to state and federal officials about this really remarkable scramble to cut off the AfD from certain investigations.",
+   "ko": "그래서 제 동료들과 저는 주 및 연방 관리들과 함께 특정 수사에서 AfD를 차단하려는 이 놀라운 움직임에 대해 이야기를 나누어 왔습니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 449.0,
+   "en": "They're worried that the AfD could compromise these investigations once they're in power.",
+   "ko": "그들은 AfD가 정권을 잡으면 수사를 방해할 수 있다는 것을 우려하고 있습니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 454.3,
+   "en": "Christopher Schutzer covers Germany for the Times.",
+   "ko": "크리스토퍼 슈처는 타임스에서 독일 소식을 담당하고 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 456.9,
+   "en": "They told us about a number of really unusual steps, steps that we probably haven't seen in the history of modern Germany, of trying to, for one, close active investigations into far-right groups.",
+   "ko": "그들은 현대 독일 역사상 유례를 찾기 힘든 몇 가지 매우 이례적인 조치들에 대해 말해 주었는데, 그중 하나는 진행 중인 극우 단체에 대한 수사를 종결시키려는 시도입니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 469.9,
+   "en": "The idea is that it's harder to look into a closed investigation than one that's still running.",
+   "ko": "진행 중인 수사보다는 종결된 수사를 들여다보는 것이 더 어렵기 때문입니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 475.1,
+   "en": "Secondly, move files out of the state offices into federal offices because in the state office the AfD will be able to see those files.",
+   "ko": "둘째로, 주 사무소에서 연방 사무소로 파일을 옮기는 것인데, 주 사무소에 있으면 AfD가 그 파일들을 볼 수 있기 때문입니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 484.6,
+   "en": "And thirdly, and I think most importantly, is the question of undercover agents. For years, undercover agents—we don't know how many have been tasked with infiltrating these far-right groups.",
+   "ko": "세 번째로, 그리고 제가 보기에 가장 중요한 것은 위장 요원 문제입니다. 수년 동안 얼마나 많은 위장 요원이 이들 극우 단체에 침투하라는 임무를 받았는지는 알 수 없습니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 497.3,
+   "en": "They're worried that once the ministry that oversees these investigations comes under the control of the AfD, they would be able to see who these undercover agents are.",
+   "ko": "이 수사를 감독하는 부처가 AfD의 통제하에 놓이게 되면, 그들이 위장 요원들이 누구인지 알 수 있게 될 것을 우려하고 있습니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 508.2,
+   "en": "There's a real risk that they could be exposed and that they could even be hurt.",
+   "ko": "이들이 노출되고 심지어 다칠 수도 있는 실질적인 위험이 있습니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 512.4,
+   "en": "And so in this unprecedented move, they're letting these undercover agents who want to stay in these roles transfer to the federal authorities so that the AfD would not be able to see where they are.",
+   "ko": "그래서 이러한 전례 없는 조치를 통해, 해당 직무를 계속 유지하고자 하는 위장 요원들을 연방 당국으로 전출시켜 AfD가 그들의 소재를 알 수 없도록 하고 있습니다.",
+   "speaker": "Christopher Schutzer"
+  },
+  {
+   "start": 524.7,
+   "en": "Christopher says the push to cut the AfD off from sensitive intelligence is part of a broader effort to blunt the party's power.",
+   "ko": "크리스토퍼는 AfD를 민감한 정보로부터 차단하려는 움직임이 당의 힘을 약화시키려는 더 광범위한 노력의 일환이라고 말합니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 533.0,
+   "en": "That includes blocking it from accessing classified material related to Russia, since the AfD has close ties to Moscow.",
+   "ko": "여기에는 AfD가 모스크바와 밀접한 관계를 맺고 있기 때문에 러시아와 관련된 기밀 자료에 접근하는 것을 막는 것도 포함됩니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 541.0,
+   "en": "Still, in Saxony, the AfD far outperformed every other party. Its leaders have argued that all these efforts to restrict it are anti-democratic and undermine the will of the voters.",
+   "ko": "그럼에도 불구하고 작센주에서 AfD는 다른 모든 정당보다 훨씬 뛰어난 성과를 거두었습니다. 당 지도자들은 정당을 제한하려는 이러한 모든 노력이 반민주적이며 유권자의 의지를 훼손한다고 주장합니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 561.3,
+   "en": "And finally, the Octopus has a well-earned reputation as the brainiac of the undersea world. They can solve problems, use tools, and navigate mazes.",
+   "ko": "마지막으로, 문어는 해저 세계의 지식인으로 명성이 자자합니다. 문어는 문제를 해결하고, 도구를 사용하며, 미로를 통과할 수 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 572.4,
+   "en": "They can even open child-proof jars, which let's be honest, stump a fair amount of humans.",
+   "ko": "심지어 솔직히 말해서 상당수의 인간도 쩔쩔매게 하는 아동 보호용 뚜껑이 달린 병들도 열 수 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 578.7,
+   "en": "It's all likely thanks in part to the size of their brains, which are big for an invertebrate. How their brains get that big, though, has been something of a scientific mystery.",
+   "ko": "이 모든 것은 무척추동물치고는 큰 뇌 크기 덕분일 가능성이 큽니다. 하지만 그들의 뇌가 어떻게 그렇게 커지는지는 일종의 과학적 미스터리였습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 589.8,
+   "en": "For humans, we're pretty much born with our full set of neurons ready to go.",
+   "ko": ""
+  },
+  {
+   "start": 594.5,
+   "en": "The brains of cephalopods, however, a group that includes octopuses, squids, and cuttlefish, start really small, but then add millions of brain cells over the course of their life.",
+   "ko": "문어, 오징어, 갑오징어를 포함하는 두족류의 뇌는 아주 작게 시작하지만 일생에 걸쳐 수백만 개의 뇌세포를 추가합니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 605.8,
+   "en": "And new research published yesterday in the journal Science points to how they may be doing that. Scientists found that in one kind of squid, new neurons are being produced in a special organ near their eyes.",
+   "ko": "어제 사이언스지에 발표된 새로운 연구는 그들이 어떻게 그 일을 해내는지 보여줍니다. 과학자들은 한 종류의 오징어 눈 근처 특별한 기관에서 새로운 신경세포가 생성된다는 것을 발견했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 623.2,
+   "en": "As one author of the study put it, the new brain cells are coming from, quote, 'outside the house.'",
+   "ko": "연구의 한 저자가 표현했듯이, 새로운 뇌세포는 소위 '집 밖'에서 오는 것입니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 630.0,
+   "en": "There are still many big unanswered questions about how all of this works, like how the new neurons are moved into just the right place and integrated into an already working brain.",
+   "ko": "새로운 신경세포가 필요한 곳으로 어떻게 이동하고 이미 작동 중인 뇌에 어떻게 통합되는지와 같이 이것이 어떻게 작동하는지에 대해서는 여전히 답을 얻지 못한 큰 질문들이 많이 남아 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 642.9,
+   "en": "But if scientists are able to crack how it works in cephalopod brains, that could offer lessons for humans too, like how to repair the brains of people who suffered from traumatic brain injuries.",
+   "ko": "하지만 과학자들이 두족류의 뇌에서 이것이 어떻게 작동하는지 밝혀낼 수 있다면, 외상성 뇌 손상을 입은 사람들의 뇌를 치료하는 방법과 같이 인간에게도 교훈을 줄 수 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 659.3,
+   "en": "Those are the headlines. If you'd like to play the Friday news quiz, stick around. It's just after these credits.",
+   "ko": "헤드라인이었습니다. 금요일 뉴스 퀴즈를 풀고 싶으시다면 계속 채널을 고정해 주세요. 크레딧이 끝난 직후에 시작합니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 665.8,
+   "en": "This show is made by Will Jarvis, Margaret Kadifa, Jake Lucas, Jan Stewart, and me, Tracy Mumford. Original theme by Dan Powell.",
+   "ko": "이 프로그램은 윌 자비스, 마거릿 카디파, 제이크 루카스, 잰 스튜어트, 그리고 저 트레이시 멈포드가 만듭니다. 오리지널 테마곡은 댄 파월이 작곡했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 673.3,
+   "en": "Special thanks to Isabella Anderson, Sam Dolnick, Marian Lozano, Brooke Minters, Miles McKinley, Alyssa Moxley, Zoe Murphy, and Chris Wood.",
+   "ko": "이사벨라 앤더슨, 샘 돌닉, 마리안 로자노, 브룩 민터스, 마일즈 맥킨리, 알리사 목슬리, 조이 머피, 그리고 크리스 우드에게 특별한 감사를 전합니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 683.6,
+   "en": "Now time for the quiz. You know the drill, we ask you a few questions about stories the Times has been covering. Can you get them all?",
+   "ko": "이제 퀴즈 시간입니다. 매주 하는 방식 아시죠? 타임스에서 다뤘던 뉴스에 대해 몇 가지 질문을 드릴 건데, 모두 맞힐 수 있을까요?",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 693.2,
+   "en": "First question. On Tuesday, Warren Buffett, the capitalist icon and investment whiz behind Berkshire Hathaway, died at 96.",
+   "ko": "첫 번째 질문입니다. 화요일, 버크셔 해서웨이의 수장이자 자본주의의 아이콘, 투자의 귀재인 워런 버핏이 96세의 나이로 별세했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 704.5,
+   "en": "Buffett built his massive fortune in part through his company's acquisition of hundreds of other businesses, including Geico, Fruit of the Loom, and Duracell.",
+   "ko": "버핏은 가이코, 프루트 오브 더 룸, 듀라셀과 같은 미국의 유명한 브랜드들을 포함하여 수백 개의 기업을 인수함으로써 막대한 부를 쌓았습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 716.7,
+   "en": "Here we are. Hello. Ready to go. Ready to work.",
+   "ko": "다 왔습니다. 안녕하세요. 시작할 준비 됐습니다. 일할 준비 됐어요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 720.4,
+   "en": "At one point, Buffett and his best friend Bill Gates went to visit one of the outlets of one of those brands.",
+   "ko": "한번은 버핏과 그의 절친한 친구인 빌 게이츠가 그 브랜드 중 한 곳의 매장을 방문한 적이 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 726.7,
+   "en": "You guys want to learn how to help customers? I'm going to keep it simple and go banana split please.",
+   "ko": "손님 돕는 법을 배우고 싶나요? 전 간단하게 바나나 스플릿으로 할게요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 731.6,
+   "en": "The two of them threw on aprons and worked a shift, getting advice from the chain's employees along the way.",
+   "ko": "그들 둘은 앞치마를 두르고 교대 근무를 하며, 그 과정에서 체인점 직원들로부터 조언을 얻었습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 738.2,
+   "en": "Make sure you smile so they should smile, you know, kind of pass the smiles along.",
+   "ko": "반드시 미소를 지어서 그들도 미소 짓게 하세요, 그러니까 미소를 전파하는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 742.5,
+   "en": "Your question, can you tell from this what part of the Berkshire Hathaway Empire they were visiting? Where did they pull a shift?",
+   "ko": "질문입니다, 이 내용을 토대로 그들이 버크셔 해서웨이 제국의 어떤 곳을 방문했는지 알 수 있을까요? 어디서 근무를 했을까요?",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 748.6,
+   "en": "Just fill it up to the... Whoa, whoa, whoa. Well, keep it going. You got to get two balls on this. I'll see if I can be better.",
+   "ko": "그냥 여기까지 채우면... 오, 오, 오. 자, 계속하세요. 여기에 아이스크림 두 덩어리를 얹어야 해요. 제가 더 잘할 수 있는지 볼게요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 761.0,
+   "en": "The answer? Hi. Welcome to Dairy Queen. Can I take your order? Dairy Queen, though, Buffett had a little trouble with the ice cream machine.",
+   "ko": "정답은요? '안녕하세요, 데일리 퀸에 오신 것을 환영합니다. 주문하시겠습니까?' 데일리 퀸이었습니다. 하지만 버핏은 아이스크림 기계를 다루는 데 약간의 어려움을 겪었습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 769.8,
+   "en": "And when he did that little flippy thing with the Blizzard, turning it upside down, the whole thing just slid straight out onto the counter. He had other skills.",
+   "ko": "그가 블리자드를 거꾸로 뒤집는 묘기를 부렸을 때, 내용물 전체가 카운터로 그대로 쏟아져 나왔습니다. 그는 다른 기술이 있었으니까요.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 777.6,
+   "en": "Next question. This week, one world leader was on the move, who is known for traveling via armored bulletproof train. The train's nickname, the moving fortress, is absolutely appropriate.",
+   "ko": "다음 질문입니다. 이번 주, 한 세계 지도자가 이동 중이었는데, 그는 장갑 방탄 열차를 타고 여행하는 것으로 유명합니다. '이동하는 요새'라는 열차의 별명은 정말 적절합니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 792.8,
+   "en": "This train stops at custom stations built just for it, and it is decked out luxuriously on the inside. The heavy train only travels at about 35 miles per hour. Whose train is it?",
+   "ko": "이 열차는 오직 이 열차만을 위해 건설된 전용역에 정차하며, 내부가 아주 호화롭게 꾸며져 있습니다. 이 육중한 열차는 시속 약 35마일로만 운행합니다. 누구의 열차일까요?",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 815.8,
+   "en": "The answer? North Korean leader Kim Jong Un, who took the specialized train to visit Beijing this week for a big state visit.",
+   "ko": "정답은요? 이번 주 대규모 국빈 방문을 위해 전용 열차를 타고 베이징을 방문한 북한의 김정은 국방위원장입니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 823.8,
+   "en": "Why not fly? North Korea's fleet of aircraft dates back to the Soviet Union. A former CIA analyst once told the Times, 'We know he has a plane, but it's an old plane. No one really knows if it works.'",
+   "ko": "왜 비행기를 타지 않았을까요? 북한의 항공기들은 소련 시절로 거슬러 올라갑니다. 한 전직 CIA 분석가는 타임스에 '그에게 비행기가 있다는 건 알지만 낡은 비행기입니다. 실제로 작동하는지는 아무도 모릅니다'라고 말한 적이 있습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 844.3,
+   "en": "Final topic. It is now December, the time when everyone starts making big pronouncements on what has defined the year. We've got two questions for you on that front.",
+   "ko": "마지막 주제입니다. 이제 12월, 모두가 한 해를 정의한 것이 무엇인지에 대해 중대한 발표를 하기 시작하는 때입니다. 그와 관련해 두 가지 질문을 준비했습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 854.6,
+   "en": "First, the word of the year according to the Oxford English Dictionary. The definition: low-quality propaganda produced using generative AI and widely distributed online. The answer, Slopaganda.",
+   "ko": "먼저, 옥스퍼드 영어 사전이 선정한 올해의 단어입니다. 정의는 생성형 AI를 사용하여 제작되어 온라인상에 널리 유포되는 저질 프로파간다입니다. 정답은 '슬로파간다'입니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 882.6,
+   "en": "It combines Slop and Propaganda, and usually refers to mass-produced junk content.",
+   "ko": ""
+  },
+  {
+   "start": 889.2,
+   "en": "According to the Oxford University Press, usage of the word Slopaganda surged more than 1,300% this year, driven in part by the flood of AI-generated content unleashed during the midterms.",
+   "ko": ""
+  },
+  {
+   "start": 904.3,
+   "en": "Now on to color of the year. The color gods at Pantone have decreed that 2027 will be the year of Aqua Splash, a beautiful blue-green shade. Do you know what the color of 2026 was?",
+   "ko": "이제 올해의 색상으로 넘어가 보겠습니다. 팬톤은 2027년이 아름다운 청록색인 '아쿠아 스플래시'의 해가 될 것이라고 발표했습니다. 2026년의 색상이 무엇이었는지 아시나요?",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 936.0,
+   "en": "The color that was supposed to have defined your experiences over the last 12 months.",
+   "ko": ""
+  },
+  {
+   "start": 940.3,
+   "en": "Don't worry,",
+   "ko": ""
+  },
+  {
+   "start": 940.7,
+   "en": "I'm gonna give you two options. One is the color. One is the winner of this year's Kentucky Derby. Your options? Cloud Dancer, Golden Tempo.",
+   "ko": "두 가지 선택지를 드릴게요. 하나는 색상이고, 하나는 올해 켄터키 더비 우승마의 이름입니다. 선택지입니다. 클라우드 댄서, 골든 템포.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 952.6,
+   "en": "Cloud dancer, Golden Tempo.",
+   "ko": ""
+  },
+  {
+   "start": 956.5,
+   "en": "One was the 2026 color of the year, one's a very talented horse.",
+   "ko": ""
+  },
+  {
+   "start": 962.0,
+   "en": "The answer? Golden Tempo took the Derby Prize and Cloud Dancer, which is a very fancy way of saying white, was the 2026 color. It was supposed to be a symbol of calming influence. How'd that go for you?",
+   "ko": "정답은요? 골든 템포가 더비에서 우승했고, 흰색을 화려하게 표현한 클라우드 댄서가 2026년의 색상이었습니다. 그것은 안정을 주는 영향력의 상징이어야 했습니다. 여러분에겐 어땠나요?",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 989.2,
+   "en": "If you want to tell us how you did, our email is theheadlines@nytimes.com. I'm Tracy Mumford, the show will be back on Monday.",
+   "ko": "퀴즈 결과가 어땠는지 알려주고 싶으시다면, 이메일 주소 theheadlines@nytimes.com으로 보내주세요. 저는 트레이시 멈포드였고, 프로그램은 월요일에 다시 돌아오겠습니다.",
+   "speaker": "Tracy Mumford"
+  },
+  {
+   "start": 1003.5,
+   "en": "This is Nick Kristof. I'm an opinion columnist for the New York Times, and I'm proud that for more than 100 years, the Times has conducted an annual appeal to raise money for charitable organizations.",
+   "ko": "닉 크리스토프입니다. 저는 뉴욕 타임스의 오피니언 칼럼니스트이며, 타임스가 100년 넘게 자선 단체를 위한 기금을 마련하기 위해 연례 호소를 진행해 온 것을 자랑스럽게 생각합니다.",
+   "speaker": "Nick Kristof",
+   "ad": true
+  },
+  {
+   "start": 1014.5,
+   "en": "Times journalism is fundamentally about vetting the truth, and in this case, about vetting organizations and selecting some of the best to help create opportunity and overcome hardship.",
+   "ko": "타임스의 저널리즘은 근본적으로 진실을 검증하는 것이며, 이 경우에는 단체를 검증하고 기회를 창출하며 고난을 극복하는 데 도움을 줄 최고의 단체들을 선정하는 것입니다.",
+   "speaker": "Nick Kristof",
+   "ad": true
+  },
+  {
+   "start": 1026.2,
+   "en": "I hope you'll consider donating to the New York Times Communities Fund. To learn more go to nytimes.com/NYTfund. Thank you.",
+   "ko": "뉴욕 타임스 커뮤니티 펀드에 기부를 고려해 주시길 바라며, 자세한 내용은 nytimes.com/NYTfund를 방문해 주세요. 감사합니다.",
+   "speaker": "Nick Kristof",
+   "ad": true
+  }
+ ]
+}
