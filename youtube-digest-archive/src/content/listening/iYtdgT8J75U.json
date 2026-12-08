@@ -1,0 +1,1206 @@
+{
+ "id": "iYtdgT8J75U",
+ "title": "El Niño Is Here, and It’s Brutal",
+ "show": "The Daily",
+ "channel": "New York Times Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=iYtdgT8J75U",
+ "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/8e2f0992-9e21-4b32-a5c1-7c9bdd139daf/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=8e2f0992-9e21-4b32-a5c1-7c9bdd139daf&feed=Sl5CSM3S",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/77/03/aa7703c3-4648-8394-dbb5-b329ddeef536/mza_12224411542363237251.jpg/600x600bb.jpg",
+ "duration": 1911,
+ "releaseDate": "2026-12-07T10:45:59Z",
+ "addedAt": "2026-12-08",
+ "segments": [
+  {
+   "start": 0.0,
+   "en": "I'm Ray Drongh. I cover climate and the environment for the New York Times.",
+   "ko": "저는 레이 드롱입니다. 뉴욕 타임스에서 기후와 환경 분야를 담당하고 있습니다.",
+   "speaker": "Ray Drongh",
+   "ad": true
+  },
+  {
+   "start": 4.4,
+   "en": "I recently spent eight weeks on a research ship going to Antarctica with scientists studying the melting ice. 90% of the ice on Earth is sitting on top of Antarctica.",
+   "ko": "저는 최근 얼음이 녹는 것을 연구하는 과학자들과 함께 연구선을 타고 남극에서 8주를 보냈습니다. 지구 얼음의 90%가 남극 대륙 위에 있습니다.",
+   "speaker": "Ray Drongh",
+   "ad": true
+  },
+  {
+   "start": 14.3,
+   "en": "It's a place that will affect all of our futures. The planet's getting warmer, ice is melting away. Sea level rise is going to change our coastal cities.",
+   "ko": "그곳은 우리 모두의 미래에 영향을 미칠 장소입니다. 지구가 따뜻해지면서 얼음이 녹아 사라지고 있습니다. 해수면 상승은 우리의 해안 도시들을 변화시킬 것입니다.",
+   "speaker": "Ray Drongh",
+   "ad": true
+  },
+  {
+   "start": 23.1,
+   "en": "It's one thing to read about what scientists have discovered when they write papers, but it's another thing entirely to be there with them, as they're taking the measurements, as they're puzzling through these big questions.",
+   "ko": "과학자들이 논문을 쓸 때 그들이 발견한 것에 대해 읽는 것과, 그들이 측정하고 커다란 의문들을 풀어나가는 현장에 함께 있는 것은 완전히 다른 일입니다.",
+   "speaker": "Ray Drongh",
+   "ad": true
+  },
+  {
+   "start": 33.5,
+   "en": "The New York Times' mission is to cover the world, and Antarctica is one of the seven continents. It's a harder place to cover in many ways, but that's all the more reason the Times needs to find ways to do it.",
+   "ko": "뉴욕 타임스의 사명은 세상을 취재하는 것이며, 남극은 7대륙 중 하나입니다. 여러모로 취재하기 힘든 곳이지만, 그렇기에 타임스가 그 방법을 찾아야 할 이유가 더욱 분명해집니다.",
+   "speaker": "Ray Drongh",
+   "ad": true
+  },
+  {
+   "start": 44.5,
+   "en": "We want to bring you closer to the biggest stories that matter for how we all live in the world. If you'd like to support this work, you can",
+   "ko": "우리는 우리 모두가 세상에서 살아가는 방식에 중요한 가장 큰 이야기들을 여러분께 더 가까이 전해드리고 싶습니다. 이 활동을 후원하고 싶으시다면",
+   "speaker": "Ray Drongh",
+   "ad": true
+  },
+  {
+   "start": 59.7,
+   "en": "I'm Michael Barbaro. This is the Daily.",
+   "ko": "저는 마이클 바바로입니다. '더 데일리' 시작합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 64.9,
+   "en": "It's confirmed this is the hottest El Niño on record, and it is only expected to intensify in the... The El Niño that was expected to be the most severe on record has arrived.",
+   "ko": "이번 엘니뇨가 기록상 가장 뜨거운 엘니뇨인 것으로 확인되었으며, 앞으로 더욱 강화될 것으로... 기록상 가장 심각할 것으로 예상되었던 엘니뇨가 찾아왔습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 76.9,
+   "en": "Provinces across Indonesia lived under a blanket of choking smoke. Covering the region in a toxic haze.",
+   "ko": "인도네시아 전역의 주들이 숨 막히는 연기 장막 아래 놓였습니다. 이 지역 전체가 독성 연무로 뒤덮였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 84.9,
+   "en": "And from Indonesia to Peru. The Peruvian government says dozens of people have been killed in the flooding and mudslides more than half.",
+   "ko": "그리고 인도네시아에서 페루까지, 페루 정부는 홍수와 산사태로 수십 명이 사망했다고 밝혔습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 93.6,
+   "en": "To California. The California coastline will not be the same after this winter season.",
+   "ko": "캘리포니아로 넘어가 보겠습니다. 이번 겨울이 지나면 캘리포니아 해안선은 이전과 같지 않을 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 100.2,
+   "en": "It's turning the world's weather upside down in extraordinarily disruptive and destructive ways. The current El Niño is literally off our monitoring charts.",
+   "ko": "엘니뇨는 전 세계 날씨를 유례없이 혼란스럽고 파괴적인 방식으로 뒤흔들고 있습니다. 현재의 엘니뇨는 말 그대로 관측 범위를 벗어나고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 111.6,
+   "en": "We are running out of superlatives.",
+   "ko": "더 이상 표현할 최상급 형용사가 없을 정도입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 115.6,
+   "en": "Today, my colleague, climate team reporter David Gelles, takes us on a tour of its impacts and explains why it could be a harbinger of things to come.",
+   "ko": "오늘 제 동료인 기후팀 기자 데이비드 겔레스와 함께 엘니뇨의 영향력을 돌아보고, 이것이 왜 앞으로 다가올 일들의 전조가 될 수 있는지 알아보겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 131.4,
+   "en": "It's Monday, December 7th. David, welcome back to the Daily.",
+   "ko": "12월 7일 월요일입니다. 데이비드, '더 데일리'에 다시 오신 걸 환영합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 142.7,
+   "en": "Thanks for having me.",
+   "ko": "초대해 주셔서 감사합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 144.1,
+   "en": "So as you may remember, and here I'm going to use my theater trailer voice previously on the Daily, we'd told our listeners in an episode back in August that a history-making super-duper, really strong El Niño was coming, and that its impacts would be enormous.",
+   "ko": "기억하시겠지만, 지난 8월 에피소드에서 '더 데일리'는 역사에 남을 만큼 엄청나게 강력한 엘니뇨가 다가오고 있으며 그 영향이 막대할 것이라고 청취자분들께 말씀드린 바 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 162.6,
+   "en": "But that was, at the time, pretty theoretical. It was quite literally a forecast. But now...",
+   "ko": "하지만 당시 그것은 꽤 이론적인 이야기였습니다. 말 그대로 예보였죠. 하지만 지금은...",
+   "speaker": "Host"
+  },
+  {
+   "start": 169.7,
+   "en": "Oh boy, El Niño is here.",
+   "ko": "세상에, 엘니뇨가 실제로 닥쳤습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 172.9,
+   "en": "Was our prediction of its calamitousness accurate?",
+   "ko": "그것이 재앙적일 것이라는 우리의 예측이 정확했나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 178.0,
+   "en": "Spot on. Forecasters have known for a year or so that an El Niño is coming and all the major forecasting groups said this is likely to be the strongest El Niño.",
+   "ko": "정확했습니다. 예보관들은 1년 전부터 엘니뇨가 올 것을 알고 있었고, 모든 주요 예보 기관이 이번 엘니뇨가 가장 강력할 가능성이 높다고 말했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 190.6,
+   "en": "That has played out and then some.",
+   "ko": "그 예측은 현실이 되었고, 심지어 그 이상입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 193.4,
+   "en": "Well, walk us through now that it is very much here what this El Niño is actually doing.",
+   "ko": "엘니뇨가 실제로 닥친 지금, 이것이 구체적으로 어떤 영향을 주고 있는지 설명해 주시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 198.8,
+   "en": "Well, just as a reminder, El Niño is this upwelling of heat that starts in the Western tropical Pacific Ocean and all that heat starts to go into the atmosphere.",
+   "ko": "다시 한번 짚어보자면, 엘니뇨는 서태평양 열대 해역에서 시작되는 열의 용승 현상으로, 그 모든 열이 대기로 방출되기 시작하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 210.4,
+   "en": "And what happens over the next months is this cascading impact of anomalous extreme weather all over the world.",
+   "ko": "그로 인해 향후 몇 달 동안 전 세계적으로 비정상적인 극한 날씨가 연쇄적으로 발생하게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 220.1,
+   "en": "So if you want, what we could do is just sort of go on a tour and see how El Niño is affecting everywhere from Southern Africa to Central America to New York City.",
+   "ko": "원하신다면, 아프리카 남부부터 중앙아메리카, 그리고 뉴욕시까지 엘니뇨가 곳곳에 어떤 영향을 미치고 있는지 한번 둘러볼까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 231.3,
+   "en": "Yeah, where should we start that tour?",
+   "ko": "네, 그 여정을 어디서부터 시작하면 좋을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 232.6,
+   "en": "We should start in Indonesia, because that's right where this heat starts to come from, and what we saw by the end of the summer was that Indonesia was suffering from incredible drought.",
+   "ko": "인도네시아에서 시작해야 합니다. 바로 그곳에서 열이 발생하기 때문이죠. 여름이 끝날 무렵 인도네시아는 극심한 가뭄에 시달리고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 247.1,
+   "en": "And when all that vegetation dried out, a couple sparks lit a couple fires, and all of a sudden the country was on fire.",
+   "ko": "식물들이 모두 말라버렸을 때, 몇 개의 불꽃이 화재를 일으켰고 순식간에 온 나라가 불길에 휩싸였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 256.4,
+   "en": "There are millions of people exposed to toxic smoke, smoke clouds across much of Southeast Asia, and that was the first sign to a lot of close watchers that here is El Niño starting to show its force.",
+   "ko": "수백만 명의 사람들이 독성 연기에 노출되었고 연기 구름이 동남아시아 대부분을 뒤덮었습니다. 이는 관찰자들에게 엘니뇨가 위력을 드러내기 시작했다는 첫 번째 신호였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 271.4,
+   "en": "Right, and what's always a little bit confounding about El Niños is in some places it will produce catastrophic levels of rain, water, flooding, and others it will deprive those places of their normal moisture and create catastrophic droughts.",
+   "ko": "그렇죠. 엘니뇨가 당혹스러운 점은 어떤 곳에서는 재앙적인 수준의 폭우와 홍수를 일으키는 반면, 다른 곳에서는 평소의 습기를 앗아가서 끔찍한 가뭄을 만든다는 것이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 286.5,
+   "en": "That's exactly right because El Niño, it sort of scrambles weather systems. It creates situations where trade winds that usually blow east to west start blowing west to east.",
+   "ko": "정확합니다. 엘니뇨는 기상 체계를 뒤섞어버리기 때문입니다. 평소 동쪽에서 서쪽으로 부는 무역풍이 서쪽에서 동쪽으로 부는 상황을 만들기도 하죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 298.1,
+   "en": "Jet streams that typically bring moisture to certain areas are suddenly off course and that moisture is going somewhere totally different and it is causing damage everywhere we look.",
+   "ko": "특정 지역에 습기를 가져다주던 제트 기류가 갑자기 경로를 이탈하고, 그 습기가 전혀 다른 곳으로 가서 도처에 피해를 입히고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 309.6,
+   "en": "Okay, so where should we go from Indonesia?",
+   "ko": "알겠습니다. 그럼 인도네시아 다음에는 어디로 가볼까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 312.1,
+   "en": "Well, let's make our way across the Pacific Ocean to the west coast of North and South America.",
+   "ko": "태평양을 건너 남북미 대륙의 서해안으로 가보시죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 320.4,
+   "en": "Okay.",
+   "ko": "좋습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 321.2,
+   "en": "For those who may have been watching the weather just in the last couple weeks, California has been absolutely pummeled with record storms.",
+   "ko": "지난 몇 주 동안 날씨를 지켜보신 분들은 아시겠지만, 캘리포니아는 기록적인 폭풍으로 엄청난 타격을 입었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 331.8,
+   "en": "I have seen this. It's hard to miss because in Northern California, just south of San Francisco, piers have been collapsing.",
+   "ko": "저도 봤습니다. 샌프란시스코 남쪽 북부 캘리포니아에서 부두들이 무너지고 있어서 모를 수가 없더군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 342.4,
+   "en": "Oh my God, it's gone.",
+   "ko": "세상에, 사라졌어요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 343.4,
+   "en": "as 50 foot waves roar out of the ocean and slam into the coast. You go a bit further down south.",
+   "ko": "50피트 높이의 파도가 바다에서 포효하며 해안을 덮치고 있습니다. 남쪽으로 좀 더 내려가 보죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 355.9,
+   "en": "I was out on a reporting trip last month in Dana Point, California, where these beautiful idyllic homes are literally crumbling into the ocean because the tides are now so high.",
+   "ko": "지난달 캘리포니아 데이나 포인트로 취재를 나갔는데, 조수 간만의 차가 너무 커서 아름답고 목가적인 집들이 말 그대로 바다 속으로 무너져 내리고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 371.1,
+   "en": "David, I want to ask you about those West Coast waves. I watched that video of that pier getting basically swallowed into the sea and I don't quite understand and hope you do Why El Niño is producing such huge tides and waves?",
+   "ko": "데이비드, 그 서해안 파도에 대해 묻고 싶습니다. 부두가 바다에 삼켜지는 영상을 봤는데, 엘니뇨가 왜 그렇게 거대한 조수와 파도를 일으키는지 잘 이해가 안 가네요. 설명해 주실 수 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 386.6,
+   "en": "Well, there's a few things going on and it's important here to think of El Niño as sort of an amplifying factor on top of other natural systems that are also occurring right like there's obviously at one point a very high tide period.",
+   "ko": "몇 가지 요인이 작용하고 있는데, 엘니뇨를 이미 발생하고 있는 다른 자연 체계 위에 더해진 일종의 증폭 인자로 생각하는 것이 중요합니다. 분명히 조수가 매우 높은 시기가 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 398.5,
+   "en": "There are sometimes a very high-tide period, but then there are these exceptional king tides, which are a natural phenomenon.",
+   "ko": "가끔 매우 높은 만조 시기가 있지만, 거기에 '킹 타이드'라고 불리는 이례적인 대조기가 겹치는 자연 현상이 발생합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 406.1,
+   "en": "There's another thing called a Kelvin wave, which is a natural longer term rising of sea levels, which is happening to take place right now across the Pacific Ocean.",
+   "ko": "또 '켈빈 파'라는 것이 있는데, 이는 태평양 전역에서 현재 일어나고 있는 자연적이고 장기적인 해수면 상승 현상입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 417.9,
+   "en": "So now we've got a king tide, we've got a Kelvin wave, we've got El Niño, and El Niño also warms the water temperature.",
+   "ko": "그러니까 지금 킹 타이드와 켈빈 파, 그리고 엘니뇨가 겹친 상황인데, 엘니뇨는 바닷물 온도까지 높입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 426.5,
+   "en": "And something, I remember learning about this in science class, when water is warmer, it actually takes up more volume. It's something called thermal expansion.",
+   "ko": "과학 시간에 배웠던 기억이 나는데, 물은 따뜻해지면 부피가 늘어납니다. '열팽창'이라고 부르는 현상이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 438.4,
+   "en": "Like the molecules are literally pushing it further and further.",
+   "ko": "분자들이 말 그대로 물을 점점 더 밀어내는 셈이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 440.8,
+   "en": "Exactly. They're moving around and they're taking up more space. And there's something I learned in my reporting that just blew me away.",
+   "ko": "맞습니다. 분자들이 활발히 움직이며 더 많은 공간을 차지하게 되죠. 그리고 취재 중에 정말 깜짝 놀란 사실이 하나 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 448.8,
+   "en": "Off the coast of Malibu right now, the water is so warm that there are whale sharks swimming around. These are giant tropical fish that typically hang out much closer to the equator.",
+   "ko": "지금 말리부 앞바다 수온이 너무 높아서 고래상어들이 헤엄치고 있습니다. 보통 적도 근처에서 서식하는 거대 열대어들이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 461.9,
+   "en": "But the water is so warm up and down the Californian coast that bright, like truly tropical fish that you want to go scuba dive with are now in Monterey Bay, almost all the way to San Francisco.",
+   "ko": "캘리포니아 해안 수온이 너무 올라서 스쿠버 다이빙을 할 때나 볼 법한 화려한 열대어들이 몬터레이 만, 심지어 샌프란시스코 인근까지 나타나고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 474.3,
+   "en": "Wow. Since we're in California, let's stay there for a moment.",
+   "ko": "와우. 캘리포니아 이야기가 나온 김에 잠시 더 머물러 보죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 477.8,
+   "en": "And David, talk about that rainfall that just occurred in and around Los Angeles. Is that tied to El Niño?",
+   "ko": "데이비드, 최근 로스앤젤레스 주변에 내린 폭우에 대해 말씀해 주시죠. 그것도 엘니뇨와 관련이 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 485.1,
+   "en": "It sure is. Just a week ago, Los Angeles and the Southern California area was hit with this atmospheric river.",
+   "ko": "물론입니다. 불과 일주일 전, 로스앤젤레스와 남부 캘리포니아 지역은 이 '대기의 강' 현상의 영향을 받았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 493.4,
+   "en": "And that's just what we described earlier, which is that El Niño is shifting these weather patterns and it unleashed essentially a fire hose of moisture on the Los Angeles area,",
+   "ko": "앞서 설명드린 것처럼 엘니뇨가 기상 패턴을 바꾸면서 로스앤젤레스 지역에 마치 소방 호스로 들이붓는 듯한 막대한 습기를 방출했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 503.6,
+   "en": "resulting in truly catastrophic flooding that caused billions of dollars of damages, closed businesses, and the area is still recovering.",
+   "ko": "그 결과 수십억 달러의 피해와 상점 폐쇄를 초래한 재앙적인 홍수가 발생했고, 해당 지역은 여전히 복구 중입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 512.7,
+   "en": "Yeah, I think I read a month's worth of rain fell in 24 hours.",
+   "ko": "맞아요, 24시간 만에 한 달 치 비가 내렸다는 기사를 본 것 같습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 516.5,
+   "en": "In some areas, almost a year's worth of rain fell in less than 24 hours. And it's astonishing. This is what El Niño does.",
+   "ko": "일부 지역에서는 24시간도 안 되어 거의 1년 치 강우량이 쏟아졌습니다. 정말 놀라운 일이죠. 이것이 바로 엘니뇨가 하는 일입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 524.8,
+   "en": "Okay, so where should we go from the West Coast?",
+   "ko": "알겠습니다. 그럼 서해안 다음엔 어디로 가볼까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 527.5,
+   "en": "Now let's keep going south. In Ecuador, there have been catastrophic rains. I have not seen enough, frankly, on the ground reporting from there.",
+   "ko": "이제 더 남쪽으로 내려가 봅시다. 에콰도르에도 기록적인 폭우가 내렸습니다. 솔직히 그곳의 현지 보도를 충분히 확인하지는 못했습니다만.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 538.5,
+   "en": "What I've been hearing from people, I've been speaking with people there, is that there have been mudslides that have washed away towns, that there is real loss of life, real catastrophic damage to infrastructure.",
+   "ko": "그곳 사람들과 대화하며 들은 바에 따르면, 마을을 휩쓸어버린 산사태가 발생했고 인명 피해와 기반 시설에 대한 파괴적인 손실이 실제로 일어났다고 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 549.8,
+   "en": "I haven't seen it myself, so I'm eager to get there. And just south of Ecuador is the country of Peru.",
+   "ko": "직접 보지 못했기에 어서 가보고 싶네요. 에콰도르 바로 남쪽에는 페루가 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 556.5,
+   "en": "I just wrote a story about the fact that in the waters off Peru, the anchovies have simply disappeared. This is not the anchovy you put on your Caesar salad, Michael. This is the Peruvian anchoveta.",
+   "ko": "페루 앞바다에서 멸치가 완전히 사라졌다는 기사를 썼습니다. 마이클, 이건 시저 샐러드에 넣는 그 멸치가 아니라 페루의 '안초베타'입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 570.7,
+   "en": "And in a normal year, this is the single largest global commercial fishery by weight. It's a massive and normally quite sustainable fishery. Wow.",
+   "ko": "평상시에는 중량 기준으로 세계 최대의 상업 어장입니다. 규모가 엄청나고 평소에는 지속 가능한 어업이 이루어지는 곳이죠. 와.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 582.5,
+   "en": "and they are central to all sorts of global supply chains. The global supply chain for fishmeal, for fish oil, your dietary supplements, they all rely on the Peruvian anchovetta.",
+   "ko": "그리고 이 어종은 온갖 글로벌 공급망의 핵심입니다. 어분, 어유, 영양제 등의 글로벌 공급망이 모두 이 페루산 안초베타에 의존하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 594.5,
+   "en": "But this year, they're simply not there. Earlier in the year, as El Niño was getting going, the fishermen went out there. They couldn't even make 25% of their quota.",
+   "ko": "하지만 올해는 아예 보이질 않습니다. 올해 초 엘니뇨가 시작될 때 어부들이 나갔지만 쿼터의 25%도 채우지 못했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 605.9,
+   "en": "Because the water was too warm to support it.",
+   "ko": "수온이 너무 높아서 서식할 수 없었기 때문이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 608.4,
+   "en": "The water was so warm that the plankton, which the anchoveta feed on, had gone to deeper depths looking for that cooler water, the anchovetta followed the plankton down to the cooler waters, and there goes your fishing industry.",
+   "ko": "수온이 너무 올라서 안초베타의 먹이인 플랑크톤이 찬물을 찾아 더 깊은 곳으로 내려갔고, 안초베타도 플랑크톤을 따라 깊은 곳으로 가버리면서 어업 자체가 무너진 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 623.3,
+   "en": "Wow. So it's basically decimated what seems like a pillar of the Peruvian economy.",
+   "ko": "세상에. 페루 경제의 기둥과도 같은 산업이 초토화된 셈이네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 629.7,
+   "en": "The Peruvian central bank is now forecasting up to 120,000 lost jobs over the next two years, and this is a $3 billion a year industry, which is really meaningful for the country of Peru that has essentially gone for the year.",
+   "ko": "페루 중앙은행은 향후 2년간 최대 12만 개의 일자리가 사라질 것으로 전망하고 있습니다. 연간 30억 달러 규모의 이 산업이 올해 사실상 중단된 것은 페루에게 정말 큰 타격입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 645.3,
+   "en": "I mean, we're reluctant to keep asking you to go on this very, very grave tour, but I think we have an obligation to keep going.",
+   "ko": "이런 비극적인 여정을 계속해 달라고 하기가 미안할 정도지만, 계속 확인해야 할 의무가 있다고 생각합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 653.8,
+   "en": "Well, before we leave South America, I want to quickly take us to the Atacama Desert. This is a high-altitude desert in Chile. and typically at this point in the year, it is as arid as arid can be.",
+   "ko": "남미를 떠나기 전, 칠레의 아타카마 사막으로 가보겠습니다. 이곳은 고산 지대 사막으로, 평소 이맘때면 매우 건조한 곳입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 668.6,
+   "en": "But again, these anomalous rains have come, and what it did was set off what they call a super bloom. Visually it's stunning.",
+   "ko": "하지만 이번에도 비정상적인 비가 내렸고, 이른바 '슈퍼 블룸' 현상이 나타났습니다. 시각적으로는 정말 황홀하죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 676.5,
+   "en": "A super bloom.",
+   "ko": "슈퍼 블룸이라니요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 677.2,
+   "en": "A vast desert that is usually bare is alive with some of the most vibrant wildflowers you've ever seen.",
+   "ko": "보통은 메마른 광활한 사막이 지금까지 본 적 없는 가장 선명한 야생화들로 가득 찼습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 686.4,
+   "en": "Now, is that a good thing? Is that a bad thing?",
+   "ko": "그게 좋은 일일까요, 아니면 나쁜 일일까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 689.0,
+   "en": "Not for me to say. It's a strange thing. and boy, is it a visual representation of just how extremely El Niño is affecting just about all parts of this planet right now.",
+   "ko": "제가 판단할 일은 아닙니다만, 기이한 광경임은 틀림없습니다. 엘니뇨가 지금 이 지구의 거의 모든 곳에 얼마나 극단적인 영향을 미치고 있는지를 보여주는 시각적 증거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 700.4,
+   "en": "Right, I'm now having this image of kind of an upside down meteorological landscape.",
+   "ko": "그렇군요, 기상학적인 풍경이 뒤집혀버린 것 같은 이미지가 떠오릅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 705.0,
+   "en": "Yeah, well, can I use that to take us to our next destination?",
+   "ko": "맞습니다. 그럼 그 이미지를 빌려 다음 목적지로 가볼까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 707.9,
+   "en": "Yes, you may.",
+   "ko": "네, 좋습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 709.2,
+   "en": "Let's keep focusing on the foliage and go all the way across the globe to England.",
+   "ko": "식물 이야기가 나온 김에 지구 반대편 영국으로 가보겠습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 714.9,
+   "en": "Okay, so we're just saying we're just gonna skip over. We didn't, I forgot about the United States. How could I?",
+   "ko": "잠깐만요, 미국은 그냥 건너뛰는 건가요? 제가 미국을 잊고 있었네요. 어떻게 이럴 수가.",
+   "speaker": "Host"
+  },
+  {
+   "start": 719.5,
+   "en": "Do you wanna do the non-California part?",
+   "ko": "캘리포니아 외의 지역도 다루고 싶으신가요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 721.9,
+   "en": "Sure. Quickly on your way to the UK.",
+   "ko": "물론이죠. 영국으로 가는 길에 빠르게 훑어봅시다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 724.2,
+   "en": "Yeah, on our way to the UK. OK, so Florida is experiencing absolutely record rainfall for this time of year, even though Florida's a plenty wet state.",
+   "ko": "네, 영국으로 가기 전에요. 자, 플로리다는 원래 습한 지역임에도 불구하고 이맘때로는 유례없는 기록적인 폭우를 겪고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 733.5,
+   "en": "Florida is just getting pummeled week after week with torrential rainfall, causing extreme flooding up and down the coast there.",
+   "ko": "플로리다는 매주 쏟아지는 폭우로 큰 타격을 입고 있으며, 해안가를 따라 극심한 홍수가 발생하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 742.4,
+   "en": "Let's move a bit north to the northeast, where it is December, and we have not touched freezing yet. This is not the latest that New York City has gone without freezing, but we're getting close.",
+   "ko": "조금 북쪽인 북동부로 가보죠. 12월인데도 아직 영하로 떨어지지 않았습니다. 뉴욕에서 가장 늦은 기록은 아니지만, 그에 근접하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 754.3,
+   "en": "And that is indicative of what all the forecasters say is going to be a much warmer winter in the northeast and across a lot of the central northern United States as well.",
+   "ko": "이는 북동부와 미국 중북부 많은 지역에서 훨씬 따뜻한 겨울이 될 것이라는 예보관들의 말을 뒷받침하는 징조입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 765.4,
+   "en": "Right. We might be looking at one of those no-coat, no scarf, no hat kind of winters.",
+   "ko": "그렇군요. 코트나 목도리, 모자도 필요 없는 그런 겨울이 될지도 모르겠네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 769.7,
+   "en": "I mean, November was full of 60-degree days here in New York City. We haven't taken our winter coats out yet.",
+   "ko": "지난 11월 뉴욕은 화씨 60도(섭씨 15도)가 넘는 날이 많았습니다. 아직 겨울 코트를 꺼내지도 않았죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 777.6,
+   "en": "And Michael, you might appreciate this as a former retail reporter yourself. I wrote a story just recently about how across the industry winter coat sales are down because of El Niño. It's a good memory you have.",
+   "ko": "전직 유통 기자였던 마이클 당신도 공감하시겠지만, 엘니뇨 때문에 업계 전반의 겨울 코트 매출이 감소했다는 기사를 최근에 썼습니다. 기억력이 참 좋으시네요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 793.0,
+   "en": "How could I forget? I was on all the earnings calls. I'm sure you have fond memories of listening to earnings calls and combing through 10-Qs.",
+   "ko": "어떻게 잊겠어요? 모든 실적 발표 통화를 들었는걸요. 당신도 실적 발표를 듣고 공시 자료를 훑어보던 시절의 좋은 기억이 있으시겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 799.1,
+   "en": "And there, scattered across all these transcripts was guess what phrase? El Niño. El Niño. The CEOs are talking about El Niño.",
+   "ko": "그리고 모든 회의록에 등장하는 단어가 무엇이었을까요? 바로 '엘니뇨'였습니다. CEO들이 엘니뇨를 언급하고 있었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 808.2,
+   "en": "Wow. All right, we waited long enough. The United Kingdom.",
+   "ko": "와. 알겠습니다, 오래 기다렸네요. 이제 영국으로 가보죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 811.6,
+   "en": "The United Kingdom. The Chestnut Tree. Normally, essentially in hibernation, this time of year, waiting for its typical bloom in April.",
+   "ko": "영국입니다. 밤나무는 보통 이맘때면 동면 상태에 들어가 4월에 꽃을 피울 준비를 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 821.0,
+   "en": "It's so warm in England that the Chestnut trees are blooming in November. Yet another one of those just like, what is going on? It feels like the world is a little upside down right now.",
+   "ko": "그런데 영국 날씨가 너무 따뜻해서 11월에 밤나무 꽃이 피었습니다. '도대체 무슨 일이지?' 싶은 또 다른 사례죠. 지금 세상이 조금 거꾸로 돌아가고 있는 것 같습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 832.8,
+   "en": "I mean, so overall, the portrait you are creating here is of an El Niño that was forecast to be extraordinarily destructive and has very much been a kind of wrecking ball.",
+   "ko": "정리하자면, 당신이 묘사한 이번 엘니뇨는 엄청나게 파괴적일 것으로 예상되었고, 실제로도 거대한 파괴의 공처럼 작용하고 있다는 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 845.1,
+   "en": "with maybe a very small sprinkling of, you know, unexpected beauty in certain places where, you know, you're getting these blossoms. Overall, it seems to be wreaking havoc.",
+   "ko": "꽃이 피는 곳처럼 예상치 못한 아름다움이 아주 조금 섞여 있긴 하지만, 전반적으로는 대혼란을 일으키고 있는 것 같습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 856.2,
+   "en": "We don't have time, frankly, to go country by country. but what I can tell you and what we can read in our colleagues reporting is that there is drought in Zimbabwe because of El Niño.",
+   "ko": "솔직히 모든 국가를 다 살펴볼 시간은 없습니다만, 동료들의 보도에 따르면 엘니뇨 때문에 짐바브웨에는 가뭄이 들었다고 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 867.4,
+   "en": "that the sugar harvest in India has been decimated and the list goes on and on. Just to put some statistics behind that would be helpful.",
+   "ko": "인도의 설탕 수확량은 초토화되었고 이런 리스트는 끝도 없습니다. 여기에 몇 가지 통계 자료를 덧붙여 주시면 도움이 될 것 같네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 876.5,
+   "en": "Dartmouth came out with a study that estimated that the global economic losses from this El Niño could top $10 trillion.",
+   "ko": "다트머스 대학의 한 연구에 따르면 이번 엘니뇨로 인한 글로벌 경제 손실이 10조 달러를 넘을 수 있다고 추정했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 887.0,
+   "en": "Wow.",
+   "ko": "와아.",
+   "speaker": "Host"
+  },
+  {
+   "start": 887.4,
+   "en": "And $1.8 trillion of those economic losses are expected to be in the United States alone.",
+   "ko": "그 경제적 손실 중 1조 8천억 달러는 미국 한 곳에서만 발생할 것으로 예상됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 894.3,
+   "en": "Has anyone ventured a guess as to how many lives may be lost because of this El Niño?",
+   "ko": "이번 엘니뇨로 얼마나 많은 생명이 희생될지에 대한 추정치도 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 900.9,
+   "en": "Yeah, there are some estimates. The University of Chicago's Climate Impact Lab has estimated that roughly 920,000 people may die from heat-related deaths associated with this El Niño.",
+   "ko": "네, 몇 가지 추정치가 있습니다. 시카고 대학 기후 영향 연구소는 이번 엘니뇨와 관련된 온열 질환으로 약 92만 명이 사망할 수 있다고 추정했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 915.4,
+   "en": "And we should talk more about the heat. Because El Niño, as we've discussed, is characterized by this outpouring of heat from the Pacific Ocean.",
+   "ko": "그리고 열기에 대해 더 이야기해야 합니다. 엘니뇨는 우리가 논의했듯이 태평양에서 방출되는 열기가 특징이기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 926.5,
+   "en": "And what it has resulted in is a record-setting run of global heat that has turned up the temperature on planet Earth, unlike literally anything we have ever seen in the modern era.",
+   "ko": "그 결과 현대사에서 본 적 없는 기록적인 전 지구적 폭염이 이어지며 지구의 온도를 높여 놓았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 947.2,
+   "en": "Alright, we're going to talk about that record-shattering heat, right after the break. We'll bring it back.",
+   "ko": "좋습니다. 잠시 쉬어간 후에 그 기록적인 폭염에 대해 다시 이야기해 보겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 962.9,
+   "en": "Hi, it's Samantha Shea from Wirecutter, the product recommendation service from the New York Times. We know that holiday shopping can be really daunting for a lot of people.",
+   "ko": "안녕하세요, 뉴욕 타임스의 상품 추천 서비스인 와이어커터의 사만다 셰이입니다. 연말 쇼핑이 많은 분에게 부담스럽다는 걸 잘 알고 있습니다.",
+   "speaker": "Samantha Shea",
+   "ad": true
+  },
+  {
+   "start": 971.4,
+   "en": "At Wirecutter, we have a huge collection of gift guides to help you figure out what to buy for every person on your list. We test everything we recommend from an ice cream subscription to a back massager to a trio of succulents.",
+   "ko": "와이어커터에는 여러분의 리스트에 있는 모든 사람을 위한 추천 선물이 가득합니다. 아이스크림 구독 서비스부터 안마기, 다육 식물 세트까지 모든 것을 직접 테스트합니다.",
+   "speaker": "Samantha Shea",
+   "ad": true
+  },
+  {
+   "start": 984.6,
+   "en": "We believe there's a perfect gift for everyone, and Wirecutter can help you find it. Check out all our gift guides at NYTimes.com slash holiday guide.",
+   "ko": "모두를 위한 완벽한 선물이 있다고 믿으며, 와이어커터가 그것을 찾도록 도와드립니다. NYTimes.com/holidayguide에서 다양한 가이드를 확인하세요.",
+   "speaker": "Samantha Shea",
+   "ad": true
+  },
+  {
+   "start": 994.9,
+   "en": "David, you were just explaining that as El Niño carves this path of destruction throughout throughout the world, it is raising overall temperatures in record-breaking ways. Just how much is it raising those temperatures?",
+   "ko": "데이비드, 엘니뇨가 전 세계를 파괴하며 지나가는 동안 전체 온도를 기록적인 수준으로 높이고 있다고 하셨는데요. 구체적으로 얼마나 높아지고 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1010.4,
+   "en": "Well, we're speaking on Friday, and it is now the 14th day in a row that average global temperatures are more than two degrees Celsius above pre-industrial levels.",
+   "ko": "지금이 금요일인데, 전 지구 평균 기온이 산업화 이전 수준보다 섭씨 2도 이상 높은 날이 오늘로 14일째 이어지고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1026.1,
+   "en": "And I know that's a mouthful, but just to unpack it, it means that these past two weeks have been literally the warmest stretch of period in the last several thousand years on this planet.",
+   "ko": "말이 좀 복잡할 수 있는데, 쉽게 말하자면 지난 2주가 말 그대로 지난 수천 년 동안 이 지구상에서 가장 따뜻했던 기간이라는 뜻입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1045.2,
+   "en": "Wow.",
+   "ko": "와.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1045.8,
+   "en": "And certainly the very first time that we have ever seen these two-degree days strung together in this kind of consistency.",
+   "ko": "그리고 기온이 2도 이상 높은 날이 이렇게 지속적으로 이어진 것은 분명히 사상 처음 있는 일입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1056.7,
+   "en": "There have been days in the past, but only a few, and only very recently, where those average global temperatures touched two degrees.",
+   "ko": "과거에도 평균 기온이 2도에 도달한 날이 아주 드물게, 그것도 최근에만 며칠 있었을 뿐입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1065.2,
+   "en": "But now for the first time, we are in a streak of 14 days and counting where we've exceeded this threshold.",
+   "ko": "그런데 지금은 사상 처음으로 이 임계치를 넘긴 날이 14일째 계속되고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1074.1,
+   "en": "And I want to talk about that threshold because I can recall from the many episodes we did about climate change that two degrees Celsius higher than pre-industrial global temperature has a very special and specific meaning in the world of meteorology and climate.",
+   "ko": "그 임계치에 대해 이야기하고 싶은데요. 기후 변화를 다뤘던 여러 에피소드에서 봤을 때, 산업화 이전보다 기온이 2도 높다는 것은 기상학과 기후 분야에서 매우 특별하고 구체적인 의미가 있었던 것으로 기억합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1095.0,
+   "en": "Global international policy, if we can remember back 11 years now when the Paris Climate agreement was signed.",
+   "ko": "글로벌 국제 정책을 보면, 11년 전 파리 기후 협약이 체결되었을 때를 떠올려 볼 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1103.2,
+   "en": "Just about every country on Earth, including the United States, pledged to try to keep global temperatures below two degrees Celsius above pre-industrial levels, and ideally not more than 1.5 degrees Celsius.",
+   "ko": "미국을 포함한 전 세계 거의 모든 국가가 지구 온도를 산업화 이전 대비 2도 아래로, 가급적 1.5도를 넘지 않게 유지하겠다고 약속했었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1119.3,
+   "en": "The phrase was keep 1.5 alive.",
+   "ko": "그 구호가 바로 '1.5도를 지키자'였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1121.7,
+   "en": "Keep 1.5 alive. That was the mantra for the last decade in the climate community.",
+   "ko": "'1.5도를 지키자'. 지난 10년 동안 기후 학계의 주문 같은 것이었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1127.1,
+   "en": "And so you're saying for the last 14 days, we just like smashed through that, shattered it.",
+   "ko": "그런데 당신 말은 지난 14일 동안 우리가 그 기준을 완전히 무너뜨리고 박살을 냈다는 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1134.2,
+   "en": "Now it's important to note that the way they measure whether 1.5 is alive or two degrees is alive is not just on a day or a couple day time frame. It's looking at a longer duration.",
+   "ko": "물론 1.5도나 2도가 지켜지고 있는지는 하루 이틀의 기온이 아니라 더 장기적인 기간을 보고 판단한다는 점을 명심해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1147.0,
+   "en": "Nevertheless, the United Nations recently said that the world is virtually certain to cross that 1.5-degree threshold within the next couple years,",
+   "ko": "그럼에도 불구하고 최근 UN은 전 세계가 향후 몇 년 안에 1.5도 임계치를 넘을 것이 확실하다고 발표했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1158.0,
+   "en": "and many forecasters now believe that the two-degrees threshold will officially be breached, maybe even in the middle of this century.",
+   "ko": "많은 예보관은 이제 2도 임계치도 이르면 이번 세기 중반에 공식적으로 무너질 것이라고 믿고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1167.0,
+   "en": "But David, if this is, and I suspect we think it is, tied to this extremely intense El Niño, aren't the last 14 days, definitionally, an aberration from the norm, and therefore, not something we should think of as representing a climate catastrophe of it.",
+   "ko": "하지만 데이비드, 만약 이 현상이 매우 강력한 엘니뇨와 관련이 있다면, 지난 14일은 정의상 정상에서 벗어난 일시적 일탈 아닌가요? 그렇다면 이를 기후 재앙의 대표적인 모습으로 보기는 어렵지 않을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1188.4,
+   "en": "There's no question that El Niño has helped push overall global temperatures over this line. But it's important to note that that's not the only thing going on right now.",
+   "ko": "엘니뇨가 전체 지구 기온을 이 선 너머로 밀어 올리는 데 일조했다는 것은 의심의 여지가 없습니다. 하지만 지금 일어나고 있는 일이 그것뿐만이 아니라는 점이 중요합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1200.3,
+   "en": "Even before El Niño kicked in, 2026 was on track to be one of the warmest years in history. On top of that right now, we've got this really anomalous and somewhat unexplained burst of heat in the Arctic.",
+   "ko": "엘니뇨가 시작되기 전에도 2026년은 이미 역사상 가장 더운 해 중 하나가 될 것으로 예측되었습니다. 게다가 현재 북극에서는 설명하기 어려운 비정상적인 열기가 솟구치고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1216.8,
+   "en": "That's not necessarily El Niño, but again, it's these layers of effects that is now creating truly record warmth.",
+   "ko": "그것이 꼭 엘니뇨 때문은 아니지만, 이런 여러 효과가 층층이 쌓이면서 유례없는 기록적 고온을 만들어내고 있는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1225.1,
+   "en": "So El Niño is not the sole driver of this heat, and many scientists believe that when El Niño subsides, we probably will see temperatures come down a bit.",
+   "ko": "따라서 엘니뇨만이 이 폭염의 유일한 원인은 아니며, 많은 과학자는 엘니뇨가 가라앉으면 기온이 어느 정도 내려갈 것으로 보고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1236.7,
+   "en": "Nevertheless, they say this is just a preview of what we are likely to see in the years ahead.",
+   "ko": "그럼에도 불구하고 전문가들은 이것이 우리가 앞으로 보게 될 미래의 예고편일 뿐이라고 말합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1244.6,
+   "en": "Well, you're kind of circling what I think is a pretty important question that anyone listening to this conversation is going to have at this point, which is just how much the underlying warming of our planet makes an El Niño worse.",
+   "ko": "당신은 지금 이 대화를 듣는 사람이라면 누구나 가질 법한 아주 중요한 질문의 핵심을 짚고 계시네요. 바로 지구 온난화가 엘니뇨를 얼마나 더 악화시키느냐 하는 것이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1261.6,
+   "en": "a very relevant question because El Niños come pretty frequently in our world. And the debate in the scientific community rages, and there doesn't seem to be a lot of certainty about whether warming temperatures make El Niños worse. Correct?",
+   "ko": "엘니뇨는 꽤 자주 발생하니까요. 하지만 학계에서는 온난화가 엘니뇨를 더 심하게 만드는지에 대해 여전히 격렬한 논쟁 중이고, 아직 확실한 결론은 없는 것 같은데 맞나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1279.4,
+   "en": "It remains an open question. However, I think it's important to note that there have been recent studies that suggest the answer is yes.",
+   "ko": "여전히 풀리지 않은 숙제입니다. 하지만 최근 연구 결과들은 그 답이 '그렇다'라고 말하고 있다는 점에 주목해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1288.1,
+   "en": "Overall global warming is making El Niños stronger and is even making this specific El Niño stronger. So there are different ways to calculate this.",
+   "ko": "전반적인 온난화가 엘니뇨를 더 강하게 만들고 있고, 이번 엘니뇨도 더 강력하게 만들었다는 거죠. 이를 계산하는 방법은 여러 가지가 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1297.9,
+   "en": "But one way that scientists did it was by actually looking at coral records. And what they found was that over the last 50 years or so, the El Niños have been getting stronger on balance.",
+   "ko": "과학자들이 사용한 한 방법은 산호 기록을 분석하는 것이었습니다. 분석 결과 지난 50여 년 동안 엘니뇨는 대체로 점점 더 강력해졌습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1310.9,
+   "en": "And that coincides with these 50 years where the real effects of human-caused global warming have started to be felt in the atmosphere.",
+   "ko": "그리고 이 시기는 인위적인 지구 온난화의 실질적인 영향이 대기에서 느껴지기 시작한 지난 50년과 일치합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1321.4,
+   "en": "Another study just came out recently from the University of Melbourne in Australia, and they claim to have established a direct link between overall warming and this specific El Niño and its intensity.",
+   "ko": "최근 호주 멜버른 대학교에서 발표된 또 다른 연구에서는 전반적인 온난화와 이번 엘니뇨의 강도 사이에 직접적인 연관성이 있음을 입증했다고 주장했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1336.1,
+   "en": "So yes, I don't think the science is entirely settled, but on balance, there are signs that are starting to point to yes, there is absolutely a relationship.",
+   "ko": "따라서 과학적으로 완전히 정립된 것은 아니지만, 여러 징후가 '둘 사이에는 확실히 관계가 있다'는 쪽을 가리키기 시작했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1346.0,
+   "en": "Which if there is a relationship and if it becomes more and more apparent that there is, makes the idea of this as an aberration feel like it's less of an aberration.",
+   "ko": "만약 그 관계가 있고 그것이 점점 더 명확해진다면, 지금의 현상을 단순히 일시적 일탈로 보기는 더 힘들어지겠군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1357.5,
+   "en": "To bring it back to the retail CEOs, if I may, Michael?",
+   "ko": "마이클, 아까 유통업계 CEO 이야기로 다시 돌아가 볼까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1361.7,
+   "en": "Yeah.",
+   "ko": "네.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1363.4,
+   "en": "Well, this is why it came to mind because one of the astonishing things I read in all of their comments, in their calls with investors, was that they are preparing their companies for more intense and more frequent El Niños.",
+   "ko": "그 이야기가 생각난 이유는, CEO들이 투자자들과의 통화에서 한 말 중에 놀라운 사실이 있었기 때문입니다. 그들은 이미 더 강력하고 빈번한 엘니뇨에 대비해 회사를 준비시키고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1378.8,
+   "en": "So even if the science isn't settled, businesses around the world are acting like it is. That El Niño's will be more frequent, that they will be more intense.",
+   "ko": "과학적 결론이 나지 않았더라도 전 세계 기업들은 이미 결론이 난 것처럼 행동하고 있습니다. 엘니뇨가 더 자주, 더 강력해질 것이라고 보고 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1390.6,
+   "en": "and that in many people's minds, this is inescapably entangled with our warming climate. If we're going to see more and more extreme El Niños, the whole world needs to get ready.",
+   "ko": "그리고 많은 사람의 마음속에 이것이 온난화와 뗄 수 없는 관계라는 인식이 자리 잡고 있습니다. 더 극단적인 엘니뇨를 겪게 될 것이라면 온 세상이 준비를 해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1401.4,
+   "en": "Right. There's something of an irony to this moment, which is that just as this El Niño is striking, so much of the world, especially here in the United States, has decided to de-emphasize the question of climate and all the policies around it.",
+   "ko": "맞습니다. 아이러니한 것은 바로 지금 엘니뇨가 닥친 이 시점에, 미국을 비롯한 전 세계 많은 국가가 기후 문제와 관련 정책의 중요성을 낮추기로 했다는 점입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1421.6,
+   "en": "For the last two years under the Trump administration, we've seen the federal government truly turn its back on efforts to reduce emissions in this country.",
+   "ko": "지난 2년 동안 트럼프 행정부 하에서 연방 정부가 이 나라의 탄소 배출 감축 노력을 외면하는 것을 보았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1430.8,
+   "en": "We've seen the Trump administration stymie the clean energy industry, try to promote fossil fuels and pull out of international efforts to address climate change.",
+   "ko": "트럼프 행정부가 청정에너지 산업을 방해하고 화석 연료를 장려하며 기후 변화 대응을 위한 국제적 노력에서 발을 빼는 것을 보았죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1441.3,
+   "en": "On top of that, Democrats have obviously swept power in Congress. However, they did not emphasize the issue of climate on the campaign.",
+   "ko": "게다가 민주당이 의회 권력을 장악했지만, 그들 역시 선거 운동 기간에 기후 문제를 강조하지 않았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1450.2,
+   "en": "Not even a little.",
+   "ko": "전혀 그렇지 않았죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1451.3,
+   "en": "Not even a little. And in fact, we just saw Democrats and Republicans come together to pass this permitting bill.",
+   "ko": "전혀요. 실제로 최근 민주당과 공화당이 합의하여 이 허가 법안을 통과시켰습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1459.3,
+   "en": "which yes, many say will allow for the speedier construction of things like solar panels and wind farms, but is also going to enable the massive buildout of additional fossil fuel infrastructure.",
+   "ko": "태양광 패널이나 풍력 발전 단지의 빠른 건설을 돕는다는 말도 있지만, 동시에 대규모의 화석 연료 인프라를 추가로 건설할 수 있게 해주는 법안이기도 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1474.1,
+   "en": "And that's a scenario that's getting mirrored around the world. In Canada, Mark Carney, long a climate champion, is overseeing a vast buildout of Canada's natural gas infrastructure.",
+   "ko": "이런 상황은 전 세계에서 비슷하게 나타나고 있습니다. 캐나다에서는 오랜 기후 옹호론자였던 마크 카니가 천연가스 인프라의 대대적인 확장을 감독하고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1485.8,
+   "en": "I was just a couple of weeks ago in Turkey at the United Nations Climate Summit. And that event for the first time in a long time ended without any resolution.",
+   "ko": "불과 몇 주 전 터키에서 열린 UN 기후 정상 회의에 다녀왔는데, 이번 회의는 오랜만에 아무런 결의 없이 종료되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1496.9,
+   "en": "And it was because companies, and especially fossil fuel producers, could not agree on a path forward on how to address this issue that truly is affecting all of us as we can see.",
+   "ko": "기업들, 특히 화석 연료 생산자들이 우리 모두에게 영향을 미치고 있는 이 문제를 어떻게 해결할지에 대한 합의점을 찾지 못했기 때문입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1510.3,
+   "en": "Well, on that extremely unhappy note, I just want to end by acknowledging that this El Niño is not over. In fact, it still has a fair amount of road left to travel.",
+   "ko": "참으로 씁쓸한 소식이지만, 이번 엘니뇨가 아직 끝나지 않았다는 점을 짚으며 마무리해야 할 것 같습니다. 사실 아직 갈 길이 많이 남았죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1526.2,
+   "en": "So just briefly tell us where we are in the course of this El Niño and where it goes next and how prepared we are or aren't for the rest of it.",
+   "ko": "엘니뇨의 진행 과정에서 현재 우리가 어디쯤 와 있는지, 앞으로 어떻게 될지, 그리고 남은 기간에 대해 우리가 얼마나 대비되어 있는지 말씀해 주시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1537.5,
+   "en": "Well, it's not over yet. There's no question about that. The World Meteorological Organization just recently said that this El Niño is expected to peak in December or January,",
+   "ko": "아직 끝나지 않았다는 점은 확실합니다. 세계기상기구는 이번 엘니뇨가 12월이나 1월에 정점에 달할 것으로 예상한다고 최근 발표했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1550.8,
+   "en": "but emphasized that the impacts will continue well beyond that, well into 2027. And this is going to continue to scramble weather patterns, to create extreme precipitation,",
+   "ko": "하지만 그 영향은 2027년까지 훨씬 더 오래 지속될 것이라고 강조했습니다. 앞으로도 기상 패턴을 뒤흔들고 극단적인 강우를 유발할 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1563.4,
+   "en": "to create intense drought all over the world for the next many months to come. Are we prepared? I don't think anyone is prepared for this.",
+   "ko": "향후 몇 달간 전 세계에 극심한 가뭄을 일으킬 것입니다. 우리가 대비되어 있냐고요? 그 누구도 이에 대비되어 있다고 생각하지 않습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1573.8,
+   "en": "These storms are too powerful for us to fully prepare for them. El Niño as a climate phenomenon is one of the most potent forces on the planet right now.",
+   "ko": "이런 폭풍은 우리가 완전히 대비하기에는 너무나 강력합니다. 기후 현상으로서의 엘니뇨는 현재 지구상에서 가장 강력한 힘 중 하나입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1588.4,
+   "en": "And so even our best laid plans, I think, are not going to entirely prepare us for what comes next.",
+   "ko": "그래서 우리가 아무리 치밀하게 계획을 세워도 다음에 닥칠 일들에 완벽히 대처하기는 어려울 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1595.2,
+   "en": "Right, you're saying there really isn't a way to El Niño proof your community. You can do your best, but you're not gonna stop this from happening at this point.",
+   "ko": "그러니까 지역 사회를 엘니뇨로부터 완벽히 보호할 방법은 없다는 거군요. 최선을 다할 순 있겠지만 이미 벌어지는 일을 막을 수는 없다는 말씀이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1607.1,
+   "en": "We have to learn how to get through it together.",
+   "ko": "우리는 이것을 함께 헤쳐 나가는 법을 배워야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1610.1,
+   "en": "And then even when the El Niño officially ends, as I recall from previously talking about this, the next summer, the heat sticks around and we get these often record-breaking summer heatways.",
+   "ko": "그리고 엘니뇨가 공식적으로 끝나더라도, 예전에 들은 바로는 그다음 여름에도 열기가 남아 있어 기록적인 폭염이 닥치기도 한다던데요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1625.3,
+   "en": "Forecasters are watching very closely, and what they say is all that heat from El Niño that's been released from the Pacific Ocean and is now coursing through the atmosphere.",
+   "ko": "예보관들이 매우 면밀히 주시하고 있는데, 태평양에서 방출되어 대기를 떠돌고 있는 엘니뇨의 그 모든 열기가 문제라고 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1636.0,
+   "en": "Having that wrecking ball effect is gonna push up temperatures well into next year and likely make 2027 the hottest year in modern history.",
+   "ko": "그 파괴적인 효과로 내년 내내 기온이 상승할 것이며, 2027년이 현대사에서 가장 더운 해가 될 가능성이 높습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1647.8,
+   "en": "And the question I think we all need to be watching very closely is whether the next El Niño is weaker than this one. I think we should all hope so.",
+   "ko": "우리가 주의 깊게 지켜봐야 할 문제는 다음 엘니뇨가 이번보다 약할 것인가 하는 점입니다. 우리 모두 그러길 바라야겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1658.7,
+   "en": "Whether it's just as strong, we know that would be a problem. Or whether, and let's hope this is not the case, it's actually even more powerful than this one.",
+   "ko": "다음에도 이렇게 강할지, 그것도 문제겠지만, 그러지 않길 바라야겠지만 이번보다 더 강력해질지가 관건입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1671.3,
+   "en": "David, appreciate your time.",
+   "ko": "데이비드, 시간 내주셔서 감사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1674.4,
+   "en": "Thanks for having me.",
+   "ko": "불러주셔서 감사합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1680.0,
+   "en": "We'll be right back.",
+   "ko": "잠시 후 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1686.9,
+   "en": "I'm Christine Ciarcla set. And this week on The Wirecutter Show, we've got advice on how to prepare for a power outage.",
+   "ko": "안녕하세요, 크리스틴 시아클라 세트입니다. 이번 주 '와이어커터 쇼'에서는 정전에 대비하는 방법에 대한 조언을 준비했습니다.",
+   "speaker": "Christine Ciarcla set",
+   "ad": true
+  },
+  {
+   "start": 1694.1,
+   "en": "We have just seen, in covering this category, recently just so much growth in batteries, and especially in that sort of middle ground where it's bigger than a phone bank for a phone, but not quite a whole house generator.",
+   "ko": "최근 이 분야를 취재하면서 배터리 시장의 엄청난 성장을 목격했습니다. 특히 보조 배터리보다는 크지만 주택용 발전기보다는 작은 중간 크기의 제품들이 많아졌죠.",
+   "speaker": "Christine Ciarcla set",
+   "ad": true
+  },
+  {
+   "start": 1706.5,
+   "en": "Listen to The Wirecutter Show on the New York Times app, or wherever you listen to podcasts.",
+   "ko": "뉴욕 타임스 앱이나 팟캐스트 플랫폼에서 '와이어커터 쇼'를 들어보세요.",
+   "speaker": "Christine Ciarcla set",
+   "ad": true
+  },
+  {
+   "start": 1718.2,
+   "en": "Here's what else you need to know today.",
+   "ko": "오늘 전해드릴 다른 소식들입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1720.8,
+   "en": "This morning, I'm announcing that this journey of a lifetime will draw to a close and that I will not be running for reelection.",
+   "ko": "오늘 아침, 제 인생의 이 여정을 마무리하고 차기 선거에 불출마할 것임을 발표합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1734.2,
+   "en": "In a political earthquake, Senator Chuck Schumer of New York said on Sunday that he would retire from the US Senate after the 2028 election, ending a nearly three decade long career in the chamber.",
+   "ko": "정치권에 큰 파장을 일으키며, 뉴욕주의 척 슈머 상원의원이 일요일, 2028년 선거를 끝으로 상원에서 은퇴하겠다고 밝혔습니다. 이로써 약 30년에 걸친 의정 생활이 막을 내리게 됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1748.3,
+   "en": "It was a concession to a growing number of Democratic colleagues and voters who say it's time for a change at the top of the party.",
+   "ko": "이는 당 지도부의 교체가 필요하다고 말하는 민주당 동료들과 유권자들의 목소리를 수용한 결과입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1757.5,
+   "en": "This is where we pass the baton. This is where I pass the baton.",
+   "ko": "이제 바통을 넘길 때입니다. 제가 바통을 넘기겠습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1763.8,
+   "en": "Schumer's decision will touch off a fierce competition to replace him as both Senator and as Senate Majority Leader over the next two years.",
+   "ko": "슈머 의원의 결정으로 향후 2년간 그의 상원의원직과 상원 다수당 원내대표직을 물려받기 위한 치열한 경쟁이 시작될 것으로 보입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1772.3,
+   "en": "In New York, speculation immediately turned to Representative Alexandria Ocasio-Cortez, the Progressive House member, who is seen as a strong contender for Schumer's seat.",
+   "ko": "뉴욕에서는 즉각 진보 성향의 알렉산드리아 오카시오-코르테즈 하원의원이 슈머 의원의 자리를 이을 강력한 후보로 거론되고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1785.6,
+   "en": "And over the weekend, the US military executed former army psychiatrist Nidal Hasan by firing squad. The first such execution by the military since World War II.",
+   "ko": "또한 지난 주말, 미 군당국은 전직 군의관 니달 하산을 총살형으로 집행했습니다. 이는 제2차 세계대전 이후 미군에서 집행된 첫 번째 총살형입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1800.4,
+   "en": "The unusual execution was observed by two reporters who later described what they saw. A black bag was put over Nidal Hasan's head.",
+   "ko": "이 이례적인 처형 장면을 참관한 두 명의 기자가 당시 상황을 설명했습니다. 니달 하산의 머리에는 검은 가방이 씌워졌습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1811.6,
+   "en": "At no time was did he utter anything during this whole process.",
+   "ko": "전체 과정 동안 그는 단 한 마디도 내뱉지 않았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1817.2,
+   "en": "Hasan was convicted of killing 13 people at Fort Hood in Texas in 2009. The same army base where Hasan was executed on Saturday.",
+   "ko": "하산은 2009년 텍사스주 포트 후드 기지에서 13명을 살해한 혐의로 유죄 판결을 받았습니다. 토요일 처형이 집행된 곳도 바로 그 부대였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1830.0,
+   "en": "When the command was given fire, all 14 rifles appeared to be fired at the same time.",
+   "ko": "발사 명령이 내려지자, 14정의 소총이 동시에 발사되는 듯했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1843.4,
+   "en": "These episodes was produced by Alex Stern, Austa Chaturvate, Lexi Dio and Olivia Knatt. It was edited by Chris Haxsell and Devin Taylor.",
+   "ko": "이번 에피소드는 알렉스 스턴, 오스타 차투르베이트, 렉시 디오, 올리비아 내트가 제작했습니다. 편집은 크리스 핵설과 데빈 테일러가 맡았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1854.2,
+   "en": "contains music by Dan Powell, and was engineered We are the first to hear Violissa Moxley. Our theme music is by Wonderly.",
+   "ko": "댄 파월의 음악이 포함되었으며, 엔지니어링은 비올리사 목슬리가 담당했습니다. 테마 음악은 원더리(Wonderly)의 작품입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1872.0,
+   "en": "That's it for the day. I'm Michael Barbaro. See you tomorrow.",
+   "ko": "오늘 소식은 여기까지입니다. 저는 마이클 바바로입니다. 내일 뵙겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1883.4,
+   "en": "I'm Gilbert Cruz. And this week on the Book Review Podcast, we are revealing our 10 best books of 2026.",
+   "ko": "안녕하세요, 길버트 크루즈입니다. 이번 주 '북 리뷰' 팟캐스트에서는 2026년 최고의 도서 10권을 발표합니다.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  },
+  {
+   "start": 1890.1,
+   "en": "I think this is the first book in our years of voting that had unanimous votes behind it. This is a maximalist's delight.",
+   "ko": "수년간의 투표 중 만장일치로 선정된 첫 번째 책인 것 같습니다. 그야말로 맥시멀리스트를 위한 즐거움이죠.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  },
+  {
+   "start": 1897.5,
+   "en": "I mean, there's violent psychopathic hitmen. There are suitcases full of cash. There's six-year-olds having a knife fight in the apartment kitchen.",
+   "ko": "제 말은, 폭력적인 사이코패스 암살자가 등장하고, 현금이 가득 든 가방이 나오며, 아파트 주방에서 칼싸움을 벌이는 6살 아이들이 나온다는 뜻입니다.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  },
+  {
+   "start": 1905.6,
+   "en": "Listen to the book review wherever you get your podcast.",
+   "ko": "팟캐스트를 이용하시는 곳 어디에서나 '북 리뷰'를 들어보세요.",
+   "speaker": "Gilbert Cruz",
+   "ad": true
+  }
+ ]
+}
