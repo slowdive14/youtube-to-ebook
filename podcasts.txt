@@ -5,14 +5,10 @@
 # read (then this list is used as is). One RSS feed per line.
 
 https://feeds.simplecast.com/kwWc0lhf   # Hidden Brain
-https://feeds.megaphone.fm/hubermanlab   # Huberman Lab
-https://feeds.megaphone.fm/feelbetterlivemore   # Feel Better, Live More
 https://esl.culips.com/feed/podcast/   # Culips Everyday English
-https://feeds.megaphone.fm/LI1683199352   # The Next Big Idea
-https://feeds.megaphone.fm/SIXMSB5088139739   # Modern Wisdom
 https://www.abc.net.au/feeds/2888650/podcast.xml   # All In The Mind
-https://feeds.megaphone.fm/GBLL2287897073   # The One You Feed
 https://feeds.megaphone.fm/AMERICANPSYCHOLOGICALASSOCIATION9933181801   # Speaking of Psychology
 https://feeds.simplecast.com/Y8lFbOT4   # Freakonomics Radio
 https://feeds.simplecast.com/54nAGcIl   # The Daily
 https://feeds.simplecast.com/UCwaTX1J   # The Mel Robbins Podcast
+https://feeds.npr.org/510333/podcast.xml   # Throughline
