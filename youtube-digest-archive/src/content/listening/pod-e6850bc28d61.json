@@ -1,0 +1,1672 @@
+{
+ "id": "pod-e6850bc28d61",
+ "title": "Why Owning Things Feels Different in a Digital World with Dr. Carey Morewedge",
+ "show": "The Happiness Lab with Dr. Laurie Santos",
+ "channel": "Pushkin Industries",
+ "videoUrl": "",
+ "audioUrl": "https://pdrl.fm/e76c46/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/567137d1-a3c4-4b75-93f1-b51801811093/audio.mp3?utm_source=Podcast&in_playlist=d623ef0b-3fee-4c26-b815-ae32006cd739",
+ "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/567137d1-a3c4-4b75-93f1-b51801811093/image.jpg?t=1796600650&size=Large",
+ "duration": 2757,
+ "releaseDate": "2026-12-07T08:00:00.000Z",
+ "addedAt": "2026-12-09",
+ "segments": [
+  {
+   "start": 0.0,
+   "en": "This is an iHeart podcast. Guaranteed human. Pushkin.",
+   "ko": "이것은 iHeart 팟캐스트입니다. 사람이 직접 만들었습니다. 푸시킨입니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 16.3,
+   "en": "Hey, happiness lab listeners. We have now entered, as alleged, by a very famous Andy Williams song, The Most Wonderful Time of the Year.",
+   "ko": "안녕하세요, 해피니스 랩 청취자 여러분. 앤디 윌리엄스의 아주 유명한 노래 가사처럼, 이제 '연중 가장 멋진 시기'에 접어들었습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 25.1,
+   "en": "That famous song mentions parties for hosting and marshmallows for toasting, but somehow the lyrics leave out the other parts of this so-called wonderful time of the year.",
+   "ko": "그 유명한 노래는 파티를 열고 마시멜로를 굽는 것을 언급하지만, 가사에는 소위 이 '멋진 시기'의 다른 부분들이 어쩐지 빠져 있습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 33.9,
+   "en": "Like the fact that my inbox is overflowing with emails pressuring me to buy the latest gadget while it's on some holiday sale, where that my social media feeds are filled to the brim with articles about the best gift to get for that hard-to-buy person, which somehow only serves to stress me out about the whole presence thing.",
+   "ko": "제 편지함은 휴일 세일 기간에 최신 가전제품을 사라고 압박하는 이메일로 넘쳐나고, 소셜 미디어 피드는 선물을 고르기 어려운 사람을 위한 최고의 선물에 대한 기사로 가득 차 있는데, 이는 왠지 선물 문제로 저를 스트레스받게 할 뿐입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 50.8,
+   "en": "For better or for worse, the holiday season is a time that gets me thinking a lot about stuff. The stuff I own, the stuff I should be buying for people, how much stuff is really worth, and since I'm feeling very stuff-obsessed these days, I thought, why not use this podcast to do a bit more of a deep dive into how our minds think about possessions, and what we might be getting wrong about all the physical things that fill our lives.",
+   "ko": "좋든 싫든 휴가철은 물건에 대해 많은 생각을 하게 하는 시기입니다. 내가 가진 물건, 사람들에게 사줘야 할 물건, 물건의 진정한 가치 등이죠. 요즘 물건에 아주 집착하고 있어서, 이번 팟캐스트를 통해 우리 마음이 소유물에 대해 어떻게 생각하는지, 그리고 우리 삶을 채우는 모든 물리적인 것들에 대해 우리가 무엇을 오해하고 있는지 좀 더 깊이 파헤쳐 보기로 했습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 72.6,
+   "en": "And to help me out on my stuff deep dive, I've decided to tag in one of my favorite academic experts.",
+   "ko": "물건에 대한 심층 탐구를 도와주기 위해 제가 가장 좋아하는 학술 전문가 중 한 명을 초대하기로 했습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 78.8,
+   "en": "I'm Carey Morewedge. I'm a psychologist for the last 20 years. I've studied ownership.",
+   "ko": "저는 캐리 모어웨지입니다. 심리학자로서 지난 20년 동안 소유권에 대해 연구해 왔습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 82.9,
+   "en": "How owning a thing changes it, and how owning a thing changes us.",
+   "ko": "물건을 소유하는 것이 어떻게 그 물건을 변화시키는지, 그리고 물건을 소유하는 것이 어떻게 우리를 변화시키는지 말이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 87.4,
+   "en": "Psychologist Carey Morewedge is a professor of marketing at Boston University's Questrom School of Business. Carey's an expert on the biases that shape our decision-making in increasingly technology-driven world.",
+   "ko": "심리학자 캐리 모어웨지는 보스턴 대학교 퀘스트롬 경영대학원의 마케팅 교수입니다. 캐리는 점점 더 기술 중심적으로 변해가는 세상에서 우리의 의사 결정을 형성하는 편향에 관한 전문가입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 99.5,
+   "en": "He's also the author of an upcoming book which I absolutely adored, called Possessions, how we think about our stuff and ourselves as we own less and use more.",
+   "ko": "그는 또한 제가 정말 좋아했던 곧 출간될 '소유물: 소유는 줄이고 사용은 늘리면서 물건과 우리 자신에 대해 생각하는 법'이라는 책의 저자이기도 합니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 108.8,
+   "en": "Carey's recent work has been showing something kind of fascinating when it comes to physical stuff. Our relationship to our possessions seems to be changing, and he worries that those changes might be affecting our happiness more than we think.",
+   "ko": "캐리의 최근 연구는 물리적인 물건과 관련하여 꽤 흥미로운 점을 보여주고 있습니다. 우리의 소유물과의 관계가 변하고 있는 것으로 보이며, 그는 이러한 변화가 우리가 생각하는 것보다 우리의 행복에 더 많은 영향을 미칠 수 있다고 걱정합니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 120.9,
+   "en": "Our minds are constantly telling us what to do to be happy. But what if our minds are wrong?",
+   "ko": "우리의 마음은 행복해지기 위해 무엇을 해야 하는지 끊임없이 말해줍니다. 하지만 만약 우리 마음이 틀렸다면 어떨까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 129.2,
+   "en": "What if our minds are lying to us, leading us away from what will really make us happy? The good news is that understanding the science of the mind can point us all back in the right direction.",
+   "ko": "우리 마음이 우리에게 거짓말을 해서 우리를 진정으로 행복하게 해주는 것에서 멀어지게 하고 있다면 어떨까요? 다행인 점은 마음의 과학을 이해하면 우리 모두를 다시 올바른 방향으로 이끌 수 있다는 것입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 139.1,
+   "en": "You're listening to the Happiness Lab with Dr. Laurie Santos.",
+   "ko": "로리 산토스 박사와 함께하는 해피니스 랩을 듣고 계십니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 146.4,
+   "en": "So your new book focuses specifically on this domain of making decisions when it comes to our possessions. How did you first get excited about studying possessions and ownership?",
+   "ko": "선생님의 새 책은 특히 소유물에 관한 의사 결정을 내리는 영역에 초점을 맞추고 있습니다. 소유물과 소유권 연구에 처음 관심을 갖게 된 계기는 무엇인가요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 156.0,
+   "en": "It was back in graduate school and I was really interested in this phenomena called loss aversion and loss aversion is the idea that losing a thing hurts more than getting it.",
+   "ko": "대학원 시절이었는데, '손실 회피'라는 현상에 정말 관심이 많았습니다. 손실 회피란 어떤 물건을 잃는 고통이 그것을 얻는 기쁨보다 더 크다는 개념입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 167.4,
+   "en": "So if I lose $5 that hurts me more than it feels good to get $5. And then I started to think there are lots of things that I like just because I have them and that got me really interested in seeing how much of our value is from the frame that that we adopt.",
+   "ko": "예를 들어, 5달러를 잃는 것은 5달러를 얻을 때의 기쁨보다 더 크게 고통스럽죠. 그러다 단지 가지고 있다는 이유만으로 좋아하는 것들이 많다는 생각을 하게 되었고, 우리가 부여하는 가치 중 얼마나 많은 부분이 우리가 채택한 틀에서 비롯되는지 알아보는 데 흥미를 느끼게 되었습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 182.9,
+   "en": "Are we thinking about things from the perspective of a seller losing a thing and a buyer gaining it? Versus how much do we like things just because we own them? Because something is mine.",
+   "ko": "우리가 물건을 잃는 판매자의 관점과 얻는 구매자의 관점에서 생각하고 있는 것일까요? 아니면 단순히 내 것이기 때문에, 즉 소유하고 있다는 이유만으로 그 물건을 얼마나 좋아하는 것일까요?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 192.6,
+   "en": "And so you talked about this idea of this thing being mine and you use that term really powerfully in the book. Like you've argued that there's a special psychological sense that comes with mine that's really important.",
+   "ko": "그래서 어떤 것이 '내 것'이라는 아이디어에 대해 말씀하셨고, 책에서도 그 용어를 아주 강력하게 사용하셨습니다. '내 것'이라는 말에는 정말 중요한 특별한 심리적 감각이 수반된다고 주장하셨죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 203.4,
+   "en": "How would you define this idea of mine psychologically?",
+   "ko": "'내 것'이라는 개념을 심리학적으로 어떻게 정의하시겠습니까?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 206.3,
+   "en": "When we think about ownership, there are legal and psychological definitions. A legal definition hinges on property rights.",
+   "ko": "소유권에 대해 생각할 때 법적 정의와 심리적 정의가 있습니다. 법적 정의는 재산권에 달려 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 213.4,
+   "en": "So can you use a thing? Can you control who uses it? Can you sell or profit from it? Can you trade it?",
+   "ko": "즉, 그 물건을 사용할 수 있는가? 누가 사용할지 통제할 수 있는가? 그것을 팔거나 이익을 얻을 수 있는가? 교환할 수 있는가 하는 점이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 220.6,
+   "en": "Can you destroy it? Can you transfer rights? So if I own a house, I can do all those kinds of things to it.",
+   "ko": "파괴할 수 있는가? 권리를 양도할 수 있는가? 집을 소유하고 있다면 그 집에 대해 이런 모든 일을 할 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 227.6,
+   "en": "When we think about psychological ownership, it's not about those property rights, but it's really about whether or not a thing feels mine.",
+   "ko": "심리적 소유권을 생각할 때 그것은 그런 재산권에 관한 것이 아니라, 어떤 물건이 정말 내 것처럼 느껴지는지에 관한 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 234.8,
+   "en": "Do I feel like there's a connection between me and the object? and do I see myself in the object and the object in me?",
+   "ko": "나와 그 물체 사이에 연결 고리가 있다고 느껴지는가? 그리고 그 물체 속에서 나를 보고, 내 속에서 그 물체를 보고 있는가 하는 점입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 243.2,
+   "en": "You can see mine everywhere. So you can see mine across the lifespan.",
+   "ko": "'내 것'이라는 감각은 어디에서나 볼 수 있습니다. 일생 전반에 걸쳐 볼 수 있죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 247.0,
+   "en": "So if I look at my kids, I can see they get attached to these random sticks that they find in the park and wanna take home. It one differentiates these sticks.",
+   "ko": "제 아이들을 보면 공원에서 찾은 무작위 나뭇가지들에 애착을 느끼고 집으로 가져가고 싶어 하는 것을 볼 수 있습니다. 그 나뭇가지들을 하나하나 구분하죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 255.4,
+   "en": "I have no idea, but when they pick up a stick, it becomes special and we can see mine at home and at work.",
+   "ko": "저는 잘 모르겠지만, 아이들이 나뭇가지를 집어 드는 순간 그것은 특별해집니다. 그리고 집에서도, 직장에서도 '내 것'이라는 감각을 볼 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 262.8,
+   "en": "We can see mine in the difficulty that people feel when they have to downsize and move into smaller homes, and the idea is that you and your colleagues have at work.",
+   "ko": "살림을 줄여 더 작은 집으로 이사해야 할 때 사람들이 느끼는 어려움이나, 직장에서 여러분과 동료들이 갖는 아이디어에서도 '내 것'이라는 감각을 볼 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 274.2,
+   "en": "So this all sounds great, right? This idea that we're kind of going around coding some things as mine, whether that's a stick or a home or an idea or so on.",
+   "ko": "정말 흥미롭네요, 그렇죠? 나뭇가지든 집이든 아이디어든 간에 우리가 어떤 것들을 '내 것'이라고 코딩하며 돌아다닌다는 생각 말이죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 282.4,
+   "en": "But you've argued that we start to display really interesting irrationalities when something becomes mine. Give me some examples there.",
+   "ko": "하지만 어떤 것이 '내 것'이 되었을 때 우리가 정말 흥미로운 비합리성을 보이기 시작한다고 주장하셨습니다. 몇 가지 예를 들어 주시겠어요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 289.6,
+   "en": "Yeah, so the key example is we take half of a group of people and we randomly give that half a mug or a lottery ticket or some other kind of small good.",
+   "ko": "네, 핵심적인 예로 한 집단의 절반을 택해 그들에게 머그컵이나 복권, 혹은 다른 종류의 작은 물건을 무작위로 나눠줍니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 301.2,
+   "en": "We ask, what's the least you'd be willing to sell it for? So I have like a mug and you ask me, how much Lori would you be willing to sell that mug for?",
+   "ko": "그러고는 그것을 팔 의향이 있는 최소 금액이 얼마인지 묻습니다. 제가 머그컵을 가지고 있다면, 저에게 '로리, 그 머그컵을 얼마에 팔겠어요?'라고 묻는 식이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 308.2,
+   "en": "Right, like what's the least you'd be willing to accept? And then I ask the other group, what's the most you'd be willing to pay to buy it?",
+   "ko": "그러니까, 최소한 어느 정도 금액이면 받겠느냐는 거죠. 그런 다음 다른 그룹에게는 그것을 사기 위해 지불할 의향이 있는 최대 금액을 묻습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 316.0,
+   "en": "So just think about it, these aren't things that you picked. You've had them for maybe 30 seconds.",
+   "ko": "생각해 보세요, 이건 여러분이 고른 물건도 아닙니다. 가진 지 한 30초 정도밖에 안 됐죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 322.7,
+   "en": "When we look and compare the selling and buying prices, sellers tend to ask for about two times as much as buyers are willing to pay.",
+   "ko": "판매 가격과 구매 가격을 비교해 보면, 판매자는 구매자가 지불하려는 금액보다 보통 약 두 배 정도 더 높은 금액을 요구하는 경향이 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 332.4,
+   "en": "For example, if we look at mug prices, sellers are usually asking for something like $4.30 for a mug, but buyers won't pay more than $2 to acquire them.",
+   "ko": "예를 들어 머그컵 가격을 보면 판매자는 보통 머그컵 하나에 4달러 30센트 정도를 요구하지만, 구매자는 그것을 사기 위해 2달러 이상을 지불하려 하지 않습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 342.9,
+   "en": "So we see an endowment effect. It's kind of this magical wand that if you give something to someone, they think it's better and they also like it more.",
+   "ko": "여기서 '소유 효과'를 볼 수 있습니다. 누군가에게 무언가를 주면 그 사람이 그것을 더 좋게 생각하고 더 좋아하게 되는 마법의 지팡이 같은 것이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 353.6,
+   "en": "So you don't have to use selling and buying. You can do trading kinds of examples.",
+   "ko": "판매와 구매 예시만 들 필요는 없습니다. 교환하는 방식의 예도 들 수 있죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 358.7,
+   "en": "For example, if I give you a chocolate bar and I ask you, do you want to trade it for a mug, you're much more likely to keep that chocolate bar than if I ask you to pick between mug and chocolate.",
+   "ko": "예를 들어, 제가 초콜릿 바를 주고 머그컵과 바꿀 것인지 묻는다면, 처음부터 머그컵과 초콜릿 중 하나를 고르라고 했을 때보다 그 초콜릿 바를 그대로 간직할 가능성이 훨씬 높습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 370.5,
+   "en": "Which might sound like just because that's chocolate and I'm a big fan of chocolate. So it's like, of course, I'm going to keep the chocolate bar over the mug.",
+   "ko": "그건 그냥 제가 초콜릿을 아주 좋아해서 그런 것처럼 들릴 수도 있겠네요. 당연히 머그컵보다는 초콜릿 바를 갖겠죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 375.6,
+   "en": "But your idea, of course, is that if you gave me the mug, I'd say the same thing about the chocolate.",
+   "ko": "하지만 선생님의 생각은 제가 머그컵을 받았다면 초콜릿에 대해서도 똑같이 말했을 거라는 거죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 379.2,
+   "en": "Exactly. Now all of a sudden, Mugg's just seem awesome.",
+   "ko": "정확합니다. 이제 갑자기 머그컵이 멋져 보이게 되는 겁니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 381.6,
+   "en": "There's this classic study by Jack Knetsch, and he has three conditions. One, you pick mug or chocolate, and it's about 50-50.",
+   "ko": "잭 네치의 고전적인 연구가 있는데, 세 가지 조건이 있습니다. 첫째, 머그컵이나 초콜릿 중 하나를 고르는 경우인데, 비율이 거의 50대 50입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 389.3,
+   "en": "The next one is people get chocolate, and they say, do you want to trade for a mug? 90% keep the chocolate.",
+   "ko": "다음은 사람들에게 초콜릿을 주고 머그컵으로 바꿀 것인지 묻는 경우입니다. 90%가 초콜릿을 유지합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 397.2,
+   "en": "The third group are given a mug, and they say, you want to keep the mug or trade for chocolate, and 90% of people keep the mug.",
+   "ko": "세 번째 그룹은 머그컵을 받고 머그컵을 가질지 초콜릿으로 바꿀지 묻는데, 90%의 사람들이 머그컵을 유지합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 404.2,
+   "en": "So the controls, the people who are choosing between mug and chocolate, give us a sense of is one of these obviously better than the other and the answer is no.",
+   "ko": "따라서 대조군, 즉 머그컵과 초콜릿 중 하나를 선택하는 사람들을 통해 둘 중 하나가 객관적으로 더 나은지를 알 수 있는데, 답은 '아니오'입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 414.8,
+   "en": "And then these other conditions give us a sense of how ownership changes your preferences. And it has this magic effect where you're bumping up how many people want to have that thing on both sides.",
+   "ko": "그리고 다른 조건들은 소유권이 어떻게 선호도를 바꾸는지 보여줍니다. 소유권은 양쪽 모두에서 그 물건을 원하는 사람들의 수를 늘려주는 마법 같은 효과가 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 428.4,
+   "en": "And so this may sound silly when we're talking about $2 extra for a mug that is yours versus someone else's. But in your book, you talk about all these examples of enormous amounts of money.",
+   "ko": "자신의 머그컵에 남의 것보다 2달러를 더 매기는 게 우스꽝스럽게 들릴 수도 있습니다. 하지만 책에서는 엄청난 액수의 돈이 걸린 사례들도 말씀하셨죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 439.0,
+   "en": "Yeah, I was looking for examples out in the world, and I was just blown away by the situation in Australia. So let me just set the stage for you because it's really wild.",
+   "ko": "네, 세상 밖의 사례를 찾다가 호주의 상황을 보고 정말 깜짝 놀랐습니다. 정말 말도 안 되는 일이라 배경 설명을 좀 해드릴게요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 449.8,
+   "en": "So this family, the Zammits, buys a house in 2008 outside of Sydney, Australia, on Hamilton Road in a place called the Ponds.",
+   "ko": "자밋이라는 가족이 2008년에 호주 시드니 외곽 더 폰즈라는 곳의 해밀턴 로드에 집을 샀습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 460.1,
+   "en": "And so the time it's basically farmland. There's a few houses, some cottages, really sparsely populated.",
+   "ko": "당시 그곳은 기본적으로 농지였습니다. 집이 몇 채 있고 별장도 좀 있었지만 인구 밀도가 아주 낮았죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 467.2,
+   "en": "And over time, this area gets tracked for development because Sydney is a growing Metropolis and developers basically built up this entire development around the Zammits' home.",
+   "ko": "시간이 흐르면서 시드니가 성장하는 대도시가 되자 이 지역은 개발 대상이 되었고, 개발업자들은 기본적으로 자밋 가족의 집 주변에 이 전체 단지를 건설했습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 481.8,
+   "en": "Now, they have like very unusual landscaping. So they have a lawn that is about 200,000 square meters and it's all lawn. There's not a tree on it, right?",
+   "ko": "그런데 이들은 매우 특이한 조경을 가지고 있습니다. 약 20만 평방미터의 잔디밭이 있는데, 전부 잔디뿐입니다. 나무 한 그루 없죠, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 492.2,
+   "en": "And it takes their son two hours to mow it with a tractor, which he does regularly, right? But this house has become a green island in this sea of McMansions.",
+   "ko": "아들이 정기적으로 트랙터로 잔디를 깎는 데 두 시간이 걸립니다. 하지만 이 집은 거대한 고급 주택들 바다 한가운데에 있는 초록색 섬이 되었습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 503.3,
+   "en": "And what that means is that were developers to buy the house and turn it into these homes nearby. Each of these houses nearby is selling for like 1.2 to 1.5 million dollars.",
+   "ko": "그 말은 개발업자들이 그 집을 사서 주변처럼 집들을 짓게 된다는 뜻입니다. 인근 집들은 각각 120만 달러에서 150만 달러 정도에 팔리고 있거든요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 515.2,
+   "en": "So they've offered the Zammits money time after time to sell their house. And the current asking price or the current offer was about 60 million in Australian dollars.",
+   "ko": "그래서 개발업자들은 자밋 가족에게 집을 팔라고 계속 돈을 제안했습니다. 현재 제시된 가격, 즉 최근의 제안가는 호주 달러로 약 6,000만 달러였습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 526.1,
+   "en": "And the Zammits keep on saying no, right? And every time the price goes up, someone posts the story on Reddit.",
+   "ko": "그런데 자밋 가족은 계속 거절하고 있습니다. 가격이 오를 때마다 누군가 레딧에 그 이야기를 올리죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 534.0,
+   "en": "And when it hit $50 million, like 3,000 people commented. And of those 3,000 people who commented, about 700 took a stand, most people are saying, take the money, right?",
+   "ko": "가격이 5,000만 달러에 도달했을 때 약 3,000명이 댓글을 달았습니다. 댓글을 단 3,000명 중 약 700명이 의견을 냈는데, 대부분은 '돈을 받아라'라고 말하고 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 546.2,
+   "en": "$50 million, like there's no way you would choose that house for $50 million. But once you own it, that house can become priceless.",
+   "ko": "5,000만 달러라니, 5,000만 달러를 준다고 하면 그 집을 택할 사람은 아무도 없을 겁니다. 하지만 일단 소유하고 나면, 그 집은 값을 매길 수 없는 존재가 됩니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 554.3,
+   "en": "You're not just selling the house, you're selling part of yourself in that way too. And so when we look at the Zammits, everybody on Reddit that looked at the Zammits clearly thought they were being irrational.",
+   "ko": "단순히 집을 파는 것이 아니라, 어떤 면에서는 자신의 일부를 파는 것이기도 하니까요. 그래서 레딧에서 자밋 가족을 본 모든 사람은 분명 그들이 비합리적이라고 생각했습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 564.2,
+   "en": "It's like, what is their problem? Why aren't they not taking $50 million?",
+   "ko": "대체 문제가 뭐야? 왜 5,000만 달러를 안 받는 거지? 이런 식이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 567.7,
+   "en": "But you've argued that there's some interesting logic to this bias that we have when things become mine, that we might not be being as irrational psychologically as it looks from the surface. What do you mean?",
+   "ko": "하지만 선생님은 물건이 '내 것'이 되었을 때 우리가 갖게 되는 이 편향에 흥미로운 논리가 있다고 주장하셨습니다. 겉으로 보기만큼 심리적으로 비합리적인 것은 아닐 수도 있다는 거죠. 어떤 의미인가요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 577.2,
+   "en": "From an economic standpoint, it makes no sense for them to keep that house, right?",
+   "ko": "경제적인 관점에서 보면 그들이 그 집을 유지하는 것은 전혀 말이 안 됩니다, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 584.1,
+   "en": "They could have a house on a beach somewhere. They could have a house in the mountains. They could buy a ship and travel the world, right? That is life changing money for them and their whole family.",
+   "ko": "어딘가 해변에 집을 가질 수도 있고, 산속에 집을 가질 수도 있습니다. 배를 사서 전 세계를 여행할 수도 있죠. 그들과 가족 전체의 인생을 바꿀 수 있는 돈입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 595.5,
+   "en": "But from a psychological perspective, that's the house where they raised their kids. That's the house where they live their life.",
+   "ko": "하지만 심리적인 관점에서 보면, 그 집은 그들이 아이들을 키운 집입니다. 그들의 삶이 깃든 집이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 602.0,
+   "en": "They may not want to live in a different house. And there are many like other good psychological reasons for why we should want to keep what we own.",
+   "ko": "그들은 다른 집에서 살고 싶지 않을 수도 있습니다. 우리가 소유한 것을 지키고 싶어 하는 데에는 이처럼 타당한 심리적 이유가 많이 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 610.2,
+   "en": "that kind of attachment gives us a lot of pleasure and meaning.",
+   "ko": "그런 애착은 우리에게 큰 즐거움과 의미를 줍니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 615.5,
+   "en": "So one of the interesting things you found with this sense of mine is that it both changes the object we own and it also changes us.",
+   "ko": "이 '내 것'이라는 감각에 대해 발견하신 흥미로운 점 중 하나는, 그것이 우리가 소유한 물건을 변화시킬 뿐만 아니라 우리 자신도 변화시킨다는 것입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 623.1,
+   "en": "What are some examples of us owning a thing, changing that thing to become more like us over time?",
+   "ko": "물건을 소유함으로써 시간이 지남에 따라 그 물건이 우리를 더 닮게 변하는 사례에는 어떤 것들이 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 629.7,
+   "en": "So the underlying psychology of this is that there's a attachment between yourself and the objects, right? And over time, that association builds up and becomes stronger.",
+   "ko": "이것의 근본적인 심리는 자신과 물건 사이에 애착이 존재한다는 것입니다. 시간이 지남에 따라 그 연관성이 쌓이고 더 강력해지죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 641.8,
+   "en": "And so things that you see in yourself, you see in the object and things that you see in the object, you see in yourself. Maybe I buy a car, right? And it's the car that I drive around every day.",
+   "ko": "그래서 당신 자신에게서 보는 모습을 물건에서도 보게 되고, 물건에서 보는 모습을 자신에게서도 보게 됩니다. 제가 차를 샀다고 가정해 봅시다. 매일 타고 다니는 차 말이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 655.2,
+   "en": "And so at first, it just feels like a car. But then what happens when I take my child home from the hospital in that car after they're born, right?",
+   "ko": "처음에는 그냥 자동차처럼 느껴집니다. 하지만 아이가 태어난 후 그 차에 태워 병원에서 집으로 데려왔을 때 어떤 일이 벌어질까요?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 663.2,
+   "en": "That memory becomes linked to the object. And so it becomes part of that identity as a parent.",
+   "ko": "그 기억이 물건과 연결됩니다. 그래서 부모로서의 정체성의 일부가 되는 것이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 669.4,
+   "en": "And those kinds of cues or identity markers get built up in these objects and sometimes make the most mundane objects really special.",
+   "ko": "그런 단서나 정체성의 표식들이 이 물건들에 쌓여가고, 때로는 가장 평범한 물건을 아주 특별하게 만듭니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 679.4,
+   "en": "And that also shows why a person from the outside wouldn't know that. To you, it looks like a t-shirt that is beat up and you would pay no money for it.",
+   "ko": "또한 외부인이 그것을 알 수 없는 이유이기도 합니다. 당신에게는 낡아서 돈을 주고는 절대 사지 않을 티셔츠처럼 보일 수 있죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 687.0,
+   "en": "But to me, I'm like, that's the t-shirt when I first went to college and I slept in that shirt for three years.",
+   "ko": "하지만 저에게는 대학에 처음 갔을 때 입었던 티셔츠이고 3년 동안이나 입고 잤던 옷입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 693.0,
+   "en": "and in some ways an object that gets more memories for us might wind up looking more beat up and not so valuable to somebody else.",
+   "ko": "어떤 면에서는 우리에게 더 많은 추억이 담긴 물건일수록 더 낡아 보이고 다른 사람에게는 가치 없게 보일 수도 있겠네요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 700.7,
+   "en": "Oh, totally. And one of the most fascinating examples of this is when people immigrate from one country to another.",
+   "ko": "오, 전적으로 그렇습니다. 이것의 가장 매력적인 사례 중 하나는 사람들이 한 나라에서 다른 나라로 이민을 갈 때입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 706.7,
+   "en": "So a lot of the kinds of most mundane things that were present in their old culture that just seemed like everyday things, and it could be like a tin of matches or a lamp.",
+   "ko": "예전 문화에서 아주 평범하고 일상적이었던 많은 물건들, 이를테면 성냥갑이나 램프 같은 것들이 있을 수 있죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 717.8,
+   "en": "If they bring it to their new home, that often becomes a bridge to their old identity. And so often our identities get bundled up in these things and the identity kind of gets captured in it as well.",
+   "ko": "그것들을 새 집으로 가져오면 종종 옛 정체성으로 이어주는 다리 역할을 합니다. 이처럼 우리의 정체성은 이런 물건들과 묶여 있으며, 정체성이 그 안에 담기게 되기도 합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 731.4,
+   "en": "And so things that we own get changed when we own them. But you've also found this reverse effect that owning something can change us. What are some examples of that?",
+   "ko": "우리가 소유한 물건은 소유함에 따라 변하는군요. 하지만 선생님은 무언가를 소유하는 것이 우리를 변화시킬 수 있다는 역효과도 발견하셨습니다. 그 사례로는 무엇이 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 740.8,
+   "en": "Well, this is a little political, but I give you a really strong example of it, just to show you how powerful this effect can be.",
+   "ko": "조금 정치적일 수 있지만, 이 효과가 얼마나 강력한지 보여드리기 위해 아주 확실한 예를 들어보겠습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 747.7,
+   "en": "So imagine someone gives you a MAGA hat. And I think that if you put that hat on, you would have a strong reaction regardless of your political orientation because it is a very powerful identity marker.",
+   "ko": "누군가 당신에게 'MAGA(미국을 다시 위대하게)' 모자를 줬다고 상상해 보세요. 당신의 정치적 성향과 관계없이 그 모자를 쓰면 강력한 반응을 보일 것입니다. 그것은 매우 강력한 정체성 표식이기 때문이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 763.0,
+   "en": "And that kind of marker shows you how powerfully possessions can change identities, both in the eyes of your peers and in the eyes of yourself. And you can see this too.",
+   "ko": "그런 표식은 소유물이 동료의 시선과 자신의 시선 모두에서 정체성을 얼마나 강력하게 변화시킬 수 있는지 보여줍니다. 이런 현상을 우리 주변에서도 볼 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 778.6,
+   "en": "I see this in Cambridge all the time. So I live in Cambridge, Massachusetts. It's one of the most progressive places in America.",
+   "ko": "저는 케임브리지에서 이런 모습을 항상 봅니다. 제가 살고 있는 매사추세츠주 케임브리지는 미국에서 가장 진보적인 곳 중 하나입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 785.9,
+   "en": "And, you know, when electric cars first came out, Cambridge was like at the vanguard of buying these. And so there were like Teslas everywhere.",
+   "ko": "전기차가 처음 나왔을 때 케임브리지는 그것을 사는 데 앞장섰습니다. 그래서 사방에 테슬라가 깔려 있었죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 796.6,
+   "en": "Once Elon Musk bought Twitter and started sharing his political views with the rest of us, right, many people in there found that there was a discomfort, a conflict between the identity of the CEO of the car that they were driving and the sort of virtue signal that their car had initially been intended to be.",
+   "ko": "일론 머스크가 트위터를 인수하고 정치적 견해를 밝히기 시작하자, 그곳의 많은 사람은 자신이 운전하는 차 회사의 CEO의 정체성과 원래 그 차가 의도했던 도덕적 신호 사이에 불편함과 갈등이 있음을 깨달았습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 818.6,
+   "en": "And so you see all these stickers on the back of these cars, right? Declaring explicitly that they don't support Elon Musk, and it's interesting.",
+   "ko": "그래서 이 자동차들 뒷면에 일론 머스크를 지지하지 않는다고 명시적으로 선언하는 스티커들이 붙어 있는 것을 볼 수 있는데, 참 흥미롭습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 827.7,
+   "en": "They certainly feel conflicted about the meaning of the car for themselves, and they perceive their entire community to be drawing inferences about themselves based on their possessions.",
+   "ko": "그들은 확실히 자동차가 자신에게 갖는 의미에 대해 갈등을 느끼고 있으며, 전체 공동체가 자신의 소유물을 바탕으로 자신에 대해 추론하고 있다고 인식합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 839.8,
+   "en": "That's so interesting because living in Boston, like you, I've seen this also as well with Red Sox hats.",
+   "ko": "정말 흥미롭네요. 저도 선생님처럼 보스턴에 살면서 레드삭스 모자에서도 그런 현상을 봤거든요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 846.2,
+   "en": "So the old school Red Sox hat was a Red Sox hat, as you might remember.",
+   "ko": "기억하시겠지만, 예전의 레드삭스 모자는 그냥 레드삭스 모자였습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 850.1,
+   "en": "And you don't see any of them anymore, not necessarily just because the Red Sox have changed the branding, but because I I think in Boston, this very liberal city where the Red Sox fans tend to live, there are also lots of non-Maga fans and the idea is the Red Boston Red Sox hat is so close to the MAGA hat that I think a lot of Bostonian liberal Bostonians were like, yeah, I don't want the Red Sox anymore, it's too close.",
+   "ko": "이제는 그런 모자를 볼 수 없습니다. 레드삭스가 브랜딩을 바꿔서라기보다, 레드삭스 팬들이 주로 사는 매우 자유주의적인 도시인 보스턴에는 반-MAGA 성향의 사람들도 많기 때문이라고 생각합니다. 보스턴 레드삭스 모자가 MAGA 모자와 너무 비슷해 보여서 많은 자유주의 보스턴 사람들이 '레드삭스 모자는 이제 싫어, 너무 비슷해'라고 생각한 것 같습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 871.1,
+   "en": "You've also talked about how we use our possessions a lot like this that we treat them like signaling devices. What are signaling devices and how does that work?",
+   "ko": "선생님은 우리가 소유물을 신호 장치처럼 다루며 사용한다는 말씀도 하셨습니다. 신호 장치란 무엇이며 어떻게 작동하나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 878.2,
+   "en": "So there is a long literature on the idea of social identity And that is that we have different kinds of roles and groups in our social world.",
+   "ko": "사회적 정체성이라는 개념에 대한 오랜 문헌이 있습니다. 우리 사회 세계에는 다양한 역할과 집단이 있다는 것이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 887.2,
+   "en": "And the idea by identity signaling is that we often do things or buy things to indicate the social groups to which we belong.",
+   "ko": "정체성 신호의 개념은 우리가 자신이 속한 사회적 집단을 나타내기 위해 특정한 일을 하거나 물건을 산다는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 896.2,
+   "en": "And these could be things like your age or your gender or your culture or your sexuality, your political orientation, your geography, your social status.",
+   "ko": "이것은 연령, 성별, 문화, 성적 지향, 정치적 성향, 지리적 위치, 사회적 지위 같은 것들이 될 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 906.6,
+   "en": "And so folks in marketing and the behavioral sciences have done a lot of work in this space. And the idea is that we really use possessions to signal identity on two dimensions.",
+   "ko": "그래서 마케팅과 행동 과학 분야의 사람들이 이 영역에서 많은 연구를 해왔습니다. 우리는 기본적으로 두 가지 차원에서 정체성을 알리기 위해 소유물을 사용합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 918.3,
+   "en": "So, we would use vertical kinds of signals to show our social status in society. Like, I'm higher than you, or I'm not so high as you. Right.",
+   "ko": "우선, 사회에서의 사회적 지위를 보여주기 위해 '내가 너보다 높다' 혹은 '내가 그리 높지 않다'와 같은 수직적인 신호를 사용합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 927.1,
+   "en": "And it is not just to other people. It could be to ourself. And so, an example of that would be like a $20-Erewhon shake.",
+   "ko": "다른 사람뿐만 아니라 자신에게 보낼 수도 있습니다. 그 예로 에레혼의 20달러짜리 쉐이크를 들 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 934.7,
+   "en": "This grocery store in Los Angeles is charging like $20 for shakes. It's not that expensive, but because proportionally to what a smoothie normally costs, it's so ridiculous that it becomes a status symbol.",
+   "ko": "로스앤젤레스의 이 식료품점은 쉐이크 한 잔에 20달러 정도를 받습니다. 그 자체로 엄청나게 비싼 건 아니지만, 일반적인 스무디 가격에 비하면 너무 터무니없어서 지위의 상징이 됩니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 948.5,
+   "en": "And so it's signaling that I have so much disposable income I can spend $20 on a shake.",
+   "ko": "쉐이크 한 잔에 20달러를 쓸 수 있을 정도로 가처분 소득이 많다는 것을 알리는 셈이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 953.7,
+   "en": "The other dimension that possessions can signal is on a horizontal plane. And that's more calling back to traditional traditional social psychology, where you think about us and them.",
+   "ko": "소유물이 보낼 수 있는 또 다른 차원은 수평적 평면입니다. 이것은 우리와 그들을 생각하는 전통적인 사회 심리학에 더 가깝습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 965.5,
+   "en": "So a Red Sox hat might be worn by a billionaire in Boston or by your barista Dunkin', but it's not about the money, right?",
+   "ko": "보스턴의 억만장자나 던킨의 바리스타가 레드삭스 모자를 쓸 수도 있지만, 이건 돈 문제가 아닙니다, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 974.7,
+   "en": "They're both claiming to be from Boston. It's not a status play. It's indicating who's in my in-group and who's in my out-group.",
+   "ko": "둘 다 보스턴 출신임을 주장하는 것입니다. 지위 과시가 아니라, 누가 내 내집단에 있고 누가 외집단에 있는지를 나타내는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 983.7,
+   "en": "It's time for a quick break, but when I return, Carrie and I will explore what technological and legal changes to ownership are doing to our psychological sense of ownership.",
+   "ko": "잠시 쉬어가겠습니다. 돌아오면 캐리와 저는 소유권의 기술적, 법적 변화가 우리의 심리적 소유감에 어떤 영향을 미치고 있는지 알아보겠습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 993.0,
+   "en": "And why all that matters for our happiness more than we think. The Happiness Lab will be right back.",
+   "ko": "그리고 왜 그 모든 것이 우리가 생각하는 것보다 우리의 행복에 더 중요한지에 대해서도요. 해피니스 랩은 곧 돌아옵니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1004.9,
+   "en": "And so our possessions are doing a lot for us. They're signaling, they're sort of allowing us to connect with our memories over time.",
+   "ko": "이처럼 우리의 소유물은 우리를 위해 많은 일을 합니다. 신호를 보내기도 하고, 시간이 흐르면서 추억과 연결되게 해주기도 하죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1011.2,
+   "en": "The sense of mine seems to do something important for us. But that raises this interesting question, which is like, what are the features of possession that allow us to get this sense of mine?",
+   "ko": "'내 것'이라는 감각은 우리에게 중요한 역할을 하는 것 같습니다. 하지만 여기서 흥미로운 의문이 생깁니다. 소유물의 어떤 특징이 우리에게 '내 것'이라는 감각을 갖게 할까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1019.6,
+   "en": "What do we sort of lock onto? And one of the things you've talked about that seems to matter for our possessions getting this sense of mind. is that we're talking about like a physical possession.",
+   "ko": "우리는 무엇에 고정될까요? 소유물이 이러한 감각을 갖게 하는 데 중요해 보이는 요소 중 하나로 말씀하신 것이 물리적 소유물이라는 점입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1029.4,
+   "en": "Like there's some physicality to the object in question. Why is physicality so important for the psychological sense of mine?",
+   "ko": "해당 물체에 어떤 물리적 특성이 있다는 것이죠. 심리적인 '내 것'이라는 감각에 물리적 특성이 왜 그렇게 중요한가요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1036.6,
+   "en": "Okay, so there are three determinants of mine that have been explored extensively. And a lot of them overlap with how the law decides possessions as well.",
+   "ko": "좋습니다. 광범위하게 연구된 '내 것'의 세 가지 결정 요인이 있습니다. 그중 상당 부분은 법이 소유물을 판결하는 방식과도 겹칩니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1047.2,
+   "en": "And the first one really gets at that phrase where you say that possession is nine-tenths of the law. And the basic idea is that if you control a thing, you feel like it's mine.",
+   "ko": "첫 번째는 '점유가 법의 9할'이라는 문구와 관련이 있습니다. 기본 개념은 당신이 어떤 물건을 통제하면 그것이 내 것처럼 느껴진다는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1059.6,
+   "en": "And you can see that in the world around us. So, for example, if you go to a store and you can try on the clothes and feel them, that creates a stronger sense of mine or connection to the clothing than if you're buying them online.",
+   "ko": "우리 주변에서도 이를 볼 수 있습니다. 예를 들어, 가게에 가서 옷을 직접 입어보고 만져보면 온라인으로 살 때보다 옷에 대한 강한 소유감이나 연결 고리가 생깁니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1074.6,
+   "en": "Or if you go to a car dealership, one of the reasons why they give you the keys and let you take a free test drive is because that kind of control over the car and that connection to the car is more likely to make a sale than just describing amazing things about the car.",
+   "ko": "자동차 대리점에 갔을 때 키를 주며 무료 시승을 하게 하는 이유 중 하나도 자동차에 대한 그러한 통제력과 연결감이 자동차의 장점을 설명하는 것보다 판매로 이어질 가능성이 더 높기 때문입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1090.2,
+   "en": "So controlling a thing makes you feel like it's mine. It's easier to feel like you have that kind of control when you have some kind of physical interaction with a good.",
+   "ko": "따라서 물건을 통제하는 것이 '내 것'이라는 느낌을 갖게 합니다. 물건과 물리적인 상호 작용을 할 때 그런 통제력을 가지고 있다고 느끼기 더 쉽습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1099.2,
+   "en": "So that was number one, physical control over the thing. What's number two of the three that caused the sense of mine?",
+   "ko": "그게 첫 번째인 물건에 대한 물리적 통제력이었군요. '내 것'이라는 감각을 일으키는 세 가지 중 두 번째는 무엇인가요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1104.8,
+   "en": "The next one is investing some of yourself or your resources and things. If something is something that you created, you feel that's yours.",
+   "ko": "다음은 자신이나 자신의 자원을 어떤 것에 투자하는 것입니다. 당신이 만든 것이라면 그것이 당신의 것이라고 느낍니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1114.4,
+   "en": "And for example, Leonardo da Vinci's Mona Lisa is in the Louvre. It's owned by the French people, but we still think of it as Leonardo's Mona Lisa.",
+   "ko": "예를 들어, 레오나르도 다 빈치의 모나리자는 루브르 박물관에 있고 프랑스 국민의 소유이지만, 우리는 여전히 그것을 '레오나르도의 모나리자'라고 생각합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1122.8,
+   "en": "It's not the French people's Mona Lisa, right? So they have legal ownership, but he created it.",
+   "ko": "프랑스 국민의 모나리자가 아니죠, 그렇죠? 그들은 법적 소유권을 가졌지만, 그것을 만든 사람은 그였으니까요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1128.5,
+   "en": "You can see that in these beautiful experiments done by Mike Norton and Daniel Mochon and Dan Ariely, where they bring people in to make origami cranes.",
+   "ko": "마이크 노튼, 다니엘 모촌, 댄 애리얼리가 수행한 멋진 실험에서도 이를 볼 수 있는데, 사람들을 불러 종이학을 접게 하는 실험입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1136.9,
+   "en": "So there are three conditions to the experiment. In one condition, you're evaluating how much you'd pay for your crane. You're bidding on your crane.",
+   "ko": "실험에는 세 가지 조건이 있습니다. 첫 번째 조건에서는 자신이 접은 학에 얼마를 낼 것인지 평가하며 입찰을 합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1147.6,
+   "en": "And my guess is I probably couldn't even pick my crane out of a lineup objectively, because it's like my crane looks like all these other cranes that are made in the room.",
+   "ko": "객관적으로는 방에서 만들어진 다른 학들과 비슷해 보여서 제 학을 골라내지도 못하겠지만요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1154.8,
+   "en": "Right, but I tell you this is your crane, and I've done this in my classes, and so people bid on their crane, they bid about a quarter.",
+   "ko": "맞아요, 하지만 이게 당신의 학이라고 알려주면, 제 수업에서도 해봤는데 사람들은 자신의 학에 약 25센트를 입찰합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1161.6,
+   "en": "Most people are willing to say, like I'll take my crane home for a quarter. The next condition is you're bidding on the cranes made by your classmates and your crane to you might look like crumpled paper, but it's yours.",
+   "ko": "대부분 25센트를 내고 자기 학을 집에 가져가겠다고 합니다. 다음 조건은 반 친구들이 만든 학에 입찰하는 것인데, 당신의 학이 구겨진 종이처럼 보일지라도 그것은 당신의 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1175.2,
+   "en": "Your classmates cranes look like crumpled paper and they're not yours, so you're not willing to pay anything for your classmates' cranes.",
+   "ko": "친구들의 학도 구겨진 종이처럼 보이지만 당신 것이 아니기 때문에, 친구들의 학에는 한 푼도 내지 않으려 합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1182.6,
+   "en": "And then the third condition are these beautiful cranes made by expert origami folders. And how much are people willing to pay for those? What do you think?",
+   "ko": "그리고 세 번째 조건은 종이접기 전문가들이 만든 아름다운 학들입니다. 사람들은 그것에 얼마를 내려고 할까요? 어떻게 생각하세요?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1191.4,
+   "en": "My guess is not very much.",
+   "ko": "제 생각엔 그리 많지 않을 것 같아요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1192.5,
+   "en": "about a quarter, right? So the best crane out there, you're willing to pay a quarter. Your crane is nowhere near that crane, right? But you made it, and so you're willing to pay a quarter.",
+   "ko": "약 25센트입니다, 그렇죠? 세상에서 제일 잘 만든 학에 25센트를 낼 의향이 있는 거죠. 당신의 학은 그 수준에 비할 바가 못 되지만, 당신이 만들었기 때문에 똑같이 25센트를 내는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1204.9,
+   "en": "And you see this all the time. So the craziest thing in marketing, or one of the craziest things in marketing is like how much people are willing to pay for things that they make.",
+   "ko": "이런 현상은 늘 일어납니다. 마케팅에서 가장 놀라운 일 중 하나는 사람들이 자신이 직접 만든 것에 얼마나 기꺼이 돈을 지불하는가 하는 점입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1214.3,
+   "en": "Blue Apron has two meal plans. One is a chef makes the whole meal for you. it gets delivered and you just put in the oven.",
+   "ko": "블루 에이프런에는 두 가지 식사 플랜이 있습니다. 하나는 셰프가 요리를 다 해서 배달해주면 오븐에 넣기만 하면 되는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1222.5,
+   "en": "The other meal plan is they send you the ingredients, they send you instructions. you get the little mini thing of balsamic vinegar, et cetera, et cetera.",
+   "ko": "다른 플랜은 식재료와 조리법을 보내주는 것입니다. 작은 발사믹 식초 같은 것들도 함께 오죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1231.9,
+   "en": "Yeah, it's beautiful, right? But you have to spend time putting all of that together and cooking it.",
+   "ko": "네, 근사하네요, 그렇죠? 하지만 그걸 다 조합해서 요리하는 데 시간을 써야 하잖아요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1238.2,
+   "en": "And you would think that you have to do so much more labor for that. So the price should be lower, but the price is the same.",
+   "ko": "노동력이 훨씬 더 많이 들어가니까 가격이 더 낮아야 한다고 생각하겠지만, 가격은 똑같습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1245.7,
+   "en": "Cause they know that you feel like you made something, you feel like that meal is special.",
+   "ko": "직접 무언가를 만들었다는 느낌이 그 식사를 특별하게 만든다는 걸 그들이 알기 때문입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1249.8,
+   "en": "If you put all those ingredients together, it doesn't feel like your dinner that you made for your friends, your loved ones, if you're just popping it in the oven.",
+   "ko": "그냥 오븐에 넣기만 한다면 친구나 사랑하는 사람들을 위해 직접 만든 저녁 식사라는 느낌이 들지 않겠죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1260.1,
+   "en": "And so this effect actually has a funny name in the literature. It's called the Ikea effect. After, of course, putting together all of your furniture, right?",
+   "ko": "그래서 이 효과는 문헌에서 재미있는 이름을 가지고 있습니다. '이케아 효과'라고 불리죠. 가구를 직접 조립하는 것에서 따온 말입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1268.4,
+   "en": "You go down to this giant store, you have some meatballs and maybe some princess cake, and then go buy a couple of lights that you don't need.",
+   "ko": "거대한 매장에 가서 미트볼이랑 프린세스 케이크 같은 걸 먹고, 필요하지도 않은 조명 몇 개를 삽니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1276.4,
+   "en": "and get some furniture and then you come home and make it and it's just plywood furniture, but people love it because they made it.",
+   "ko": "그러고는 가구를 사 와서 조립하는데, 그냥 합판 가구일 뿐이지만 직접 만들었기 때문에 사람들은 그것을 아주 좋아합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1285.6,
+   "en": "So that was thing number two of the three things that kind of go with this idea of mine. We're putting our own effort into something. What's number three?",
+   "ko": "그게 '내 것'이라는 개념과 관련된 세 가지 중 두 번째인 '자신의 노력을 쏟는 것'이었군요. 세 번째는 무엇인가요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1292.6,
+   "en": "Yeah, so in addition to feeling like you control it and feeling like you're investing resources, the third one is what we would call familiarity.",
+   "ko": "네, 통제하고 있다고 느끼는 것과 자원을 투자하는 것에 더해 세 번째는 우리가 '친숙함'이라고 부르는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1301.7,
+   "en": "And I think of that more as like the strength of the association that builds up between you and the thing. And so the things that you tend to own longer, there's more of a connection between you and them.",
+   "ko": "저는 그것을 당신과 물건 사이에 쌓이는 연관성의 강도라고 생각합니다. 따라서 더 오래 소유할수록 당신과 물건 사이의 연결 고리가 더 커지게 됩니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1315.0,
+   "en": "And so you can see this in people's attachment to stuff that they've never used. So let's say that you have a box from your previous move in the basement.",
+   "ko": "사용하지 않는 물건에 대한 사람들의 애착에서도 이를 볼 수 있습니다. 지하실에 예전에 이사 올 때 가져온 상자가 하나 있다고 가정해 보죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1325.7,
+   "en": "Okay, it's like you're looking into my basement right now. It's very embarrassing.",
+   "ko": "네, 지금 제 지하실을 들여다보고 계신 것 같네요. 정말 부끄럽습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1329.4,
+   "en": "You don't know what's in the box. It could be wrapping paper, right? It could be a moldy donut, but you still are going to move that box to your next home, even though you've never opened it.",
+   "ko": "상자 안에 뭐가 들었는지도 모르잖아요. 포장지일 수도 있고 곰팡이 핀 도넛일 수도 있지만, 한 번도 열어보지 않았음에도 다음 집으로 이사할 때 그 상자를 또 가져갈 겁니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1341.4,
+   "en": "I feel very called out right now. So what's some of the evidence that just the time we spend with objects changes our perception of how much we're attached to them?",
+   "ko": "지금 제 정곡을 찔린 기분이네요. 단순히 물건과 함께 보낸 시간이 애착 정도에 대한 인식을 변화시킨다는 증거는 무엇인가요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1349.8,
+   "en": "One of the most interesting ones is this Reb and Connolly study, and basically they're comparing legal ownership and psychological ownership.",
+   "ko": "가장 흥미로운 연구 중 하나는 렙과 코널리의 연구인데, 기본적으로 법적 소유권과 심리적 소유권을 비교합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1357.8,
+   "en": "It's a little complicated, so let's walk through all the pieces. So one thing that they do is they give some people a thing, like a mug or a pencil, and they basically say, how much is it worth to you?",
+   "ko": "조금 복잡하니 단계별로 살펴보죠. 우선 사람들에게 머그컵이나 연필 같은 물건을 주고 그게 자신에게 얼마의 가치가 있는지 묻습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1373.1,
+   "en": "And they evaluate it right away. And they have another group of people who just see this thing initially and they ask, how much is it worth to you right away? And you get an endowment effect there.",
+   "ko": "그러고는 바로 평가하게 하죠. 다른 그룹에게는 처음에 물건을 보여주기만 하고 즉시 가치를 묻습니다. 거기서 소유 효과가 나타납니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1382.3,
+   "en": "So people like the thing that they own more than people who don't own it. But they also compare these two groups to another set of groups where people are given the thing and own it for like half an hour, where people just sit with the thing for half an hour.",
+   "ko": "소유한 사람은 그렇지 않은 사람보다 그 물건을 더 좋아합니다. 하지만 이 두 그룹을 물건을 받고 30분 동안 소유하거나 그냥 물건과 함께 30분 동안 앉아 있었던 또 다른 그룹들과 비교합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1401.9,
+   "en": "So there again, people who own the thing like it more, but the key difference then is people who who just sat with the thing for half an hour in their physical possession versus people who just legally owned it.",
+   "ko": "거기서도 소유한 사람이 더 좋아하지만, 핵심적인 차이는 물건을 물리적으로 점유한 채 30분 동안 앉아 있었던 사람들과 단순히 법적으로만 소유했던 사람들의 차이입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1414.5,
+   "en": "What you see is that people actually feel more ownership and like it more if they possessed it without owning it for a longer period of time than if they just owned it.",
+   "ko": "결과를 보면, 단순히 소유만 한 경우보다 소유하지 않았더라도 더 긴 시간 동안 점유했을 때 사람들이 더 많은 소유감을 느끼고 더 좋아한다는 것을 알 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1425.3,
+   "en": "You can see that time really has a big effect on our connection to these kinds of things, even in these limited laboratory settings.",
+   "ko": "이런 제한된 실험 환경에서도 시간이 물건과의 연결에 큰 영향을 미친다는 것을 알 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1433.4,
+   "en": "So you can see this kind of behavior in curious things that your friends and family do, where there are things that they don't use anymore, that they hold on to forever.",
+   "ko": "친구들이나 가족들이 더 이상 쓰지 않는 물건들을 영원히 붙잡고 있는 기묘한 행동에서도 이런 모습을 볼 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1442.7,
+   "en": "And whether it's like an old New Yorker magazine that you're never going to read, right? Or the textbook from your college is outdated and has no value anymore, right? It still feels painful to give those things away or to recycle them.",
+   "ko": "절대 읽지 않을 오래된 뉴요커 잡지나, 이제는 낡아서 가치도 없는 대학 전공 서적 같은 것들 말이죠. 그런 것들을 버리거나 재활용하는 것도 여전히 고통스럽게 느껴집니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1455.8,
+   "en": "And so those are things that increase the sense of mine. But in your last example, you mentioned one of the things that doesn't, which is this idea of legal ownership.",
+   "ko": "그런 것들이 '내 것'이라는 감각을 높여주는군요. 하지만 마지막 예에서 그렇지 않은 것 중 하나로 법적 소유권이라는 개념을 언급하셨습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1463.8,
+   "en": "And that study, the people were told, hey, you own this. If they didn't spend time with it, it doesn't work.",
+   "ko": "그 연구에서 사람들은 '이건 당신 겁니다'라는 말을 들었지만, 그것과 시간을 보내지 않으면 효과가 없었습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1467.9,
+   "en": "So it seems like the real thing that matters for a court case, like if I was to get sued over or whether something was really my possession or not, that seems to not enter into our psychological sense of mind.",
+   "ko": "법정 소송, 즉 제가 고소를 당하거나 어떤 것이 정말 제 소유인지 아닌지를 가릴 때 중요한 실질적인 것들은 우리의 심리적인 '내 것'이라는 감각에는 영향을 주지 않는 것 같네요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1478.5,
+   "en": "I think they're really related. And I think of psychological ownership as almost being an intuitive form of legal ownership.",
+   "ko": "저는 그것들이 깊이 연관되어 있다고 생각합니다. 심리적 소유권은 거의 법적 소유권의 직관적인 형태라고 봅니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1485.6,
+   "en": "In many cases, legal ownership is really fuzzy. Take, for example, what happens when you sign an agreement to use a social media site? You're posting your photos.",
+   "ko": "많은 경우 법적 소유권은 정말 모호합니다. 소셜 미디어 사이트 이용 약관에 동의할 때를 예로 들어보죠. 당신은 사진을 올립니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1499.8,
+   "en": "You're posting your videos. What did you sign? No one knows, right? Apple's user agreement is longer than Macbeth.",
+   "ko": "동영상도 올리죠. 당신이 무엇에 서명했는지 아무도 모릅니다. 애플의 사용자 약관은 맥베스보다 길거든요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1508.2,
+   "en": "So none of us have any idea of the rights that we're giving away. And so we kind of use this sense of mind to navigate a lot of the kinds of confusing ownership situations that we have in our everyday life.",
+   "ko": "우리 중 누구도 자신이 어떤 권리를 포기하고 있는지 모릅니다. 그래서 우리는 일상에서 겪는 혼란스러운 소유 상황을 헤쳐 나가기 위해 이런 '내 것'이라는 감각을 사용합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1522.2,
+   "en": "And for example, most people think if they buy the digital copy of my book that they will own it in the same way as if they bought the physical copy of my book.",
+   "ko": "예를 들어, 대부분의 사람은 제 책의 디지털 사본을 사면 종이책을 샀을 때와 똑같이 소유하게 될 것이라고 생각합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1532.8,
+   "en": "But digital books are basically a long-term lease. You just buy access rights.",
+   "ko": "하지만 디지털 서적은 기본적으로 장기 임대입니다. 접근 권한을 사는 것뿐이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1537.2,
+   "en": "And the crazy thing in that space is that if there's a problem with that book from the platform, they can change or delete it.",
+   "ko": "게다가 놀라운 점은 플랫폼에 그 책과 관련된 문제가 생기면 그들이 책을 수정하거나 삭제할 수도 있다는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1546.7,
+   "en": "So Amazon, for example, in 2009 deleted 1984, the George Orwell novel, off of Kindle users' libraries because there was a copyright issue with the version they purchased, right?",
+   "ko": "예를 들어 아마존은 2009년에 킨들 사용자들이 구매한 조지 오웰의 소설 '1984' 버전에 저작권 문제가 있다는 이유로 라이브러리에서 삭제했습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1559.9,
+   "en": "So you bought 1984, you've been reading it, you highlighted it, you're like, yeah. You're learning the concepts in it, you know things are looking a little like 1984 and then bam. It's gone",
+   "ko": "'1984'를 사서 읽고 하이라이트도 치면서 내용을 익히고 있었는데, 세상이 좀 '1984'처럼 돌아가는 것 같다고 느끼는 순간 갑자기 사라져 버린 거군요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1571.1,
+   "en": "And so the current world is changing how we think of possessions You open the book with this quote from the World Economic Forum this prediction that they put forward about possessions and that sort of stuff",
+   "ko": "현재의 세상은 소유물에 대한 우리의 생각을 바꾸고 있습니다. 선생님은 세계 경제 포럼의 인용구, 즉 소유물에 대해 그들이 내놓은 예측으로 책을 시작하셨죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1581.2,
+   "en": "What was that prediction",
+   "ko": "그 예측은 무엇이었나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1582.6,
+   "en": "so in 2016 the World Economic Forum released a statement that by 2030, you'll own nothing and be happy and this touched a a nerve with many people, and it also was the source of relief for others.",
+   "ko": "2016년에 세계 경제 포럼은 2030년이 되면 아무것도 소유하지 않게 되지만 행복할 것이라는 성명을 발표했습니다. 이는 많은 사람의 심기를 건드렸지만, 다른 이들에게는 안도감을 주기도 했죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1597.0,
+   "en": "And the basic idea there underlying it is that the way that software has evolved, where we buy a subscription to something that sits in a cloud, was super successful.",
+   "ko": "그 바탕이 되는 기본 아이디어는 클라우드에 있는 무언가에 대한 구독권을 사는 방식의 소프트웨어 진화가 매우 성공적이었다는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1611.8,
+   "en": "Like a lot of the services that we use online now are cloud-based services, and we buy subscriptions to them. And what a lot of businesses are doing and testing is the extent to which they can take that kind of as a service model and apply it to the rest of our life.",
+   "ko": "현재 우리가 온라인에서 사용하는 많은 서비스는 클라우드 기반이며 구독권을 구매합니다. 많은 기업은 이러한 '서비스형(as a service)' 모델을 우리 삶의 나머지 부분에 얼마나 적용할 수 있을지 실험하고 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1628.9,
+   "en": "You can think about this concept as life is a service that rather than owning things rather than acquiring what we would call private ownership, which would be the whole bundle of rights that you get, property rights that you would get when you buy a thing.",
+   "ko": "이 개념을 '서비스로서의 삶'이라고 생각할 수 있습니다. 물건을 소유하고 우리가 흔히 사적 소유권이라 부르는, 즉 물건을 샀을 때 얻는 모든 권리 묶음을 획득하는 대신 말이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1644.4,
+   "en": "So those property rights would be like, you can access it, I can decide, can you access it? I can profit from it, I can sell it, I can trade it, I can modify it, I can pass rights on to you, or I can destroy it.",
+   "ko": "그런 재산권은 접근 권한, 접근 여부 결정권, 수익 창출권, 판매권, 교환권, 수정권, 권리 양도권, 파괴권 같은 것들입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1660.9,
+   "en": "And that kind of bundle typically comes with something that you own, as you might say under the law, like private ownership.",
+   "ko": "그리고 그러한 권리 묶음은 법에 따라 사적 소유물이라고 부르는 소유한 물건에 통상적으로 따라옵니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1669.9,
+   "en": "This life as a service is more of what we would call an access based model of consumption, where you just buy the right to access it.",
+   "ko": "'서비스로서의 삶'은 우리가 흔히 '접근 기반 소비 모델'이라고 부르는 것에 가까운데, 단지 접근할 수 있는 권리만 사는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1678.5,
+   "en": "And so in the digital book, for example, you're just buying the ability to read that book for as long as the platform agrees to that.",
+   "ko": "예를 들어 디지털 북의 경우, 플랫폼이 허용하는 기간 동안 그 책을 읽을 수 있는 능력만 사는 것이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1688.3,
+   "en": "And the idea of life as a service is that we could shift to a model where you don't own a car, use a rideshare service, whether it's driven by a person or a robot, right?",
+   "ko": "'서비스로서의 삶'이라는 아이디어는 차를 소유하지 않고 사람이든 로봇이든 운전하는 차량 공유 서비스를 이용하는 모델로 전환될 수 있음을 뜻합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1700.5,
+   "en": "You don't own clothes for work, you rent them. By 2017, most of us were streaming most of our music. We don't buy physical music anymore, really.",
+   "ko": "출근복을 소유하지 않고 빌려 입는 식이죠. 2017년 무렵부터 우리 대부분은 음악을 스트리밍으로 듣고 있습니다. 이제 실물 음반은 거의 사지 않죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1710.6,
+   "en": "But the basic idea is that throughout many of our walks of life, we are trading private ownership for this access-based consumption model. And so you could think about it as like life on demand.",
+   "ko": "기본적인 생각은 우리 삶의 많은 부분에서 사적 소유권을 이런 접근 기반 소비 모델로 맞바꾸고 있다는 것입니다. 일종의 '주문형 삶(life on demand)'이라고 생각할 수 있죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1723.1,
+   "en": "So it seems like there really some strong benefits to this, just thinking about the big box of VHS tapes I have in my basement that I have not thrown away, like how much space they take up and so on.",
+   "ko": "지하실에 아직 버리지 못한 커다란 VHS 테이프 상자가 차지하는 공간을 생각하면 여기에는 확실히 큰 장점이 있는 것 같습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1733.1,
+   "en": "But it also seems like there's some really serious downside. So walk me through the pros and cons of this life at service economy that we're in now.",
+   "ko": "하지만 정말 심각한 단점도 있을 것 같은데요. 우리가 살고 있는 이 서비스 기반 경제의 장단점을 설명해 주시겠어요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1739.8,
+   "en": "I think access gives us a lot of benefits. With this device in my hand, I can access my entire library of songs.",
+   "ko": "접근 권한은 우리에게 많은 혜택을 준다고 생각합니다. 손에 든 이 기기 하나로 제 모든 노래 라이브러리에 접근할 수 있죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1746.5,
+   "en": "I don't have to carry around like all my records and CDs wherever I go to listen to music. You're old enough like me that you remember this.",
+   "ko": "음악을 듣기 위해 어디든 레코드판과 CD를 들고 다닐 필요가 없습니다. 선생님도 저처럼 그걸 기억하실 정도로 연배가 있으시죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1754.7,
+   "en": "In grad school I used to take a CD case to parties in case the parties that was at had like bad music and I would have at least 10 CDs with the good dance music on it.",
+   "ko": "대학원 시절 파티에 음악이 별로일까 봐 좋은 댄스 음악이 담긴 CD를 적어도 10장은 들어있는 케이스를 챙겨가곤 했습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1762.8,
+   "en": "But it wasn't just like one little tiny phone in my pocket. It was like a big CD case that I'd carry around. Yeah, it used to be a DJ.",
+   "ko": "주머니 속 작은 폰 하나가 아니라 커다란 CD 케이스를 들고 다녔던 거죠. 네, 전직 DJ였거든요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1768.9,
+   "en": "So I have thousands of records. We can get to some of my own rationalities with my record collection.",
+   "ko": "그래서 레코드판이 수천 장이나 있습니다. 제 레코드 수집에 얽힌 제 비합리적인 면에 대해서도 이야기할 수 있겠네요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1774.6,
+   "en": "But if you carry records with you, like if you've ever carried a record case with say 50 records, that is heavy, right?",
+   "ko": "하지만 레코드판을 들고 다닌다고 생각해보세요. 레코드 50장이 든 케이스를 들어보셨다면 얼마나 무거운지 아실 겁니다, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1782.1,
+   "en": "And the idea that I can have 10,000 songs in my phone and if I hear something, if I'm at a party and I hear a song I like, I can hold my phone up and get that song is wild, right?",
+   "ko": "제 폰에 만 곡의 노래를 담을 수 있고, 파티에서 좋아하는 노래가 들리면 폰을 들기만 해도 그 곡을 얻을 수 있다는 건 정말 대단한 일입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1794.6,
+   "en": "Yeah, and own it and like have it in your phone forever at that point, right?",
+   "ko": "네, 그러고는 그 시점부터 폰에 영원히 소유할 수 있는 거죠, 그렇죠?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1797.4,
+   "en": "Yeah, we are now consuming more music and more kinds of music and more new music than we ever did, right? So we have like incredible access to things.",
+   "ko": "맞아요, 우리는 그 어느 때보다 더 많은 음악과 더 다양한 장르, 더 많은 신곡을 소비하고 있습니다. 사물에 대한 엄청난 접근성을 갖게 된 거죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1806.9,
+   "en": "The other thing too is that we have access to many things that we couldn't afford to own. So I've stayed in some amazing Airbnbs and there's no way I would ever be able to own a home in this city and live a normal life.",
+   "ko": "또한 소유하기엔 너무 비싼 많은 것들에 접근할 수 있게 되었습니다. 저는 멋진 에어비앤비에 머물기도 했는데, 평범하게 살면서 그 도시에 그런 집을 소유할 방법은 전혀 없거든요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1821.0,
+   "en": "Like you'd have to be Bill Gates to like own all the places that you stay in in Airbnbs around the world, right? And so that is an incredible kind of access.",
+   "ko": "전 세계 에어비앤비로 머무는 모든 장소를 소유하려면 빌 게이츠 정도는 되어야 할 거예요. 그건 정말 대단한 접근 방식입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1830.0,
+   "en": "And many people will use these kinds of things for an outfit that they might wear to their friends' wedding or to a professional interview, right? And it's also more sustainable.",
+   "ko": "많은 사람이 친구 결혼식이나 면접 때 입을 옷을 위해 이런 서비스를 이용하죠. 또한 그것은 더 지속 가능하기도 합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1839.8,
+   "en": "So if we look at the carbon impact of a physical book versus the carbon impact of a digital book, a digital book has virtually no carbon impact.",
+   "ko": "종이책과 디지털 북의 탄소 발자국을 비교해 보면, 디지털 북은 탄소 영향이 거의 없습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1850.8,
+   "en": "The main carbon impact is on the tablet. And so if you're buying your things in digital forms, like you're having a diminished carbon impact, assuming you're not like just getting a new tablet every year, right?",
+   "ko": "주된 탄소 영향은 태블릿에서 발생하죠. 매년 새 태블릿을 사는 게 아니라고 가정한다면, 디지털 형태의 물건을 구매함으로써 탄소 영향을 줄일 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1860.8,
+   "en": "So those are lots of the benefits, access and so on. What are some of the downsides? And I mean this particularly psychologically.",
+   "ko": "접근성 같은 장점들이 정말 많네요. 그럼 단점은 무엇일까요? 특히 심리적인 관점에서의 단점이 궁금합니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1868.3,
+   "en": "There's a couple of ones. One is that you value things less when you don't own them, and so you don't treat them as well.",
+   "ko": "몇 가지가 있습니다. 하나는 소유하지 않을 때 물건의 가치를 낮게 평가하게 되고, 그래서 물건을 소중히 다루지 않게 된다는 점입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1874.4,
+   "en": "So you could think about that as like when electric scooters came out, people were just leaving them everywhere, right? They're on the sidewalks walks there.",
+   "ko": "전동 킥보드가 처음 나왔을 때 사람들이 아무 데나 세워뒀던 걸 생각해보세요. 인도 여기저기에 널려 있었죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1882.4,
+   "en": "You know, there was this thing where people were throwing them into the ocean in protest and in places like Los Angeles, right? Because like you're just walking through this litter, right?",
+   "ko": "로스앤젤레스 같은 곳에서는 항의의 표시로 킥보드를 바다에 던져버리는 일도 있었습니다. 쓰레기 사이를 걷는 기분이 들었기 때문이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1892.4,
+   "en": "Similarly, there's some really interesting interviews with Zipcar by Giana Eckhardt and Fleura Bardhi. People who use Zipcars don't really feel a part of a community as much, but they also really don't care about the cars.",
+   "ko": "이와 비슷하게 지아나 에크하르트와 플뢰라 바르디의 집카 관련 흥미로운 인터뷰도 있습니다. 집카 사용자들은 공동체의 일원이라는 느낌을 덜 받을 뿐만 아니라 차에 대해서도 정말 신경 쓰지 않습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1905.0,
+   "en": "And they basically, the only upkeep they do is to to avoid getting charged for not filling up the car or if there's not reporting a problem.",
+   "ko": "그들은 기본적으로 기름을 채우지 않아서 벌금을 물거나 문제 보고를 누락해서 생기는 비용을 피하기 위한 최소한의 관리만 합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1914.2,
+   "en": "So you don't feel that kind of attachment and you don't feel that kind of investment in the thing. But all of these findings raise an important question.",
+   "ko": "물건에 대한 그런 애착이나 투자를 느끼지 못하는 것이죠. 하지만 이 모든 발견은 중요한 의문을 제기합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1922.6,
+   "en": "In a changing world of ownership, should we start rethinking what we own in order to get the most happiness from our possessions? We'll tackle that question when the happiness lab returns in a moment.",
+   "ko": "소유권이 변화하는 세상에서 소유물로부터 최고의 행복을 얻기 위해 소유하는 것을 재고해야 할까요? 잠시 후 해피니스 랩이 돌아오면 그 문제를 다뤄보겠습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1940.5,
+   "en": "It seems like so much of the things that we're buying these days are digital Does that mean that we're missing something really important psychologically with all the stuff?",
+   "ko": "요즘 우리가 사는 것들 중 아주 많은 것들이 디지털인 것 같습니다. 그것이 우리가 이 모든 물건들에서 심리적으로 정말 중요한 무언가를 놓치고 있다는 뜻일까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1949.3,
+   "en": "Yeah, and the third part of my book tries to get really into where that could go. There's a lot of work on how ownership is identity in many ways and how our identity gets infused in our stuff.",
+   "ko": "네, 제 책의 세 번째 파트에서는 그 방향에 대해 깊이 다룹니다. 소유권이 어떻게 여러 면에서 정체성이 되는지, 그리고 우리의 정체성이 어떻게 물건에 스며드는지에 대한 많은 연구가 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1962.9,
+   "en": "We can see by looking at the housing market and looking at access and digitization, how ownership is on decline. And sort of the million dollar question is like, what happens to ownership in our future?",
+   "ko": "주택 시장이나 접근성, 디지털화를 보면 소유권이 쇠퇴하고 있음을 알 수 있습니다. 아주 중요한 질문은 우리 미래의 소유권은 어떻게 될 것인가 하는 점이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1976.3,
+   "en": "And one possibility is like all of that mine, all that feeling of psychological ownership and identity gets like really concentrated in the few things that we own.",
+   "ko": "한 가지 가능성은 '내 것'이라는 모든 감각과 심리적 소유감, 정체성이 우리가 소유한 몇 안 되는 물건들에 아주 강하게 집중된다는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 1987.7,
+   "en": "And I think the best example of this is the phone. when you ask people to think about the thing they spend the most time with, people are spending like five hours a day looking at their phone.",
+   "ko": "가장 좋은 예는 스마트폰이라고 생각합니다. 사람들에게 가장 많은 시간을 보내는 물건이 무엇인지 물어보면, 하루에 약 5시간을 폰을 보며 보낸다고 하죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2002.4,
+   "en": "We're using this thing, this one possession, for all of these different things, right? And there's some really incredible studies by folks like Adrian Ward and Shiri Melumad, where they look at people's phones.",
+   "ko": "우리는 이 물건, 이 하나의 소유물을 온갖 다양한 용도로 사용하고 있습니다. 에이드리언 워드와 시리 멜루마드 같은 분들이 사람들의 스마트폰을 조사한 놀라운 연구들이 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2015.4,
+   "en": "And the first thing they found is that we were basically treating our phone like a child's security blanket. So we have become so attached to our phones and when you think about attachment, the typical kinds of studies early, you look at kids attachment to their parents and the finding is that kids will go back to their parents if they've been separated because the parent is usually a source of relief and comfort.",
+   "ko": "첫 번째 발견은 우리가 폰을 기본적으로 아이들의 애착 담요처럼 취급한다는 것이었습니다. 우리는 폰에 너무나 집착하게 되었습니다. 애착에 관한 전형적인 초기 연구를 보면 아이들의 부모에 대한 애착을 조사하는데, 부모는 보통 안도감과 위안의 원천이기 때문에 떨어져 있던 아이들이 다시 부모에게 돌아간다는 결과를 얻었습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2039.6,
+   "en": "So kids are comfortable exploring the playground because there's a parent nearby. whereby when the kids get a little stressed out, they come back to the parent for a hug and then they go back and play on the playground.",
+   "ko": "부모가 근처에 있으면 아이들은 안심하고 놀이터를 탐색합니다. 그러다 조금 스트레스를 받으면 부모에게 돌아와 안긴 뒤 다시 놀이터로 가서 놀죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2051.1,
+   "en": "So what's funny is for adults, the phone is the parent. So when we feel stressed out, we're going towards our phones as a means of comfort.",
+   "ko": "재미있는 점은 어른들에게는 스마트폰이 부모와 같다는 것입니다. 스트레스를 받을 때 위안을 얻기 위한 수단으로 스마트폰을 찾는 거죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2060.2,
+   "en": "And then because those phones are so prevalent in our life and that strength of our attachment, we also see that just having your phone nearby is super distracting.",
+   "ko": "그리고 폰이 우리 삶에 너무나 널리 퍼져 있고 애착이 강하기 때문에, 단지 폰이 옆에 있는 것만으로도 집중력을 크게 흐트러뜨린다는 사실도 알 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2068.0,
+   "en": "So if people are doing things like a memory test or solving problems and their phone is just on the table, they do worse than if they have it in a bag or like in another room.",
+   "ko": "기억력 테스트를 하거나 문제를 풀 때 폰이 그냥 테이블 위에 있으면, 가방 안에 있거나 다른 방에 있을 때보다 성적이 더 나쁘게 나옵니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2078.2,
+   "en": "It's like our attention is so on that phone. It's like, we just can't take into account anything else.",
+   "ko": "우리의 주의가 온통 폰에 쏠려 있는 것과 같습니다. 다른 어떤 것도 고려할 수 없는 지경이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2082.6,
+   "en": "Yeah. And you could think about it as like as the universe of objects that we inhabit shrinks in terms of what we own, we have a stronger attachment to the kinds of things that are left.",
+   "ko": "맞아요. 우리가 소유한 물건의 세계가 줄어들수록, 남아 있는 물건들에 더 강한 애착을 갖게 된다고 생각할 수도 있겠네요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2096.0,
+   "en": "I love this idea with phones in particular because it feels like, you know, I'm old enough to know what it felt like to have a physical CD collection or to have a physical VHS collection. All of that's in my phone now.",
+   "ko": "특히 스마트폰에 대한 이 아이디어가 마음에 드는 게, 저는 실물 CD 컬렉션이나 VHS 컬렉션을 갖는 것이 어떤 느낌인지 알 정도로 나이가 들었거든요. 이제 그 모든 것이 제 폰 안에 들어있죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2106.9,
+   "en": "So all the love and ownership I would have had over all those objects sitting around, my living room back in the 80s and 90s. Now all that love in some ways gets densely sucked into my phone.",
+   "ko": "80년대와 90년대 거실에 놓여 있던 그 모든 물건에 가졌던 애정과 소유감이 이제는 어떤 면에서 제 폰 안으로 밀도 있게 흡수된 셈입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2116.5,
+   "en": "Yeah, that whole wall of content that was like Lori, when people visited you, your incredible taste in VHS tapes and your CDs, all those Beastie Boy albums. like those are now in the phone.",
+   "ko": "맞아요, 사람들이 로리 당신을 방문했을 때 보았던 VHS 테이프와 CD, 비스티 보이즈 앨범들 같은 당신의 훌륭한 취향을 보여주던 그 거대한 콘텐츠 벽이 이제는 폰 안에 있는 거죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2129.4,
+   "en": "And so the phone is you. And you can also see this in the premiumization of everyday objects. So like why are people trying to find the perfect water bottle or like the most exquisite pencil?",
+   "ko": "그래서 스마트폰이 곧 당신입니다. 또한 일상용품의 프리미엄화에서도 이를 볼 수 있습니다. 왜 사람들이 완벽한 물병이나 가장 정교한 연필을 찾으려 할까요?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2144.0,
+   "en": "There are so many articles on the best t-shirt.",
+   "ko": "최고의 티셔츠에 대한 기사가 아주 많습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2147.0,
+   "en": "Right. It's true. Every time I look at the Wirecutter in the New York Times, it's another like the perfect t-shirt for you. It's like you're obsessed with white t-shirts, right?",
+   "ko": "맞아요. 사실입니다. 뉴욕 타임스의 와이어커터를 볼 때마다 '당신을 위한 완벽한 티셔츠' 같은 게 나오는데, 마치 흰색 티셔츠에 집착하는 것 같아요, 그렇죠?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2154.9,
+   "en": "And that kind of obsession is, you know, if you don't own a ton of stuff, like the stuff that you own, then it has to do double duty.",
+   "ko": "그런 집착은, 소유한 물건이 많지 않다면 가지고 있는 물건이 두 가지 역할을 수행해야 하기 때문입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2162.5,
+   "en": "It has to have a functional purpose, and it also has to work as an identity signal. And so like that tendency to really curate the stuff that we have left, maybe a sign of how we're coping with this kind of reduction in ownership.",
+   "ko": "기능적인 목적도 충족해야 하고, 정체성을 나타내는 신호 역할도 해야 합니다. 이처럼 남은 물건들을 정성껏 큐레이션 하려는 경향은 우리가 이러한 소유의 감소에 대처하는 방식의 신호일 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2178.0,
+   "en": "You've argued that another thing that we start curating when we have less ownership of many any physical things is that we start paying attention to our experiences as though they're material objects. Explain what you mean.",
+   "ko": "물리적 물건의 소유가 줄어들 때 우리가 큐레이션 하기 시작하는 또 다른 것이 경험을 마치 물질적인 물건처럼 여기며 주의를 기울이는 것이라고 주장하셨습니다. 무슨 뜻인지 설명해 주세요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2189.4,
+   "en": "Experiences are great for many reasons. Experiences change a lot so you don't adapt to them as much. Experiences are shared. We do things together. So there are many benefits to experiences.",
+   "ko": "경험은 여러 면에서 훌륭합니다. 경험은 다양하게 변하기 때문에 쉽게 싫증 나지 않고, 공유할 수도 있으며 함께 무언가를 할 수도 있죠. 그래서 경험에는 많은 장점이 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2201.5,
+   "en": "But a big problem is when we start treating experiences like possessions. So my colleague Anat Keinan has this amazing term called the experiential CV. Right.",
+   "ko": "하지만 큰 문제는 우리가 경험을 소유물처럼 취급하기 시작할 때 발생합니다. 제 동료인 아나트 케이난은 이를 '경험 이력서(experiential CV)'라는 멋진 용어로 불렀습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2211.2,
+   "en": "It's like, everyone has to go to Mexico City to be a cultured human being now, right? Or there is like some restaurant that you have to try that becomes like a cultural thing.",
+   "ko": "교양 있는 사람이 되려면 누구나 멕시코시티에 가야 한다거나, 문화적 현상이 된 어떤 식당에 반드시 가봐야 하는 식이죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2221.6,
+   "en": "Or for example, I just watched Titanic, so I would have the cultural reference point. It looked like a terrible movie to me. I'm sorry for if I'm insulting anyone out there.",
+   "ko": "혹은 저처럼 문화적 공감대를 얻기 위해 막 '타이타닉'을 보는 식입니다. 저에게는 별로인 영화였지만, 팬분들께는 죄송합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2231.6,
+   "en": "But I would say that there's like things that you do to have the experience and collect it rather than to experience the experience.",
+   "ko": "경험 그 자체를 경험하기보다 그 경험을 하고 수집하기 위해 하는 일들이 있다는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2240.3,
+   "en": "in my book I get into the eras tour, which is this phenomenal like Taylor Swift production where 10 million, I did not go.",
+   "ko": "제 책에서 테일러 스위프트의 경이로운 '에라스 투어'를 다루는데, 천만 명이... 저는 가지 않았습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2249.1,
+   "en": "I watch it in that range, I feel like.",
+   "ko": "저도 그 정도 범위에서 본 것 같네요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2251.1,
+   "en": "Yeah, but I watched it on Disney Plus for the book to understand it. And it's amazing.",
+   "ko": "네, 하지만 저는 책을 위해 이해하려고 디즈니 플러스로 봤습니다. 정말 놀랍더군요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2255.9,
+   "en": "Like it's a three hour show. She covers like all these different albums. She has these incredible set and like costume changes.",
+   "ko": "3시간짜리 공연인데 모든 앨범을 다 다룹니다. 무대 세트와 의상 교체도 엄청나죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2263.3,
+   "en": "Fans on average spent $1,300 to go see the eras tour. People were flying from the US to Munich, because they couldn't get tickets in America, right?",
+   "ko": "팬들은 에라스 투어를 보기 위해 평균 1,300달러를 썼습니다. 미국에서 티켓을 구할 수 없어서 뮌헨까지 비행기를 타고 간 사람들도 있었죠, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2272.1,
+   "en": "And so that is a $1,300 identity ticket, right? So you are buying an incredible experience, but you are also getting merch, you're getting bracelets, you are getting posts in a community, you're getting videos, you get a story that you can tell for your lifetime.",
+   "ko": "그러니까 그것은 1,300달러짜리 정체성 티켓입니다. 놀라운 경험을 사는 동시에 굿즈, 팔찌, 커뮤니티 게시물, 영상, 그리고 평생 할 수 있는 이야기를 얻는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2290.5,
+   "en": "And so you might try to treat some of these experiences as possessions, you're trying to collect these kinds of experiences.",
+   "ko": "그래서 이런 경험 중 일부를 소유물처럼 취급하며 수집하려 할 수도 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2299.3,
+   "en": "And so that kind of collection changes the way that you're interacting with it. And the idea is that we don't have the collections that we used to have, say, like in the 80s and 90s, right?",
+   "ko": "그런 수집 행위는 경험과 상호 작용하는 방식을 바꿉니다. 80년대나 90년대에 가졌던 수집품이 이제는 없다는 생각 때문이죠, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2309.7,
+   "en": "Like big new kids on the block fan in the past kind of embarrassing, but I didn't need to just pay to go see the new kids on the block because I had their physical CD that was like really beat up that I had moved with me, you know, from house to house when my parents moved when I was a teenager and that sort of thing.",
+   "ko": "과거에 뉴 키즈 온 더 블록의 열성 팬이었던 게 좀 부끄럽지만, 저는 굳이 돈을 내고 그들을 보러 갈 필요가 없었습니다. 낡은 CD가 있었고, 십 대 시절 부모님과 이사할 때마다 그걸 챙겨 다녔거든요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2324.2,
+   "en": "I didn't need like experiences to hang my mine-ness onto because I already had those things. But with Taylor Swift fans today, you need the experience to show that your identity is a Swiftie.",
+   "ko": "저는 이미 물건들이 있었기에 '내 것'이라는 느낌을 걸어둘 경험이 필요하지 않았습니다. 하지만 오늘날 테일러 스위프트 팬들에게는 스위프티라는 정체성을 보여주기 위한 경험이 필요합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2336.5,
+   "en": "Yeah, and we're projecting that into like our personal brand online.",
+   "ko": "맞아요, 그리고 우리는 그것을 온라인상의 개인 브랜드에 투영하고 있죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2340.7,
+   "en": "Given all these strange changes that we're making to these ideas of ownership and the life of service economy, how can we maximize our happiness from the new kinds of things that we're buying?",
+   "ko": "소유권에 대한 관념과 서비스 경제 생활의 이러한 기묘한 변화 속에서, 우리가 새로 구매하는 것들로부터 어떻게 행복을 극대화할 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2351.1,
+   "en": "Let's take the domain of digital objects. We really wanted to maximize the happiness we get from mine-ness on these digital objects. How would we do that?",
+   "ko": "디지털 객체의 영역을 예로 들어보죠. 이러한 디지털 객체에 대한 '내 것'이라는 느낌에서 오는 행복을 극대화하고 싶다면 어떻게 해야 할까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2359.2,
+   "en": "I think digital objects are amazing. I have thousands of photographs on my phone that are meaningful to me, but digital objects are very low-stakes ways of exploring identities.",
+   "ko": "저는 디지털 객체가 훌륭하다고 생각합니다. 제 폰에도 의미 있는 사진들이 수천 장 있죠. 하지만 디지털 객체는 정체성을 탐색하는 데 있어 위험 부담이 매우 적은 방식입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2370.9,
+   "en": "Just like a costume, you could think about digital objects as ways to try things out and explore identities that you're interested in.",
+   "ko": "코스튬처럼, 디지털 객체를 관심 있는 정체성을 시도해 보고 탐색하는 방법으로 생각할 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2379.0,
+   "en": "You may listen to music that you wouldn't normally listen to, because the cost of listening to it is very low, and you may not feel like that kind of listening experience makes you a fan.",
+   "ko": "듣는 비용이 매우 저렴하기 때문에 평소라면 듣지 않았을 음악을 들을 수도 있고, 그런 청취 경험이 당신을 꼭 팬으로 만든다고 느끼지 않을 수도 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2388.2,
+   "en": "And so you might be willing to explore things that are a little bit out of your comfort zone. You can try on these different kinds of experiences and identities and see what sticks and what slides.",
+   "ko": "그래서 자신의 안락한 영역에서 조금 벗어난 것들을 기꺼이 탐색할 수 있습니다. 다양한 종류의 경험과 정체성을 시도해 보면서 무엇이 나에게 맞고 무엇이 지나가는지 확인해 볼 수 있는 거죠.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2399.6,
+   "en": "One of the things I feel like I took away from your book was just the huge benefits that we often forget about: the fact that I could really look up any song in the history of existence, and habituated to just how awe-inspiring and amazing that is. But if we kind of queue that up, it's like, that's really cool.",
+   "ko": "박사님의 책에서 얻은 것 중 하나는 우리가 종종 잊고 지내는 거대한 혜택에 관한 것이었습니다. 인류 역사상의 거의 모든 노래를 찾아볼 수 있다는 사실, 그리고 그것이 얼마나 경이롭고 놀라운 일인지에 대해 우리가 익숙해져 버렸다는 점 말이죠. 하지만 그 사실을 다시 일깨워보면 정말 멋진 일입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2417.9,
+   "en": "It is amazing. And it's so incredible with the access that we have for knowledge too. My kids have a question for me, and I can look it up on my phone and give them a thorough, complete answer instantaneously, right?",
+   "ko": "정말 놀랍죠. 지식에 대한 접근성 또한 믿기지 않을 정도입니다. 아이들이 제게 질문을 하면, 휴대폰으로 바로 찾아보고 즉시 철저하고 완벽한 답변을 해줄 수 있잖아요, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2434.7,
+   "en": "Our world is amazing in many ways, and the digital environment that surrounds us makes that happen. But it also isn't necessarily fulfilling all of the identity work that things used to do. And ultimately, I'm not sure if that's a bad thing.",
+   "ko": "우리 세상은 여러 면에서 놀랍고, 우리를 둘러싼 디지털 환경이 이를 가능하게 합니다. 하지만 이것이 과거에 물건들이 해주었던 정체성 형성 작업을 반드시 모두 수행하고 있는 것은 아닙니다. 그리고 궁극적으로, 저는 그것이 나쁜 일인지는 잘 모르겠습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2452.1,
+   "en": "So I think it's often better to do instead of have as a means to define ourselves. You might find that if you are defining yourself by doing things, rather than having things that might be a self that feels more authentic to you.",
+   "ko": "그래서 자신을 정의하는 수단으로 '소유'하는 것보다 '행동'하는 것이 더 나을 때가 많다고 생각합니다. 물건을 갖는 것보다 무언가를 함으로써 자신을 정의한다면, 스스로에게 더 진정성 있게 느껴지는 자아를 발견할 수 있을 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2468.3,
+   "en": "So how can we in this new space that we're in really make the best use of the small number of physical, tangible goods that we do own?",
+   "ko": "그렇다면 우리가 처한 이 새로운 환경에서, 우리가 실제로 소유하고 있는 소수의 물리적이고 만질 수 있는 물건들을 어떻게 하면 가장 잘 활용할 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2476.6,
+   "en": "Yeah, I do think that we're asking them to do double duty. We're asking them to do their job and to do identity work. And that can lead sometimes to really great things where we are able to combine the two in ways that are meaningful.",
+   "ko": "네, 저는 우리가 그 물건들에게 이중적인 역할을 요구하고 있다고 생각합니다. 본래의 기능을 수행하면서 동시에 정체성을 형성하는 작업까지 하기를 바라는 거죠. 이는 때때로 그 두 가지를 의미 있는 방식으로 결합해 내는 아주 훌륭한 결과로 이어지기도 합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2489.8,
+   "en": "but it's useful to also remember that like using even mundane things in meaningful contexts can create meaning. Things don't have to be expensive.",
+   "ko": "하지만 아주 평범한 물건이라도 의미 있는 맥락에서 사용하면 의미가 생겨날 수 있다는 점을 기억하는 것이 유용합니다. 물건이 꼭 비쌀 필요는 없습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2500.2,
+   "en": "Things don't have to be rare for them to feel special to you. Using them in special contexts can make them special. And so even the most mundane kinds of physical things can be profoundly meaningful to you.",
+   "ko": "특별하게 느껴지기 위해 물건이 꼭 희귀할 필요도 없습니다. 특별한 상황에서 사용하면 그것이 특별해지니까요. 그래서 가장 평범한 종류의 물리적 물건이라도 당신에게는 깊은 의미가 될 수 있습니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2513.6,
+   "en": "I love this advice because I think sometimes when we think about these small number of goods that we do have, we can go into full-blown capitalism materialist mode. We're like, I need to buy the most expensive t-shirt.",
+   "ko": "저는 이 조언이 정말 마음에 듭니다. 왜냐하면 가끔 우리가 가진 이 적은 수의 물건들에 대해 생각할 때, 완전히 자본주의적 물질주의 모드에 빠질 수 있거든요. '가장 비싼 티셔츠를 사야겠어'라고 생각하는 것처럼요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2524.1,
+   "en": "It's like, no, it can be any t-shirt, but that's the one you went on your first date with your partner with, or that's the t-shirt you wore when you're kid-graduated or whatever it is.",
+   "ko": "하지만 그게 아니라 어떤 티셔츠라도 상관없습니다. 파트너와 첫 데이트를 할 때 입었던 옷이거나, 아이의 졸업식 때 입었던 옷이거나, 그런 것이 중요한 거죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2534.1,
+   "en": "Yeah, minimalism is not an escape from materialism. Minimalism can be profoundly materialistic, right? And so I think both in choosing the experiences that we have and choosing the physical objects that we hold on to.",
+   "ko": "맞습니다, 미니멀리즘이 물질주의로부터의 탈출은 아닙니다. 미니멀리즘도 지극히 물질주의적일 수 있죠. 그래서 우리가 겪는 경험을 선택할 때나, 간직할 물리적 대상을 선택할 때 모두 마찬가지라고 생각합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2549.2,
+   "en": "If we try to think about the fact that things are made special through the experiences they remind us of, the people they remind us of, the things that we do, I think that's a useful kind of framing.",
+   "ko": "물건이 특별해지는 이유는 그것이 상기시키는 경험, 사람, 그리고 우리가 했던 일들 때문이라는 점을 생각하려 노력한다면, 그것은 유용한 틀이 될 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2564.5,
+   "en": "And it's like we don't have to spend a ton of money to have a curated set of perfect objects. We have to think about like, how do we use them in ways that make them meaningful to us.",
+   "ko": "엄선된 완벽한 물건들을 갖기 위해 거금을 들일 필요는 없다는 거죠. 대신 그것들을 우리에게 의미 있게 만드는 방식으로 어떻게 사용할지를 생각해야 합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2576.0,
+   "en": "And so has this better understanding of the nature of psychological ownership changed how you buy and use stuff?",
+   "ko": "그렇다면 심리적 소유권의 본질에 대한 이러한 더 깊은 이해가 박사님이 물건을 사고 사용하는 방식에 변화를 주었나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2582.2,
+   "en": "Yeah, it makes me really aware of sort of the magic of things that people do and create. And I have two young kids and they are prolific artists.",
+   "ko": "네, 사람들이 행하고 만들어내는 것들이 가진 일종의 마법에 대해 정말 잘 인식하게 되었습니다. 저에게는 어린 두 자녀가 있는데, 아이들은 아주 다작을 하는 예술가들이거든요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2593.4,
+   "en": "And it just makes me see the meaning and the work that they're doing. And you know, those kinds of possessions are like really special to me.",
+   "ko": "아이들이 하고 있는 일과 그 의미를 바라보게 됩니다. 아시다시피 그런 종류의 소유물들은 제게 정말 특별합니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2603.6,
+   "en": "It also makes it a lot easier to think about more strategically like what you want to have in your life. And so when you're not using things like how do you release them back into the world in a way that is not psychologically painful.",
+   "ko": "또한 삶에서 무엇을 소유하고 싶은지에 대해 더 전략적으로 생각하는 것을 훨씬 쉽게 만들어 줍니다. 그래서 물건을 사용하지 않을 때, 심리적 고통 없이 그것들을 세상에 다시 내놓는 방법에 대해서도요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2620.0,
+   "en": "And so for example, my parents are selling my childhood home and I went and helped my mom clean it out. And it was very difficult for her to get rid of some things.",
+   "ko": "예를 들어, 저희 부모님이 제가 자란 집을 팔게 되셔서 어머니가 짐 정리하시는 것을 도와드리러 갔었습니다. 어머니께서 어떤 물건들을 처분하시는 걸 무척 힘들어하시더군요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2632.6,
+   "en": "And there are ways that were helpful for all of us to process that. And so I think one way is sort of thinking about possessions is having a life beyond you.",
+   "ko": "우리 모두가 그 과정을 처리하는 데 도움이 된 방법들이 있었습니다. 그중 한 가지는 소유물이 당신 이후에도 삶을 이어간다고 생각하는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2644.5,
+   "en": "So certainly it's much easier for people to donate something that has continued use to a place like a library. It's also useful if you don't have space for something when you're moving or you don't want to hold on to it, but it's still important to you to take a picture, right?",
+   "ko": "계속 쓰일 수 있는 물건을 도서관 같은 곳에 기증하는 것이 확실히 훨씬 쉽죠. 또한 이사를 할 때 공간이 부족하거나 계속 갖고 있고 싶지는 않지만, 여전히 당신에게 소중하다면 사진을 찍어두는 것도 유용합니다, 그렇죠?",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2660.3,
+   "en": "So you can take a picture, scan things that you don't have physical space to store. And the last thing is really, you can keep one of many things as a reminder.",
+   "ko": "물리적으로 보관할 공간이 없는 것들은 사진을 찍거나 스캔해둘 수 있습니다. 그리고 마지막으로 정말 중요한 것은, 추억을 위해 여러 개 중 하나만 남겨두는 것입니다.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2671.3,
+   "en": "So you don't need to keep like all of your Pokemon cards, right? You just have to have one, right? And that one can do the work of many.",
+   "ko": "포켓몬 카드를 전부 다 갖고 있을 필요는 없잖아요? 딱 한 장만 있으면 되죠. 그 한 장이 여러 장의 역할을 대신할 수 있으니까요.",
+   "speaker": "Dr. Carey Morewedge"
+  },
+  {
+   "start": 2681.0,
+   "en": "Until I'd read Carrie's upcoming book, I hadn't realized just how much my own relationship to possessions was changing. But his work has helped me realize that I might need to rethink how I think about what I own and the relationship that I have with all the random stuff in my life. So thanks, Carrie.",
+   "ko": "캐리의 곧 출간될 책을 읽기 전까지는 소유물에 대한 저의 관계가 얼마나 많이 변하고 있는지 깨닫지 못했습니다. 하지만 그의 연구는 제가 소유한 것들에 대해 어떻게 생각하는지, 그리고 제 삶의 온갖 물건들과 맺고 있는 관계를 다시 생각해 볼 필요가 있다는 점을 깨닫게 해주었습니다. 고마워요, 캐리.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2697.7,
+   "en": "But as I mentioned at the start of this episode, there was a reason why I've been thinking so much about the psychology of stuff lately and in this month in particular. We are in that most wonderful time of the year, the season when we consider buying stuff to give other people.",
+   "ko": "하지만 이번 에피소드 시작 부분에서 언급했듯이, 제가 요즘 특히 이번 달에 물건의 심리학에 대해 그렇게 많이 생각한 이유가 있습니다. 우리는 일 년 중 가장 멋진 시기, 즉 다른 사람에게 줄 선물을 고민하는 시즌에 와 있습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2712.2,
+   "en": "So, to help me understand what all this work suggests about more effective gift-giving, I decided to see if Carrie would return next week to help me explore what the science of judgment in decision-making says about happier gift-giving.",
+   "ko": "그래서 이 모든 연구가 더 효과적인 선물하기에 대해 무엇을 시사하는지 이해하기 위해, 캐리 박사님께 다음 주에 다시 모셔서 의사 결정의 판단 과학이 더 행복한 선물하기에 대해 무엇이라 말하는지 함께 알아보기로 했습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2724.6,
+   "en": "And all the insights we can learn more broadly about how to have a happier holiday. And great news, Carrie agreed.",
+   "ko": "또한 더 넓은 의미에서 어떻게 하면 더 행복한 휴일을 보낼 수 있는지에 대한 통찰도 얻을 수 있을 거예요. 기쁜 소식은, 캐리 박사님이 동의하셨다는 겁니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2731.4,
+   "en": "So, be sure to come back next week when Carrie and I will tackle what behavioral science says about having a happier holiday season. That's all next time.",
+   "ko": "그러니 다음 주에 꼭 다시 찾아주세요. 캐리와 제가 더 행복한 연말연시를 보내는 법에 대해 행동과학이 들려주는 이야기를 다룰 예정입니다. 다음 시간에 뵙겠습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2739.3,
+   "en": "The Happiness Lab with me, Dr. Laurie Santos. This is an iHeart podcast. Guaranteed human.",
+   "ko": "지금까지 저, 로리 산토스 박사와 함께한 '행복 연구소'였습니다. 이 프로그램은 iHeart 팟캐스트이며, 인간이 직접 제작함을 보장합니다.",
+   "speaker": "Dr. Laurie Santos",
+   "ad": true
+  }
+ ]
+}

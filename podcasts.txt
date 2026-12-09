@@ -12,3 +12,4 @@ https://feeds.simplecast.com/Y8lFbOT4   # Freakonomics Radio
 https://feeds.simplecast.com/54nAGcIl   # The Daily
 https://feeds.simplecast.com/UCwaTX1J   # The Mel Robbins Podcast
 https://feeds.npr.org/510333/podcast.xml   # Throughline
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/d623ef0b-3fee-4c26-b815-ae32006cd739/podcast.rss   # The Happiness Lab with Dr. Laurie Santos
