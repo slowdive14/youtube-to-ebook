@@ -1,0 +1,1172 @@
+{
+ "id": "pod-6577fd404725",
+ "title": "Beyond grit: How our situations shape our success, with Angela Duckworth, PhD",
+ "show": "Speaking of Psychology",
+ "channel": "American Psychological Association",
+ "videoUrl": "",
+ "audioUrl": "https://traffic.megaphone.fm/AMERICANPSYCHOLOGICALASSOCIATION7931991938.mp3",
+ "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/294e3a24-ef5b-11f1-960a-df199751f330/image/8577510a83cc8ea277800434a518b476.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+ "duration": 2419,
+ "releaseDate": "2026-12-09T08:30:00.000Z",
+ "addedAt": "2026-12-13",
+ "segments": [
+  {
+   "start": 0.5,
+   "en": "We all have goals. Maybe it's to spend less time scrolling on our phone, to exercise more regularly, or to eat healthier food.",
+   "ko": "우리 모두에게는 목표가 있습니다. 아마도 휴대폰을 보는 시간을 줄이거나, 더 규칙적으로 운동하거나, 더 건강한 음식을 먹는 것일 수도 있죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 9.5,
+   "en": "When we fail to live up to our aspirations, we often think that the answer is just to try harder, to exert more self-discipline, or some in more willpower. But what if we're focusing on the wrong thing?",
+   "ko": "열망에 부응하지 못할 때, 우리는 보통 그 해결책이 그저 더 열심히 노력하거나, 더 많은 자기 절제력을 발휘하거나, 더 많은 의지력을 내는 것이라고 생각합니다. 하지만 만약 우리가 엉뚱한 것에 집중하고 있는 것이라면 어떨까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 21.4,
+   "en": "What if, instead of changing ourselves, we need to take a second look at our situation? Today we're going to talk with a psychologist who studies the characteristics statistics that lead people to success both personal and situational.",
+   "ko": "자신을 바꾸는 대신, 우리의 상황을 다시 한 번 살펴봐야 한다면 어떨까요? 오늘은 개인적 특성과 상황적 요인 모두에서 사람들을 성공으로 이끄는 특성을 연구하는 심리학자와 이야기를 나눠보겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 34.9,
+   "en": "How much does our environment shape who we are and what we're able to accomplish? Why isn't sheer willpower the answer?",
+   "ko": "우리의 환경은 우리가 누구인지, 그리고 우리가 무엇을 이룰 수 있는지에 얼마나 많은 영향을 미칠까요? 왜 순전한 의지력만이 답이 아닐까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 42.6,
+   "en": "How can we find or create the situations that help us achieve our goals? And what should we do when the circumstances that shape our lives aren't so easy to change?",
+   "ko": "우리의 목표 달성을 돕는 상황을 어떻게 찾거나 만들 수 있을까요? 그리고 우리 삶을 형성하는 환경이 그리 쉽게 바뀌지 않을 때는 어떻게 해야 할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 53.5,
+   "en": "Welcome to Speaking of Psychology, the flagship podcast of the American Psychological Association that examines the links between psychological science and everyday life. I'm Kim Mills.",
+   "ko": "심리학과 일상생활 사이의 연결고리를 살펴보는 미국 심리학회의 대표 팟캐스트, 'Speaking of Psychology'에 오신 것을 환영합니다. 저는 킴 밀스입니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 68.3,
+   "en": "My guest today is Dr. Angela Duckworth, the Rosalie and Egbert Chang Professor of Psychology at the University of Pennsylvania, and faculty co-director of the Penn Wharton Behavior Change for Good Initiative.",
+   "ko": "오늘 모신 손님은 펜실베이니아 대학교의 로잘리 및 에그버트 창 심리학 교수이자, 펜 와튼 '선행을 위한 행동 변화(Behavior Change for Good)' 이니셔티브의 공동 책임자인 안젤라 더크워스 박사님입니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 81.5,
+   "en": "She's a 2013 MacArthur Fellow and author of the best-selling 2016 book, Grit, the Power of Passion and Perseverance, which made the case that grit is the secret sauce that leads to success.",
+   "ko": "박사님은 2013년 맥아더 펠로우였으며, '그릿: 열정과 끈기의 힘'이라는 2016년 베스트셀러의 저자이기도 합니다. 이 책에서 그릿이 성공으로 이끄는 비결이라는 주장을 펼치셨죠.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 94.4,
+   "en": "Her new book is called Situated. Find the people and places that bring out your best. Dr. Duckworth, thank you for joining me today.",
+   "ko": "박사님의 신간은 'Situated: 당신의 최고를 끌어내는 사람과 장소를 찾아라'입니다. 더크워스 박사님, 오늘 함께해 주셔서 감사합니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 102.3,
+   "en": "Kim, I'm delighted to be with you. Thank you for having me.",
+   "ko": "킴, 함께하게 되어 기쁩니다. 초대해 주셔서 감사합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 105.8,
+   "en": "First, I want to say how happy I am. You could join speaking of psychology.",
+   "ko": "먼저, 'Speaking of Psychology'에 참여해 주셔서 정말 기쁘다는 말씀을 드리고 싶습니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 108.9,
+   "en": "I've wanted to talk to you for a long time and you should know that we have had some of your friends and colleagues as guests, namely Dr. Marty Seligman, right who was your graduate advisor.",
+   "ko": "오랫동안 박사님과 이야기 나누고 싶었습니다. 저희 방송에 박사님의 친구이자 동료분들을 손님으로 모셨다는 걸 알고 계실 텐데, 바로 박사님의 대학원 지도 교수님이셨던 마티 셀리그먼 박사님이죠.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 119.4,
+   "en": "Yes.",
+   "ko": "네, 맞아요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 119.7,
+   "en": "And Dr. Katie Milkman, who you work with at Penn.",
+   "ko": "그리고 펜실베이니아 대학교에서 함께 일하시는 케이티 밀크먼 박사님도요.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 122.5,
+   "en": "Who's two doors down. She's like literally 15 feet away from me right now.",
+   "ko": "두 문 건너에 계신 분이죠. 지금 제 옆으로 15피트(약 4.5미터) 정도 떨어진 곳에 계세요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 126.8,
+   "en": "I just mentioned your 2016 book, Grit, which made the case that passion and perseverance are keys to success and that people who succeed do so because they apply themselves.",
+   "ko": "방금 박사님의 2016년 저서인 '그릿'을 언급했는데, 이 책은 열정과 끈기가 성공의 핵심이며 성공하는 사람들은 스스로를 몰두하기 때문에 성공한다는 주장을 담고 있습니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 137.4,
+   "en": "They have grit. But now in situated, you're making a new argument that it's our environment, not just individual willpower that helps us achieve our goals even more than we realize.",
+   "ko": "그들은 그릿이 있죠. 하지만 이제 신간 'Situated'에서는 개개인의 의지력뿐만 아니라 환경이 우리가 깨닫는 것보다 훨씬 더 목표 달성에 도움을 준다는 새로운 주장을 펼치고 계십니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 149.4,
+   "en": "So how has your thinking evolved over the last decade and what led you to this new focus?",
+   "ko": "지난 10년 동안 박사님의 생각은 어떻게 변화했나요? 그리고 무엇이 이런 새로운 초점으로 이끌었나요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 155.4,
+   "en": "Well, Kim, I think you said it so well that there are personal qualities that determine how far we get toward our goals.",
+   "ko": "글쎄요, 킴, 우리의 목표를 향해 얼마나 멀리 나아갈지를 결정하는 개인적인 자질이 있다는 말씀을 아주 잘해 주셨습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 163.8,
+   "en": "And I'm happy to talk about grits and I'm also happy to talk about willpower and self-control, which I think are close cousins, but not quite the same thing.",
+   "ko": "그릿에 대해 이야기하게 되어 기쁘고, 의지력과 자기 절제력에 대해서도 기꺼이 이야기하고 싶습니다. 이 둘은 가까운 사이지만 완전히 같은 것은 아니라고 생각해요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 172.5,
+   "en": "And those are qualities about you, how gritty is Kim, how gritty is Angela, but there is another set of factors that are not your personal qualities.",
+   "ko": "그것들은 당신에 관한 자질이죠. 킴이 얼마나 끈기 있는지, 안젤라가 얼마나 끈기 있는지 같은 것들요. 하지만 당신의 개인적 자질이 아닌 또 다른 요소들이 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 183.0,
+   "en": "And broadly speaking, they are factors in your situation. Are you being mentored? Who is your mentor?",
+   "ko": "넓게 보면, 그것들은 당신의 상황에 있는 요인들입니다. 멘토링을 받고 있나요? 당신의 멘토는 누구인가요?",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 188.9,
+   "en": "You just mentioned my PhD mentor Marty. That was a big part of my situation, a huge part of how I've carried out my career and had some success.",
+   "ko": "방금 제 박사 과정 지도 교수님이셨던 마티를 언급하셨죠. 그분은 제 상황의 큰 부분이었고, 제가 경력을 쌓고 성공을 거두는 방식에 있어 매우 큰 역할을 하셨습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 199.4,
+   "en": "your peer group, where you live, what university you are working at, if you are working at a university.",
+   "ko": "당신의 또래 집단, 거주지, 당신이 일하고 있는 대학교(만약 대학에서 일한다면요) 등이 있죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 206.4,
+   "en": "And even the mundane things, like the inanimate objects that happen to be in your personal space.",
+   "ko": "심지어 개인적인 공간에 놓인 무생물 같은 일상적인 것들도 포함됩니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 212.3,
+   "en": "And I'm not the first psychologist, I'm not the only psychologist, and I'm not even the most prominent psychologist to point at the situation as an enormously powerful influence on everything, not just our achievement, but how we feel, how long we live.",
+   "ko": "성취뿐만 아니라 우리의 감정, 수명 등 모든 것에 엄청나게 강력한 영향을 미치는 요인으로 상황을 지목한 심리학자는 제가 처음도 아니고, 유일하지도 않으며, 가장 저명한 심리학자도 아닙니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 229.7,
+   "en": "I think it felt to me as particularly like an imperative or responsibility because so many people had interpreted the research on grit as pull yourself up by your boond straps.",
+   "ko": "많은 사람이 그릿에 대한 연구를 '자수성가하라'는 식으로 해석했기 때문에, 제게는 이것이 특히 의무나 책임처럼 느껴졌던 것 같습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 241.3,
+   "en": "And as long as you're willing to work hard, basically every goal is yours for the having. And I think that is incomplete, not incorrect, but incomplete.",
+   "ko": "열심히 일할 의지만 있다면 기본적으로 모든 목표를 가질 수 있다는 식이죠. 저는 그것이 틀린 것은 아니지만, 불완전하다고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 253.9,
+   "en": "Does this mean that you've changed your mind and that grid is less important than you thought it was?",
+   "ko": "그렇다면 박사님의 생각이 바뀌어서 그릿이 예전만큼 중요하지 않다고 생각하신다는 뜻인가요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 260.7,
+   "en": "I think that's a very important question to address. I'm going to try to do it honestly and not sound like a politician.",
+   "ko": "매우 중요한 질문이라고 생각합니다. 정치인처럼 들리지 않게 솔직하게 답변해 보겠습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 267.8,
+   "en": "I mean, you know, when I went to graduate school, I, like every other PhD student in psychology, learned like the canonical in social psychology, the bystander effect, the Milgram study, the Zimbardo study, and we could have long discussions about any of those studies, but really, like the sum total social psychology is impressed upon you in your very early days of training that the situation really matters.",
+   "ko": "제가 대학원에 다닐 때, 다른 모든 심리학 박사 과정 학생들처럼 사회 심리학의 고전들을 배웠습니다. 방관자 효과, 밀그램 실험, 짐바르도 실험 같은 것들이죠. 그런 연구들에 대해 긴 토론을 할 수도 있겠지만, 정말로 사회 심리학의 정수는 훈련 초기 단계부터 상황이 정말 중요하다는 것을 가슴 깊이 새겨준다는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 295.0,
+   "en": "So I can't say that I wasn't aware that the situation mattered, but as a psychologist, what I had done is I would go to West Point, or I'd go to the National Spelling Bee, or I'd go to a company or I'd go to the Chicago public schools.",
+   "ko": "따라서 상황이 중요하다는 사실을 몰랐다고 할 수는 없습니다. 다만 심리학자로서 제가 했던 일은 웨스트포인트나 내셔널 스펠링 비, 혹은 기업이나 시카고 공립학교에 가는 것이었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 308.1,
+   "en": "And in the same situation, study individual differences. So in the same situation, which personal qualities end up predicting, whether you graduate from West Point, but everybody's at West Point.",
+   "ko": "그리고 같은 상황에서 개인의 차이를 연구했죠. 즉, 모두가 웨스트포인트에 있는 동일한 상황에서 어떤 개인적 특성이 졸업 여부를 예측하는지를 연구한 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 318.9,
+   "en": "I think what I have done in the second half of my career is ask, take the same person and put them in a different situation.",
+   "ko": "제 경력의 후반부에서 제가 한 일은, 같은 사람을 다른 상황에 놓았을 때를 묻는 것이라고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 326.1,
+   "en": "Now, let's look at what happens to that person and their grit and their conscientiousness and whatever other positive personal qualities they may have.",
+   "ko": "이제 그 사람과 그들의 그릿, 성실함, 그리고 그들이 가진 다른 긍정적인 개인적 자질들에 무슨 일이 일어나는지 살펴봅시다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 334.0,
+   "en": "and how different are there outcomes when you change the situation?",
+   "ko": "상황을 바꿨을 때 결과가 얼마나 달라질까요?",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 337.8,
+   "en": "And you mentioned that I've worked with Katie Milkeman. Now Katie is not trained as a psychologist, but she comes, I guess it's hard to define Katie, but like you could say from the world of behavioral economics.",
+   "ko": "그리고 제가 케이티 밀크먼과 함께 일했다고 언급하셨죠. 케이티는 심리학 교육을 받지는 않았지만, 정의하기는 어렵더라도 행동 경제학 분야 출신이라고 할 수 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 349.1,
+   "en": "And all of that research, including much of the research in social psychology, is about changing situations and seeing what happens to individual behavior.",
+   "ko": "사회 심리학의 많은 연구를 포함하여 그 모든 연구는 상황을 바꾸고 개인의 행동에 어떤 일이 일어나는지 관찰하는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 358.5,
+   "en": "So it is an evolution. I don't know, it's like, you know, an epiphany, but I wanted to say on a personal note, when I was growing up, I really did identify myself as somebody who would be the hardest working person, the most passionate.",
+   "ko": "그래서 이것은 진화라고 할 수 있습니다. 깨달음 같은 것일 수도 있겠네요. 개인적인 이야기를 덧붙이자면, 어릴 적 저는 저 자신을 가장 열심히 일하고 가장 열정적인 사람으로 생각하곤 했습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 376.7,
+   "en": "And I had a trick, which is when things were at an impasse. When I was not making progress, I really would try harder.",
+   "ko": "제게는 비결이 하나 있었는데, 상황이 교착 상태에 빠졌을 때 사용하는 것이었습니다. 진전이 없을 때 정말 더 열심히 노력하곤 했죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 385.5,
+   "en": "and that trick works really well and it worked really well, but it's not enough, I think.",
+   "ko": "그 비결은 아주 잘 작동했고 효과가 좋았지만, 그것만으로는 충분하지 않다고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 392.6,
+   "en": "And in my 40s, I discovered that there are limits to just trying harder, and when you talk about sheer effort, I believe in effort, but I don't believe in sheer effort being a complete solution to success because if your situation is not in some way your ally, then I think sheer effort leads to burnout actually, which I experienced personally.",
+   "ko": "40대에 들어서면서 그저 더 열심히 노력하는 것에는 한계가 있다는 것을 발견했습니다. 저는 노력을 믿지만, 순전한 노력만이 성공의 완벽한 해결책이라고는 믿지 않습니다. 상황이 어떤 식으로든 당신의 아군이 되어주지 않는다면, 순전한 노력은 결국 번아웃으로 이어지기 때문입니다. 제가 직접 경험한 일이기도 하죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 418.1,
+   "en": "So there has been an evolution, but it's an expansion.",
+   "ko": "따라서 진화가 있었지만, 그것은 확장인 셈입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 421.8,
+   "en": "And maybe a pretty common one, because I think many people who grow up and they think like, I'm gonna try harder, I'm gonna be the one who, you know, invests more effort, they also find it difficult to learn another trick.",
+   "ko": "아마 꽤 흔한 일일 겁니다. 더 열심히 노력하겠다고 생각하며 성장한 많은 사람, 즉 더 많은 노력을 쏟아붓는 사람이 되겠다고 생각하는 사람들은 다른 비결을 배우는 것을 어려워하기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 437.3,
+   "en": "And that trick is, as you said, taking a second look at your situation and asking whether and how it can be changed for the better?",
+   "ko": "그 비결은 말씀하신 대로 상황을 다시 한 번 살펴보고, 더 나은 방향으로 바꿀 수 있는지, 어떻게 바꿀 수 있는지 묻는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 444.2,
+   "en": "Well, let's talk about the book in which you introduce a framework that you call the three boxes, the situation we're in, how we think about it, and how we feel and behave in response.",
+   "ko": "그럼 박사님이 '세 개의 상자'라고 부르는 틀을 소개하신 책에 대해 이야기해 보죠. 우리가 처한 상황, 그 상황에 대해 생각하는 방식, 그리고 그에 반응하여 느끼고 행동하는 방식을 말합니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 456.5,
+   "en": "So how do the three boxes work, and why do you think that we often focus on the wrong box?",
+   "ko": "그 세 개의 상자는 어떻게 작동하며, 왜 우리가 종종 엉뚱한 상자에 집중한다고 생각하시나요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 461.9,
+   "en": "This three boxes framework is a slight simplification of a more elaborate theoretical framework more called the process model.",
+   "ko": "이 세 개의 상자 틀은 '과정 모델(process model)'이라고 불리는 더 정교한 이론적 틀을 약간 단순화한 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 471.0,
+   "en": "And I need to say, because it's true, that the theoretical model that is the foundation of this book is not my model. It's James Gross's model from Stanford.",
+   "ko": "그리고 이 책의 기초가 된 이론적 모델은 제 모델이 아니라는 점을 분명히 말씀드려야겠네요. 스탠퍼드 대학교 제임스 그로스 박사의 모델입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 481.6,
+   "en": "We've been collaborating for now over 15 years, and we've written a dozen or more papers together.",
+   "ko": "저희는 이제 15년 넘게 협력해 오고 있고, 수십 편 이상의 논문을 함께 썼습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 487.9,
+   "en": "But what James, as a psychologist who studies emotion regulation, identified was that first we're in an objective situation, like I'm with my mother-in-law, and I'm at a dinner and you know to my left is my cousin and to my right is a neighbor, like you know that's your situation.",
+   "ko": "정서 조절을 연구하는 심리학자로서 제임스가 밝혀낸 것은, 먼저 우리가 객관적인 상황에 처해 있다는 것입니다. 예를 들어 시어머니와 저녁 식사 자리에 있고 왼쪽에는 사촌이, 오른쪽에는 이웃이 앉아 있는 것 같은 상황 말이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 505.2,
+   "en": "It also includes the physical aspects of the situation but that's box one. Then there is box two your thoughts.",
+   "ko": "상황의 물리적 측면도 포함되는데, 이것이 '첫 번째 상자'입니다. 그다음에는 '두 번째 상자'인 당신의 생각이 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 512.8,
+   "en": "So you have thoughts about your neighbor and your mother-in-law and and you essentially spontaneously are making sense. Very often of what's going on in the situation, of course you could have thoughts about like yesterday or tomorrow, but your box two thoughts lead to a response, your box three response.",
+   "ko": "이웃과 시어머니에 대한 생각을 하게 되고, 본질적으로 상황에서 벌어지는 일을 자발적으로 파악하게 됩니다. 물론 어제나 내일에 대한 생각을 할 수도 있겠지만, 두 번째 상자의 생각은 '세 번째 상자'인 반응으로 이어집니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 530.8,
+   "en": "Now, as an emotion researcher, James focused on whether those thoughts will lead to anxiety, or to fear, or to pride, or to happiness, etc, etc.",
+   "ko": "정서 연구자로서 제임스는 그러한 생각이 불안, 공포, 자부심, 행복 등으로 이어지는지에 집중했습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 540.3,
+   "en": "When we met, because I was somebody who studied success and achievement and goals, we expanded the model to say that your box three response could be what you do. You know, do you procrastinate? Do you get down to work? Do you persist? Do you give up?",
+   "ko": "우리가 만났을 때, 저는 성공, 성취, 목표를 연구하는 사람이었기에 모델을 확장했습니다. 세 번째 상자의 반응이 당신의 행동이 될 수도 있다는 점을 말이죠. 미루나요? 일을 시작하나요? 끈기 있게 계속하나요? 아니면 포기하나요?",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 555.4,
+   "en": "So in general, what I think this says, which is blindingly obvious to, you know, those trained in psychology, is that in an objective situation, we have subjective thoughts that lead to our responses, both effective or emotional, and also behavioral.",
+   "ko": "일반적으로 이것이 시사하는 바는 심리학 훈련을 받은 사람들에게는 너무나 당연한 것인데, 객관적인 상황에서 우리는 주관적인 생각을 갖게 되고, 그것이 정서적 혹은 감정적 반응뿐만 아니라 행동적 반응으로 이어진다는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 574.0,
+   "en": "when I learned this framework from James 15 years ago, it was revelatory, not because I hadn't thought about these in isolation, but it was so simple.",
+   "ko": "15년 전 제임스에게서 이 틀을 배웠을 때, 그것은 정말 계시와도 같았습니다. 각각의 요소를 따로 생각해 본 적이 없어서가 아니라, 너무나 명쾌했기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 587.5,
+   "en": "It was so easy then for me to understand why my own efforts to get kids to work harder and to strive toward their goals were hamfisted because I was actually thinking about Box Three. I was like, work harder, right?",
+   "ko": "아이들이 더 열심히 공부하고 목표를 향해 노력하도록 하려던 제 노력이 왜 서툴렀는지 이해하기가 매우 쉬워졌습니다. 저는 사실 '세 번째 상자'만 생각하고 있었거든요. '더 열심히 해'라고 말하면서요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 602.2,
+   "en": "But I didn't say what thoughts would make somebody want to work harder. Oh wait, hold on.",
+   "ko": "하지만 어떤 생각이 누군가를 더 열심히 노력하게 만들지에 대해서는 말하지 않았죠. 아, 잠깐만요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 607.9,
+   "en": "What objective situation the people the things the place like what Situation would give a person the thought that would make them want to work harder",
+   "ko": "사람, 사물, 장소 같은 어떤 객관적인 상황이 사람에게 더 열심히 노력하고 싶게 만드는 생각을 심어줄까요?",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 619.3,
+   "en": "So I've really focused now my attention and my energy on Box one as a place to intervene personally and also as a behavioral psychological scientist But I think it's a tendency for all of us to sort of, you know, see the problem with Box 3 and just try to attack it directly.",
+   "ko": "그래서 저는 이제 개인적으로나 행동 심리학자로서 개입해야 할 지점으로 첫 번째 상자에 관심과 에너지를 집중하고 있습니다. 하지만 우리 모두는 세 번째 상자의 문제를 보고 그것을 직접 공격하려는 경향이 있는 것 같아요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 639.1,
+   "en": "Well, how much of what we think of as our personality or our intrinsic character traits are shaped by our situations? Can environments bring out sides of ourselves that we might not even recognize?",
+   "ko": "그렇다면 우리가 성격이나 본질적인 특성이라고 생각하는 것들 중 얼마나 많은 부분이 상황에 의해 형성될까요? 환경이 우리가 미처 인식하지 못한 우리 자신의 모습을 끌어낼 수 있을까요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 652.6,
+   "en": "I think there are two ways in which our environments, our situations, which I consider synonymously. By the way, there's no charismatic word for environment conditions, circumstances situation.",
+   "ko": "저는 환경과 상황이 같은 의미라고 생각하며, 여기에는 두 가지 방식이 있다고 봅니다. 그나저나 환경, 조건, 형편, 상황 등을 아우르는 매력적인 단어가 없네요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 662.9,
+   "en": "If there were the equivalent of grit, like a one-syllable, awesome word, I would have, I think I would have come up with it by now.",
+   "ko": "'그릿'처럼 한 음절의 멋진 단어가 있었다면, 벌써 생각해냈을 텐데 말이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 669.5,
+   "en": "But the question of how important is the environment of the situation to how we act and think and feel, I think has two answers.",
+   "ko": "하지만 환경이나 상황이 우리의 행동, 생각, 감정에 얼마나 중요한지에 대한 질문에는 두 가지 답이 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 678.7,
+   "en": "In the moment, it has an enormous impact. And the research, again, that I'm pointing to is not just my own.",
+   "ko": "순간적으로는 엄청난 영향을 미칩니다. 제가 언급하는 연구는 비단 저만의 연구가 아닙니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 685.3,
+   "en": "And many scientists and psychological science have shown that, for example, if you look at how much variation there is in Kim across the days and evenings of Kim's life, even over a period of a couple of weeks, there's a lot of variation, like how talkative is Kim?",
+   "ko": "많은 심리학자들은 예를 들어 킴의 일상에서 며칠, 혹은 몇 주 동안 얼마나 많은 변화가 일어나는지를 연구해 왔습니다. 킴이 얼마나 말이 많은지와 같은 변화들이 아주 많죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 702.4,
+   "en": "How persevering is it? How confident? So that's a lot of variation, same for me, Angela, right?",
+   "ko": "얼마나 끈기 있는지, 얼마나 자신감 있는지 같은 것들요. 변화가 무척 심하죠. 저 안젤라도 마찬가지고요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 708.1,
+   "en": "There's a lot of up and down within Angela, good days, bad days, et cetera.",
+   "ko": "안젤라 내면에도 좋은 날, 나쁜 날 등 기복이 아주 많습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 712.7,
+   "en": "And if you ask the question, how much variation is there within a person across the situations in their life? Compared to across people in the same situation, right?",
+   "ko": "삶의 여러 상황에서 한 개인 내부에 얼마나 많은 변화가 있는지 묻는다면 어떨까요? 같은 상황에 처한 사람들 사이의 차이와 비교해서 말이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 723.4,
+   "en": "So are people more different from each other or are we more unlike ourselves across different situations? And you know you can get into the weeds of the statistics but by most estimates at least half and usually more of the variation in in behavior is within a person, not between people.",
+   "ko": "사람들이 서로 더 다를까요, 아니면 우리가 여러 상황에 걸쳐 평소의 자신과 더 다를까요? 통계 수치까지 따지고 들 수도 있겠지만, 대부분의 추정치에 따르면 행동 변화의 최소 절반, 보통은 그 이상이 사람들 사이가 아닌 한 개인 내부에서 발생합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 743.8,
+   "en": "To quote, you know, as you know, my philosopher love for Michel de Montaigne, the philosopher who said over 500 years ago, I am more unlike myself than I am unlike other people.",
+   "ko": "제가 좋아하는 철학자 미셸 드 몽테뉴의 말을 인용하자면, 그는 500여 년 전 '나는 다른 누구보다도 나 자신과 가장 다르다'라고 말했습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 756.3,
+   "en": "So that's one answer, which is that like, yeah, around certain people, like, Kim, I am a very dominant person, honestly, when I'm at work, I'm very alpha, right?",
+   "ko": "그것이 하나의 답입니다. 즉, 어떤 사람들 곁에서 저는 매우 지배적인 사람이 됩니다. 솔직히 직장에서 저는 매우 주도적인 알파 스타일이에요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 766.6,
+   "en": "But in my home and in friendship settings, I am very often literally the least talkative person. I think my students would just be like, what? How could that be? But they don't see me in the other situations.",
+   "ko": "하지만 집이나 친구들과 있을 때는 말 그대로 가장 과묵한 사람인 경우가 많습니다. 제 학생들은 '네? 어떻게 그럴 수가 있죠?'라고 하겠지만, 그들은 다른 상황에서의 제 모습을 보지 못하니까요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 779.5,
+   "en": "So that's one answer. And the other answer just briefly is that over time our situations shape us and that is why genetic inheritance from our biological mother and our biological father never completely explain how we grow up to be because there is nature, but there was also nurture, and nurture is effectively the situation.",
+   "ko": "그것이 첫 번째 답이고, 다른 하나는 시간이 흐르면서 상황이 우리를 형성한다는 것입니다. 친부모로부터 받은 유전적 상속이 우리가 어떤 사람으로 성장하는지를 완벽하게 설명하지 못하는 이유이기도 하죠. 선천적 요인도 있지만 후천적 요인도 있으며, 후천적 요인은 사실상 상황이기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 803.9,
+   "en": "What are some simple ways that people can change their everyday environments to make it easier to achieve their goals? Can you give some examples?",
+   "ko": "목표를 더 쉽게 달성하기 위해 사람들이 일상 환경을 바꿀 수 있는 간단한 방법에는 어떤 것이 있을까요? 몇 가지 예를 들어주실 수 있나요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 813.2,
+   "en": "Well, I'm going to give you one example based on evidence and the other one which is speculative, but we're having a real conversation, so I'm going to go out on a limb on the second.",
+   "ko": "하나는 증거에 기반한 예를 들고, 다른 하나는 추측에 근거한 예를 들어보겠습니다. 실질적인 대화를 나누고 있으니, 두 번째는 조금 모험적인 의견을 내보겠습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 821.3,
+   "en": "And the first thing I'll say is that removing temptations from sight and from reach, there is solid scientific evidence, I think, correlationally and also experimentally that says that, yeah, if you don't want to eat it, put it far away and put it somewhere, you can't see it.",
+   "ko": "먼저 말씀드릴 것은 시야와 손이 닿는 곳에서 유혹 거리를 제거하는 것입니다. 무언가를 먹고 싶지 않다면 멀리 치우고 보이지 않는 곳에 두는 것이 효과가 있다는 강력한 과학적 증거가 상관관계 및 실험적으로 존재합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 838.0,
+   "en": "I mean, how many people on October 31st, with the last trick or treat or are like, you have the whole bag, I can't have it in the house? That is common sense, but it's also based on evidence evidence that there is a relationship between physical distance and psychological distance.",
+   "ko": "10월 31일 할로윈에 마지막 '트릭 오어 트릿'을 마친 뒤 '봉지째 다 가져가세요, 집에 두면 안 돼요'라고 하는 사람이 얼마나 많나요? 상식적인 이야기지만, 물리적 거리와 심리적 거리 사이에 관계가 있다는 증거에 기반한 것이기도 합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 853.5,
+   "en": "So one of the surest ways to reduce temptation is to use the lever arm of just pushing things away.",
+   "ko": "따라서 유혹을 줄이는 가장 확실한 방법 중 하나는 그저 물건을 멀리 밀어내는 지렛대를 사용하는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 863.2,
+   "en": "I think the phone thing is very interesting because in data I haven't yet published but collected with Gallup organization, three out of four Americans sleep with their phone within arms reach.",
+   "ko": "휴대폰 이야기가 흥미로운데, 제가 아직 발표하지는 않았지만 갤럽과 함께 수집한 데이터에 따르면 미국인 4명 중 3명은 손이 닿는 거리 내에 휴대폰을 두고 잠을 잡니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 873.4,
+   "en": "I think there are many people who probably would say like yes and I have no problem. For example, my ice cream in the freezer is not a problem for me. It's actually been there for months because I don't have much of a problem with ice cream.",
+   "ko": "많은 분이 '맞아요, 전 아무 문제 없어요'라고 하실 겁니다. 예를 들어 제 냉동실에 있는 아이스크림은 제게 문제가 되지 않아요. 저는 아이스크림에 대한 욕구가 별로 없어서 실제로 몇 달째 거기 그대로 있거든요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 885.5,
+   "en": "Many people will say that about their phones, but I will say that in those three to four out of, you know, Americans, I'm guessing that some of them would say, you know what, I am on it too long, you know, I should go to bed earlier. I should probably look at something else when I wake up in the morning.",
+   "ko": "많은 분이 휴대폰에 대해서도 그렇게 말하겠지만, 제 생각에 그 미국인들 중 일부는 '너무 오래 보고 있어요, 일찍 자야겠어요. 아침에 일어나면 다른 걸 봐야 할 것 같아요'라고 말할 겁니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 899.7,
+   "en": "For those Americans, Americans, I would say, well, try charging it across the room, or like Jennifer Aniston from Friends, try charging it in a different room and see what happens.",
+   "ko": "그런 분들께는 방 건너편에서 충전해 보시라고, 아니면 시트콤 '프렌즈'의 제니퍼 애니스톤처럼 아예 다른 방에서 충전해 보고 어떤 일이 일어나는지 보라고 말씀드리고 싶습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 910.9,
+   "en": "So that's one I think evidence-based recommendation is to think about your temptations, write them down on a piece of paper and see if you can move them farther away.",
+   "ko": "유혹 거리에 대해 생각해 보고 종이에 적은 뒤 더 멀리 옮길 수 있는지 확인해 보는 것이 제가 생각하는 증거 기반의 권장 사항 중 하나입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 918.6,
+   "en": "The thing that I'm working on in my head but haven't started doing any experiments on is, you know, I wonder about writing down goals on Post-It notes, for example, and placing those post-it notes somewhere that you can see them.",
+   "ko": "머릿속으로 구상 중이지만 아직 실험을 시작하지 않은 것은, 예를 들어 포스트잇에 목표를 적어서 눈에 띄는 곳에 붙여두는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 930.6,
+   "en": "In my correlational data that is correlated with gold attainment, but I don't have any experimental evidence.",
+   "ko": "제 상관관계 데이터에서는 그것이 목표 달성과 연관이 있는 것으로 나타나지만, 실험적 증거는 없습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 936.8,
+   "en": "I mean we know goal setting is good and there's a little bit of evidence that you know visual reminders can be good, but I do wonder whether we might experiment in our own lives at least.",
+   "ko": "목표 설정이 좋다는 건 알고 있고 시각적인 상기 장치가 도움이 된다는 증거도 조금은 있지만, 적어도 우리 자신의 삶에서 실험해 볼 수 있지 않을까 싶습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 947.7,
+   "en": "The high achieving individuals that I study as case studies so very often make visual reminders of the goals that they're working on individually, or if they're leaders collectively, and put them somewhere, that they will see them, like a post-it note on your monitor, a post-it note on your bathroom mirror.",
+   "ko": "제가 사례 연구로 조사한 고성과자들은 각자의 목표나, 리더인 경우 조직의 목표를 시각적으로 상기시키기 위해 모니터나 욕실 거울 같은 눈에 잘 띄는 곳에 포스트잇을 붙여두는 경우가 매우 많습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 968.1,
+   "en": "So that is speculative, but it operates on the same principle.",
+   "ko": "이것은 추측에 가깝지만 동일한 원리로 작동합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 972.0,
+   "en": "We're going to take a short break. When we return, we'll talk about making bigger life changes to seek out the people and places that bring out your best.",
+   "ko": "잠시 쉬어가겠습니다. 돌아와서 당신의 최고를 끌어내 주는 사람과 장소를 찾기 위해 더 큰 삶의 변화를 만드는 것에 대해 이야기해 보겠습니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 986.3,
+   "en": "All right, so let's talk about bigger changes.",
+   "ko": "좋습니다, 그럼 더 큰 변화에 대해 이야기해 보죠.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 988.8,
+   "en": "So you encourage readers of your book to seek out people in places that are going to bring out their best, even to the point of moving to a different neighborhood or another city, if that might help you achieve your goals.",
+   "ko": "박사님은 책에서 독자들에게 목표 달성에 도움이 된다면 다른 동네나 다른 도시로 이사하는 것까지 포함하여, 자신을 최고로 만들어 줄 사람과 장소를 찾으라고 권장하셨습니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1000.7,
+   "en": "But there is also some value in putting down roots and investing in the communities and relationships that we already have. So how do you think about that tension?",
+   "ko": "하지만 뿌리를 내리고 이미 맺고 있는 공동체와 관계에 투자하는 것에도 나름의 가치가 있습니다. 그런 긴장 관계에 대해 어떻게 생각하시나요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1010.4,
+   "en": "There is a book actually that came out this fall by a researcher in my school at Wharton. I'm jointly appointed in psychology in Wharton. His name is Matthew Bidwell. It's called The Insider Advantage.",
+   "ko": "이번 가을에 저희 와튼 스쿨 연구원이 낸 책이 한 권 있습니다. 저는 심리학과와 와튼 스쿨에 공동 임용되어 있는데요, 매슈 비드웰의 '내부자의 이점(The Insider Advantage)'이라는 책입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1023.4,
+   "en": "And it's all about how you should stay put in many, you know, in many situations, it's better to state the company than leave the company.",
+   "ko": "많은 상황에서 회사를 떠나는 것보다 머무는 것이 더 낫다는 내용이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1032.6,
+   "en": "And, you know, I'm in Philadelphia. Kim, I was born here. I was like literally born at a hospital down the street. I, you know, have been at the same university for now 25 years, if you can't getting my PhD here.",
+   "ko": "아시다시피 저는 필라델피아에 있습니다. 킴, 전 여기서 태어났어요. 말 그대로 이 근처 병원에서 태어났죠. 박사 과정을 포함해 25년 동안 같은 대학에 머물렀습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1046.5,
+   "en": "And there is a huge cost to moving. What about California? The weather's better there. What about New York? I love New York.",
+   "ko": "이사에는 큰 비용이 따릅니다. 캘리포니아는 날씨가 더 좋고, 뉴욕은 제가 아주 사랑하는 곳이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1055.5,
+   "en": "And I think you're very right to point out that even leaving aside economic opportunity or my own ability to move, which I do have, and many, many, many, many people don't, even leaving that important question aside, what is the cost of picking up and changing where you are?",
+   "ko": "경제적 기회나 이사할 수 있는 제 개인적인 능력을 차치하더라도(많은 분이 그렇지 못한 상황임을 압니다), 거주지를 옮기는 데 드는 비용이 얼마인지 지적하신 점은 매우 옳습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1074.2,
+   "en": "I think there is a cost and this may be why in Stephen Levitt's research When he randomly assigned people he nudged them to you know make a big life decision to change or he nudged them to not change",
+   "ko": "비용이 분명히 존재하기에 스티븐 레빗의 연구에서도 무작위로 배정된 사람들에게 삶의 큰 변화를 결정하도록 유도하거나 변화하지 않도록 유도했을 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1087.5,
+   "en": "They flip the coin and if the heads you change Tails you don't obviously it's an encouragement design like you can't force people to make the change that they were pondering",
+   "ko": "동전을 던져서 앞면이 나오면 바꾸고 뒷면이 나오면 바꾸지 않는 식이었죠. 물론 장려 설계일 뿐, 사람들이 고민하던 변화를 강요할 수는 없었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1096.3,
+   "en": "But it is a nudge and what he found was that in general when you flip heads and you're nudged to make the change, you know, whether it's moving or changing jobs or breaking up with someone or getting a tattoo.",
+   "ko": "하지만 그것은 일종의 넛지(nudge)였고, 그는 앞면이 나와서 이사, 이직, 이별, 심지어 문신 같은 변화를 시도하게 된 사람들이 일반적으로 어떠했는지 발견했습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1110.4,
+   "en": "I mean, literally it was whatever people wrote in on the form of like a life change that they were pondering. They were on average happier months later, but what I found to be very interesting in the data was that when people said that the thing that they were pondering was moving, that was the one life decision that the nudge didn't work.",
+   "ko": "사람들이 고민하던 삶의 변화가 무엇이었든 간에 말이죠. 몇 달 후 그들은 평균적으로 더 행복해졌습니다. 하지만 제가 데이터에서 흥미롭게 발견한 점은, 사람들이 고민하던 것이 '이사'였을 때만 그 넛지가 효과가 없었다는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1129.2,
+   "en": "Like people did not flip heads and like actually do it, suggesting that there's a lot of reluctance to moving.",
+   "ko": "사람들이 앞면이 나왔다고 해서 실제로 이사를 하지는 않았는데, 이는 이사에 대한 거부감이 매우 크다는 것을 시사합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1136.0,
+   "en": "And maybe it's for the reasons that we're just enumerating. It's like, well, you know, you have relationships, you have things that you give up when you move.",
+   "ko": "아마도 우리가 방금 열거한 이유들 때문일 것입니다. 기존의 관계들이 있고, 이사할 때 포기해야 하는 것들이 있으니까요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1143.7,
+   "en": "I would only say this, that if immigration tells a story, and my parents aren't immigrants to this country, and if status quo bias, the literature that we can irrationally cling to the familiar, even when change is what we yearn for and what is good for us, I would just say that you should give it some more thought than without dismissing out of hand, because when you have not yet moved, you only have a mental representation of where you are, and I do think that pondering and maybe even visiting a place that you might actually be happier fear and more successful is worthwhile.",
+   "ko": "이민의 역사가 보여주듯(저희 부모님은 이민자이십니다), 그리고 변화를 갈망하고 그것이 유익함에도 익숙한 것에 비이성적으로 집착하는 현상인 '현상 유지 편향'을 고려할 때, 무조건 무시하기보다는 좀 더 깊이 고민해 보라고 말씀드리고 싶습니다. 아직 옮기기 전에는 현재 있는 곳에 대한 생각뿐이지만, 더 행복하고 성공할 수 있는 곳을 고민해 보고 직접 가보는 것은 충분히 가치 있는 일이기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1185.0,
+   "en": "In other words, the status quo isn't old, the optimal. I'm not saying everybody should move, but there are forces that keep us in place for good, but also sometimes against our long-term well-being.",
+   "ko": "다시 말해, 현상 유지가 항상 최선은 아닙니다. 모두가 이사해야 한다는 건 아니지만, 우리를 한자리에 머물게 하는 힘은 긍정적일 때도 있지만 때로는 장기적인 웰빙에 반할 때도 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1198.0,
+   "en": "There's an important question about privilege here. Not everybody has the freedom or the resources to change their circumstances, especially a big one like where they live or work.",
+   "ko": "여기에는 특권에 관한 중요한 문제가 있습니다. 모든 사람이 자신의 환경을 바꿀 수 있는 자유나 자원을 가진 것은 아닙니다. 특히 거주지나 직장 같은 큰 변화는 더욱 그렇죠.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1208.4,
+   "en": "So So how do you respond to the criticism that the advice you're giving about choosing better situations can overlook these inequalities?",
+   "ko": "더 나은 상황을 선택하라는 박사님의 조언이 이러한 불평등을 간과할 수 있다는 비판에 대해 어떻게 답하시겠습니까?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1217.4,
+   "en": "I think it's something, you know, an argument that I, you know, vigorously agree with. I mean, being the student of Marty Seligman, it's not a surprise that I have focused on where you can have situational agency as opposed to the lack thereof, you know, what is within your power to change in your situation.",
+   "ko": "제가 전적으로 동의하는 주장입니다. 마티 셀리그먼의 제자로서 제가 상황적 제어력의 부재보다는 그것을 발휘할 수 있는 부분, 즉 자신의 상황에서 바꿀 수 있는 힘이 무엇인지에 집중해 온 것은 놀라운 일이 아니죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1234.4,
+   "en": "Marty actually published a book just around the same time as situated called Agency.",
+   "ko": "마티는 실제로 제 책 'Situated'와 비슷한 시기에 'Agency'라는 책을 냈습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1239.0,
+   "en": "And you know, broadly speaking, Marty would say that agency, a sense that you can change your future, is you know, the engine of all progress and civilization going back to the dawn of civilization.",
+   "ko": "넓게 보아 마티는 자신의 미래를 바꿀 수 있다는 감각인 '행위 주체성(agency)'이 문명 초기부터 모든 진보와 문명의 엔진이었다고 말할 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1253.3,
+   "en": "So I believe that you know, agency is important that we have more agency over situations than we sometimes will immediately recognize.",
+   "ko": "따라서 저는 주체성이 중요하며, 우리가 때때로 즉각 인식하는 것보다 상황에 대해 더 많은 제어력을 가지고 있다고 믿습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1262.0,
+   "en": "But at the same time, you know, there are people who would say like, sure, I'd love to live in California and I can't afford to move there. Or people who are citizens of a country where they don't want to be a citizen of that country, they would be delighted to be, for example, citizens of the United States.",
+   "ko": "하지만 동시에 '캘리포니아에 살고 싶지만 그럴 여유가 없어요'라고 말하는 사람들도 있습니다. 혹은 자신이 원치 않는 나라의 시민이지만 미국 시민이 되고 싶어 하는 사람들도 있죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1280.2,
+   "en": "But like, no, they don't have a magic wand and they cannot wave it. So I think it's an important limitation of the argument that, you know, situational agency agency is a way to improve yourself and your life.",
+   "ko": "하지만 그들에게는 요술 지팡이가 없습니다. 따라서 상황적 주체성이 자신과 삶을 개선하는 방법이라는 주장은 중요한 한계를 지니고 있다고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1294.2,
+   "en": "But I will tell you this, Kim, when I was writing this book toward the very end, it was really like the final mile. My editor was surprised that I had written three additional chapters to those that I had already turned in.",
+   "ko": "하지만 킴, 이 책을 거의 다 써갈 무렵, 편집자가 놀랄 만한 일이 있었습니다. 제가 이미 제출한 원고에 세 개의 장을 더 추가했거든요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1306.9,
+   "en": "And I felt compelled to address the situations that you can't change for yourself. And then I think we don't need situational agency. We need situational responsibility.",
+   "ko": "스스로 바꿀 수 없는 상황에 대해서도 언급해야만 한다고 느꼈기 때문입니다. 그런 경우에는 상황적 주체성이 아니라 상황적 책임이 필요하다고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1315.4,
+   "en": "I mean, we need other people to change our situations for us. So for example, children have limits to what they can change, but parents have more agency.",
+   "ko": "즉, 다른 사람들이 우리를 위해 상황을 바꿔줄 필요가 있다는 것입니다. 예를 들어 아이들은 바꿀 수 있는 것에 한계가 있지만, 부모는 더 많은 주체성을 가지고 있죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1324.8,
+   "en": "So they therefore have responsibility to create situations for young people that are fertile, that are supportive, that are challenging.",
+   "ko": "따라서 부모에게는 젊은 세대를 위해 풍요롭고 지지적이며 도전적인 상황을 만들어 줄 책임이 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1333.9,
+   "en": "Leadership is another example. If you're working in a terrible team, in a terrible organization, and you're low down in the hierarchy, you're not going to be changing the fundamental structure of the org charge, or how incentives work, or the culture.",
+   "ko": "리더십도 또 다른 예입니다. 끔찍한 팀이나 조직에서 하위직으로 일하고 있다면, 조직의 기본 구조나 인센티브 체계, 혹은 문화를 바꿀 수는 없을 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1349.9,
+   "en": "So the leader has to take responsibility for that.",
+   "ko": "따라서 리더가 그 책임을 져야 합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1352.5,
+   "en": "And finally, maybe most to your question's point, I wanted to deliver to the world what I thought was a better understanding of Abraham Maslow and Viktor Frankl, because those two great psychologists just said, you know, we have responsibility to create situations for other people.",
+   "ko": "마지막으로, 당신의 질문에 가장 부합하는 답변일 텐데, 저는 아브라함 매슬로와 빅토르 프랑클에 대한 더 나은 이해를 세상에 전달하고 싶었습니다. 이 위대한 두 심리학자는 타인을 위해 상황을 만들어 줄 책임이 우리에게 있다고 말했기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1371.3,
+   "en": "Transcendent purpose, as Victor Frankel called it, and self-transcendence, as Maslow also called it.",
+   "ko": "빅토르 프랑클이 말한 '초월적 목적'과 매슬로가 말한 '자기 초월'처럼 말이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1377.5,
+   "en": "So, yeah, I think it's important to acknowledge that we cannot change our situations equally, that equity, you know, is still an ideal, not a reality.",
+   "ko": "네, 우리 모두가 상황을 똑같이 바꿀 수는 없다는 점, 그리고 형평성이 여전히 현실이 아닌 이상에 불과하다는 점을 인정하는 것이 중요하다고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1389.3,
+   "en": "But I ended the book that way because, you know, maybe it's the Trojan horse of the book. Like, I felt like that was actually maybe the most important thing to say.",
+   "ko": "하지만 그렇게 책을 마무리한 것은, 그것이 이 책의 숨겨진 핵심 전략일 수도 있겠네요. 그것이 실제로 제가 하고 싶은 가장 중요한 말이라고 느꼈거든요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1397.8,
+   "en": "You also write about the importance of choosing the right people to surround ourselves with, including becoming what you call a mentor magnet. Why is that so important and how do you become a mentor magnet?",
+   "ko": "또한 곁에 둘 올바른 사람을 선택하는 것의 중요성에 대해서도 쓰셨는데, 여기에는 박사님이 '멘토 마그넷(mentor magnet)'이라고 부르는 존재가 되는 것도 포함됩니다. 이것이 왜 그렇게 중요하며, 어떻게 멘토 마그넷이 될 수 있을까요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1410.4,
+   "en": "Just this morning, I was speaking to a mentee, my PhD student, Abby Bliler, and we were talking about our nascent research program on mentor magnets.",
+   "ko": "오늘 아침에도 제 멘티인 박사 과정 학생 애비 블라일러와 이야기를 나눴는데, 멘토 마그넷에 대한 초기 연구 프로그램에 대해 이야기하고 있었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1420.3,
+   "en": "I'll define a mentor magnet as an individual who's like a positive outlier in being the person who is the you know on the receiving end of being mentors.",
+   "ko": "저는 멘토 마그넷을 멘토링을 받는 입장에서 긍정적인 예외를 보이는 개인으로 정의하고 싶습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1429.6,
+   "en": "So who are these people who attract mentors? Abby's one of them by the way when she applied to graduate school I was like who are these like letter writers who were like, you know, I'll do anything for this young person like taker Trust me like and and I've kind of witnessed this in other other instances as well.",
+   "ko": "그렇다면 멘토를 끌어당기는 이들은 누구일까요? 애비도 그중 한 명인데, 그녀가 대학원에 지원했을 때 추천서를 써준 분들이 '이 학생을 위해 무엇이든 하겠으니 믿고 뽑아라'라고 하더군요. 저는 다른 사례에서도 이런 모습을 목격해 왔습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1448.8,
+   "en": "There's a young man that I write about in the book named Cody Coleman. When I befriended this young person, he was graduating from MIT, very gritty, but also from a life of tremendous poverty and adversity.",
+   "ko": "책에서 언급한 코디 콜먼이라는 청년이 있습니다. 제가 그와 친해졌을 때 그는 MIT를 졸업할 예정이었는데, 매우 끈기 있었지만 엄청난 가난과 역경 속에서 자라온 사람이었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1461.6,
+   "en": "When I became his mentor, and it was only because he was interested in grit, and we began to work together on an intervention to help teenagers develop more grit, I was like, oh, I'm a mentor for Cody Coleman. like maybe I'm one of two or three.",
+   "ko": "그가 그릿에 관심이 있다는 이유로 제가 그의 멘토가 되었고, 십대들의 그릿 발달을 돕는 프로그램에서 함께 일하게 되었을 때 저는 제가 그의 유이한 멘토 중 한 명일 거라 생각했습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1476.8,
+   "en": "When I went to his PhD defense, he got his PhD in computer science at Stanford. And when I attended that defense, I was like, oh no, Angela Duckworth, you are one of a cast of possibly hundreds of people who are all on team CODI.",
+   "ko": "그가 스탠퍼드에서 컴퓨터 공학 박사 학위 심사를 받을 때 참석했는데, 알고 보니 저 안젤라 더크워스는 코디를 응원하는 수백 명의 팀원 중 한 명일 뿐이었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1492.8,
+   "en": "And I think these mentor magnets are, you know, we need to understand them better. But they think my guess is, is that they are people who are first of all proactive about reaching out for help and advice, they are also grateful, but even more than being grateful, I think what's important is that they benefit from the advice and the guidance of mentors.",
+   "ko": "이런 멘토 마그넷들을 더 잘 이해할 필요가 있습니다. 제 짐작으로는 그들은 우선 도움과 조언을 구하는 데 능동적이며 감사할 줄 아는 사람들입니다. 하지만 더 중요한 것은 멘토의 조언과 지도를 통해 실제로 성장한다는 점입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1516.8,
+   "en": "And as a mentor, what more do you want than a young person who actually benefits from the investment of your time and attention?",
+   "ko": "멘토 입장에서 자신의 시간과 관심을 투자한 보람을 느끼게 해주는 청년보다 더 바랄 게 무엇이겠습니까?",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1525.9,
+   "en": "So the idea that you can an exercise situational agency by attracting and keeping mentors in your life, I think is a bigger idea than like, you know, put a water bottle next to your desk or write a post-it note, it takes more time.",
+   "ko": "멘토를 끌어당기고 유지함으로써 상황적 주체성을 발휘한다는 생각은 책상 옆에 물통을 두거나 포스트잇을 붙이는 것보다 더 큰 개념이며, 더 많은 시간이 걸립니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1539.6,
+   "en": "I want to understand what mentor magnets do. But I think one of the things that is missing, especially now in our modern time, are these intergenerational relationships where you turn to somebody who's more experienced and usually older than you and you get some surrogate parenting and I think in our digital age where people are going to YouTube for advice and you can listen to a podcast for advice, do it and I would say take the time to develop relationships also.",
+   "ko": "저는 멘토 마그넷이 무엇을 하는지 이해하고 싶습니다. 하지만 현대 사회에서 부족한 것 중 하나가 세대 간의 관계입니다. 더 경험이 많고 연륜 있는 이들에게 조언을 구하며 대리 부모와 같은 관계를 맺는 것이죠. 유튜브나 팟캐스트에서 조언을 듣는 것도 좋지만, 직접적인 관계를 맺는 데에도 시간을 투자하시길 권합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1573.0,
+   "en": "You also apply some of these ideas to parenting. What does it mean to be a situational parent?",
+   "ko": "박사님은 이러한 아이디어 중 일부를 육아에도 적용하셨습니다. '상황적 부모'가 된다는 것은 무엇을 의미하나요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1580.1,
+   "en": "Mr. Rogers is always one of my very favorite role models and I'm old enough to have watched Mr. Rogers. I don't know if they were reruns, but Mr. Rogers' neighborhood.",
+   "ko": "미스터 로저스는 항상 제가 가장 좋아하는 롤모델 중 한 명입니다. 저는 미스터 로저스의 방송을 보고 자란 세대예요. 재방송이었는지는 모르겠지만 '미스터 로저스의 이웃'을 봤죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1590.7,
+   "en": "As you may know, he was, I believe, a Presbyterian minister, he was a very spiritual person, very, very thoughtful.",
+   "ko": "아시겠지만 그는 장로교 목사였던 것으로 알고 있는데, 매우 영적이고 생각이 깊은 분이었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1599.5,
+   "en": "And I think one of the real beneficiaries of psychological science, because when he met child development psychologist, I'm a psychologist, like that is a lot of what Mr. Rogers' neighborhood is.",
+   "ko": "그리고 그는 심리 과학의 진정한 혜택을 받은 분이라고 생각합니다. 그가 아동 발달 심리학자들을 만났을 때 나눈 이야기들이 '미스터 로저스의 이웃'의 많은 부분을 차지하고 있기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1611.9,
+   "en": "At the end of his life and toward the end of his career, he wrote down his advice for parents. One thing he said in the chapter on self-discipline was, so many parents will ask a version of why can't my child concentrate?",
+   "ko": "그는 생애 말년에 부모들을 위한 조언을 남겼습니다. 자기 절제에 관한 장에서 그는 많은 부모가 '왜 우리 아이는 집중하지 못할까?'라고 묻는다고 했죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1627.1,
+   "en": "And instead, they should ask with real curiosity, where can my child concentrate? And then he went on to say that there's a world of difference between telling a child what to do and creating an ambiance or a situation where that is what the child wants to do.",
+   "ko": "그 대신 '어디에서 우리 아이가 집중할 수 있을까?'라고 진심 어린 호기심으로 물어야 한다고 했습니다. 또한 아이에게 무엇을 하라고 말하는 것과, 아이가 하고 싶게 만드는 분위기나 상황을 조성하는 것 사이에는 엄청난 차이가 있다고 덧붙였습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1644.2,
+   "en": "And when I read that, I thought immediately of this three boxes model, Mr. Rogers was saying, don't say, you should do box three differently. You should be more polite. You should turn in your homework on time and you should raise your hand in class.",
+   "ko": "그 글을 읽고 저는 즉시 이 '세 개의 상자' 모델을 떠올렸습니다. 미스터 로저스는 '세 번째 상자를 다르게 행동해라. 예의 바르게 행동하고 숙제를 제때 제출하고 수업 시간에 손을 들어라'라고 말하지 말라고 한 셈이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1658.5,
+   "en": "But how about if you ask like what thoughts would make a child want to do that, right? How about the thought I can do this? How about the thought this is interesting? How about the thought I know what to try next?",
+   "ko": "대신 어떤 생각이 아이로 하여금 그렇게 하고 싶게 만들지 묻는 건 어떨까요? '난 할 수 있어', '이건 재미있어', '다음에 무엇을 시도할지 알아' 같은 생각들 말이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1670.2,
+   "en": "And then what situation? I think this is what Mr. Rogers meant by like create the ambiance, create the circumstances.",
+   "ko": "그렇다면 어떤 상황이 필요할까요? 이것이 바로 미스터 로저스가 말한 분위기를 조성하고 환경을 만들라는 의미라고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1676.1,
+   "en": "Like, well, when this child is with this teacher or sitting next to this friend or in a room that doesn't have these distractions, right? Then maybe they will have the thoughts that will lead to the response that is best for them.",
+   "ko": "이 아이가 어떤 선생님과 함께 있을 때, 혹은 어떤 친구 옆에 앉았을 때, 산만하게 하는 것들이 없는 방에 있을 때 말이죠. 그러면 아이는 자신에게 최선인 반응으로 이어질 수 있는 생각을 하게 될 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1690.2,
+   "en": "I think what Mr. Rogers was saying is that a wise parent is creating a, and these are my words, a box one situation, that will set up a child for box two thoughts, that will set up a child for box three responses.",
+   "ko": "현명한 부모는 아이가 두 번째 상자의 생각을 할 수 있게 하고, 그것이 세 번째 상자의 반응으로 이어지도록 '첫 번째 상자'의 상황을 조성하는 사람이라고 미스터 로저스는 말하고 있었던 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1704.3,
+   "en": "I'm not going to say that I've always done this right. As a mom, I was getting my PhD when I was in a new mom and pregnant with my second daughter and still nursing the first one.",
+   "ko": "제가 항상 잘해왔다고는 말씀드리지 않겠습니다. 엄마로서 저는 첫째를 키우며 둘째를 임신하고 모유 수유를 하던 시기에 박사 과정을 밟고 있었거든요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1713.6,
+   "en": "But I will say that when my husband Jason and I think about what we did do right, it was so often putting them, you know, in the school, you know, with the teachers and the, you know, the circumstances, you know, that set them up.",
+   "ko": "하지만 남편 제이슨과 제가 잘한 일을 꼽아보자면, 아이들을 좋은 학교에 보내고 좋은 선생님과 환경을 접하게 해 준 것이었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1731.2,
+   "en": "And when we made mistakes like buying them cell phones when they were in fifth grade and sixth grade, like that was, you know, it's on the list. It's like, yeah, wouldn't do that again.",
+   "ko": "반면 아이들이 5, 6학년일 때 휴대폰을 사준 것 같은 실수는 다시는 하지 않을 일 목록에 올라와 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1739.5,
+   "en": "Now, I thought it was interesting that you use the very personal example of tensions in your own marriage to illustrate what you discovered about changing your situation to achieve a goal. Can you talk about that and how it shaped the evolution of your thinking?",
+   "ko": "목표 달성을 위해 상황을 바꾸는 것에 대해 발견한 점을 설명하기 위해 본인 결혼 생활의 갈등이라는 매우 개인적인 사례를 드신 것이 흥미로웠습니다. 그 점에 대해 말씀해 주실 수 있나요? 그리고 그것이 박사님의 생각을 어떻게 발전시켰나요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1757.9,
+   "en": "I wrote about a crisis for lack of a better word. In my own life, my marriage with my husband, Jason, the happy epilogue of this is that Jason and I are married and were very happy, but just the other day he came home and he said he went to a work reception and somebody had red situated and they were very awkwardly wondering why I had written about nearly getting divorced.",
+   "ko": "제 삶의 위기라고 할 만한 상황에 대해 썼습니다. 제이슨과의 결혼 생활 이야기죠. 다행히 지금 저희는 아주 행복하게 잘 살고 있습니다만, 요전 날 남편이 퇴근해서 말하길 어느 리셉션에서 제 책을 읽은 누군가가 왜 이혼 위기까지 썼느냐며 어색하게 물었다더군요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1784.4,
+   "en": "And he said to me and I feel the same way, we felt like it was an important story to tell young people in particular who maybe haven't had the ups and downs of marriage.",
+   "ko": "남편과 저 모두 결혼의 우여곡절을 겪어보지 않았을 젊은이들에게 꼭 들려줘야 할 중요한 이야기라고 생각했습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1793.7,
+   "en": "It was also for us the perfect parable for explaining the power of the situation. Like me, Jason had gotten really far in life by trying harder.",
+   "ko": "또한 그것은 상황의 힘을 설명하는 완벽한 우화이기도 했습니다. 저처럼 제이슨도 더 열심히 노력함으로써 삶에서 큰 진전을 이루어 온 사람이었거든요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1803.4,
+   "en": "Seriously, if you looked at our standardized test scores and you'd be like, oh, they're not geniuses. Something else must have gotten them where they are in life.",
+   "ko": "진지하게 저희의 표준화된 시험 성적을 보신다면 천재가 아니라는 걸 알게 되실 겁니다. 노력 외에 다른 무언가가 저희를 이 자리에 있게 했겠죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1814.6,
+   "en": "He also had that one trick and when things weren't going well for him at the beginning of our marriage professionally, he was a real estate developer.",
+   "ko": "그도 한 가지 비결이 있었는데, 결혼 초기에 그의 부동산 개발 사업이 잘 풀리지 않았을 때 그것을 사용했습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1821.6,
+   "en": "I think for somebody like you who actually is thoughtful and educated you'll be like right the financial crisis Probably not the best time to be a rookie real estate developer.",
+   "ko": "당신처럼 사려 깊고 교육받은 분이라면 금융 위기 때 신참 부동산 개발업자로 활동하는 것이 좋지 않은 시기였다는 것을 바로 아실 겁니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1832.1,
+   "en": "I was so oblivious to world events and the economy I was like, oh, yeah, you know your work day was hard.",
+   "ko": "저는 세상 돌아가는 일과 경제에 너무 무지해서 그저 남편의 하루가 힘들었겠거니 생각할 뿐이었죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1838.1,
+   "en": "So we were in very difficult situations I was on tenure track We were both you know new parents, you know trying to be probably too perfect as parents We tried harder and harder and harder we really were both getting burned out.",
+   "ko": "우리는 매우 어려운 상황에 처해 있었습니다. 저는 정년 보장 트랙에 있었고, 둘 다 서툰 부모로서 너무 완벽해지려 노력했죠. 계속해서 더 열심히 노력했지만 결국 둘 다 번아웃에 빠지고 말았습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1850.9,
+   "en": "And I think what I now recognize is that when you have that one trick and things are not going well, and you dig in deeper, you are so blind to the possibility that your situation is a losing situation and that you need to change it.",
+   "ko": "이제야 깨달은 점은, 한 가지 비결만 고집하면서 상황이 나빠질 때 더 깊이 파고들기만 하면 자신의 상황이 지는 상황이라는 것과 그것을 바꿔야 한다는 가능성을 전혀 보지 못하게 된다는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1867.3,
+   "en": "Now, Jason couldn't change the financial circumstances of the world, but he created, for example, an advisory board of more experienced real estate developers who he turned to, it was like having a chorus of mentors, about a half dozen of them, who would meet together, not individually.",
+   "ko": "제이슨은 세상의 금융 환경을 바꿀 수는 없었지만, 경험 많은 부동산 개발업자들로 구성된 자문위원회를 만들었습니다. 6명 정도의 멘토를 둔 셈인데, 개별적으로 만나는 게 아니라 다 같이 모여 조언을 해주었죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1884.5,
+   "en": "And I'll tell you, Kim, that is literally where my husband is this morning. He still has this advisory board of mentors.",
+   "ko": "킴, 제 남편은 오늘 아침에도 바로 그곳에 있습니다. 그는 여전히 멘토들로 구성된 자문위원회를 유지하고 있어요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1891.2,
+   "en": "They still have more experience than him in different dimensions. They can be in every six months on his problems. He sends them a little packet in advance. Like, these are the things that I'm worrying about. Should I hire this person? Like, what do I do about this deal? like how do I confront the next chapter of my career? Like when is retirement? Like the right answer, these are questions that these mentors as a group collectively debate.",
+   "ko": "그들은 여전히 여러 방면에서 남편보다 경험이 많습니다. 6개월마다 모여 남편의 고민을 들어주죠. 남편은 미리 고민거리들을 보냅니다. 채용 문제나 계약 문제, 경력의 다음 장을 어떻게 맞이할지, 은퇴 시기는 언제일지 같은 것들이죠. 멘토들은 그룹으로서 이러한 질문에 대해 함께 토론합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1917.5,
+   "en": "And that was a change in the situation that he only made when he stopped just trying harder and asked how can I create a situation where this effort will pay off?",
+   "ko": "그것은 그가 단순히 더 열심히 노력하는 것을 멈추고 '어떻게 하면 이 노력이 결실을 볼 수 있는 상황을 만들 수 있을까?'라고 물었을 때 일어난 상황의 변화였습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1927.5,
+   "en": "And of course I made many changes too, but it was very hard for us to learn and we wanted people to learn it before their 40s.",
+   "ko": "물론 저도 많은 변화를 겪었습니다. 하지만 그것을 배우는 과정은 매우 힘들었기에, 사람들이 40대가 되기 전에 이것을 배웠으면 좋겠습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1934.3,
+   "en": "Well, I have to ask this follow-up question. So you say in the book that you were reluctant to seek therapy to help you through these marital challenges, but you're a trained psychologist. I know the irony.",
+   "ko": "추가 질문을 드려야겠네요. 책에서 그런 결혼 생활의 어려움을 해결하기 위해 심리 치료를 받는 것을 주저했다고 하셨는데, 박사님은 훈련받은 심리학자시잖아요. 아이러니하네요.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 1947.2,
+   "en": "You're not political. No, I get it. I get it. It's so, you know, there are many ironies.",
+   "ko": "정치적으로 말씀하시는 건 아니군요. 네, 이해합니다. 정말 아이러니한 일들이 많죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1953.5,
+   "en": "In fact, you know, again, you know, just thinking about like very recent experience, like, I did write a whole book on the situation, how important it is.",
+   "ko": "사실 최근의 경험을 생각해보면, 제가 상황이 얼마나 중요한지에 대한 책을 한 권 통째로 썼음에도 말이죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1961.0,
+   "en": "just this morning, my sister was like, I'm on chapter four, and didn't you just say that anyway, we're talking about taking medication for sleep, and I'm like, I don't take any medication for sleep, just read your own book.",
+   "ko": "오늘 아침에도 제 여동생이 '수면제 복용에 대해 이야기하지 않았느냐'고 묻길래, 저는 수면제를 먹지 않는다고 하면서 '네가 쓴 책이나 읽어봐'라고 답하는 식이었죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1972.2,
+   "en": "On therapy, I was raised by these Chinese immigrant parents, and I have to say this one was really my dad. He was very embarrassed and even ashamed at the notion that you would need professional help for any kind of mental problem. depression, anxiety, anything like that.",
+   "ko": "심리 치료에 대해서는 제가 중국인 이민자 부모님 밑에서 자랐다는 점을 말씀드리고 싶습니다. 특히 아버지는 우울증이나 불안 같은 정신적인 문제로 전문가의 도움을 받는다는 생각 자체를 부끄러워하셨죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 1993.9,
+   "en": "And I will say that, you know, looking back and you know, you can't really know what the road not taken would have led you to. But I think my mother and I would agree that our childhoods would have been better, honestly, if, you know, certain problems were addressed with professional support.",
+   "ko": "지나간 일을 돌아봤을 때 가지 않은 길이 어땠을지는 알 수 없지만, 어떤 문제들을 전문가의 도움으로 해결했더라면 저희의 어린 시절이 훨씬 더 좋았을 것이라는 점에는 어머니와 저 모두 동의할 것 같습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2011.8,
+   "en": "And so yeah, it wasn't until my 40s that I quote unquote worked up the carriage to go see a therapist.",
+   "ko": "그래서 결국 40대가 되어서야 소위 '용기를 내어' 상담사를 찾아가게 되었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2016.8,
+   "en": "You know, now I feel like, of course, everyone's talking about whether we have, you know, is there such a thing as like too much awareness of mental health problems, but I still to this day when I speak to my undergraduates, try to, you know, say in a way that is not very pressuring, but just to share with them that I have benefited a lot from therapy because, you know, it's like, well, we go to physical therapists, we go to pediatricians and doctors, nurses, dentists, you know, orthodontists, you know, ophthalmologists, right? like, well, you know, why wouldn't we go to a psychotherapist? It's been life-changing for me.",
+   "ko": "요즘은 정신 건강 문제에 대한 인식이 너무 과한 것 아니냐는 이야기도 나오지만, 저는 여전히 학부생들에게 강요하지는 않되 제가 심리 치료를 통해 얼마나 큰 도움을 받았는지 공유하려 노력합니다. 우리가 물리 치료사나 치과 의사, 안과 의사를 찾아가는 것처럼 심리 상담사에게 가는 것도 당연한 것 아닐까요? 제 삶을 바꿔놓은 일이었습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2049.7,
+   "en": "How do we know when we're in a situation we should try to change? Or when we're better off learning just to navigate it? Is there a danger of walking away from the challenges that we might actually grow from?",
+   "ko": "우리가 처한 상황이 바꿔야 할 상황인지, 아니면 그저 그 상황을 헤쳐 나가는 법을 배우는 것이 더 나은지 어떻게 알 수 있을까요? 우리가 성장할 수 있는 도전을 회피하게 될 위험은 없을까요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 2062.2,
+   "en": "You know, recently there are folks over at the NFL, you know, like the National Football League who are in charge of, you know, not just one team, but many teams and they were like Angela Duckworth, like you're not telling people to not work hard, right? Like because they were seeing this generational, I mean, as they perceive it kind of like young football players, you know, like needing to learn the lesson that like, yeah, life is hard work, right? And like you don't always get to pick like what's going to happen next or whether you get played, et cetera.",
+   "ko": "최근 여러 팀을 관리하는 NFL 관계자들을 만났는데, 그들은 '안젤라, 사람들에게 열심히 노력하지 말라고 말하는 건 아니죠?'라고 묻더군요. 그들은 젊은 선수들이 '삶은 고된 노동이며 항상 뜻대로 되는 것은 아니다'라는 교훈을 배워야 한다고 생각하기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2092.8,
+   "en": "And I agree with that. I would just say that I hope the both and the message is, which I know is harder than either or. It's either hard work and you should always stick it out or you should change it.",
+   "ko": "저도 그 말에 동의합니다. 제가 전하고 싶은 메시지는 '이것 아니면 저것'보다 어려운 '둘 다'입니다. 열심히 일하며 견뎌내거나, 상황을 바꾸는 것 중 하나를 고르는 것이 아니죠.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2103.9,
+   "en": "People want an either or answer and I'm a both and. Yes, you have to work hard and you don't always get to choose and in the moment the practice that you have to do or the game that you have to sit out isn't always immediately enjoyable.",
+   "ko": "사람들은 명확한 답을 원하지만 저는 둘 다라고 말합니다. 열심히 노력해야 하고 항상 선택할 수 있는 것은 아니며, 당장의 훈련이나 벤치에 앉아 있어야 하는 상황이 즐겁지 않을 수도 있습니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2117.9,
+   "en": "And I want you to have a great coach and I want you to have great teammates and I want you to be in the right place. So the nuance here is that I think I think if you feel like you are really at maximum, and I know that we have, I think, well, I believe we have like a radar.",
+   "ko": "또한 저는 당신이 훌륭한 코치와 동료를 만나고 적절한 장소에 있기를 바랍니다. 여기서 미묘한 차이는, 스스로가 정말 한계치에 도달했다고 느끼는지에 있다고 봅니다. 우리에게는 일종의 레이더가 있다고 믿거든요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2137.2,
+   "en": "I think most people can be honest and say like, on a scale from zero to 10, right? I'm trying, you know, seven. I'm trying. If you feel like you're trying like nine, 10, nine, 10, and if you feel like your stress level is like nine, 10, nine, 10, I think if it goes on in an unbroken way,",
+   "ko": "0에서 10까지의 척도에서 자신이 7 정도 노력하고 있다고 솔직하게 말할 수 있을 겁니다. 그런데 만약 노력과 스트레스 수준이 계속해서 9나 10을 유지하고 있다면 어떨까요?",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2155.0,
+   "en": "Like I've been a nine or 10 on trying hard and feeling stressed for not just two days Maybe not even just two weeks, but like longer than that I think it is a little bit of a canary in the coal mine I think it's a little bit of a sign anyway I don't know if that's the right expression that you should really consider your situation and the reason I say that is that the research on stress and Sleep suggests that really the ideal is that you have acute periods of of stress or in the case of sleep, like you're awake, right? And then you're not, right? Like, you know, that's how sleep is supposed to work.",
+   "ko": "노력과 스트레스 수치가 9나 10인 상태가 며칠을 넘어 몇 주 이상 지속된다면, 그것은 일종의 위험 신호입니다. 상황을 진지하게 재고해 봐야 한다는 신호죠. 스트레스와 수면에 대한 연구에 따르면, 수면의 원리처럼 강한 스트레스가 있는 시기가 있다면 반드시 그렇지 않은 시기도 있어야 하기 때문입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2189.7,
+   "en": "Like you're awake, then you're not awake, you're awake here. And that's called a box wave. It's sort of like you're awake. You're not stressed in the same way. Like you're sympathetic nervous system. Your fight or flight response is like, okay, you're really straight. You have finals, you have a paper dude, or you have a manuscript that you're, you should be stressed. Of course you should be stressed.",
+   "ko": "깨어 있다가 잠드는 것처럼 말이죠. 이를 '박스 파동'이라고 부르기도 합니다. 기말고사나 논문 마감처럼 스트레스를 받아야 마땅한 시기에는 교감 신경계가 반응하며 스트레스를 받는 것이 당연합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2206.1,
+   "en": "But then there has to be a period where you're not, you know, where you're not a nine or a 10. And you're like, today, I'm a four, a five.",
+   "ko": "하지만 그 후에는 수치가 9나 10이 아닌, 4나 5 정도로 떨어지는 시기가 반드시 있어야 합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2214.0,
+   "en": "So I think to me, the one thing that you could maybe hold onto as a prescriptive piece of advice that I think embraces this nuance and the both and nature is that if you really feel very stressed and you're at your limit for an unbroken amount of time, whether it's a couple of weeks or maybe a month, or like to me, that is a sign that you can't try harder because you already are, and that absolutely you need to audit your situation.",
+   "ko": "따라서 제가 드릴 수 있는 조언은, 만약 몇 주 혹은 한 달 동안 끊임없이 한계치에 달하는 스트레스를 느끼고 있다면, 그것은 이미 최선을 다하고 있기에 더 이상 노력할 수 없다는 신호이며 반드시 자신의 상황을 점검해 봐야 한다는 것입니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2244.0,
+   "en": "So just to wrap up, let me ask you what's next for you. Do you have some research going on now? You mentioned working with some of your mentees. What's up?",
+   "ko": "마무리하면서, 앞으로의 계획에 대해 여쭤보고 싶습니다. 현재 진행 중인 연구가 있나요? 멘티들과 함께 일하고 있다고 언급하셨는데, 어떤 일이 진행 중인가요?",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 2254.0,
+   "en": "Well, I am really now thinking about what the biggest changes are in the lives of young people. I was a high school and middle school teacher before I was a psychologist, and I think that is always going to be where my heart is.",
+   "ko": "요즘 저는 젊은 세대의 삶에서 일어나는 가장 큰 변화가 무엇인지 고민하고 있습니다. 심리학자가 되기 전에 중고등학교 교사였기에, 그곳에 항상 제 마음이 머물러 있는 것 같아요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2267.0,
+   "en": "The biggest change, I think, is technology in the form of screens, in the form of phones and social media, and now in the form of AI. I am not here to say, like, I have all the answers. I am here to say there are a lot of questions, right?",
+   "ko": "가장 큰 변화는 휴대폰, 소셜 미디어, 그리고 이제는 AI와 같은 형태의 기술이라고 생각합니다. 제가 모든 정답을 가지고 있다는 것은 아닙니다. 다만 많은 질문이 남아 있다는 말씀을 드리고 싶네요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2281.1,
+   "en": "Like, where will young people learn to socialize when increasingly, like in my data, one out of four teenagers in this country within the last month, has turned to Claude, ChatGPT or another platform as \"a friend\" and one out of ten as a girlfriend or boyfriend.",
+   "ko": "제 데이터에 따르면 이 나라 십대 4명 중 1명이 지난 한 달 사이 챗GPT와 같은 플랫폼을 소위 '친구'로, 10명 중 1명은 '이성 친구'로 삼고 있는데, 이런 상황에서 아이들이 어디서 사회화를 배울 수 있을까요?",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2302.2,
+   "en": "Those are the kinds of questions that I'm working on with a postdoc named Dunnegan Folk. Anyway, coming of age in the digital age, I think, is something that psychologists in particular, again, not just me, of course, many, many psychologists, I think are included because like, I don't know, my daughter who's now 23 said to me about studying phones in school. She said, Mom, isn't this what you trained for?",
+   "ko": "포스트닥터 연구원인 더니건 포크와 함께 바로 이런 질문들에 대해 연구하고 있습니다. 디지털 시대에 성인이 된다는 것은 심리학자들이 다뤄야 할 주제입니다. 제 23살 된 딸이 학교 내 휴대폰 사용 연구에 대해 '엄마, 이런 걸 위해 훈련받은 거 아니야?'라고 하더군요.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2325.7,
+   "en": "And for psychological scientists who understand or have some appreciation and a sophisticated level of motivation, of emotion, of social connection, well, this is what we trained for. And the world is changing. And I think the world needs psychological to help to illuminate a better path forward.",
+   "ko": "동기 부여, 감정, 사회적 연결에 대해 정교하게 이해하는 심리학자들에게 이것은 정말 우리가 훈련받아 온 분야입니다. 세상은 변하고 있고, 더 나은 미래를 밝히기 위해 세상은 심리학의 도움을 필요로 한다고 생각합니다.",
+   "speaker": "Angela Duckworth"
+  },
+  {
+   "start": 2347.8,
+   "en": "Well, Dr. Duckworth, I want to thank you for joining me today. This has been really fascinating and just a lot of fun to talk to you. Thank you.",
+   "ko": "더크워스 박사님, 오늘 함께해 주셔서 감사합니다. 정말 흥미로웠고 대화가 즐거웠습니다. 감사합니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 2354.1,
+   "en": "You can find previous episodes of Speaking of Psychology on our website at speakingofpsychology.org or on Apple, Spotify, YouTube, or wherever you get your podcasts.",
+   "ko": "저희 홈페이지인 speakingofpsychology.org나 애플, 스포티파이, 유튜브 등 팟캐스트를 들으시는 모든 곳에서 'Speaking of Psychology'의 지난 에피소드들을 만나보실 수 있습니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 2363.2,
+   "en": "And if you like what you've heard, please follow us, leave a review. If you have comments or ideas for future podcasts, you can email us at speakingofpsychology at apa.org.",
+   "ko": "방송이 마음에 드셨다면 저희를 팔로우하고 리뷰를 남겨주세요. 의견이나 제안 사항이 있으시면 speakingofpsychology@apa.org로 이메일을 보내주시기 바랍니다.",
+   "speaker": "Kim Mills"
+  },
+  {
+   "start": 2373.3,
+   "en": "Speaking of psychology is produced by Lee Weiermann. Thank you for listening. For the American Psychological Association, I'm Kim Mills.",
+   "ko": "'Speaking of Psychology'는 리 와이어먼이 제작했습니다. 들어주셔서 감사합니다. 미국 심리학회의 킴 밀스였습니다.",
+   "speaker": "Kim Mills"
+  }
+ ]
+}
