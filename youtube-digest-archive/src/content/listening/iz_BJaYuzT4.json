@@ -1,0 +1,1422 @@
+{
+ "id": "iz_BJaYuzT4",
+ "title": "How a Tiny Chip Became America’s Biggest Weapon",
+ "show": "The Daily",
+ "channel": "New York Times Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=iz_BJaYuzT4",
+ "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/f96ced93-4a7c-4d48-ba61-362809cc3d90/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=f96ced93-4a7c-4d48-ba61-362809cc3d90&feed=Sl5CSM3S",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7f/c1/4c/7fc14c6f-ff40-cd70-70f7-910ecabef82f/mza_8028587137493236525.jpg/600x600bb.jpg",
+ "duration": 2183,
+ "releaseDate": "2026-12-14T10:45:00Z",
+ "addedAt": "2026-12-14",
+ "segments": [
+  {
+   "start": 1.2,
+   "en": "From the New York Times, I'm Natalie Kitroeff. This is The Daily.",
+   "ko": "뉴욕타임스에서 전해드리는 '더 데일리'의 내털리 키트로프입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 10.7,
+   "en": "At the heart of the scandals that are swirling around NVIDIA CEO Jensen Huang is a policy fight over whether China should have access to America's most prized technology.",
+   "ko": "엔비디아 CEO 젠슨 황을 둘러싼 추문의 중심에는 중국이 미국의 가장 소중한 기술에 접근할 수 있어야 하는지에 대한 정책적 대결이 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 23.2,
+   "en": "The NVIDIA chips that power the artificial intelligence boom.",
+   "ko": "바로 인공지능 붐의 동력이 되는 엔비디아 칩입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 30.4,
+   "en": "But how did the U.S. get so far ahead of China on chips in the first place?",
+   "ko": "그런데 미국은 어떻게 처음부터 칩 분야에서 중국을 앞서 나갈 수 있었을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 35.6,
+   "en": "Today, my colleague, global tech correspondent Paul Mozur, breaks that down.",
+   "ko": "오늘 제 동료이자 글로벌 기술 통신원인 폴 모저가 그 내용을 자세히 분석해 드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 41.7,
+   "en": "How America got such a big lead in the most important economic race of the 21st century. It's Monday, December 14th.",
+   "ko": "미국이 21세기 가장 중요한 경제 경쟁에서 어떻게 이토록 큰 격차로 앞서게 되었는지 살펴보겠습니다. 12월 14일 월요일입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 66.4,
+   "en": "Okay, Paul Mozur, welcome back to the show. It is wonderful to see you here.",
+   "ko": "좋습니다, 폴 모저 기자님, 다시 모시게 되어 반갑습니다. 여기서 뵙게 되어 정말 좋네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 71.0,
+   "en": "Yeah, thank you. Glad to be back.",
+   "ko": "네, 감사합니다. 다시 오게 되어 기쁩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 73.2,
+   "en": "We have been, as you know, covering this Jensen Huang saga for weeks now.",
+   "ko": "아시다시피 저희는 몇 주 동안 이 젠슨 황 사건을 다뤄왔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 77.1,
+   "en": "And I think it's fair to say that at the highest level, what's emerged from all of this is this growing and very intense spotlight on China's access to America's most prized technology, which are these chips that power AI.",
+   "ko": "결과적으로 이 모든 상황에서 드러난 가장 핵심적인 부분은, AI의 동력이 되는 미국의 가장 소중한 기술인 이 칩들에 대한 중국의 접근권에 점점 더 강렬한 관심이 쏠리고 있다는 점인 것 같습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 93.8,
+   "en": "You've been covering this issue for years, and so can you just start by laying out the stakes here of why China getting these chips is so contentious in the first place?",
+   "ko": "기자님은 이 사안을 수년간 취재해 오셨는데, 애초에 왜 중국이 이 칩을 확보하는 것이 그토록 논란이 되는지 그 이해관계부터 설명해 주시겠어요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 104.7,
+   "en": "Yes. So these chips are the most important part of all of the AI models that you use every day.",
+   "ko": "네. 이 칩들은 여러분이 매일 사용하는 모든 AI 모델에서 가장 중요한 부품입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 112.7,
+   "en": "It might seem a little mundane to worry about chips. We've had chips a long time.",
+   "ko": "칩에 대해 걱정하는 게 좀 평범해 보일 수도 있습니다. 우리는 칩을 오랫동안 사용해 왔으니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 117.8,
+   "en": "But it's a technology that is improved in an incredible way and we're using very differently.",
+   "ko": "하지만 이 기술은 놀라운 방식으로 발전했고, 우리는 이를 매우 다르게 사용하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 123.3,
+   "en": "So all of a sudden these chips that powered your HP 컴퓨터, your Gateway from the 90s, a new version of them is actually able to train a model that can solve math problems that no mathematician could really solve on their own.",
+   "ko": "어느 날 갑자기 90년대 HP 컴퓨터나 게이트웨이 컴퓨터를 돌리던 이 칩들의 새로운 버전이 나타나, 어떤 수학자도 스스로 풀 수 없는 수학 문제를 풀 수 있는 모델을 훈련할 수 있게 된 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 137.4,
+   "en": "So they're advancing research and technology in a way that we haven't even thought about before.",
+   "ko": "즉, 우리가 이전에 생각지도 못한 방식으로 연구와 기술을 발전시키고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 141.7,
+   "en": "And the idea is to just hand that over to China, a geostrategic rival, could give them a leg up in a race that America does not want to lose and that a lot of people in the US don't want to lose.",
+   "ko": "그리고 이것을 지정학적 라이벌인 중국에 그냥 넘겨준다는 생각은, 미국이 지고 싶어 하지 않고 많은 미국인이 지기를 원치 않는 경쟁에서 그들에게 우위를 점하게 할 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 152.5,
+   "en": "This is the race toward artificial general intelligence, the race to build really superhuman AI.",
+   "ko": "이것은 인공 일반 지능(AGI), 즉 진정한 초인적 AI를 구축하기 위한 경쟁입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 159.1,
+   "en": "Sure, and we don't even, you know, AGI is a pretty contentious idea, right, this idea that a million geniuses in a box that are going to outthink everybody.",
+   "ko": "물론이죠, 그리고 아시다시피 AGI는 꽤 논란이 많은 개념입니다. 상자 속에 든 수백만 명의 천재들이 모든 사람보다 더 뛰어난 생각을 할 것이라는 아이디어 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 167.8,
+   "en": "But even just think about how smart AI is right now and the way it's used.",
+   "ko": "하지만 지금 당장 AI가 얼마나 똑똑한지, 그리고 어떻게 사용되고 있는지만 생각해 보세요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 172.2,
+   "en": "The United States military used it when it first hit Iran and it was able to target far more than it could before.",
+   "ko": "미군은 이란을 처음 공격할 때 AI를 사용했고, 이전보다 훨씬 더 많은 목표물을 타격할 수 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 179.5,
+   "en": "And it's because all of a sudden you had a version of Claude just dealing with a lot of data, a lot of satellite data, a lot of other inputs. And it was able to manage targeting much faster.",
+   "ko": "수많은 데이터, 위성 데이터, 그리고 다른 입력값들을 처리하는 클로드의 한 버전이 생기면서 가능해진 일입니다. 덕분에 타격 지점 선정을 훨씬 빠르게 처리할 수 있었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 188.5,
+   "en": "We talked to a US military officer and we were talking about upgrading the US military.",
+   "ko": "저희가 미군 장교와 미군 현대화에 관해 이야기를 나눈 적이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 194.8,
+   "en": "He said talking about AI is kind of ridiculous because it's like adding electricity to the military or adding computers to the military. It's not one thing, it's everything.",
+   "ko": "그는 AI에 대해 이야기하는 게 좀 우스꽝스럽다고 하더군요. 군대에 전기를 도입하거나 컴퓨터를 도입하는 것과 같기 때문이죠. 단일 요소가 아니라 모든 것에 해당합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 203.9,
+   "en": "It allows you to coordinate. It allows you to design new things. It allows you to, as you're a pilot, see new things. It allows you to make autonomous systems.",
+   "ko": "AI는 조율을 가능하게 하고, 새로운 것을 설계하게 하며, 조종사가 새로운 것을 보게 해줍니다. 또한 자율 시스템을 구축할 수 있게 해줍니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 212.8,
+   "en": "It's a complete game changer in how everything that we do works.",
+   "ko": "우리가 하는 모든 일이 작동하는 방식에 있어서 완전히 판도를 바꾸는 존재입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 217.7,
+   "en": "Right. So you're essentially saying that the stakes in all this are one, there's this kind of theoretical, in some senses, race toward dominance in this economic powerhouse of a field that is artificial intelligence.",
+   "ko": "그렇군요. 그러니까 기자님 말씀은 이 모든 일의 이해관계가 첫째로, 인공지능이라는 이 거대한 경제적 분야에서 패권을 잡기 위한 어떤 이론적인 경쟁이 있다는 것이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 235.0,
+   "en": "But then there's this much more practical kind of security concern around giving China access to tech that now powers really advanced military systems.",
+   "ko": "하지만 그보다 훨씬 더 실질적인 안보상의 우려도 있는데, 바로 고도의 첨단 군사 시스템을 구동하는 기술에 중국이 접근하도록 허용하는 문제인 것이고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 245.3,
+   "en": "Yeah, that's absolutely right. And even a year advantage, a half a year advantage, makes a really big difference.",
+   "ko": "네, 정확합니다. 단 1년, 아니 반 년의 우위만으로도 정말 큰 차이가 납니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 251.7,
+   "en": "And again, all of this relies on these chips. And in particular, Nvidia chips, which dominate the market to allow you to be able to do this.",
+   "ko": "그리고 다시 말씀드리지만, 이 모든 것은 칩에 달려 있습니다. 특히 시장을 장악하고 있는 엔비디아 칩이 있어야 이런 일들이 가능합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 260.8,
+   "en": "I don't know how to think of a metaphor for it. One thing is like, it's the spice 인 '듄(Dune)', right? It's the thing that powers these starships.",
+   "ko": "적절한 비유가 떠오르지 않네요. 영화 '듄'에 나오는 '스파이스' 같은 거랄까요? 우주선을 움직이는 에너지원 같은 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 269.5,
+   "en": "It's just this crazy technology and it's this bizarre, narrow chokehold that if you control this, you kind of win.",
+   "ko": "정말 말도 안 되는 기술이자 기이하고 좁은 병목 지점인데, 이곳을 장악하면 승리하게 되는 셈입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 276.9,
+   "en": "You can be a skeptic, you cannot love AI, you can be anti-data center, but you have to acknowledge that this has changed the way everything is working at an advanced level, for science, for military, for everything.",
+   "ko": "회의론자가 될 수도 있고, AI를 싫어하거나 데이터 센터 건립에 반대할 수도 있지만, 이것이 과학, 군사, 그 외 모든 분야에서 고도화된 작동 방식을 바꾸어 놓았다는 점은 인정해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 290.2,
+   "en": "And the idea is that if the United States is leading in this, why would you share it openly with a country that is rivaling you all over the place? It's just a big question of why you would share this.",
+   "ko": "미국이 이 분야를 주도하고 있다면, 왜 사방에서 경쟁하고 있는 국가와 이를 공개적으로 공유하겠느냐는 것이죠. 왜 이것을 공유해야 하는가에 대한 근본적인 의문이 남는 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 300.2,
+   "en": "Right. That has been the argument of China hawks, right, on one side of this debate. Do not give China access to this technology. Restrict it at all costs.",
+   "ko": "맞습니다. 그것이 이 논쟁의 한 축인 대중 강경파들의 주장이었죠. 중국에 이 기술에 대한 접근권을 주지 말고, 무슨 수를 써서라도 제한하라는 것이요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 310.8,
+   "en": "And then on the other side of this debate are people like Jensen Huang, who has been saying the US actually should be selling chips to China.",
+   "ko": "그리고 반대편에는 젠슨 황 같은 사람들이 있습니다. 그는 미국이 실제로 중국에 칩을 팔아야 한다고 주장해 왔죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 320.2,
+   "en": "Maybe not the most advanced chips, but we should be giving them this tech because it will allow the US to dominate this industry globally, and to create a dependency on American technology as opposed to China going out and making its own.",
+   "ko": "가장 최첨단 칩은 아닐지라도 이 기술을 제공해야 한다는 건데, 그래야 미국이 이 산업을 전 세계적으로 지배할 수 있고, 중국이 독자적으로 기술을 개발하는 대신 미국 기술에 의존하게 만들 수 있기 때문이라는 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 336.4,
+   "en": "Yeah, so there's a couple of reasons behind that, and there's a logic to it. The first is economic, right?",
+   "ko": "네, 그 주장 뒤에는 몇 가지 이유가 있고 나름의 논리도 있습니다. 첫 번째는 경제적 이유입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 342.0,
+   "en": "I mean, if China is spending a lot of money on the best chips and they come from the United States, that money flows back to Nvidia, which can research and advance even newer chips.",
+   "ko": "중국이 최고의 칩을 사기 위해 거액을 쓰고 그 칩이 미국산이라면, 그 돈은 다시 엔비디아로 흘러 들어가 훨씬 더 새로운 칩을 연구하고 발전시키는 데 쓰일 수 있다는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 351.7,
+   "en": "You know, there's also the belief that if you don't have access to whatever, you will get better at it. If you don't have access to a calculator, you're going to get better at arithmetic.",
+   "ko": "또한 무언가에 접근할 수 없게 되면, 오히려 그것을 더 잘하게 된다는 믿음도 있습니다. 계산기가 없으면 산수를 더 잘하게 되는 것처럼요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 360.0,
+   "en": "And so if China doesn't have these chips, they'll get better at making them. So the argument that Jensen is making is that get them used to our chips, and it'll be much harder for them to catch up.",
+   "ko": "중국에 이 칩이 없다면 중국은 직접 만드는 실력이 늘게 될 것입니다. 그래서 젠슨 황의 주장은 중국을 우리 칩에 길들이면 그들이 따라잡기가 훨씬 더 어려워질 것이라는 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 371.6,
+   "en": "Can I ask a question that has been on my mind since all of this has been in the news, which is why hasn't China already caught up?",
+   "ko": "이 모든 소식이 뉴스에 나온 뒤로 계속 머릿속에 맴도는 질문이 하나 있는데, 왜 중국은 아직 따라잡지 못한 걸까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 382.2,
+   "en": "Why aren't they already making their own chips that rival NVIDIA's?",
+   "ko": "왜 그들은 이미 엔비디아에 필적하는 독자적인 칩을 만들고 있지 않은 거죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 388.1,
+   "en": "We're talking about a behemoth manufacturer that basically makes everything and a country that's really caught up to and surpassed the U.S. in so many different ways when it comes to manufacturing. Why hasn't it been able to do that with chips?",
+   "ko": "거의 모든 것을 만들어내는 거대 제조 강국이자, 제조에 있어서는 이미 여러 면에서 미국을 따라잡았거나 추월한 국가인데 말이죠. 왜 칩에서는 그렇게 하지 못했을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 404.4,
+   "en": "Because it's incredibly difficult. This is not like producing a battery. It's not like making a car.",
+   "ko": "왜냐하면 그것이 믿기지 않을 정도로 어렵기 때문입니다. 배터리를 생산하거나 자동차를 만드는 것과는 다릅니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 411.3,
+   "en": "You are talking about different products and pieces of a supply chain that come from more than a dozen countries, each of which is kind of a modern marvel of technology in its own right, which all come together in these different ways to make a microchip.",
+   "ko": "마이크로칩 하나를 만들기 위해 10여 개국에서 온 공급망의 서로 다른 제품과 부품들이 필요한데, 그 하나하나가 현대 기술의 경이로움이라고 할 수 있고, 이 모든 것이 다양한 방식으로 결합되어야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 428.6,
+   "en": "It is the unappreciated great miracle of the 20th century. And to just kind of set about on your own and say, hey, we're going to do this, that's not easy.",
+   "ko": "칩은 제대로 인정받지 못한 20세기의 위대한 기적입니다. 단순히 스스로 '자, 우리도 해보자'라고 해서 될 만큼 쉬운 일이 아닙니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 438.6,
+   "en": "Okay, I think at this point, I do want to ask you to kind of nerd out here and really walk me through what actually is so special about these chips and how they're made. Can we do that, Paul?",
+   "ko": "좋아요, 이쯤에서 기자님께 소위 '덕질'을 좀 부탁드리고 싶은데요, 이 칩들이 실제로 무엇이 그렇게 특별한지, 그리고 어떻게 만들어지는지 자세히 설명해 주시겠어요? 폴, 가능할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 454.7,
+   "en": "Yeah, when you first see these things, they're usually on a round wafer of silicon. They almost look like decals. They're like these holographic reflective little things.",
+   "ko": "네, 칩을 처음 보면 보통 둥근 실리콘 웨이퍼 위에 놓여 있습니다. 마치 스티커처럼 보여요. 홀로그램처럼 반짝이는 작은 물건들이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 466.5,
+   "en": "And you wouldn't think much of them at all. They look like a baseball sticker you used to put in your sticker book back in the day.",
+   "ko": "별거 아닌 것처럼 보일 겁니다. 예전에 스티커북에 붙이던 야구 스티커처럼 생겼거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 472.8,
+   "en": "But what actually is going on is every single one of these is like a microscopic city. And they're just crisscrossed by these tiny roads the size of atoms through which electrons can run.",
+   "ko": "하지만 실제로 그 안에서는 이 하나하나가 미세한 도시와 같습니다. 원자 크기만 한 아주 미세한 길들이 격자무늬로 얽혀 있고, 그 길을 통해 전자가 흐릅니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 486.6,
+   "en": "And these are the things that make computers work. And so to create it, it actually oftentimes starts in the United States with chip designers.",
+   "ko": "이것들이 바로 컴퓨터를 작동하게 만드는 핵심입니다. 그래서 이것을 만드는 과정은 보통 미국에 있는 칩 설계자들로부터 시작됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 496.8,
+   "en": "NVIDIA is one of them. NVIDIA does not make chips. They design chips and they think through software and connections and other things, but they don't make the chips themselves. They come up with a blueprint.",
+   "ko": "엔비디아가 그중 하나죠. 엔비디아는 직접 칩을 제조하지 않습니다. 칩을 설계하고 소프트웨어와 연결 방식 등을 구상할 뿐, 칩 자체를 만들지는 않아요. 청사진을 그리는 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 508.2,
+   "en": "And so does Google and so does Amazon, Apple as well. And so once they come up with these designs, they ship them off to the world's biggest and best semiconductor manufacturer, which is in Taiwan where I am, and it's called TSMC.",
+   "ko": "구글, 아마존, 애플도 마찬가지입니다. 이렇게 설계를 마치고 나면 세계 최대이자 최고의 반도체 위탁 생산 업체인 대만의 TSMC로 보냅니다. 제가 지금 있는 곳이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 522.4,
+   "en": "In this very bland looking building, this is Taiwan's semiconductors fab plant or one of many of them in this city.",
+   "ko": "아주 밋밋해 보이는 이 건물이 대만의 반도체 팹(fab) 공장인데, 이 도시(신주)에 있는 여러 공장 중 하나입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 535.6,
+   "en": "And TSMC has just these warehouses that would boggle your mind. I mean, they're the size of 25 football fields.",
+   "ko": "TSMC에는 상상을 초월하는 규모의 창고들이 있습니다. 축구장 25개를 합친 크기죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 543.0,
+   "en": "These are not ordinary factories. They are the most complex manufacturing systems humanity has ever created.",
+   "ko": "이곳은 평범한 공장이 아닙니다. 인류가 만들어낸 가장 복잡한 제조 시스템입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 549.6,
+   "en": "And in them are just, it's clustered with robotics, and they sort of shuttle around these boxes with these chips in them, and they take them from step to step.",
+   "ko": "내부는 로봇들로 가득 차 있고, 로봇들이 칩이 든 상자들을 운반하며 단계별 공정으로 옮깁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 559.9,
+   "en": "And in total, it's more than a thousand steps. And each requires often advanced chemistry, advanced physics.",
+   "ko": "총 천 단계 이상의 공정을 거칩니다. 각 단계마다 고도의 화학과 물리 기술이 요구되죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 567.8,
+   "en": "It's so precise that the phases of the moon can throw it off. Pressure differentials from a big storm can, static electricity can, even just the suits that the workers who walk in wear, if they're dirty in the wrong way, can mess up the process entirely.",
+   "ko": "얼마나 정밀한지 달의 위상 변화조차 공정에 영향을 줄 수 있습니다. 태풍으로 인한 기압 차이, 정전기, 심지어 작업자가 입는 방진복이 조금이라도 오염되면 전체 공정을 망칠 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 583.7,
+   "en": "Have you seen this up close, Paul? Have you been to TSMC, seen these workers?",
+   "ko": "이걸 가까이서 보신 적 있나요, 폴? TSMC에 가본 적이 있거나 작업자들을 본 적이 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 591.0,
+   "en": "I've been to TSMC. I have never been allowed inside one of their actual fabs where the chips are made.",
+   "ko": "TSMC에 가본 적은 있습니다. 하지만 칩이 실제로 생산되는 팹 내부로 들어가는 것은 한 번도 허용되지 않았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 598.2,
+   "en": "We took our executive editor, Joe Kahn, to TSMC, and all we got to see was how they purify water. That's how secret they are.",
+   "ko": "저희 편집국장 조 칸과 함께 TSMC를 방문했을 때도 우리가 볼 수 있었던 건 물을 정화하는 방식뿐이었습니다. 그 정도로 비밀스러운 곳입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 606.0,
+   "en": "I have seen other fabs in other places, but TSMC is incredibly secretive.",
+   "ko": "다른 곳의 팹들은 본 적이 있지만, TSMC는 정말 보안이 철저합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 611.1,
+   "en": "You know, they learned a long time ago because they were making advances and it was getting stolen. And so they instituted these just absolutely crazy security rules.",
+   "ko": "아시다시피 그들은 오래전 기술을 발전시키면 도난당한다는 사실을 깨달았습니다. 그래서 아주 엄격한 보안 규칙을 세웠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 620.3,
+   "en": "If you go to visit, you have to put your phone in a locker as you enter. And guess what? It's not just the visitors, it's the employees as well.",
+   "ko": "방문하려면 입구에서 휴대폰을 사물함에 넣어야 합니다. 그런데 방문객뿐만 아니라 직원들도 마찬가지입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 627.9,
+   "en": "So everybody has a TSMC phone that they carry around and that phone has no access to any of the kind of internet apps that we might use.",
+   "ko": "그래서 모두가 TSMC 전용 폰을 가지고 다니는데, 그 폰으로는 우리가 흔히 쓰는 인터넷 앱에 접속할 수 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 636.5,
+   "en": "People take lunch in the car parking garage so that they can get on Instagram, on their personal phone, or talk to their husband or wife.",
+   "ko": "사람들은 개인 폰으로 인스타그램을 하거나 배우자와 통화하기 위해 주차장에서 점심을 먹기도 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 644.4,
+   "en": "The whole point is that they are guarding the great secrets of this era. This is like the Coke formula on steroids. This is the most important IP in the world.",
+   "ko": "핵심은 그들이 이 시대의 거대한 비밀을 지키고 있다는 점입니다. 이건 코카콜라 제조법보다 훨씬 더 강력한, 세계에서 가장 중요한 지적 재산권입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 655.9,
+   "en": "And they know that they have everything to lose the existence of their entire businesses built on this.",
+   "ko": "그들은 비즈니스의 존립 자체가 여기에 달려 있으며, 이를 잃으면 모든 것을 잃는다는 것을 잘 알고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 661.2,
+   "en": "Okay, and what do we know about what exactly is happening inside there inside of these factories?",
+   "ko": "좋아요, 그럼 그 공장들 안에서 정확히 어떤 일이 일어나고 있는지에 대해서는 무엇을 알 수 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 669.1,
+   "en": "Yeah, so lots of different companies make different machines and materials that end up in a TSMC fab. But one of the most critical is the ASML EUV lithography machine.",
+   "ko": "네, 많은 기업이 TSMC 팹에 들어가는 다양한 장비와 재료를 만듭니다. 하지만 그중 가장 중요한 것 중 하나가 ASML의 EUV 노광 장비입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 681.7,
+   "en": "And I know that sounds like a lot.",
+   "ko": "말이 좀 어렵게 들리죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 683.3,
+   "en": "Mouthful, yeah.",
+   "ko": "발음하기도 힘드네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 684.7,
+   "en": "Yeah, yeah. It's a Dutch company that makes a machine the size of a bus.",
+   "ko": "네, 맞아요. 버스 크기만 한 장비를 만드는 네덜란드 회사입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 689.5,
+   "en": "And what a lithography machine does, it's kind of fascinating, is it prints tiny lines on the silicon. The entire roads on this little micro city are microchip.",
+   "ko": "노광 장비가 하는 일은 아주 흥미로운데, 실리콘 위에 아주 미세한 선들을 그려넣는 것입니다. 이 작은 마이크로 도시, 즉 마이크로칩의 모든 길을 만드는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 702.4,
+   "en": "And so to do that requires this incredible process of absolute sophistication and precision.",
+   "ko": "그러기 위해서는 절대적인 정교함과 정밀함을 갖춘 놀라운 공정이 필요합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 709.5,
+   "en": "And bear with me for a second, because what it does is it shoots molten tin into a vacuum, batters it with lasers thousands of times to turn that into plasma.",
+   "ko": "잠시만 들어보세요. 이 장비는 진공 상태에서 녹은 주석을 쏘고, 그것에 수천 번의 레이저를 발사해 플라스마로 바꿉니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 720.9,
+   "en": "It's effectively the sun in a vacuum. And the light it creates is the perfect...",
+   "ko": "실질적으로 진공 속의 태양을 만드는 셈입니다. 거기서 만들어지는 빛이 완벽한...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 725.3,
+   "en": "Do you just have the sun in a vacuum?",
+   "ko": "진공 속에 태양을 둔다고요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 727.7,
+   "en": "Correct. You know, you need ultraviolet light here.",
+   "ko": "맞습니다. 여기서 자외선이 필요하거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 732.4,
+   "en": "And so you have this plasma beaming ultraviolet light, and it draws these tiny lines of a perfect depth onto the chip itself.",
+   "ko": "이 플라스마가 자외선을 내뿜으면서 칩 위에 완벽한 깊이의 아주 미세한 선들을 그리는 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 742.5,
+   "en": "We are talking about the atomic universe for what they are doing. And it is just utterly remarkable.",
+   "ko": "그들이 하는 일은 원자 수준의 우주를 다루는 것과 같습니다. 정말이지 놀라운 일이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 749.3,
+   "en": "And what's fascinating is the technology actually comes out of the United States. It comes from the Department of Energy and US Defense Department funds.",
+   "ko": "더 흥미로운 점은 이 기술이 실제로는 미국에서 나왔다는 겁니다. 에너지부와 국방부의 자금 지원을 받아 개발되었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 758.9,
+   "en": "It works its way through Intel, the US chip maker, and ultimately, weirdly enough, through the process of globalization, a Dutch company ends up being the greatest maker of the product.",
+   "ko": "미국 칩 제조사인 인텔을 거쳐 결국, 기묘하게도 세계화 과정을 통해 네덜란드 회사가 이 제품의 독보적인 제조사가 되었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 770.1,
+   "en": "And if you talk to them, they'll tell you that nobody even in their company fully understands how the machine works, so complex is each part.",
+   "ko": "그들과 이야기를 나눠보면, 각 부품이 너무 복잡해서 회사 내부에서도 장비가 어떻게 작동하는지 완벽하게 이해하는 사람은 아무도 없다고 할 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 778.7,
+   "en": "And these machines cost hundreds of millions of dollars. The company makes like 50 a year and they ship these things and they make these chips, which are changing technology and making these miraculous chatbots for us.",
+   "ko": "이 장비들은 대당 수억 달러에 달합니다. 1년에 약 50대 정도만 생산되어 배송되는데, 이 장비들이 기술을 변화시키고 우리에게 기적 같은 챗봇을 제공하는 칩들을 만들어냅니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 791.8,
+   "en": "All right, so the obvious takeaway here is that this is just incredibly complex as a process, but China has become very good at complex manufacturing.",
+   "ko": "그렇군요, 여기서 분명히 알 수 있는 점은 이 공정이 믿기 힘들 정도로 복잡하다는 것이네요. 하지만 중국도 복잡한 제조에는 아주 능숙해지지 않았나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 804.0,
+   "en": "And I have to imagine, Paul, that Beijing is just throwing the kitchen sink and trying to catch up on this, right?",
+   "ko": "폴, 제 생각에 중국 정부가 이 격차를 좁히기 위해 수단과 방법을 가리지 않고 총력을 다하고 있을 것 같은데, 맞나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 812.1,
+   "en": "Yeah, they're trying very hard. They are very good at making a lot of things, but this is another level of complexity.",
+   "ko": "네, 아주 열심히 노력하고 있습니다. 중국이 많은 것을 잘 만들어내긴 하지만, 이것은 차원이 다른 복잡함의 문제입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 820.4,
+   "en": "and they've thrown tons of money at it. They've worked at this for 25 years on the chip front and they're honestly not that close yet.",
+   "ko": "그들은 막대한 자금을 쏟아부었습니다. 반도체 분야에 25년 동안 매달려 왔지만, 솔직히 말해서 아직은 갈 길이 멉니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 838.6,
+   "en": "We'll be right back.",
+   "ko": "잠시 후 다시 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 844.8,
+   "en": "I'm Eli Saslow. I'm a reporter at The New York Times. And I'm Erin Schaff. I'm a photojournalist at The Times.",
+   "ko": "뉴욕타임스 기자 엘라이 새슬로입니다. 저는 뉴욕타임스 사진기자 에린 샤프입니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 851.0,
+   "en": "Erin and I will take this national issue like that electricity bills are rising around the country and kind of shrink it down to a living room, to one family in McAllister, Oklahoma.",
+   "ko": "에린과 저는 전국의 전기 요금이 오르고 있다는 국가적 이슈를 오클라호마주 매캘리스터에 사는 한 가족의 거실 이야기로 축소해 조명해 보려 합니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 860.5,
+   "en": "They're just living in this one 300 square foot room and trying to do everything they can to cool their house to survive the hottest summer in American history.",
+   "ko": "그들은 300평방피트 크기의 방 한 칸에서 생활하며 미국 역사상 가장 더운 여름을 나기 위해 집을 시원하게 하려 할 수 있는 모든 노력을 다하고 있습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 868.9,
+   "en": "We spent days with this family, and often on the first day, I won't even take photos. It's just about learning their story.",
+   "ko": "저희는 이 가족과 며칠을 보냈는데, 첫날에는 사진도 찍지 않는 경우가 많습니다. 그저 그들의 이야기를 듣는 것에 집중하죠.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 876.1,
+   "en": "We're there hanging out with their grandkids. We're there petting the dog. We're there when they go try to figure out how they can come up with money to keep their lights on.",
+   "ko": "손주들과 어울리기도 하고, 강아지를 쓰다듬기도 합니다. 전기를 계속 쓰기 위해 돈을 어떻게 마련할지 고민하는 그들의 곁에도 함께 있습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 883.9,
+   "en": "If you want to have an intimate look into someone's life, you have to put in the time and the effort. Eli and I are trying to understand national issues on a human level.",
+   "ko": "누군가의 삶을 깊이 있게 들여다보고 싶다면 시간과 노력을 투자해야 합니다. 엘라이와 저는 국가적 문제를 인간적인 차원에서 이해하려고 노력하고 있습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 894.1,
+   "en": "We couldn't do that work without the New York Times commitment. If you want to keep us spending the time it takes to tell these kind of important stories, you can subscribe to The New York Times.",
+   "ko": "뉴욕타임스의 헌신 없이는 이런 일을 할 수 없었을 것입니다. 이런 중요한 이야기를 전하기 위해 우리가 계속 시간을 쏟을 수 있도록 뉴욕타임스를 구독해 주세요.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 906.7,
+   "en": "All right, Paul, walk me through China's efforts at a catch-up here.",
+   "ko": "좋습니다, 폴. 중국이 추격하기 위해 어떤 노력을 하고 있는지 설명해 주시겠어요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 911.1,
+   "en": "Like, what have they been doing to try to close the gap with the US, and why hasn't it been successful thus far?",
+   "ko": "미국과의 격차를 줄이기 위해 무엇을 해왔고, 왜 지금까지 성공적이지 못했나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 918.8,
+   "en": "Yeah, so most recently they've thrown their great tech national champion, probably their greatest maker of advanced electronics at the problem. A company called Huawei, you've probably heard of them before.",
+   "ko": "네, 가장 최근에 중국은 그들의 위대한 기술 국가 대표이자 아마도 최고의 첨단 전자제품 제조사인 화웨이를 이 문제에 투입했습니다. 아마 들어보셨을 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 931.1,
+   "en": "Huawei makes telecom equipment, right? They make smartphones. They make a lot of different electronics products, and they're very good at it.",
+   "ko": "화웨이는 통신 장비를 만들죠? 스마트폰도 만들고요. 다양한 전자 제품을 만들고, 그 실력도 아주 뛰어납니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 938.6,
+   "en": "And so they also design chips along the way. And so the idea is that they're going to be the new NVIDIA for China. And their chip is called the Ascend.",
+   "ko": "그래서 그들은 칩 설계도 병행하고 있습니다. 중국의 새로운 엔비디아가 되겠다는 구상이죠. 그들의 칩 이름은 어센드(Ascend)입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 947.9,
+   "en": "And they're going to do this.",
+   "ko": "그리고 그들이 이 일을 해내려고 하는군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 949.2,
+   "en": "Optimistically named Ascend.",
+   "ko": "낙관적으로 이름 붙여진 '어센드' 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 950.7,
+   "en": "Yes, optimistically named Ascend.",
+   "ko": "네, 낙관적인 이름의 어센드요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 952.4,
+   "en": "And so they're going to do this with China's version of TSMC, which is called, hopefully SMIC, we'll call it SMIC.",
+   "ko": "그들은 이것을 중국판 TSMC라고 불리는 SMIC와 함께 진행하려 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 961.1,
+   "en": "And SMIC has been around for a long time. They are a relic of old Chinese industrial policy. Their history dates back to the year 2000.",
+   "ko": "SMIC는 꽤 오래되었습니다. 중국의 옛 산업 정책의 유산이죠. 역사가 2000년까지 거슬러 올라갑니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 972.1,
+   "en": "And this is kind of an indication of how long Chinese leaders have been worrying about the microchip problem and been trying to solve it.",
+   "ko": "이는 중국 지도자들이 얼마나 오랫동안 마이크로칩 문제를 고민하고 해결하려 노력해 왔는지를 보여주는 방증이기도 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 979.9,
+   "en": "And so in 2000, China is kind of casting about for somebody to help them make something that can compete with TSMC. And they alight on Richard Zhang to help them found SMIC.",
+   "ko": "2000년에 중국은 TSMC와 경쟁할 수 있는 무언가를 만드는 데 도움을 줄 사람을 수소문했습니다. 그리고 SMIC 설립을 돕기 위해 리처드 창(장루징)을 선택했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 991.6,
+   "en": "And a couple of years ago, he actually spoke about what convinced him to expand the business in China.",
+   "ko": "그리고 몇 년 전, 그는 자신이 중국에서 사업을 확장하게 된 결정적 계기에 대해 이야기한 적이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 996.6,
+   "en": "I would like to thank Dr. Zhang for giving us his time this morning. He is born in China, moves to Taiwan, educated in the U.S., great fab kings and he's here to give his testimony.",
+   "ko": "오늘 아침 시간을 내어 주신 닥터 창에게 감사드립니다. 그는 중국에서 태어나 대만으로 건너갔고 미국에서 교육받은 위대한 반도체 거물로, 오늘 간증을 위해 이 자리에 오셨습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1014.1,
+   "en": "He is a Christian as well. Brother and sisters in Christ, we would like to share with you how we can do business simultaneously, try to serve Lord.",
+   "ko": "그분은 기독교인이기도 합니다. 그리스도 안에서 형제 자매 여러분, 어떻게 사업을 하면서 동시에 주님을 섬길 수 있는지 여러분과 나누고 싶습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1026.8,
+   "en": "And they actually promise him churches, which is surprising for the atheist Chinese Communist Party of the 1990s and early 2000s.",
+   "ko": "중국 정부는 실제로 그에게 교회를 약속했는데, 이는 1990년대와 2000년대 초반 무신론을 표방하는 중국 공산당으로서는 놀라운 일이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1036.4,
+   "en": "What do you mean they promise him churches? What does that mean?",
+   "ko": "교회를 약속했다니 무슨 말씀이세요? 어떤 의미인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1039.3,
+   "en": "Well, they tell him they will build him churches and allow him to have his own congregation on the campus of SMIC.",
+   "ko": "그에게 교회를 지어주고 SMIC 단지 내에서 독자적인 회중을 가질 수 있도록 허용하겠다고 한 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1047.8,
+   "en": "As a Bible study at Wuhan, live in Kwata, and church with the permission from government, they will can't do it.",
+   "ko": "우한에서 성경 공부를 하고 콰타에 거주하며 정부 허가하에 교회를 세우는 일을 그들이 해낼 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1056.7,
+   "en": "And these things exist. I went and visited it in the 2010s when I was a young beat reporter in China covering tech.",
+   "ko": "실제로 그런 것들이 존재합니다. 제가 2010년대에 중국에서 기술 분야를 담당하던 젊은 기자였을 때 방문해 본 적이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1063.6,
+   "en": "There's these two lovely churches there, alongside their fabs and a great international school, and a whole bunch of employee housing, also a lot of good Taiwanese restaurants, serving Taiwanese food, because the whole idea here is Taiwan holds the great treasury of semiconductor manufacturing, which is the human capability, these engineers, who know both the science and the craft to this.",
+   "ko": "팹 공장 옆에 아주 예쁜 교회 두 곳이 있고, 훌륭한 국제학교와 수많은 직원 주택, 그리고 대만 음식을 파는 맛있는 대만 식당들도 많았습니다. 대만이 가진 반도체 제조의 거대한 보물창고, 즉 과학과 기술을 모두 겸비한 엔지니어들의 인적 역량을 끌어오기 위한 전략이었던 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1086.8,
+   "en": "And the idea is we're gonna bring them over in this way.",
+   "ko": "이런 방식으로 대만의 인재들을 데려오겠다는 생각이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1089.7,
+   "en": "Wow. And China's okay with this, because at the end of the day, this is an industrial policy imperative, and they want to be able to make chips.",
+   "ko": "와우. 중국 정부는 결국 이것이 산업 정책상의 긴급한 과제이고 칩을 만들고 싶어 하니까 이런 상황을 용인하는 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1097.6,
+   "en": "But things don't quite go as well as you might think. Why?",
+   "ko": "하지만 상황이 생각만큼 잘 풀리지는 않았다고요. 왜 그런가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1102.4,
+   "en": "Yeah, there's a couple of reasons. One is that SMIC makes the chips. They don't design them. And the designers help you make better chips.",
+   "ko": "네, 몇 가지 이유가 있습니다. 하나는 SMIC는 칩을 제조할 뿐 설계하지는 않는다는 점입니다. 설계자가 있어야 더 나은 칩을 만들 수 있거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1111.7,
+   "en": "And TSMC has all of the best chip designers in the world coming to them and asking how to do it. They also importantly have Apple.",
+   "ko": "그런데 TSMC에는 세계 최고의 칩 설계자들이 모두 찾아와 제조를 의뢰합니다. 또한 결정적으로 애플이라는 고객이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1119.5,
+   "en": "And Apple is pouring billions of dollars into TSMC to help them build their next most advanced factory. Smick doesn't have that.",
+   "ko": "애플은 차세대 첨단 공장 건설을 돕기 위해 TSMC에 수십억 달러를 쏟아붓고 있습니다. SMIC에는 그런 지원이 없죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1128.6,
+   "en": "They also don't have the talent, because even though they're trying to attract Taiwanese, this is very much a system where the knowledge is passed down from engineer to engineer.",
+   "ko": "또한 인재도 부족합니다. 대만 인력을 끌어오려 노력하고는 있지만, 이 분야는 지식이 엔지니어에서 엔지니어로 전수되는 시스템이 아주 강하기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1138.2,
+   "en": "So it's almost an apprentice system where the engineers learn from the engineers above them, and Smick doesn't have that tradition. So things aren't going that well.",
+   "ko": "거의 도제식 시스템이라서 엔지니어들이 선배 엔지니어들로부터 배우는데, SMIC에는 그런 전통이 없습니다. 그래서 일이 잘 풀리지 않고 있는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1149.2,
+   "en": "And then we get to the point where the United States starts blocking China from being able to access the most advanced chip making equipment. And that just makes everything that much harder.",
+   "ko": "거기에다 미국이 중국의 최첨단 칩 제조 장비 접근을 차단하기 시작했습니다. 그 점이 모든 것을 훨씬 더 어렵게 만들고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1160.7,
+   "en": "Explain that, break that down. What actually happens?",
+   "ko": "그 부분을 자세히 설명해 주시겠어요? 실제로 어떤 일이 일어나고 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1163.7,
+   "en": "Washington will turn a blind eye no longer. So when President Trump's first term, today I'm directing the United States Trade Representative to examine China's policies, practices.",
+   "ko": "워싱턴은 더 이상 눈감아주지 않을 것입니다. 트럼프 대통령의 첫 번째 임기 당시, 오늘 저는 미 무역대표부에 중국의 정책과 관행을 조사하라고 지시했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1178.4,
+   "en": "He creates a whole bunch of different obstacles via export controls. The Commerce Department immediately moved to add Huawei to its blacklist.",
+   "ko": "트럼프는 수출 통제를 통해 온갖 장애물을 만들었습니다. 상무부는 즉시 화웨이를 블랙리스트에 추가했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1186.6,
+   "en": "The US administration added 60 more Chinese companies, including semiconductor manufacturing international corporation.",
+   "ko": "미 행정부는 SMIC를 포함해 60개 이상의 중국 기업을 추가했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1192.2,
+   "en": "That means that certain types of technology cannot flow to a company like SMIC, and that makes it much harder for them to get access to these EUV lithography machines, these $200 million buses.",
+   "ko": "그 말은 특정 유형의 기술이 SMIC 같은 회사로 흘러 들어갈 수 없다는 뜻이고, 그로 인해 2억 달러짜리 버스만 한 EUV 노광 장비를 구하기가 훨씬 더 어려워졌다는 의미입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1205.6,
+   "en": "I see stiff competition with China. And these export controls accelerate under Biden.",
+   "ko": "저는 중국과의 치열한 경쟁을 봅니다. 그리고 이러한 수출 통제는 바이든 정부 들어 더욱 가속화됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1213.2,
+   "en": "They have an overall goal to become the leading country in the world, the wealthiest country in the world and the most powerful country in the world. That's not going to happen on my watch.",
+   "ko": "그들은 세계 최고의 국가, 세계에서 가장 부유하고 강력한 국가가 되겠다는 목표를 가지고 있습니다. 제 임기 동안 그런 일은 일어나지 않을 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1222.8,
+   "en": "This may be Washington's most drastic export control to Beijing since the 1990s. The United States might block tech giant Huawei from any remaining access to American suppliers.",
+   "ko": "이는 1990년대 이후 워싱턴이 베이징에 취한 가장 과감한 수출 통제일 것입니다. 미국은 거대 기술 기업 화웨이가 미국 공급업체에 접근할 수 있는 나머지 경로를 모두 차단할 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1233.7,
+   "en": "And so all of a sudden, all of the supply chain that you need this global supply chain that that comes from all these countries.",
+   "ko": "그래서 갑자기 이 모든 국가에서 오는 필요한 전 세계 공급망이 끊겨버린 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1240.6,
+   "en": "SMIC doesn't have access to in the same way and that means China has to produce it all itself.",
+   "ko": "SMIC가 이전처럼 접근할 수 없게 되었고, 이는 중국이 모든 것을 스스로 생산해야 함을 의미합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1249.5,
+   "en": "And that hasn't worked out, it sounds like.",
+   "ko": "듣기로는 그게 잘 안 되고 있는 모양이네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1252.5,
+   "en": "Right, they can't even draw the sort of atom-sized lines on their chips anymore. And one of the most important things in semiconductor manufacturing is yield.",
+   "ko": "네, 이제 칩 위에 원자 크기의 선조차 그릴 수 없습니다. 그리고 반도체 제조에서 가장 중요한 것 중 하나가 '수율'입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1263.5,
+   "en": "How many chips you can actually take off the line that are functional. When TSMC finally gets a factory up and running, 90% of the chips that they're making are successful, 10% they throw out.",
+   "ko": "라인에서 생산된 칩 중 실제로 작동하는 칩이 얼마나 되느냐는 것이죠. TSMC가 공장을 가동하면 생산된 칩의 90%는 합격이고 10%만 버려집니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1275.8,
+   "en": "At SMIC, they're having terrible yields. There's different numbers on this. We don't know precisely. It could be 50% they're throwing out. It could be 70% they're throwing out.",
+   "ko": "그런데 SMIC는 수율이 형편없습니다. 수치에 대해서는 말이 많지만 정확히는 모릅니다. 50%를 버리고 있을 수도 있고, 70%를 버리고 있을 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1285.5,
+   "en": "Yikes.",
+   "ko": "세상에나.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1286.3,
+   "en": "Yeah, exactly. And so what that means is that this is a much more expensive process. And it's also, you just can't make as many chips.",
+   "ko": "네, 바로 그렇습니다. 즉, 제조 비용이 훨씬 더 많이 든다는 뜻이죠. 또한 칩을 많이 생산할 수도 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1296.4,
+   "en": "TSMC is ahead two generations more or less.",
+   "ko": "TSMC는 대략 두 세대 정도 앞서 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1300.6,
+   "en": "And so what we know now is that if you look at the kind of chips they can make that are equivalent to what SMIC can make and ahead, they're making something like 10 to 20 times as many chips as SMIC can make and at a cheaper price.",
+   "ko": "현재 우리가 아는 바에 따르면, SMIC가 만들 수 있는 수준의 칩이나 그보다 앞선 칩들을 비교해 볼 때 TSMC는 SMIC보다 10배에서 20배 더 많은 양을 더 저렴한 가격에 생산하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1314.9,
+   "en": "And so that just means in a moment where every single company wants AI chips, TSMC can supply them, SMIC cannot. And that's why China needs these chips from outside of China.",
+   "ko": "결국 모든 기업이 AI 칩을 원하는 이 시점에 TSMC는 공급할 수 있지만 SMIC는 할 수 없다는 뜻입니다. 그래서 중국은 외부에서 칩을 들여와야 하는 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1329.4,
+   "en": "I have to ask, China eventually will crack this, right?",
+   "ko": "질문을 안 할 수가 없는데, 중국이 결국에는 이 문제를 해결하겠죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1335.4,
+   "en": "I say that because we are talking about a global economic superpower with more than a trillion dollar trade surplus with the world.",
+   "ko": "전 세계를 상대로 1조 달러 이상의 무역 흑자를 내고 있는 글로벌 경제 강국에 대해 이야기하고 있으니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1344.4,
+   "en": "Like, this is a country that has seemingly almost unlimited resources to throw at this.",
+   "ko": "이 나라는 이 문제에 쏟아부을 수 있는 자원이 거의 무한해 보이기도 하고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1351.6,
+   "en": "So should we assume that they will catch up eventually down the line by making their own ASML machine the size of a bus or by some other means of getting to this level of chip manufacturing?",
+   "ko": "그렇다면 그들이 버스 크기만 한 자체 ASML 장비를 만들거나 다른 수단을 동원해서 결국 언젠가는 이 정도 수준의 칩 제조 기술을 따라잡을 것이라고 가정해야 할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1365.5,
+   "en": "So there's a lot of people who argue that they will. I'm not totally convinced because this is incredibly difficult and incredibly global and if you're coming from behind the way they are and And you have to do everything yourself.",
+   "ko": "그럴 것이라고 주장하는 사람들도 많습니다. 하지만 저는 완전히 확신하지는 못하겠어요. 이건 너무나 어렵고 전 지구적인 일이기 때문이죠. 중국처럼 뒤처진 상태에서 모든 것을 스스로 해내야 한다면 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1379.9,
+   "en": "It is just incredibly difficult. And honestly, one of the ways that I think things could change is more a paradigm shift if we find different materials that work well to make a chip.",
+   "ko": "정말 말도 안 되게 어려운 일입니다. 솔직히 상황이 바뀔 수 있는 한 가지 방법은 칩 제작에 적합한 다른 재료를 찾는 것 같은 패러다임의 전환이라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1390.0,
+   "en": "If quantum computing all of a sudden becomes big, and all of a sudden we're using a totally different type of computer, that could change things.",
+   "ko": "만약 양자 컴퓨터가 갑자기 대세가 되어 우리가 완전히 다른 유형의 컴퓨터를 사용하게 된다면 판도가 바뀔 수도 있겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1398.3,
+   "en": "And again, when we look at the places that China's caught up, there are a whole bunch of areas. But they've been trying in chips for 25, 30 years. and they've really not cracked it.",
+   "ko": "다시 말하지만, 중국이 따라잡은 분야는 아주 많습니다. 하지만 칩 분야에서는 25~30년 동안 노력해 왔음에도 여전히 해결하지 못하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1409.0,
+   "en": "And in fact, they've not made that much progress.",
+   "ko": "사실, 그렇게 큰 진전을 이루지도 못했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1412.4,
+   "en": "And so despite this massive investment, despite all this industrial policy, and despite a complete scarcity of the chips, again, I talk to my friends in AI in China and everybody is desperate for more chips...",
+   "ko": "그래서 이러한 엄청난 투자와 산업 정책에도 불구하고, 그리고 칩의 극심한 부족 속에서도 - 제가 중국의 AI 업계 친구들과 이야기해 보면 다들 더 많은 칩을 갈망하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1424.0,
+   "en": "the whole constraint on Chinese AI, which everybody in China agrees is the most important thing going forward, is access to AI chips and they just don't have it right now.",
+   "ko": "중국인 모두가 미래의 가장 중요한 것이라고 동의하는 중국 AI 발전의 가장 큰 제약은 바로 AI 칩 확보인데, 현재 그들에게는 그것이 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1434.0,
+   "en": "And that explains why we see this huge build out and this huge effort to purchase NVIDIA chips.",
+   "ko": "그래서 왜 그렇게 거대한 규모의 구축이 이루어지고 엔비디아 칩을 사기 위해 필사적으로 노력하는지 설명이 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1441.2,
+   "en": "And again, that matters immensely because it means the pace of China's ability to improve its AI could lag behind the United States.",
+   "ko": "이것이 매우 중요한 이유는 중국의 AI 발전 속도가 미국에 뒤처질 수 있다는 뜻이기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1450.8,
+   "en": "One of the bizarrely crude things about AI is that the more chips you have, the better your models work. And the United States just has a massive advantage at that right now. That's not going away.",
+   "ko": "AI의 기묘하고도 단순한 점 중 하나는 칩이 많을수록 모델이 더 잘 작동한다는 겁니다. 그리고 미국은 현재 그 부분에서 엄청난 우위를 점하고 있고, 이는 쉽게 사라지지 않을 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1462.5,
+   "en": "And so even if China does catch up in 10 years, five years, another question is, will it be too late in the AI race?",
+   "ko": "그래서 설령 중국이 5년이나 10년 뒤에 따라잡는다 해도, 그때는 AI 경쟁에서 이미 너무 늦은 시점이 아닐까 하는 의문이 남습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1471.5,
+   "en": "Because the models can be trained on just much bigger sets of chips and they become that much better. If that's the case, then maybe it's already too late.",
+   "ko": "모델이 훨씬 더 큰 규모의 칩 세트에서 훈련되어 그만큼 훨씬 더 좋아졌을 테니까요. 만약 그렇다면 아마 이미 늦었을 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1480.6,
+   "en": "And I think that's one of the reasons that we see China's spy agency signaling the need to go out and try and acquire chips. Because they know this could be the thing.",
+   "ko": "중국 정보기관이 밖으로 나가 칩을 확보해야 한다는 신호를 보내는 것도 바로 이런 이유 때문이라고 봅니다. 이것이 결정적인 요인이 될 것임을 알기 때문이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1490.1,
+   "en": "Makes sense. Once, just to pull back here for a minute, it's pretty clear how what you've just said, the story you've just told, supports the China Hawk version of the policy debate that we've been talking about.",
+   "ko": "일리가 있네요. 잠시 정리를 해보자면, 기자님이 방금 말씀하신 그 이야기가 우리가 이야기해 온 정책 논쟁에서 대중 강경파의 입장을 어떻게 뒷받침하는지 명확해 보입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1504.9,
+   "en": "And I'd imagine someone that supports that saying at this point, look, China is so far behind us on this manufacturing of this hardware.",
+   "ko": "그 입장을 지지하는 사람은 이렇게 말할 것 같아요. '보세요, 중국은 이 하드웨어 제조 분야에서 우리보다 훨씬 뒤처져 있습니다.'",
+   "speaker": "Host"
+  },
+  {
+   "start": 1514.2,
+   "en": "And we've done all this work to restrict the supply chain to lock down these ASML machines, machines, for example, and it's worked. So then why in the world would we give China the final product, the chips?",
+   "ko": "'그리고 우리는 예를 들어 ASML 장비를 묶어두는 등 공급망을 제한하기 위해 이 모든 노력을 했고, 그것이 먹혔습니다. 그런데 왜 대체 최종 제품인 칩을 중국에 주겠습니까?'",
+   "speaker": "Host"
+  },
+  {
+   "start": 1527.7,
+   "en": "If we didn't sell these chips to them at all, we'd be many, many times ahead of China. We might not even be in an AI model race in the first place.",
+   "ko": "'우리가 중국에 이 칩들을 전혀 팔지 않았다면 우리는 중국보다 몇 배는 앞서 나갔을 겁니다. 애초에 AI 모델 경쟁 같은 건 있지도 않았을 수도 있고요.'",
+   "speaker": "Host"
+  },
+  {
+   "start": 1538.4,
+   "en": "Yeah, that's right. And a lot of people subscribe to that argument. And it is just a massive question.",
+   "ko": "네, 맞습니다. 많은 사람이 그 주장에 동의합니다. 그리고 그것은 정말 중대한 질문이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1544.2,
+   "en": "If you do not sell these chips, and if export controls that the US has already set out in intention to do were actually enforced properly, China would not have access to these chips and things would be very different in the AI race.",
+   "ko": "만약 이 칩들을 팔지 않고, 미국이 의도했던 수출 통제가 제대로 시행되었다면 중국은 이 칩들에 접근하지 못했을 것이고 AI 경쟁 양상은 지금과 매우 달랐을 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1558.7,
+   "en": "But again, you have the Jensen side, which is that we need our AI companies to make money, we need the economy to continue to boom.",
+   "ko": "하지만 반대로 젠슨 황 쪽은 우리 AI 기업들이 돈을 벌어야 하고, 경제가 계속 활황을 이어가야 한다는 입장입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1566.8,
+   "en": "And from the Trump side also, the stock market is so important and everything is built on AI right now. So the more money that flows into AI, the better.",
+   "ko": "트럼프 쪽에서도 주식 시장이 매우 중요하고 현재 모든 것이 AI를 기반으로 구축되어 있습니다. 그래서 AI로 더 많은 돈이 유입될수록 좋다는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1575.6,
+   "en": "And that's the great debate right now, right? I mean, Chinese models have kept up pretty capably with American models, even as all of these export controls have gone in.",
+   "ko": "그것이 바로 지금 벌어지는 큰 논쟁입니다. 모든 수출 통제 조치가 시행되었음에도 불구하고 중국의 모델들은 미국의 모델들을 꽤 잘 따라오고 있거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1586.3,
+   "en": "A lot of people, I think, weren't aware how many US chips were flowing to China. There's a lot of NVIDIA chips flowing to Malaysia and other countries where they can access them.",
+   "ko": "많은 사람이 미국 칩이 얼마나 많이 중국으로 흘러 들어가고 있는지 잘 몰랐던 것 같아요. 중국이 접근할 수 있는 말레이시아나 다른 국가들로 많은 엔비디아 칩이 흘러 들어가고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1597.1,
+   "en": "And there's a lot being smuggled directly into China that are being used to train Chinese models. And that is what the response is right now.",
+   "ko": "그리고 중국 모델을 훈련하는 데 사용되는 칩들이 중국으로 직접 밀수되는 경우도 많습니다. 현재 그에 대한 대응이 이루어지고 있는 것이고요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1604.8,
+   "en": "Right, there is now a backlash to the Jensen Huang argument following all of the revelations about him.",
+   "ko": "맞아요, 젠슨 황에 대한 여러 사실이 드러나면서 그의 주장에 대한 반발이 일고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1613.3,
+   "en": "We're seeing lawmakers really seem to go full bore on the idea of putting in real restrictions on chip sales to China.",
+   "ko": "의원들이 중국에 대한 칩 판매에 실질적인 제한을 가하는 방안을 본격적으로 추진하고 있는 것 같고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1623.2,
+   "en": "We didn't really see any member of Congress seem sympathetic to his argument in their questions to him over the last couple of weeks, we're already seeing more strict export controls being proposed in this annual defense bill that Congress is trying to pass.",
+   "ko": "지난 몇 주 동안 의원들의 질문에서 그의 주장에 동조하는 사람은 거의 볼 수 없었습니다. 의회가 통과시키려는 연례 국방 수탁법(NDAA)안에는 이미 더 엄격한 수출 통제가 제안되고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1638.6,
+   "en": "So it seems as though Washington is moving in a much more aggressive direction at the moment.",
+   "ko": "현재 워싱턴이 훨씬 더 공격적인 방향으로 움직이고 있는 것 같네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1646.6,
+   "en": "Yeah, I think so. And one of the few things that has united Democrats and Republicans recently has been this hawkishness on China.",
+   "ko": "네, 저도 그렇게 생각합니다. 최근 민주당과 공화당이 한목소리를 내는 몇 안 되는 사안 중 하나가 바로 이 대중 강경 기조입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1654.0,
+   "en": "It also feels like we're in a moment where people have woken up to the power of AI. It was much easier to be skeptical a couple years ago, but with the power of the models and the breakthroughs we're seeing right now...",
+   "ko": "또한 사람들이 AI의 위력을 실감하게 된 시점인 것 같습니다. 몇 년 전만 해도 회의적인 시각을 갖기가 훨씬 쉬웠지만, 지금 우리가 보고 있는 모델들의 힘과 기술적 돌파구들을 보면 상황이 다릅니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1663.7,
+   "en": "the way autonomous weapons are happening, the way war management is happening, the way scientific breakthroughs are happening, it's hard to argue against this technology.",
+   "ko": "자율 살상 무기가 개발되고 전쟁 관리 방식이 바뀌며 과학적 비약이 일어나는 상황에서, 이 기술에 반대하는 논리를 펴기는 어렵습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1672.0,
+   "en": "And so all of a sudden, I think people are coming around to the idea that this really is more akin to a Manhattan project.",
+   "ko": "그래서 갑자기 사람들이 이것이 정말로 제2의 맨해튼 프로젝트에 가깝다는 생각에 동의하기 시작한 것 같습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1678.3,
+   "en": "And again, why would you allow these loopholes that let Chinese companies get access to these very, very precious, important chips?",
+   "ko": "그런데 왜 중국 기업들이 이토록 귀중하고 중요한 칩들에 접근할 수 있게 하는 허점들을 그대로 두겠습니까?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1685.3,
+   "en": "And so that's the moment we're in politically and technologically, and it's going to be very difficult for Jensen Huang and NVIDIA to deal with, I think.",
+   "ko": "정치적으로나 기술적으로 우리는 지금 그런 시점에 와 있고, 젠슨 황과 엔비디아가 이 상황을 헤쳐 나가기는 매우 어려울 것이라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1694.1,
+   "en": "I want to push on that and just ask how you think about the potential risks in the government leaning all the way into a more restrictionist stance, a more China-Hawk-driven policy.",
+   "ko": "그 점에 대해 더 여쭤보고 싶은데요, 정부가 더 제한적인 입장, 즉 대중 강경파 중심의 정책으로 완전히 기울어질 경우 발생할 수 있는 잠재적 위험에 대해서는 어떻게 생각하시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1711.0,
+   "en": "Is it possible that we could do what Jensen Huang has been warning, that we do end up incentivizing China to become self-sufficient much faster on advanced chip manufacturing...",
+   "ko": "젠슨 황이 경고한 것처럼, 결과적으로 중국이 첨단 칩 제조에서 훨씬 더 빨리 자급자족하도록 자극하는 꼴이 될 수도 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1724.1,
+   "en": "and that we could set ourselves on this path where this company, NVIDIA, loses its status in the global economy and ends up badly damaged?",
+   "ko": "그리고 엔비디아라는 회사가 글로벌 경제에서 위상을 잃고 심각한 타격을 입는 길로 들어설 수도 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1736.6,
+   "en": "A situation that it seems would be very bad for a lot of us, for our 401Ks, for the entire American economy, maybe.",
+   "ko": "그것은 우리 중 많은 이들에게, 우리의 401K 연금에, 그리고 어쩌면 미국 경제 전체에 아주 좋지 않은 상황일 텐데요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1745.3,
+   "en": "Yeah, I don't think in the short term we have to worry about that. There's just nobody who thinks that in the next few years, China's ability to manufacture advanced chips will catch up to that of the global economy...",
+   "ko": "네, 단기적으로는 그렇게 걱정할 필요는 없다고 봅니다. 향후 몇 년 안에 중국의 첨단 칩 제조 능력이 글로벌 경제 수준을 따라잡을 것이라고 생각하는 사람은 아무도 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1758.0,
+   "en": "which means the United States, Taiwan, and a whole group of countries that make these chips.",
+   "ko": "여기서 글로벌 경제란 미국, 대만, 그리고 이 칩들을 만드는 국가 전체를 의미하죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1763.3,
+   "en": "But if you hurt NVIDIA this way, if you cut off this massive stream of revenue, you threaten to topple a very intricate, very large set of investments and build out that's been happening through NVIDIA.",
+   "ko": "하지만 이런 방식으로 엔비디아에 타격을 주고 이 거대한 수입원을 차단한다면, 엔비디아를 통해 이루어져 온 매우 정교하고 대규모인 투자와 인프라 구축 전체가 무너질 위험이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1779.0,
+   "en": "And so if you hurt NVIDIA in a big way, you kind of hurt the data center and AI build out across the world that is being done by the United States. And that could set things back in the short term.",
+   "ko": "즉 엔비디아를 심하게 압박하면 미국이 전 세계적으로 진행 중인 데이터 센터와 AI 구축 사업에도 타격을 주는 셈입니다. 그것이 단기적으로는 상황을 퇴보시킬 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1792.2,
+   "en": "Now, again, there's a caveat to that, which is that they have a lot of competitors. Google and Amazon are both making their own AI chips and trying to compete with NVIDIA.",
+   "ko": "하지만 한 가지 덧붙일 점은, 엔비디아에게도 경쟁자가 많다는 것입니다. 구글과 아마존 모두 자체 AI 칩을 만들며 엔비디아와 경쟁하려 노력하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1801.3,
+   "en": "There's a whole bunch of startups that are doing the same. And it could be that, you know, if NVIDIA falls back a little bit, all of those other companies are able to compete as well. And we get a more equal marketplace.",
+   "ko": "마찬가지로 노력 중인 수많은 스타트업도 있고요. 엔비디아가 조금 주춤하더라도 그 경쟁사들이 자리를 채우면서 더 평등한 시장이 형성될 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1812.2,
+   "en": "Again, NVIDIA has something like 80% of the market for AI chips. So we don't know exactly what happens if NVIDIA is humbled a little bit.",
+   "ko": "현재 엔비디아는 AI 칩 시장의 80% 정도를 점유하고 있습니다. 그래서 엔비디아의 기세가 조금 꺾였을 때 어떤 일이 일어날지 정확히 알 수는 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1821.2,
+   "en": "There's fears that it could go too far and set the United States back in this critical race.",
+   "ko": "제한 조치가 너무 과해서 이 중요한 경쟁에서 미국을 뒤처지게 할 수 있다는 우려도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1825.4,
+   "en": "But there's also a belief that maybe NVIDIA has too much power, and I think this is kind of the big debate we've seen around how hard to hit NVIDIA over these questions about chip smuggling and these loopholes.",
+   "ko": "하지만 엔비디아의 권력이 너무 강하다는 시각도 있습니다. 칩 밀수와 법적 허점 문제에 대해 엔비디아를 얼마나 강하게 몰아세울지를 두고 벌어지는 큰 논쟁의 핵심이 바로 이것이라고 봅니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1837.7,
+   "en": "Okay, I want to just ask you to think about another potential counter to the China Hawk argument.",
+   "ko": "좋아요, 대중 강경파의 주장에 대한 또 다른 잠재적 반론에 대해 여쭤보고 싶습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1844.1,
+   "en": "I think, you know, we've been very focused on the race between China and the U.S. on AI and how important that is, how high stakes that is.",
+   "ko": "우리는 지금까지 미중 간의 AI 경쟁과 그것이 얼마나 중요하고 큰 이해관계가 걸린 일인지에 집중해 왔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1855.5,
+   "en": "But it's also the case and we've been told that this tech is incredibly dangerous, not just to our jobs, but potentially they say to humanity.",
+   "ko": "하지만 이 기술이 우리의 일자리뿐만 아니라 잠재적으로 인류에게도 믿을 수 없을 정도로 위험하다는 이야기도 들어왔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1866.6,
+   "en": "And it's the kind of thing I think that you would want the two global superpowers to be cooperating on. And I wonder whether in pursuing a really aggressive policy, the U.S. runs the risk of precluding that kind of cooperation.",
+   "ko": "그렇다면 두 글로벌 초강대국이 협력해야 할 사안인 것 같은데요. 미국이 너무 공격적인 정책을 펴다가 그런 협력의 가능성을 아예 차단해 버리는 위험을 무릅쓰고 있는 건 아닐까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1886.9,
+   "en": "I mean, is that a risk here?",
+   "ko": "말씀하신 것 중에 그런 위험도 포함되나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1890.2,
+   "en": "Yeah, I mean, there's definitely an argument there. The closer knit these economies are and the technologies are, the less you have to worry about in some ways, right?",
+   "ko": "네, 분명히 일리 있는 주장입니다. 경제와 기술이 더 긴밀하게 연결될수록 어떤 면에서는 걱정할 일이 줄어들 수도 있죠, 안 그렇습니까?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1900.9,
+   "en": "I mean, there is a belief that commerce ties these countries together.",
+   "ko": "상업적 교류가 국가들을 하나로 묶어준다는 믿음이 있으니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1904.5,
+   "en": "And Jensen, in a way, is a relic of a different era when Chinese and US technology were far more closely knit together than nobody worried about a globalized economy where China made the electronics and the US bought them.",
+   "ko": "젠슨 황은 어떤 면에서 중국과 미국의 기술이 훨씬 더 긴밀하게 연결되어 있던 시대의 유물과도 같습니다. 중국이 전자제품을 만들고 미국이 그것을 사는 세계화된 경제에 대해 아무도 걱정하지 않던 시절 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1916.5,
+   "en": "But since then, thinking has changed a lot. I mean, despite all of these ties, relations have gotten a lot worse.",
+   "ko": "하지만 그 이후로 생각이 많이 바뀌었습니다. 이 모든 유대 관계에도 불구하고 양국 관계는 훨씬 더 나빠졌습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1923.3,
+   "en": "And there's not a lot of belief out of Washington right now that Chinese leaders are willing to give much back and to actually come to agreements on US terms at all.",
+   "ko": "그리고 현재 워싱턴에서는 중국 지도자들이 무언가를 양보하거나 미국의 조건대로 합의에 응할 것이라는 믿음이 거의 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1933.3,
+   "en": "We've seen very little evidence in the past 10 years, some kind of change within China away from this very hardcore authoritarianism that Xi Jinping has presided over.",
+   "ko": "지난 10년 동안 시진핑이 주도해 온 이 강력한 권위주의에서 벗어나는 어떤 변화의 조짐도 거의 보이지 않았으니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1943.4,
+   "en": "You're saying basically that these two sides are pretty far apart right now. It's not clear how much alignment there is to be had at this moment.",
+   "ko": "기본적으로 양측의 입장이 현재 너무나도 다르다는 말씀이시군요. 현재로서는 얼마나 합의점을 찾을 수 있을지 불투명하고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1953.8,
+   "en": "And so why would you give away your main source of leverage in that context.",
+   "ko": "그러니 그런 상황에서 왜 가장 강력한 지렛대를 스스로 포기하겠느냐는 것이고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1959.3,
+   "en": "Right, and Jensen is saying, let's keep selling, let's get them back on our sides. And DC is saying, we've tried that for a long time and it hasn't worked.",
+   "ko": "맞습니다. 젠슨 황은 계속 물건을 팔아서 그들을 우리 편으로 만들자고 하지만, 워싱턴 정가는 오랫동안 시도해 봤지만 효과가 없었다고 말합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1968.4,
+   "en": "The answer right now is that might is right, let's race away with this, let's be the stronger, better country at AI, and that is the only way we can really keep China in check.",
+   "ko": "지금의 해답은 힘이 정의라는 것입니다. 압도적으로 앞서 나가서 AI 분야에서 더 강하고 우수한 국가가 되는 것, 그것만이 중국을 제대로 견제할 수 있는 유일한 길이라는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1981.7,
+   "en": "So the pendulum has swung the other way. There's just so much money at stake and so much power at stake and so much about the future of how we live at stake...",
+   "ko": "추가 반대 방향으로 기울었습니다. 너무나 많은 돈과 권력, 그리고 우리 삶의 미래가 걸려 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1992.1,
+   "en": "and where we end up on this will color how we all experience the 21st century.",
+   "ko": "그리고 이 문제의 결말이 우리 모두가 21세기를 어떻게 경험하게 될지를 결정짓게 될 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2003.2,
+   "en": "Well, Paul, as always, it is so good to have you on the show. Thank you.",
+   "ko": "폴 기자님, 항상 그렇듯 오늘 출연해 주셔서 정말 감사합니다. 고맙습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2008.9,
+   "en": "Thank you.",
+   "ko": "감사합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2019.2,
+   "en": "We'll be right back.",
+   "ko": "잠시 후 다시 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2023.0,
+   "en": "This is Nick Kristoff. I'm an opinion columnist for The New York Times, and I'm proud that for more than 100 years, the Times has conducted an annual appeal to raise money for charitable organizations.",
+   "ko": "닉 크리스토프입니다. 저는 뉴욕타임스의 오피니언 칼럼니스트이며, 타임스가 100년 넘게 자선 단체를 위한 기금 마련 연례 캠페인을 벌여온 것을 자랑스럽게 생각합니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 2033.7,
+   "en": "Times journalism is fundamentally about vetting the truth, and in this case about vetting organizations and selecting some of the best to help create opportunity and overcome hardship.",
+   "ko": "타임스의 저널리즘은 근본적으로 진실을 검증하는 일이며, 이번 경우에는 단체들을 검증하여 기회를 창출하고 고난을 극복하는 데 도움을 줄 최선의 조직들을 선정하는 일입니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 2045.4,
+   "en": "I hope you'll consider donating to the New York Times Communities Fund. To learn more, go to nytimes.com slash NYT fund. Thank you.",
+   "ko": "뉴욕타임스 커뮤니티 펀드에 기부를 고려해 주시길 바랍니다. 더 자세한 내용은 nytimes.com/nyt-fund에서 확인하세요. 감사합니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 2058.3,
+   "en": "Here's what else you need to know today. Over the weekend, President Trump signed legislation that averted a government shutdown and kept most government agencies open through mid-March.",
+   "ko": "오늘 아셔야 할 다른 소식들입니다. 지난 주말 트럼프 대통령은 연방 정부 셧다운을 방지하고 대부분의 정부 기관을 3월 중순까지 가동하는 법안에 서명했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2070.7,
+   "en": "The bill had passed the Senate Friday night and provided new funding levels for some of the least controversial government programs, like military construction projects and Veterans' Affairs programs.",
+   "ko": "금요일 밤 상원을 통과한 이 법안은 군사 건설 프로젝트나 보훈처 프로그램처럼 논란이 적은 일부 정부 프로그램에 새로운 예산 수준을 책정했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2082.6,
+   "en": "But the stopgap measure did not put any limitations on funding for the war in Iran, which some Democrats had pushed for.",
+   "ko": "하지만 이 임시 방편적 조치에는 일부 민주당 의원들이 요구했던 이란 전쟁 관련 자금 지원 제한 규정은 포함되지 않았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2091.6,
+   "en": "And in Louisiana, two Republican state lawmakers, Gabe Furman and Blake Miguez, won runoff elections in the last two House races of the year...",
+   "ko": "그리고 루이지애나주에서는 공화당 소속 주 의원인 게이브 퍼먼과 블레이크 미게즈가 올해 마지막 두 곳의 하원 의원 결선 투표에서 승리했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2102.6,
+   "en": "fighting off Democratic challengers in their deep red districts. But early returns showed that they were both winning by margins that were far smaller than President Trump's in 2024.",
+   "ko": "전통적인 공화당 강세 지역에서 민주당 도전자들을 물리친 것인데요. 하지만 개표 초반 결과에 따르면 두 사람 모두 2024년 트럼프 대통령의 득표 차이보다 훨씬 적은 격차로 승리하고 있는 것으로 나타났습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2116.8,
+   "en": "Today's episode was produced by Mary Wilson, Adrian Hurst, Lexi Diao, Olivia Nat, and Ricky Novetsky. It was edited by Lisa Chow.",
+   "ko": "오늘 에피소드는 메리 윌슨, 에이드리언 허스트, 렉시 디아오, 올리비아 냇, 리키 노베츠키가 제작했습니다. 리사 차우가 편집을 맡았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2128.0,
+   "en": "Contains music by Diane Wong, Chelsea Daniel, Dan Powell, and Will Reed, and was engineered by Chris Wood. Our theme music is by Wonderly.",
+   "ko": "다이앤 웡, 첼시 다니엘, 댄 파월, 윌 리드의 음악이 포함되었으며, 크리스 우드가 엔지니어링을 담당했습니다. 테마 음악은 원덜리(Wonderly)의 곡입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2143.9,
+   "en": "That's it for the Daily. I'm Natalie Kitroeff. See you tomorrow.",
+   "ko": "오늘의 '더 데일리'는 여기까지입니다. 내털리 키트로프였습니다. 내일 뵙겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2155.4,
+   "en": "I'm Gilbert Cruz. This week on a special TV-focused episode of the Book Review Podcast, we're diving into the very odd, very funny world of Nathan Fielder.",
+   "ko": "길버트 크루즈입니다. 이번 주 '북 리뷰 팟캐스트'의 TV 특집 에피소드에서는 아주 이상하고도 재미있는 네이선 필더의 세계를 파헤쳐 봅니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2165.0,
+   "en": "You're not folding your laundry to this show. I'm joined by our Chief TV critic Jim Potiwazic and Severance actor Zach Cherry, who picked the rehearsal as one of the best TV shows of the 21st Century.",
+   "ko": "이 쇼를 들으며 빨래를 갤 수는 없을 겁니다. 우리 수석 TV 평론가 짐 포티워직, 그리고 '리허설'을 21세기 최고의 TV 쇼 중 하나로 꼽은 '세브란스'의 배우 잭 체리와 함께합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2176.0,
+   "en": "The commitment to the stupidest idea possible is the highest praise that I can give. Listen to the Book Review wherever you get your podcasts.",
+   "ko": "가장 멍청한 아이디어에 최선을 다하는 모습은 제가 할 수 있는 최고의 찬사입니다. 팟캐스트를 이용하시는 어디에서나 '북 리뷰'를 들어보세요.",
+   "speaker": "Guest"
+  }
+ ]
+}
