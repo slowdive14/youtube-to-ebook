@@ -1,0 +1,2425 @@
+{
+ "id": "pod-3e3049a604ec",
+ "title": "699. Is a Chatbot as Good as a Therapist?",
+ "show": "Freakonomics Radio",
+ "channel": "Freakonomics Radio + Stitcher",
+ "videoUrl": "",
+ "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4",
+ "imageUrl": "https://image.simplecastcdn.com/images/2be48404-a43c-4fa8-a32c-760a3216272e/fab1584e-8ea9-4efa-9650-5e595861b2cd/3000x3000/image.jpg?aid=rss_feed",
+ "duration": 3462,
+ "releaseDate": "2026-12-11T11:00:00.000Z",
+ "addedAt": "2026-12-14",
+ "segments": [
+  {
+   "start": 6.5,
+   "en": "Hey there, it's Stephen Dubner. Before today's episode, I have a quick request.",
+   "ko": "안녕하세요, 스티븐 더브너입니다. 오늘 에피소드 시작 전, 짧게 요청드릴 일이 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 11.3,
+   "en": "We need your help for an episode we are making about the Mortgage coupon booklet. Do you remember those?",
+   "ko": "저희가 제작 중인 주택 담보 대출 쿠폰북에 관한 에피소드에 여러분의 도움이 필요합니다. 혹시 기억하시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 18.7,
+   "en": "Maybe you remember your parents, your grandparents, tearing off a coupon and sending in a check every month for 30 years to pay off your house.",
+   "ko": "부모님이나 조부모님이 30년 동안 매달 쿠폰을 한 장씩 뜯어서 수표와 함께 보내 집값을 갚으셨던 기억이 있으실지도 모르겠네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 29.0,
+   "en": "Well, we are looking for one of those booklets and maybe the story that goes along with it.",
+   "ko": "저희는 그런 쿠폰북 중 하나와 그에 얽힌 이야기를 찾고 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 34.4,
+   "en": "If you can help, send an email to radio at freakonomics.com with mortgage coupon in the subject line. Thanks.",
+   "ko": "도와주실 수 있다면 제목에 'mortgage coupon'이라고 적어서 radio@freakonomics.com으로 이메일을 보내주세요. 감사합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 50.9,
+   "en": "Last week on the show, we heard from George Lowenstein, a behavioral economist and the author of The Opposite of Happiness, How Bad Feelings Make and Break Us.",
+   "ko": "지난주 저희 방송에서는 행동 경제학자이자 '행복의 반대말: 나쁜 감정은 어떻게 우리를 만들고 무너뜨리는가'의 저자인 조지 로웬스타인의 이야기를 들었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 61.6,
+   "en": "Evolution didn't create us to be happy. It really created us to be miserable in all sorts of different ways.",
+   "ko": "진화는 우리가 행복해지도록 설계하지 않았습니다. 사실 진화는 우리를 온갖 방식으로 비참하게 만들었죠.",
+   "speaker": "George Lowenstein"
+  },
+  {
+   "start": 69.3,
+   "en": "Today on Freakonomics Radio, many people are actively trying to alleviate those miseries.",
+   "ko": "오늘 프리코노믹스 라디오에서는, 많은 사람이 이러한 비참함을 완화하기 위해 적극적으로 노력하고 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 76.0,
+   "en": "We've had a huge increase in the number of mental health providers.",
+   "ko": "정신 건강 서비스 제공자의 수가 엄청나게 증가했습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 80.4,
+   "en": "Around one in seven American adults now receive psychotherapy or counseling. That's up nearly 50% from 2019.",
+   "ko": "현재 미국 성인 7명 중 1명꼴로 심리 치료나 상담을 받고 있습니다. 이는 2019년에 비해 거의 50% 증가한 수치입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 88.6,
+   "en": "We ask why there's been such a spike.",
+   "ko": "저희는 왜 이렇게 수치가 급증했는지 물어보았습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 91.0,
+   "en": "The insurance barriers are much lower, the supply barriers are much lower.",
+   "ko": "보험 장벽이 훨씬 낮아졌고, 공급 장벽도 훨씬 낮아졌습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 98.6,
+   "en": "We ask why the effect sizes have not changed a bit. It's a flat line. And whether AI could help.",
+   "ko": "치료 효과의 크기가 왜 전혀 변하지 않고 평행선인지, 그리고 AI가 도움이 될 수 있는지 물어봅니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 106.2,
+   "en": "We saw large reductions in depression, anxiety, and eating disorder symptoms.",
+   "ko": "우리는 우울증, 불안, 섭식 장애 증상이 크게 감소하는 것을 확인했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 112.0,
+   "en": "Evolution got us into this mess. Let's find out if therapy can help clean it up.",
+   "ko": "진화가 우리를 이 엉망진창인 상태로 몰아넣었습니다. 심리 치료가 이를 해결하는 데 도움이 될 수 있는지 알아봅시다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 117.4,
+   "en": "This is Freakonomics Radio, the podcast that explores the hidden side of everything, with your host, Stephen Dubner.",
+   "ko": "모든 것의 숨겨진 이면을 탐구하는 팟캐스트, 프리코노믹스 라디오입니다. 저는 진행자 스티븐 더브너입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 139.0,
+   "en": "It is estimated that one in five US adults has what is considered a mental health disorder.",
+   "ko": "미국 성인 5명 중 1명은 정신 건강 장애로 간주되는 질환을 앓고 있는 것으로 추정됩니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 159.9,
+   "en": "Anxiety and depression are the most common. If you look at the global numbers, we're talking about more than a billion people.",
+   "ko": "불안과 우울증이 가장 흔합니다. 전 세계 수치를 보면 10억 명 이상의 사람들에 대해 이야기하고 있는 셈입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 167.0,
+   "en": "A recent Lancet study found that cases have doubled over the past few decades, much of it driven by younger people. Why?",
+   "ko": "최근 랜싯의 연구에 따르면 지난 수십 년 동안 사례가 두 배로 늘어났으며, 그 원인의 상당 부분은 젊은 층에 있었습니다. 왜일까요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 174.9,
+   "en": "With something as complex as human behavior, there are challenges in measuring the problem.",
+   "ko": "인간 행동처럼 복잡한 문제의 경우, 그 문제를 측정하는 데 어려움이 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 184.6,
+   "en": "One of the challenges in mental health is that the experience of it is entirely subjective, so that makes measurement very hard.",
+   "ko": "정신 건강의 문제 중 하나는 그 경험이 전적으로 주관적이라는 점이며, 그래서 측정이 매우 어렵습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 194.3,
+   "en": "That is Sheri Glied.",
+   "ko": "이분은 셰리 글라이드입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 196.0,
+   "en": "I'm an economist and I'm a professor at the Robert F. Wagner Graduate School of Public Service at NYU.",
+   "ko": "저는 경제학자이며 뉴욕대학교 로버트 F. 와그너 공공서비스 대학원의 교수입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 201.8,
+   "en": "I just recently stepped down from serving as dean of that school.",
+   "ko": "얼마 전 그 학교의 학장직에서 물러났습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 205.1,
+   "en": "Congratulations. That was a long reign, it looks like, yes?",
+   "ko": "축하드립니다. 꽤 오랫동안 재임하신 것 같네요, 그렇죠?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 208.2,
+   "en": "There's nothing better than being an ex-dean, I just have to say. You know where everything is, but you don't have to take care of it anymore.",
+   "ko": "전임 학장이 되는 것보다 더 좋은 건 없다고 말씀드리고 싶네요. 모든 것이 어디에 있는지는 알지만, 더 이상 신경 쓸 필요는 없으니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 215.0,
+   "en": "You don't have to deal with it, not my circus.",
+   "ko": "직접 처리할 필요가 없죠, 제 소관이 아니니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 217.8,
+   "en": "Give me a quick summary of your career if you don't mind.",
+   "ko": "괜찮으시다면 커리어를 짧게 요약해 주시겠어요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 220.8,
+   "en": "I've spent pretty much my entire career in academia, but I've also had stints in the federal government and done work with the state government as well.",
+   "ko": "커리어의 거의 대부분을 학계에서 보냈지만, 연방 정부에서도 근무했고 주 정부와도 협력한 적이 있습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 227.5,
+   "en": "I was assistant secretary for planning and evaluation in the Obama administration, helping to implement the Affordable Care Act back in 2010.",
+   "ko": "오바마 행정부에서 기획 평가 담당 차관보로 일하며 2010년 건강보험 개혁법(ACA) 시행을 도왔습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 235.4,
+   "en": "Before that, I was a senior economist at the Council of Economic Advisors way back in 1992 when I worked for George H.W. Bush and then for Bill Clinton.",
+   "ko": "그 전에는 1992년에 경제자문위원회에서 수석 경제학자로 일하며 조지 H.W. 부시 대통령과 빌 클린턴 대통령 밑에서 일했습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 244.6,
+   "en": "Can you just talk for a moment about what it's like to be an economist in the healthcare space and maybe particularly the mental health space?",
+   "ko": "의료 분야, 특히 정신 건강 분야에서 경제학자로 일한다는 것이 어떤 것인지 잠시 말씀해 주실 수 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 253.3,
+   "en": "You inevitably interact with people from many different disciplines and I'm just curious what you feel is in the economist's toolkit that is particularly useful.",
+   "ko": "여러 다양한 분야의 사람들과 필연적으로 교류하게 될 텐데, 경제학자의 도구 중 어떤 것이 특히 유용하다고 느끼시는지 궁금합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 261.9,
+   "en": "I remember that when I was actually nominated to be assistant secretary, one of my closest friends was appalled and she said, I don't understand why they would put an economist in the Department of Health and Human Services.",
+   "ko": "제가 차관보로 지명되었을 때 제 친한 친구 중 한 명이 소스라치게 놀라며 했던 말이 기억납니다. '왜 보건복지부에 경제학자를 앉히는지 이해할 수 없어'라고 하더군요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 275.4,
+   "en": "It should all be clinicians, it should be doctors and nurses.",
+   "ko": "임상의들이어야 한다고, 의사나 간호사가 있어야 한다고요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 278.8,
+   "en": "And I realized that in trying to explain to her why I thought I was a reasonable candidate for the job, it is that actually the work of medicine and psychology is about treating individual cases.",
+   "ko": "그 친구에게 왜 제가 그 자리에 적합한 후보라고 생각하는지 설명하려다 깨달은 점은, 의학이나 심리학의 업무는 개별 사례를 치료하는 일이라는 점이었습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 290.6,
+   "en": "The work of an assistant secretary or the work of an economist in this space is about policy. And policy is not the same thing as how you treat an individual person.",
+   "ko": "차관보의 업무나 이 분야 경제학자의 업무는 정책에 관한 것입니다. 그리고 정책은 개별 인물을 어떻게 치료하느냐와는 다른 문제입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 299.8,
+   "en": "And so I think that what economists bring to the table here is this understanding of how the rules of the game shape how individual care is delivered.",
+   "ko": "그래서 경제학자들이 기여할 수 있는 부분은 '게임의 규칙'이 개별 진료가 제공되는 방식을 어떻게 형성하는지에 대한 이해라고 생각합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 309.4,
+   "en": "So financing, regulation, law, all of that, which shape the environment in which clinical care is delivered.",
+   "ko": "재정, 규제, 법률 등이 임상 진료가 이루어지는 환경을 형성하는 것이죠.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 316.1,
+   "en": "The actual delivery of clinical care doesn't necessarily give you insight into that dimension of the problem.",
+   "ko": "임상 진료를 실제로 수행한다고 해서 반드시 문제의 그 차원에 대한 통찰력을 얻을 수 있는 것은 아닙니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 320.8,
+   "en": "So how have the rules of the game shaped the way clinical care is delivered?",
+   "ko": "그렇다면 게임의 규칙이 임상 진료가 제공되는 방식을 어떻게 바꾸어 놓았나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 326.4,
+   "en": "And I wouldn't mind if you wanted to start all the way back with the period we now call de-institutionalization, which I think is an important topic that isn't discussed so much.",
+   "ko": "우리가 지금 '탈시설화'라고 부르는 시기부터 시작해 주셔도 좋을 것 같습니다. 이는 많이 논의되지 않지만 중요한 주제라고 생각하거든요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 336.4,
+   "en": "Sure. Mental institutions actually predate most of what we think of as modern medicine because there have always been people around who had conditions that did not fit well into society.",
+   "ko": "물론이죠. 사실 정신 병원은 현대 의학의 개념보다 훨씬 이전부터 존재했습니다. 사회에 잘 적응하지 못하는 상태를 가진 사람들은 항상 있었으니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 347.8,
+   "en": "And a pretty early recognition that something was going to have to be done to protect themselves and to protect society from them.",
+   "ko": "그리고 자신을 보호하고, 그들로부터 사회를 보호하기 위해 무언가를 해야 한다는 인식이 꽤 일찍 생겨났습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 358.1,
+   "en": "One of the oldest institutions of this type was London's Bethlehem Hospital, which was founded in 1247 as the Priory of St. Mary of Bethlehem.",
+   "ko": "이런 유형의 가장 오래된 기관 중 하나는 1247년에 '성모 마리아 베들레헴 소수도원'으로 설립된 런던의 베들레헴 병원입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 367.8,
+   "en": "By the 1400s, it housed people with mental illness and developmental disabilities, and it was known by a shortened version of its name.",
+   "ko": "1400년대에 이르러 이곳은 정신 질환자와 발달 장애인을 수용했으며, 이름의 약칭으로 알려지게 되었습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 376.4,
+   "en": "We've all heard about Bedlam, right? A state of craziness.",
+   "ko": "우리는 모두 '베들람(Bedlam, 대혼란)'에 대해 들어봤죠? 미친 상태를 말하잖아요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 379.7,
+   "en": "A state of craziness, right? So the idea of institutionalizing people is not a very new idea. It's a challenge that we've faced for a long time.",
+   "ko": "미친 상태, 맞습니다. 따라서 사람들을 시설에 수용한다는 개념은 그리 새로운 아이디어가 아닙니다. 우리가 오랫동안 직면해 온 과제죠.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 388.4,
+   "en": "Bedlam and the institutions that follow in the United States are state responsibilities. That's important here.",
+   "ko": "베들람과 그 뒤를 이은 미국의 기관들은 주의 책임입니다. 이 점이 중요합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 396.2,
+   "en": "States open mental institutions and institutions for people with developmental disabilities, usually in bucolic rural areas where they're far away from people.",
+   "ko": "주 정부는 보통 사람들과 멀리 떨어진 목가적인 시골 지역에 정신 병원과 발달 장애인 수용 시설을 세웠습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 405.2,
+   "en": "That is a recipe for malfeasance on an administrative side. Nobody sees what's going on inside these institutions.",
+   "ko": "그것은 행정적 측면에서 비위 행위가 발생하기 딱 좋은 구조입니다. 아무도 시설 내부에서 무슨 일이 일어나는지 보지 못하니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 412.4,
+   "en": "These are just places to warehouse people you can't deal with on the street. Many of them didn't have a psychiatrist or psychologist on staff.",
+   "ko": "이곳은 거리에서 감당할 수 없는 사람들을 창고처럼 쌓아두는 장소일 뿐이었습니다. 직원 중에 정신과 의사나 심리학자가 없는 곳도 많았습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 419.8,
+   "en": "We used to do lobotomy. We used to give people hydrotherapy.",
+   "ko": "예전에는 뇌엽 절제술을 시행하기도 했고, 수치료를 하기도 했습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 424.2,
+   "en": "Huge numbers of women were on Valium for anxiety that we now know is not a good idea.",
+   "ko": "수많은 여성이 불안 증세로 바륨을 복용했는데, 지금은 그것이 좋은 방법이 아니라는 것을 알고 있습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 430.0,
+   "en": "The peak of institutionalization is in the mid-1950s. It starts to decline slowly after that.",
+   "ko": "시설 수용이 정점에 달한 것은 1950년대 중반입니다. 그 이후로 서서히 감소하기 시작합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 436.5,
+   "en": "As psychotropic drugs come in and it's possible to maybe keep some people out of an institution, then along comes Medicaid.",
+   "ko": "향정신성 의약품이 등장하면서 일부 사람들을 시설 밖에서 관리할 수 있게 되었을 때, 메디케이드(저소득층 의료보장제도)가 도입되었습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 445.4,
+   "en": "Medicaid was not thinking about institutions for mental disorders at all, but when the budget people wrote the law, they were like, well, the states are paying for these institutions.",
+   "ko": "메디케이드는 정신 질환자 수용 시설을 전혀 고려하지 않았지만, 예산 담당자들이 법안을 작성할 때 '주 정부가 이 시설들의 비용을 지불하고 있군'이라고 생각했습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 456.3,
+   "en": "We, sure as heck, don't want to be paying for them.",
+   "ko": "'우리는 절대 그 비용을 대고 싶지 않아'라고 한 것이죠.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 458.1,
+   "en": "So we're writing into the law that Medicaid payment can't be used for care provided in institutions for people with mental disorders or for that matter, intellectual disabilities.",
+   "ko": "그래서 정신 질환자나 지적 장애인 시설에서 제공되는 진료에는 메디케이드 지원금을 사용할 수 없다는 내용을 법에 명시했습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 469.4,
+   "en": "So now you have this situation for the states which they quickly glom onto which is if you can find a place to put this person that does not qualify as an Institute for mental disorders, you can get federal match, you can get money.",
+   "ko": "이제 주 정부들은 재빨리 상황을 파악했습니다. 만약 정신 질환 시설로 분류되지 않는 다른 곳에 환자를 수용할 수 있다면, 연방 지원금을 받을 수 있다는 사실을요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 483.8,
+   "en": "So the first group of people who get offloaded from the institutions actually are elderly people who get put into nursing homes.",
+   "ko": "그래서 시설에서 가장 먼저 빠져나오게 된 집단은 요양원으로 옮겨진 노인들이었습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 491.2,
+   "en": "Dementia is a major diagnosis in these institutions and did that change make sense in your view?",
+   "ko": "이런 시설에서 치매는 주요 진단명 중 하나였는데, 그 변화가 귀하가 보시기에는 타당했나요?",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 497.1,
+   "en": "It's like taking somebody down the hall and calling the building a different name.",
+   "ko": "그것은 단지 누군가를 복도 끝으로 옮겨놓고 건물 이름만 다르게 부르는 것과 같습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 500.6,
+   "en": "And then in this space John Kennedy gives a speech, remember his sister had an intellectual disorder, saying we've got to find a way to care for these people in the community.",
+   "ko": "그 시기에 존 F. 케네디가 연설을 합니다. 그의 누이도 지적 장애가 있었다는 점을 기억하세요. 그는 이 사람들을 지역 사회에서 보살필 방법을 찾아야 한다고 말했습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 510.3,
+   "en": "And a bunch of money gets thrown into community mental health centers, programs, also for people with intellectual disabilities, to try and provide an alternative to the institution.",
+   "ko": "그리고 시설에 대한 대안을 마련하기 위해 지역 사회 정신 건강 센터와 프로그램, 지적 장애인을 위한 지원에 막대한 예산이 투입되었습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 521.6,
+   "en": "In the 70s, you start to really move people out of the institutions and into the community. Now, for many people, that was a great thing.",
+   "ko": "70년대에 들어서면서 사람들을 본격적으로 시설에서 내보내 지역 사회로 옮기기 시작했습니다. 많은 이들에게 그것은 아주 좋은 일이었습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 530.8,
+   "en": "If you give those people access to medication, access to mental health care, and then beginning in the early 1970s, access to income through the supplemental security income program.",
+   "ko": "그들에게 약물 치료와 정신 건강 관리를 받게 하고, 1970년대 초반부터는 추가 소득 보장 프로그램(SSI)을 통해 소득을 지원했습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 541.3,
+   "en": "Super important access to housing, access to food stamps, they're gonna be able to live if they have some support out in the community.",
+   "ko": "주거 지원과 푸드 스탬프 같은 매우 중요한 혜택까지 받게 된다면, 지역 사회의 지원을 받아 생활할 수 있게 되는 것이죠.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 548.9,
+   "en": "For most people, that was the right thing to do, and it was good for them. But for some people, think about older people who don't have a family to go home to.",
+   "ko": "대부분의 사람에게 그것은 옳은 결정이었고 유익했습니다. 하지만 돌아갈 가족이 없는 노인들을 생각해 보세요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 556.7,
+   "en": "Or think about people whose behaviors are just too odd for people to really be able to live with them.",
+   "ko": "또는 행동이 너무 기이해서 다른 사람들과 도저히 함께 살 수 없는 사람들을 생각해 보세요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 562.6,
+   "en": "Or potentially violent. Violence is definitely higher among people with certain mental illnesses. No question about that.",
+   "ko": "아니면 잠재적으로 폭력적인 경우도 있겠죠. 특정 정신 질환을 가진 사람들 사이에서 폭력성이 확실히 더 높은 것은 의심의 여지가 없습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 569.3,
+   "en": "Maybe five, seven times higher. But for most people, being violent is not the most salient aspect of mental illness.",
+   "ko": "아마 5배에서 7배 정도 더 높을 겁니다. 하지만 대부분의 사람들에게 폭력성은 정신 질환의 가장 두드러진 특징은 아닙니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 579.1,
+   "en": "All of these things, right? This system did not work very well for them, and they wound up homeless or in jails or prisons.",
+   "ko": "이런 모든 상황들 때문에 이 시스템은 그들에게 잘 작동하지 않았고, 그들은 결국 노숙자가 되거나 구치소나 감옥에 갇히게 되었습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 587.3,
+   "en": "So on average, it was probably a good thing. But for this minority of people, it left them in very poor conditions.",
+   "ko": "평균적으로는 아마도 좋은 일이었을 겁니다. 하지만 이 소수의 사람들에게는 매우 열악한 환경을 남겼습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 594.9,
+   "en": "If you could describe the spectrum, I guess, of what we're calling mental health disorders, because I sense the spectrum is quite vast and that it's a mistake to just lump everything together.",
+   "ko": "우리가 정신 건강 장애라고 부르는 것들의 스펙트럼을 설명해 주실 수 있을까요? 제 느낌에는 그 스펙트럼이 상당히 넓어서 모든 것을 하나로 묶는 것은 실수인 것 같아서요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 608.9,
+   "en": "Sure. So epidemiology estimates suggest that about one in two people will, over their lifetimes, experience a diagnosable mental illness.",
+   "ko": "물론입니다. 역학 조사 추정치에 따르면, 두 명 중 한 명은 평생 동안 진단 가능한 정신 질환을 한 번쯤 경험하게 된다고 합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 617.5,
+   "en": "And at a point in time, about 20% of the population, it's a little bit higher than that for young adults, have symptoms that are consistent with the diagnosis of a mental illness.",
+   "ko": "그리고 특정 시점에 인구의 약 20%(청년층은 이보다 약간 더 높음)가 정신 질환 진단 기준에 부합하는 증상을 보입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 626.9,
+   "en": "This seems like a ridiculous number, but if you thought about other illnesses, it would be similar, right?",
+   "ko": "이것이 터무니없는 수치처럼 보일 수도 있지만, 다른 질병을 생각해 보면 비슷할 것입니다, 그렇죠?",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 631.7,
+   "en": "Some people have colds and other people have lung cancer. We don't put them all together. They're both respiratory illnesses, I guess, but they're not the same thing.",
+   "ko": "어떤 사람은 감기에 걸리고 어떤 사람은 폐암에 걸립니다. 우리는 그 둘을 하나로 묶지 않죠. 둘 다 호흡기 질환이긴 하겠지만, 같은 것은 아니니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 639.1,
+   "en": "And that's the same here. There are people who have anxiety disorders. There are people who have obsessive compulsive disorders that might be really serious.",
+   "ko": "정신 질환도 마찬가지입니다. 불안 장애가 있는 사람이 있고, 정말 심각할 수 있는 강박 장애가 있는 사람이 있습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 648.1,
+   "en": "Or it just might be that you always have to pick up your baseball with your left hand before you put it in your right hand.",
+   "ko": "또는 야구공을 오른손에 쥐기 전에 항상 왼손으로 먼저 집어야 하는 정도일 수도 있죠.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 653.4,
+   "en": "These things become diagnosable if they actually contribute to impairment in your ability to live your life.",
+   "ko": "이러한 것들이 실제 생활 능력에 장애를 초래한다면 진단 가능한 질환이 됩니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 660.6,
+   "en": "But that's, again, a pretty squishy concept because we don't have biomarkers. It's not like you score something on a blood test or it shows up under a microscope.",
+   "ko": "하지만 이는 생체 지표(biomarker)가 없기 때문에 꽤 모호한 개념입니다. 혈액 검사로 점수가 나오거나 현미경으로 관찰되는 것이 아니니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 669.1,
+   "en": "Anxiety could range from somebody who doesn't like spiders to somebody who is so debilitated that they can't leave their room.",
+   "ko": "불안은 거미를 싫어하는 사람부터 방 밖으로 나가지 못할 정도로 쇠약해진 사람까지 그 범위가 매우 넓을 수 있습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 677.1,
+   "en": "And what about depression? Does depression have that same range?",
+   "ko": "우울증은 어떤가요? 우울증도 그 정도로 범위가 넓은가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 679.9,
+   "en": "For sure, right? Somebody can be unhappy and have a hard time getting through the day and other people don't get out of bed for months and are suicidal.",
+   "ko": "물론이죠. 어떤 사람은 불행함을 느끼며 하루를 견디기 힘들어하는 정도일 수 있지만, 어떤 사람은 몇 달 동안 침대에서 나오지 못하고 자살 충동을 느끼기도 합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 687.3,
+   "en": "These are variants of the same condition, which we accept in other diseases. Our system of assigning people to categories is pretty imperfect here.",
+   "ko": "이것들은 동일한 질환의 변형들로, 우리는 다른 질병에서도 이를 인정합니다. 하지만 사람들을 범주로 나누는 우리의 시스템은 여기서 상당히 불완전합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 696.2,
+   "en": "And one of the reasons we see it actually, you see particularly in kids, is that a great number of people who have one mental health diagnosis have multiple mental health diagnoses.",
+   "ko": "특히 아이들에게서 볼 수 있는 현상 중 하나는, 한 가지 정신 건강 진단을 받은 많은 사람이 실제로는 여러 개의 정신 건강 진단을 동시에 받는다는 것입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 703.8,
+   "en": "Which usually means that we don't know whether this is the right way to capture it. We don't even know that these conditions escalate.",
+   "ko": "이는 보통 우리가 이것을 파악하는 방식이 맞는지 모른다는 것을 의미합니다. 심지어 이런 상태들이 악화되는지도 잘 모릅니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 710.7,
+   "en": "So we don't know whether a person who has a fear of spiders is likely to become a person who locks themselves in their room.",
+   "ko": "거미를 무서워하는 사람이 나중에 방에 틀어박혀 지내는 사람이 될 가능성이 있는지도 모르는 거죠.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 716.8,
+   "en": "They could just have a fear of spiders for their whole life.",
+   "ko": "그냥 평생 거미 공포증만 가지고 살 수도 있으니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 721.5,
+   "en": "In the 1980s, a new class of pharmaceuticals called SSRIs or Selective Serotonin Reuptake Inhibitors gave new options for treating depression and other conditions.",
+   "ko": "1980년대에 SSRI 또는 선택적 세로토닌 재흡수 억제제라고 불리는 새로운 약물 계열이 등장하면서 우울증과 기타 질환 치료에 새로운 선택지가 생겼습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 733.5,
+   "en": "In 1988, the US market got Prozac, which was a big hit. And the reason Prozac was a huge innovation is because it was much easier to prescribe and monitor for doctors than the medications that had come before it.",
+   "ko": "1988년 미국 시장에 출시된 프로작은 큰 성공을 거두었습니다. 프로작이 거대한 혁신이었던 이유는 의사들이 이전 약물들보다 훨씬 쉽게 처방하고 모니터링할 수 있었기 때문입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 747.2,
+   "en": "It wasn't more effective for patients, but it was much easier to prescribe it had fewer side effects.",
+   "ko": "환자들에게 더 효과적이었던 것은 아니지만, 처방하기 훨씬 쉬웠고 부작용도 적었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 752.9,
+   "en": "It turns out that a lot of people suffer from depression and some amount of medication can really really help them.",
+   "ko": "많은 사람이 우울증으로 고통받고 있으며, 적정량의 약물이 그들에게 정말 큰 도움이 될 수 있다는 사실이 밝혀졌습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 759.8,
+   "en": "We get caught up in sort of a moralizing view of this, but if you've ever experienced depression or anxiety and taken these meds, they do a lot of good for a lot of people.",
+   "ko": "우리는 이에 대해 도덕적인 잣대를 들이대곤 하지만, 우울증이나 불안을 겪으며 이 약들을 복용해 본 적이 있다면 그것이 많은 사람에게 큰 도움이 된다는 걸 알 것입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 769.8,
+   "en": "And they have the advantage that primary care doctors can and do prescribe them.",
+   "ko": "또한 일차 진료 의사들도 처방할 수 있고 실제로 처방하고 있다는 장점이 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 774.9,
+   "en": "In 2008, a law called the Mental Health Parity and Addiction Equity Act strengthened protections for people whose insurance already covered mental health.",
+   "ko": "2008년 '정신 건강 형평성 및 중독 치료 공정법'이라는 법은 이미 정신 건강 보험 혜택을 받고 있는 사람들에 대한 보호를 강화했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 785.4,
+   "en": "And then the Affordable Care Act made mental health care an essential benefit in many insurance plans.",
+   "ko": "그 후 건강보험 개혁법(ACA)은 많은 보험 상품에서 정신 건강 관리를 필수 혜택으로 만들었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 791.7,
+   "en": "This has either coincided with or led to a steep rise in the supply of mental health providers.",
+   "ko": "이는 정신 건강 서비스 제공자의 급격한 증가와 시기적으로 일치하거나 이를 주도했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 800.2,
+   "en": "That is going to sound unbelievable to people who feel that it's impossible to get an appointment with a mental health provider, but we've had a huge increase in the number of mental health providers.",
+   "ko": "정신 건강 서비스 예약을 잡는 것이 불가능하다고 느끼는 분들에게는 믿기지 않겠지만, 서비스 제공자의 수는 엄청나게 늘어났습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 809.9,
+   "en": "It used to be that only psychiatrists provided mental health services. And at one point, I think one third of all the psychiatrists in America were on the island of Manhattan.",
+   "ko": "예전에는 정신과 의사만이 서비스를 제공했습니다. 한때는 미국 전체 정신과 의사의 3분의 1이 맨해튼 섬에 있었다고 생각합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 817.8,
+   "en": "Now there's an army of counselors and licensed social workers and peer supporters and all of these people.",
+   "ko": "지금은 수많은 상담사, 공인 사회복지사, 동료 지원가 등 수많은 인력이 있습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 826.1,
+   "en": "So psychiatry requires a medical degree. There's a lot of training. Psychiatrists also earn more.",
+   "ko": "정신과 의사가 되려면 의학 학위가 필요하고 많은 수련 과정이 필요합니다. 또한 더 많은 수입을 올리죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 832.3,
+   "en": "As an economist, how do you think through the trade-offs here? There's more training, translate into better care or not necessarily?",
+   "ko": "경제학자로서 이 부분의 기회비용을 어떻게 생각하시나요? 더 많은 훈련을 받았다는 것이 더 나은 진료로 이어질까요, 아니면 반드시 그렇지는 않을까요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 840.4,
+   "en": "No one has yet done a study that shows that getting psychotherapy from a psychiatrist does you any more good than getting psychotherapy from a counselor.",
+   "ko": "정신과 의사에게 심리 치료를 받는 것이 상담사에게 받는 것보다 더 효과적이라는 것을 입증한 연구는 아직 없습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 850.1,
+   "en": "And it's also the case that even among psychiatrists and psychologists, the modalities of psychotherapy we used to use are not used anymore.",
+   "ko": "또한 정신과 의사와 심리학자들 사이에서도 예전에 사용하던 심리 치료 방식은 더 이상 사용되지 않습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 856.9,
+   "en": "People don't go to psychotherapy for four days a week for an hour. People are not lying on couches.",
+   "ko": "사람들은 일주일에 4일씩 한 시간 동안 치료를 받으러 가지 않습니다. 소파에 누워 있지도 않고요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 862.5,
+   "en": "I mean, I'm sure they are somewhere on the upper west side, but not in general, right?",
+   "ko": "물론 어퍼 웨스트 사이드 어딘가에서는 그러고 있겠지만, 일반적으로는 그렇지 않죠?",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 866.5,
+   "en": "Now you can do telemedicine for psychotherapy, which means you don't even have to pay time costs to do it.",
+   "ko": "이제 원격 의료로 심리 치료를 받을 수 있어서 이동 시간 같은 비용조차 들지 않습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 871.5,
+   "en": "We're talking about a very different world of treatment, but the access that people have now is just way higher.",
+   "ko": "우리는 완전히 다른 치료의 세계에 대해 이야기하고 있지만, 현재 사람들의 접근성은 훨씬 높아졌습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 879.2,
+   "en": "So I feel like mental health and mental illness are being talked about much, much, much more in American society certainly than it used to be. You agree with me on that so far?",
+   "ko": "미국 사회에서 정신 건강과 정신 질환이 예전보다 훨씬 더 많이 거론되고 있다고 느낍니다. 여기까지는 제 생각에 동의하시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 889.4,
+   "en": "Yes, absolutely.",
+   "ko": "네, 전적으로 동의합니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 891.1,
+   "en": "But as you're describing the spectrum that goes from the serious and persistent mental illnesses all the way through moderate recurrent mental illness all the way to mild and non-recurrent illness.",
+   "ko": "하지만 당신이 설명하신 것처럼 심각하고 지속적인 정신 질환부터 중간 정도의 재발성 질환, 그리고 가볍고 비재발성인 질환까지 그 스펙트럼이 다양합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 901.2,
+   "en": "There are different populations who care about those different pieces of the spectrum, but the conversation feels to me like one big stew. Am I wrong in assuming that?",
+   "ko": "스펙트럼의 각 부분에 관심을 갖는 집단은 다르지만, 담론은 마치 하나의 큰 찌개처럼 뒤섞여 있는 것 같습니다. 제가 그렇게 생각하는 게 틀린 건가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 910.9,
+   "en": "You are totally right and it's maddening from a policy perspective because the challenges that face the people with the very serious disorders are quite different.",
+   "ko": "완전히 맞습니다. 정책적 관점에서는 미칠 노릇이죠. 매우 심각한 장애를 겪는 사람들이 직면한 과제는 상당히 다르기 때문입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 919.4,
+   "en": "And the approaches that we might want to use to address them are quite different from the ones that affect people who have anxiety and so on.",
+   "ko": "그 문제를 해결하기 위해 우리가 사용하고자 하는 접근 방식은 불안 장애 등을 겪는 사람들에게 적용하는 방식과는 상당히 다릅니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 927.2,
+   "en": "But in any case, if that's your condition, the obvious next step I would think would be diagnosis and treatment.",
+   "ko": "하지만 어떤 경우든, 본인의 상태가 그렇다면 당연한 다음 단계는 진단과 치료라고 생각합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 934.5,
+   "en": "The first thing to know is our treatments for mental health conditions exist and they help, but they're not great.",
+   "ko": "먼저 알아야 할 점은 정신 건강 상태에 대한 치료법이 존재하고 도움이 되기도 하지만, 완벽하지는 않다는 것입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 940.2,
+   "en": "One of my colleagues would say halfway treatments. They get some people better, but they don't have awesome response rates all the time.",
+   "ko": "제 동료 중 한 명은 이를 '미완의 치료법'이라고 부르기도 할 것입니다. 일부 사람들을 낫게 해주지만, 항상 엄청난 반응률을 보이는 것은 아니니까요.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 950.1,
+   "en": "Coming up after the break, how satisfied should we be with halfway treatments? We look into the evidence that psychotherapy works.",
+   "ko": "휴식 후 돌아와서, 우리는 이런 미완의 치료법에 얼마나 만족해야 할까요? 심리 치료가 효과가 있다는 증거들을 살펴봅니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 959.4,
+   "en": "This is Freakonomics Radio. I'm Stephen Dubner. We will be right back.",
+   "ko": "프리코노믹스 라디오입니다. 저는 스티븐 더브너이고요. 곧 돌아오겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 979.6,
+   "en": "Before the break, the NYU health economist Sheri Glied described how mental health treatment in the U.S. has been influenced by decades of policy moves.",
+   "ko": "휴식 전, 뉴욕대 보건 경제학자 셰리 글라이드는 미국의 정신 건강 치료가 수십 년간의 정책적 변화에 의해 어떻게 영향을 받아왔는지 설명했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 989.2,
+   "en": "But the culture around treatment has also changed.",
+   "ko": "하지만 치료를 둘러싼 문화 또한 변했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 992.8,
+   "en": "I remember as a child, a friend of my mother was telling me that she was seeing a psychiatrist in the greatest confidence.",
+   "ko": "어릴 적 어머니의 한 친구분이 아주 비밀스럽게 정신과 의사를 만나고 있다고 제게 말했던 기억이 납니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 999.4,
+   "en": "But now everybody's talking to their therapist. So we've taken away virtually all the barriers to care.",
+   "ko": "하지만 이제는 누구나 자신의 상담사에 대해 이야기합니다. 진료에 대한 장벽을 사실상 거의 다 없앤 것이죠.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 1005.7,
+   "en": "And we've seen an enormous increase in the use of services. The problem is that the services still are not so great.",
+   "ko": "그리고 서비스 이용량이 엄청나게 증가했습니다. 문제는 그 서비스들이 여전히 그렇게 훌륭하지는 않다는 점입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 1011.8,
+   "en": "That is a problem for all those individuals, of course, but also for the economy.",
+   "ko": "그것은 물론 개개인에게도 문제지만, 경제적으로도 문제입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1017.5,
+   "en": "A recent analysis by three academic economists estimates that mental illness costs American society around $280 billion a year.",
+   "ko": "최근 세 명의 학계 경제학자들의 분석에 따르면, 정신 질환으로 인해 미국 사회가 치르는 비용은 연간 약 2,800억 달러에 달합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1026.9,
+   "en": "That's more than 1% of GDP, if that's how you like to keep track of things.",
+   "ko": "그게 여러분이 수치를 파악하는 방식이라면, 이는 GDP의 1%가 넘는 수치입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1031.7,
+   "en": "Globally, it's estimated that depression and anxiety alone account for $1 trillion a year in lost productivity.",
+   "ko": "전 세계적으로 우울증과 불안으로 인한 생산성 손실만 연간 1조 달러에 달하는 것으로 추산됩니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1039.3,
+   "en": "All of these numbers have been rising, so how is treatment keeping pace? For that, we need to speak with an expert in this realm.",
+   "ko": "이 모든 수치가 상승하고 있는데, 치료는 어떻게 그 속도를 맞추고 있을까요? 이를 위해 이 분야의 전문가와 이야기를 나눠보겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1048.4,
+   "en": "I'm Pym Cuijpers. I'm a professor emeritus of clinical psychology and I used to work at Vrije University in Amsterdam, the Netherlands.",
+   "ko": "저는 핌 카이퍼스입니다. 임상 심리학 명예 교수이며 네덜란드 암스테르담에 있는 브리예 대학교에서 근무했습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1059.5,
+   "en": "Were you an academic psychologist and researcher primarily? Did you do clinical care as well?",
+   "ko": "주로 학술 심리학자이자 연구자로 활동하셨나요? 임상 진료도 병행하셨나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1066.2,
+   "en": "I worked in mental health care as a prevention specialist for 15 years and then I worked for about eight years at Dutch National Institute of Mental Health and Addiction.",
+   "ko": "15년 동안 정신 건강 관리 분야에서 예방 전문가로 일했고, 그 후 약 8년 동안 네덜란드 국립 정신 건강 및 중독 연구소에서 근무했습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1077.4,
+   "en": "And then I went to the university and since then I only do academic work.",
+   "ko": "그 후 대학으로 옮겼고 그때부터는 학술적인 업무만 하고 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1083.3,
+   "en": "I see you received a big award, the American Psychological Association Award for Distinguished Professional Contributions to Applied Research.",
+   "ko": "미국 심리학회로부터 '응용 연구 부문 공로상'이라는 큰 상을 받으셨더군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1090.4,
+   "en": "You were the first European I see to receive this honor, so congratulations.",
+   "ko": "유럽인으로서는 처음으로 이 영광을 안으신 것 같은데, 축하드립니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1095.2,
+   "en": "And you were praised for having contributed more than anyone else to answering the question of what works in the treatment of mental health disorders.",
+   "ko": "그리고 정신 건강 장애 치료에서 무엇이 효과적인가라는 질문에 답하는 데 누구보다도 큰 기여를 했다는 찬사를 받으셨습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1104.1,
+   "en": "So what does work? What doesn't work and why? How much time do you have?",
+   "ko": "그래서 어떤 것이 효과가 있나요? 무엇이 효과가 없고 그 이유는 무엇인가요? 시간이 얼마나 있으신가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1110.1,
+   "en": "I have so much time. Overall, we can say that all major therapies that have been well examined for the major mental health conditions, they do have effects.",
+   "ko": "시간은 아주 많습니다. 전반적으로 주요 정신 건강 상태에 대해 충분히 검증된 모든 주요 치료법은 효과가 있다고 말할 수 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1123.3,
+   "en": "Therapies work in general. Therapies, compared to not getting therapy, are, yeah, effective.",
+   "ko": "치료는 일반적으로 효과가 있습니다. 치료를 받지 않는 것과 비교했을 때, 치료는 네, 효과적입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1132.9,
+   "en": "What that means to be effective, that's something different. I mean, most therapies work, but not that good.",
+   "ko": "효과적이라는 것이 무엇을 의미하는지는 또 다른 문제입니다. 제 말은, 대부분의 치료가 효과는 있지만 그렇게 좋지는 않다는 겁니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1142.5,
+   "en": "What me and my team at the university try to do is get all that knowledge together, all the randomized controlled trials on psychological treatments of mental disorders.",
+   "ko": "저와 저희 대학 팀이 하려는 일은 그 모든 지식, 즉 정신 장애의 심리적 치료에 대한 모든 무작위 대조 시험을 하나로 모으는 것입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1153.6,
+   "en": "And we now have, let's say, 2,000 randomized controlled trials.",
+   "ko": "현재 약 2,000개의 무작위 대조 시험 결과를 확보하고 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1158.4,
+   "en": "For depression, we have eight types of treatments that are examined in at least 10 randomized controlled trials which have been shown to work.",
+   "ko": "우울증의 경우, 최소 10개 이상의 무작위 대조 시험을 통해 효과가 입증된 8가지 유형의 치료법이 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1169.9,
+   "en": "And in depression overall, this research indicates that these eight types of therapy have comparable effects.",
+   "ko": "그리고 우울증 전반에 걸쳐 이 연구는 이 8가지 유형의 치료법이 비슷한 효과를 보인다는 것을 시사합니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1179.0,
+   "en": "There are some differences but are not significant. And we cannot predict who benefits from which treatment.",
+   "ko": "약간의 차이는 있지만 유의미하지는 않습니다. 그리고 누가 어떤 치료에서 혜택을 볼지 예측할 수 없습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1187.3,
+   "en": "There is a lot of research on that, but we have not found that out yet.",
+   "ko": "그에 대한 많은 연구가 있지만, 우리는 아직 그것을 알아내지 못했습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1192.0,
+   "en": "Can you name some of those eight types of therapy for depression treatment?",
+   "ko": "우울증 치료를 위한 8가지 치료법 중 몇 가지 이름을 말씀해 주실 수 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1196.0,
+   "en": "Cognitive behavior therapy, where you try to change how you think, because people who are depressed are inclined to think negatively about themselves, about what happens, about the world, about our future.",
+   "ko": "인지 행동 치료가 있습니다. 우울한 사람들은 자신과 주변 상황, 세상, 그리고 미래에 대해 부정적으로 생각하는 경향이 있기 때문에 생각하는 방식을 바꾸려고 노력하는 것입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1210.5,
+   "en": "And then you try to identify where their thinking goes wrong and how they can replace that with better thinking.",
+   "ko": "그러고 나서 그들의 생각이 어디서 잘못되었는지 파악하고 그것을 더 나은 생각으로 어떻게 대체할 수 있는지 찾아보는 것이죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1219.7,
+   "en": "We have behavioral activation therapy based on the idea that if you have enough pleasant things in your life, that sounds a bit simple.",
+   "ko": "우리는 행동 활성화 치료도 가지고 있는데, 이는 삶에 즐거운 일이 충분히 있다면 우울증이 감소한다는 아이디어에 기반합니다. 좀 단순하게 들릴 수도 있겠네요.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1232.3,
+   "en": "But if you have enough things that you actually like, you do enjoy it, that that will decrease depression.",
+   "ko": "하지만 실제로 좋아하는 것, 즐기는 것들이 충분하다면 그것이 우울증을 감소시킬 것입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1239.7,
+   "en": "So you try to change your daily schedule so that you have enough things that you really like.",
+   "ko": "그래서 당신이 정말 좋아하는 것들을 충분히 할 수 있도록 일과를 바꾸려고 노력하는 것이죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1246.1,
+   "en": "So when you say that these different types of depression therapies work, how is that measured?",
+   "ko": "이러한 다양한 우울증 치료법이 효과가 있다고 말씀하실 때, 그것은 어떻게 측정되나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1252.6,
+   "en": "We measure that by looking at that people reduce their symptoms by 50%.",
+   "ko": "우리는 사람들이 증상을 50% 정도 줄이는지를 보고 그것을 측정합니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1261.0,
+   "en": "When you take that as a core outcome, then for depression, the average response rate is 42%.",
+   "ko": "그것을 핵심 결과로 잡으면 우울증의 경우 평균 반응률은 42%입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1270.9,
+   "en": "So no offense to you in your field, but that doesn't sound as high as one might like.",
+   "ko": "귀하의 분야를 비하하려는 건 아니지만, 사람들이 기대하는 것만큼 수치가 높게 들리지는 않네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1276.7,
+   "en": "These are all experiments in highly controlled conditions. When a patient goes to a clinician, that person gets therapy and then for depression, let's say 42% response.",
+   "ko": "이것들은 모두 고도로 통제된 환경에서의 실험입니다. 환자가 임상의에게 가서 치료를 받으면 우울증의 경우 42%의 반응률을 보인다고 칩시다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1292.4,
+   "en": "But if you don't response. What happens in clinical practice is your therapies extend it, you get antidepressants or you get another therapist.",
+   "ko": "하지만 반응이 없다면요. 실제 임상에서는 치료 기간을 연장하거나 항우울제를 처방받거나 다른 치료사를 만나게 됩니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1303.8,
+   "en": "And so that doesn't mean when you go to mental health care, only 42% of people get better. That's probably somewhere between 80 and 90%.",
+   "ko": "따라서 정신 건강 진료를 받았을 때 오직 42%의 사람만 나아진다는 뜻은 아닙니다. 실제로는 아마 80%에서 90% 사이일 것입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1313.7,
+   "en": "Of all the new treatments that have come online in the last century, let's call it, but here's something that you wrote.",
+   "ko": "지난 세기 동안 등장한 모든 새로운 치료법에 대해 귀하께서 쓰신 글이 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1321.3,
+   "en": "None of these innovations will be a silver bullet that dramatically improves the outcome and uptake of treatments.",
+   "ko": "이러한 혁신 중 그 어떤 것도 치료의 결과와 수용도를 비약적으로 개선하는 '은탄환'이 되지는 못할 것이라고요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1327.5,
+   "en": "So when you look long term, what would genuine progress look like? What's the goal that you would like to see met in the next 10, 20 years, whatever?",
+   "ko": "그렇다면 장기적으로 보았을 때 진정한 진전은 어떤 모습일까요? 향후 10년, 20년 내에 달성되기를 바라는 목표는 무엇인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1338.1,
+   "en": "What I think is important is to acknowledge that progress is difficult.",
+   "ko": "제가 중요하다고 생각하는 것은 진전이 어렵다는 것을 인정하는 것입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1343.2,
+   "en": "A lot of people have lots of promises that this promising new treatment or this new development will change the field forever. And they're never true.",
+   "ko": "많은 사람이 이 유망한 새로운 치료법이나 새로운 개발이 이 분야를 영원히 바꿀 것이라고 장담합니다. 하지만 그런 말들은 결코 사실이 아닙니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1356.0,
+   "en": "So if you look at therapies, we can trace that back to the 1970s. And the effect sizes have not changed a bit over time. It's a flat line.",
+   "ko": "치료법을 살펴보면 1970년대까지 거슬러 올라갈 수 있습니다. 그리고 그 효과의 크기는 시간이 지나도 조금도 변하지 않았습니다. 평행선이죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1366.5,
+   "en": "We have had so many promises that this new thing will be much better. But it's not true.",
+   "ko": "새로운 것이 훨씬 더 나을 것이라는 약속을 아주 많이 받아왔지만, 사실이 아니었습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1372.1,
+   "en": "For physiological maladies, we have biomarkers, there's blood in urine testing, there's radiological imaging, etc., etc. How empirical is that kind of measurement within mental health?",
+   "ko": "생리적 질환의 경우 생체 지표가 있고, 혈액 및 소변 검사, 방사선 영상 촬영 등이 있습니다. 정신 건강 분야에서 그런 방식의 측정은 얼마나 실증적인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1385.7,
+   "en": "Well, we don't know very well what mental disorders are. That's for certain.",
+   "ko": "글쎄요, 우리가 정신 장애가 무엇인지 잘 모른다는 것 하나는 확실합니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1391.0,
+   "en": "We don't have clear biomarkers. Even the definition of what a mental disorder is, is based on what a committee of experts decided is.",
+   "ko": "명확한 생체 지표도 없죠. 정신 장애가 무엇인지에 대한 정의조차 전문가 위원회가 결정한 내용에 근거합니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1403.2,
+   "en": "If you define depression, then you have to have one of two core symptoms and another few other symptoms.",
+   "ko": "우울증을 정의하려면 두 가지 핵심 증상 중 하나와 다른 몇 가지 증상을 동반해야 합니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1411.0,
+   "en": "For depression that's being depressed most of the time, or anhedonia that you don't have pleasure in doing the things that you usually did.",
+   "ko": "우울증의 경우 거의 항상 우울함을 느끼거나, 평소 하던 일에서 즐거움을 느끼지 못하는 무쾌감증이 해당됩니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1422.1,
+   "en": "And then there are all kinds of other symptoms like sleep problems, problems with eating, with concentration, things like that.",
+   "ko": "그리고 수면 문제, 식사 문제, 집중력 문제 같은 온갖 다른 증상들이 있죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1430.3,
+   "en": "Now you said these are definitions that are arrived at by a quorum of experts. Let's say you are one of those types of experts.",
+   "ko": "방금 이런 정의들이 전문가 집단에 의해 도출된 것이라고 말씀하셨습니다. 귀하께서 그런 전문가 중 한 분이라고 가정해 봅시다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1437.4,
+   "en": "So do you feel that your field has done a pretty decent job of at least trying to define these inevitably hard to define constructs? Or do you think there's a long way to go even there?",
+   "ko": "본인의 분야가 이 정의하기 어려운 개념들을 정의하기 위해 최소한 꽤 괜찮은 노력을 해왔다고 느끼시나요? 아니면 그 부분조차 갈 길이 멀다고 생각하시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1448.5,
+   "en": "I think that's a long way to go. On the other hand, we can't work with it.",
+   "ko": "갈 길이 멀다고 생각합니다. 반면에, 그렇다고 그것 없이는 일을 할 수도 없죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1453.3,
+   "en": "We don't know very well what these disorders are, but we do know how to treat them. And that's because we can do randomized controlled trials to examine the effects.",
+   "ko": "우리는 이 장애들이 무엇인지 잘 모르지만, 어떻게 치료해야 하는지는 압니다. 무작위 대조 시험을 통해 효과를 검토할 수 있기 때문입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1469.2,
+   "en": "Now what about you? What's the state of your mental health?",
+   "ko": "그럼 귀하는 어떠신가요? 본인의 정신 건강 상태는 어떤가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1472.5,
+   "en": "I think I'm feeling good. I mean, I like writing papers. Since I retire, I have a lot of time to write papers.",
+   "ko": "좋은 것 같습니다. 논문 쓰는 걸 좋아하거든요. 은퇴한 후로 논문을 쓸 시간이 아주 많아졌어요.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1479.9,
+   "en": "But I also take care of my grandchildren one day a week and that's a complete joy of my life.",
+   "ko": "또한 일주일에 하루는 손주들을 돌보는데, 그것이 제 인생의 커다란 기쁨입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1488.2,
+   "en": "Have you had periods in your life where your mental health was not so good?",
+   "ko": "살면서 정신 건강이 그렇게 좋지 않았던 시기가 있었나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1491.9,
+   "en": "Well, during adolescence, I don't think I was depressed, but I did use a lot of substances and I wasn't really very happy.",
+   "ko": "글쎄요, 청소년기 때 우울증까지는 아니었던 것 같지만, 약물을 많이 사용했고 정말 별로 행복하지 않았습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1501.4,
+   "en": "I think that's also one of the reasons why I chose psychology to study.",
+   "ko": "그것이 제가 심리학을 공부하기로 선택한 이유 중 하나이기도 할 겁니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1507.3,
+   "en": "When you look back now, what do you think led you to use those substances?",
+   "ko": "지금 되돌아보실 때, 무엇이 당신을 그런 약물 사용으로 이끌었다고 생각하시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1512.7,
+   "en": "Yeah, I think it's also a family thing that I grew up in a big family.",
+   "ko": "네, 대가족에서 자란 가정 환경 때문이기도 한 것 같습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1519.2,
+   "en": "I was born in the 1950s and that was a time after the Second World War when the focus was more on building up society and less on personal connections.",
+   "ko": "저는 1950년대에 태어났는데, 그때는 2차 세계대전 직후라 사회를 재건하는 데 더 집중했고 개인적인 유대감에는 덜 신경 쓰던 시기였습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1533.1,
+   "en": "You felt a little neglected somehow, you're saying?",
+   "ko": "어쩐지 좀 소외감을 느꼈다는 말씀이신가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1536.2,
+   "en": "I think I did. Did you feel that the substances would just then remove that unhappiness from you and did it work in the short term?",
+   "ko": "그랬던 것 같습니다. 약물이 불행을 없애줄 거라고 느끼셨나요? 그리고 단기적으로는 효과가 있었나요?",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1544.7,
+   "en": "In the short term, I had a fantastic time. It was great to use cannabis. And at some point, I also used LSD.",
+   "ko": "단기적으로는 아주 환상적인 시간을 보냈습니다. 대마초를 사용하는 건 멋진 일이었죠. 어떤 시점에는 LSD도 사용했습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1553.2,
+   "en": "I mean, that was a great experience. But that's like with gambling. It's not a problem if you do it a few times. but then I kept on using it.",
+   "ko": "대단한 경험이었습니다. 하지만 도박과 같아서 몇 번 하는 건 문제가 안 되지만, 저는 계속 사용하게 되었죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1563.2,
+   "en": "It became problematic for you?",
+   "ko": "당신에게 문제가 되었나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1565.0,
+   "en": "I think it became problematic. What then led you to or helped you to turn that around?",
+   "ko": "문제가 되었던 것 같습니다. 무엇이 당신을 변화시키거나 상황을 반전시키는 데 도움을 주었나요?",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1572.7,
+   "en": "I think I grew up. I saw that my life was not going as I wanted to.",
+   "ko": "철이 들었던 것 같습니다. 제 인생이 제가 원하는 대로 흘러가지 않는다는 걸 깨달았죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1578.9,
+   "en": "I got some new friends which helped a lot and I met my wife with whom I still married. Congratulations. She was one of those friends.",
+   "ko": "도움을 많이 준 새 친구들을 사귀었고 지금의 아내를 만났습니다. 축하합니다. 그녀도 그 친구들 중 한 명이었죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1588.3,
+   "en": "So first of all, I'm very happy for you and your wife, but I'm guessing there are a lot of people listening to you speak now.",
+   "ko": "우선 당신과 아내분의 행복을 진심으로 기뻐하지만, 지금 당신의 이야기를 듣고 있는 많은 분들이 계실 겁니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1594.9,
+   "en": "Both young people and maybe the parents, even grandparents of young people who say, oh, well, it's not that easy to moderate your substance use if it's a problem.",
+   "ko": "젊은이들뿐만 아니라 그들의 부모님, 심지어 조부모님들까지도 '약물 사용이 문제가 되었을 때 조절하는 게 그렇게 쉽지는 않다'고 말할 것 같아요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1607.7,
+   "en": "It's not so easy to get a new set of friends and then to meet the person that you're going to spend the rest of your life with.",
+   "ko": "새로운 친구를 사귀고 평생을 함께할 사람을 만나는 것도 그렇게 쉬운 일이 아니고요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1613.4,
+   "en": "So obviously with a successful case, you can be either a role model or you can be the bright shining example that I can't attain.",
+   "ko": "성공적인 사례인 당신은 롤모델이 될 수도 있지만, 누군가에게는 도달할 수 없는 빛나는 본보기일 수도 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1622.0,
+   "en": "What do you say to people who feel that they can't attain that?",
+   "ko": "그것을 이룰 수 없다고 느끼는 사람들에게 어떤 말씀을 해주고 싶으신가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1625.6,
+   "en": "Yeah, what do I say to them? That's a good question. Well, first of all, for most people, life is not easy.",
+   "ko": "글쎄요, 그들에게 뭐라고 할까요? 좋은 질문입니다. 우선 대부분의 사람에게 인생은 쉽지 않습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1633.5,
+   "en": "Everybody experiences difficult things and things can happen in your life, which make things even more complicated.",
+   "ko": "누구나 어려운 일을 겪고, 인생에서 상황을 더 복잡하게 만드는 일들이 일어날 수 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1640.6,
+   "en": "So there is not an easy solution for that. But in general, most people are very capable of solving their own problems.",
+   "ko": "거기에 쉬운 해결책은 없습니다. 하지만 일반적으로 대부분의 사람은 스스로 문제를 해결할 수 있는 능력을 갖추고 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1650.5,
+   "en": "And that's what we forget in the mental health field. People are very resilient. People are creative in finding their own solutions.",
+   "ko": "그것이 우리가 정신 건강 분야에서 잊고 있는 점입니다. 사람들은 매우 회복력이 강합니다. 스스로 해결책을 찾는 데 창의적이죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1659.4,
+   "en": "It's a bit of who am I to tell other people what they should do with their lives. Because almost everybody is very capable of handling these things themselves.",
+   "ko": "다른 사람들에게 인생을 어떻게 살아야 한다고 말하기엔 제가 누구인가 싶기도 합니다. 거의 모든 사람이 스스로 이런 일들을 아주 잘 처리할 수 있으니까요.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1669.7,
+   "en": "Talk about medication, antidepressants, and so on.",
+   "ko": "약물, 항우울제 등에 대해 이야기해 봅시다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1673.5,
+   "en": "How do you see their role in treating mental disorders, and mental illness, and how do you see that role, especially in conjunction with therapeutic treatments?",
+   "ko": "정신 장애와 정신 질환 치료에서 약물의 역할을 어떻게 보시나요? 특히 심리 치료와의 병행 측면에서 그 역할은 어떻습니까?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1685.2,
+   "en": "We have looked at the combination of psychotherapy and pharmacotherapy for depression.",
+   "ko": "우리는 우울증에 대한 심리 치료와 약물 치료의 병행 효과를 살펴보았습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1692.6,
+   "en": "And what we found is that psychotherapy is better. Not at the short term, but at about one year after the start of the therapy.",
+   "ko": "조사 결과 심리 치료가 더 나은 것으로 나타났습니다. 단기적이 아니라 치료 시작 후 약 1년이 지난 시점에서요.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1704.2,
+   "en": "We did a large meta-analysis in which we looked at studies who had two phases, an acute phase treatment, which could be psychotherapy or pharmacotherapy or combined treatments, and maintenance treatments.",
+   "ko": "우리는 심리 치료, 약물 치료 또는 병행 치료를 포함하는 급성기 치료와 유지 치료의 두 단계로 구성된 연구들을 대상으로 대규모 메타 분석을 실시했습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1720.2,
+   "en": "People could switch them from antidepressants to combined treatment or from combined to psychotherapy, whatever.",
+   "ko": "환자들은 항우울제에서 병행 치료로, 또는 병행 치료에서 심리 치료로 전환할 수 있었습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1727.7,
+   "en": "And then we looked after one year what the best outcome was. And what we found is that if you have one course of psychotherapy, that's better than taking antidepressants for a whole year.",
+   "ko": "그러고 나서 1년 후 어떤 것이 최선의 결과였는지 확인했습니다. 알아낸 사실은 한 번의 심리 치료 과정을 거치는 것이 1년 내내 항우울제를 복용하는 것보다 낫다는 것이었습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1742.5,
+   "en": "But the combination of the two is better than psychotherapy alone or pharmacotherapy alone.",
+   "ko": "하지만 두 가지를 병행하는 것이 심리 치료나 약물 치료만 단독으로 하는 것보다는 더 효과적이었습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1749.8,
+   "en": "I see that in the US the prevalence of mental illness is considerably higher among women than men.",
+   "ko": "미국에서 정신 질환 유병률이 남성보다 여성에게서 상당히 높게 나타나는 것을 보았습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1756.7,
+   "en": "Nearly 27% for women versus 20% of men and that there are other demographic groups where it's much higher.",
+   "ko": "여성은 거의 27%인 반면 남성은 20%이며, 다른 인구 통계 그룹에서는 훨씬 더 높은 경우도 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1762.9,
+   "en": "Gay and lesbian bisexual adults have a much higher prevalence of mental illness 53% can you just talk about those demographic differences what you've seen what you know to be true?",
+   "ko": "동성애자나 양성애자 성인의 경우 유병률이 53%로 훨씬 높습니다. 당신이 보고 알고 있는 이런 인구 통계학적 차이에 대해 말씀해 주실 수 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1776.2,
+   "en": "I mean, these numbers are certainly true. I have no doubt that they are true.",
+   "ko": "제 말은, 이 수치들은 분명 사실입니다. 사실이라는 점에 의심의 여지가 없습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1783.0,
+   "en": "The difference between men and women is a bit more complicated. Women have more depression, anxiety, PTSD, OCD, but men usually have more external problems, like substance use problems.",
+   "ko": "남녀 간의 차이는 좀 더 복잡합니다. 여성이 우울증, 불안, PTSD, 강박 장애가 더 많지만, 남성은 보통 약물 남용 문제 같은 외현적 문제를 더 많이 겪습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1799.8,
+   "en": "And the other groups you mentioned, we know very well that mental health problems are associated with all kinds of adversities.",
+   "ko": "말씀하신 다른 그룹의 경우, 정신 건강 문제가 온갖 종류의 역경과 관련이 있다는 점을 우리는 잘 알고 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1808.8,
+   "en": "Minority groups, it's very well known that these are more susceptible to get more mental health problems.",
+   "ko": "소수자 집단이 정신 건강 문제를 겪을 확률이 더 높다는 것은 잘 알려진 사실입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1816.9,
+   "en": "We know, for example, that when within a country the difference between the lowest and the highest incomes is very large, that then also the mental health problems are much larger.",
+   "ko": "예를 들어, 한 국가 내에서 최저 소득과 최고 소득의 격차가 매우 크면 정신 건강 문제도 훨씬 더 심각해진다는 점을 알고 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1829.6,
+   "en": "And that difference is, for example, pretty big in the US.",
+   "ko": "그리고 그 격차는 예를 들어 미국에서 상당히 큽니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1833.3,
+   "en": "There's another conundrum I see when I look at the data, which is globally mental illness or mental disorders have risen. But also, treatment has risen.",
+   "ko": "데이터를 볼 때 나타나는 또 다른 수수께끼가 있는데, 전 세계적으로 정신 질환이나 장애가 증가했다는 것입니다. 하지만 치료 또한 증가했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1844.5,
+   "en": "What does it mean that those two things are true at the same time?",
+   "ko": "이 두 가지가 동시에 사실이라는 것은 무엇을 의미할까요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1848.0,
+   "en": "I think we are pretty certain that it increases. But what the exact causes are, it's not so clear.",
+   "ko": "질환이 증가하고 있다는 것은 거의 확실하다고 생각합니다. 하지만 정확한 원인이 무엇인지는 명확하지 않습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1855.4,
+   "en": "Everybody thinks that that's at least partly caused by the pandemic a couple of years ago.",
+   "ko": "모두가 이것이 최소한 부분적으로는 몇 년 전의 팬데믹 때문이라고 생각합니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1862.6,
+   "en": "Most people with mental health conditions are not treated for them.",
+   "ko": "정신 건강 상태를 가진 대부분의 사람은 치료를 받지 않습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1867.3,
+   "en": "So for example, in high income countries, not more than 50% of people get good treatment for it. And there are all kinds of high risk groups who even get less treatment.",
+   "ko": "예를 들어, 고소득 국가에서도 50% 이하의 사람만이 적절한 치료를 받습니다. 치료를 훨씬 덜 받는 온갖 고위험군도 존재하고요.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1879.1,
+   "en": "And then in low and middle income countries, the uptake of treatments is of course even lower because there are hardly any evidence-based treatments available.",
+   "ko": "저소득 및 중소득 국가에서는 근거 기반 치료법이 거의 없기 때문에 치료 수용률이 당연히 훨씬 더 낮습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1890.1,
+   "en": "So when you look at it from that perspective, psychotherapies are a very privileged thing for a small group of people with mental health problems.",
+   "ko": "그런 관점에서 보면, 심리 치료는 정신 건강 문제를 가진 소수의 사람만이 누릴 수 있는 매우 특권적인 일입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1901.5,
+   "en": "But there are lots of initiatives to improve that.",
+   "ko": "하지만 이를 개선하기 위한 많은 시도가 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1904.7,
+   "en": "Let's talk about some of those initiatives. You've written about task sharing, training community workers, nurses, teachers with no formal mental health background to deliver mental health or psychological interventions.",
+   "ko": "그 시도들에 대해 이야기해 보죠. 당신은 업무 공유(task sharing), 즉 정식 정신 건강 배경이 없는 지역 사회 인력, 간호사, 교사 등을 훈련시켜 정신 건강이나 심리적 개입을 수행하게 하는 것에 대해 쓰셨습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1916.7,
+   "en": "Can you talk about that and what's the efficacy there?",
+   "ko": "그 부분과 그것의 효능에 대해 말씀해 주실 수 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1920.3,
+   "en": "The problem is not only money in low and middle income countries, it's also the fact that there are no trained clinicians to deliver psychological treatments.",
+   "ko": "저소득 및 중소득 국가에서의 문제는 돈뿐만이 아닙니다. 심리 치료를 제공할 훈련된 임상의가 없다는 사실도 큰 문제입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1931.1,
+   "en": "And what has come up a few decades ago is that, yeah, why not deliver therapies by people who are trained to deliver simple, manualized psychological treatments who do not have that clinical training?",
+   "ko": "그래서 수십 년 전에 나온 아이디어가, 임상 훈련을 받지 않았더라도 매뉴얼화된 단순 심리 치료를 제공하도록 훈련받은 사람들이 치료를 제공하면 어떨까 하는 것이었습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1948.9,
+   "en": "And that proved to be pretty successful. What we see in our research is that these interventions are pretty effective.",
+   "ko": "그리고 그것은 꽤 성공적인 것으로 증명되었습니다. 저희 연구에서 확인한 바로는 이러한 개입들이 상당히 효과적입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1956.1,
+   "en": "And we don't see much difference with face-to-face individual or group therapy delivered by clinicians.",
+   "ko": "임상의가 제공하는 대면 개인 치료나 집단 치료와 큰 차이가 보이지 않습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1966.6,
+   "en": "And even if they are somewhat less effective, then it's still important because they reach a population who would otherwise never get treatment at all.",
+   "ko": "설령 효과가 조금 덜하더라도, 그렇지 않았다면 치료를 전혀 받지 못했을 사람들에게 닿을 수 있다는 점에서 여전히 중요합니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 1975.5,
+   "en": "I know that research shows that therapist differences can account for 5 to 8% of the variants and outcomes for patients being treated.",
+   "ko": "연구에 따르면 치료사 간의 차이가 환자 치료 결과 변동치의 5~8%를 차지할 수 있다고 알고 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1985.7,
+   "en": "What makes one therapist better than another? And how much of that is learned versus their own intellect or temperament?",
+   "ko": "무엇이 한 치료사를 다른 치료사보다 더 낫게 만드나요? 그리고 그 중 학습된 부분과 치료사 본인의 지적 능력이나 기질은 각각 어느 정도인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1994.2,
+   "en": "Nobody knows. The problem is that you cannot examine that in randomized controlled trials, because it's a personal thing of psychotherapists.",
+   "ko": "아무도 모릅니다. 문제는 그것이 심리 치료사의 개인적인 특성이기 때문에 무작위 대조 시험으로 검토할 수 없다는 점입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2004.7,
+   "en": "But you have good therapist and not so good always important for patients is that if you're not happy with your therapist, talk to the therapist about it.",
+   "ko": "좋은 치료사와 그렇지 않은 치료사는 분명 있습니다. 환자에게 항상 중요한 점은 치료사가 마음에 들지 않는다면 그에 대해 치료사와 이야기해 보라는 것입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2020.5,
+   "en": "Say that you don't feel you get better and that you don't feel this is helping you enough.",
+   "ko": "상태가 호전되는 것 같지 않고, 충분한 도움을 받지 못하고 있다고 말하세요.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2027.1,
+   "en": "And maybe you should have another therapy, but maybe you should also have another therapist.",
+   "ko": "다른 치료법을 시도해야 할 수도 있지만, 다른 치료사를 만나야 할 수도 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2036.6,
+   "en": "A big challenge in mental health is on the whole, people don't really care what their gastroenterologist is like as a person.",
+   "ko": "정신 건강 분야의 큰 과제는, 전반적으로 사람들이 자신의 소화기 내과 의사가 어떤 사람인지에는 별로 신경 쓰지 않는다는 것입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2047.2,
+   "en": "You don't really care who's going to do your colonoscopy. You don't even remember their face, but you do care who your therapist is.",
+   "ko": "누가 대장 내시경을 하는지 별로 신경 안 쓰잖아요. 얼굴조차 기억 못 하죠. 하지만 상담사가 누구인지는 신경을 씁니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2054.4,
+   "en": "That again is the NYU economist Sheri Glied.",
+   "ko": "방금 목소리는 다시 뉴욕대 경제학자 셰리 글라이드였습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2057.8,
+   "en": "When you want a therapist who is a middle-aged male of this race with this sexual orientation, you're getting into very small cells.",
+   "ko": "어떤 인종에 어떤 성적 지향을 가진 중년 남성 치료사를 원하게 된다면, 선택의 폭이 매우 좁아지게 됩니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 2069.5,
+   "en": "It's really, really hard to do matches when you have very small cells.",
+   "ko": "선택할 수 있는 집단이 매우 작을 때 매칭하는 것은 정말, 정말 어렵습니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 2072.5,
+   "en": "One of the reasons we have such problems in network adequacy and in getting people access to care is because you don't just want a therapist like you want a gastroenterologist.",
+   "ko": "네트워크 적정성이나 환자들의 진료 접근성에 문제가 있는 이유 중 하나는, 사람들이 소화기 내과 의사를 고를 때처럼 단순히 상담사를 고르지 않기 때문입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 2086.3,
+   "en": "who has passed some boards and can do stuff.",
+   "ko": ""
+  },
+  {
+   "start": 2089.0,
+   "en": "You want somebody who is simpatico, right, who you feel connected to, and that's a really hard matching problem.",
+   "ko": "마음이 잘 맞는 사람, 유대감을 느낄 수 있는 사람을 원하죠. 그건 정말 어려운 매칭 문제입니다.",
+   "speaker": "Sheri Glied"
+  },
+  {
+   "start": 2095.5,
+   "en": "Finding the right match is even harder when the distribution is off.",
+   "ko": "분포가 고르지 않을 때 적절한 짝을 찾는 것은 훨씬 더 어렵습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2100.8,
+   "en": "Nearly half of all Americans fall into what the federal government classifies as a mental health professional shortage area.",
+   "ko": "미국인의 거의 절반이 연방 정부가 정신 건강 전문가 부족 지역으로 분류한 곳에 살고 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2108.0,
+   "en": "In one analysis of community mental health centers across 47 states, the average wait time for care was nearly two months.",
+   "ko": "47개 주의 지역 사회 정신 건강 센터를 분석한 결과, 진료를 위한 평균 대기 시간은 거의 두 달에 달했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2116.2,
+   "en": "So you might naturally wonder, can technology help? I asked Pym Cuijpers if he thinks new digital tools could be useful for mental health treatment.",
+   "ko": "그러니 당연히 기술이 도움이 될 수 있을까 궁금해지실 겁니다. 핌 카이퍼스에게 새로운 디지털 도구가 정신 건강 치료에 유용할 수 있다고 생각하는지 물었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2126.0,
+   "en": "Oh, they are definitely very useful. There are more than 250 randomized controlled trials examining the effects of Internet interventions.",
+   "ko": "오, 분명 아주 유용합니다. 인터넷 개입의 효과를 조사한 250개 이상의 무작위 대조 시험이 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2135.9,
+   "en": "So on the Internet, you can learn how to solve your problems on your own.",
+   "ko": "인터넷을 통해 스스로 문제를 해결하는 방법을 배울 수 있습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2141.6,
+   "en": "And what we've seen in these 250 randomized trials is that that certainly works when you have a coach. If there is human support, then these digital interventions work just as well as face-to-face treatments. No difference.",
+   "ko": "그리고 이 250개의 무작위 시험에서 확인한 것은 코치가 있을 때 확실히 효과가 있다는 것입니다. 사람의 지원이 있다면, 이런 디지털 개입은 대면 치료만큼이나 효과적입니다. 차이가 없죠.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2159.9,
+   "en": "When they're unguided, then the effects are still significant, but not as big.",
+   "ko": "가이드가 없을 때는 효과가 여전히 유의미하긴 하지만 그만큼 크지는 않습니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2167.1,
+   "en": "And the big question now is if AI can fill that gap, will that be able to increase the effects of unguided interventions to the effects of guided interventions.",
+   "ko": "이제 큰 질문은 AI가 그 공백을 메울 수 있는지, 가이드 없는 개입의 효과를 가이드 있는 개입의 효과 수준으로 끌어올릴 수 있느냐는 것입니다.",
+   "speaker": "Pym Cuijpers"
+  },
+  {
+   "start": 2187.4,
+   "en": "Coming up after the break, we try to answer that question.",
+   "ko": "휴식 후 돌아와서, 그 질문에 대한 답을 찾아보겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2191.1,
+   "en": "I'm Stephen Dubner and this is Freakonomics Radio. Millions of people are already using their AI chatbots for mental health advice.",
+   "ko": "저는 스티븐 더브너이고 프리코노믹스 라디오입니다. 이미 수백만 명의 사람들이 정신 건강 조언을 위해 AI 챗봇을 사용하고 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2215.8,
+   "en": "Occasionally, this has a tragic outcome. You've probably seen the headlines when someone takes their own life after talking through their problems with an AI.",
+   "ko": "가끔은 비극적인 결과가 초래되기도 합니다. 누군가 AI와 자신의 문제를 상담한 후 스스로 목숨을 끊었다는 헤드라인을 보신 적이 있을 겁니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2226.2,
+   "en": "Those are rare events, but they still seem to put everyone on edge about the power of this new technology. So I wanted to speak with someone who could maybe take the edge off.",
+   "ko": "드문 일이지만, 이 새로운 기술의 힘에 대해 모든 사람을 긴장하게 만드는 것 같습니다. 그래서 그 긴장을 조금이나마 덜어줄 수 있는 분과 이야기를 나누고 싶었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2238.0,
+   "en": "Yeah, my name is Nick Jacobson. I am an associate professor of biomedical data science, psychiatry, and computer science at Dartmouth College.",
+   "ko": "네, 제 이름은 닉 제이콥슨입니다. 다트머스 대학교의 의생명 데이터 과학, 정신의학 및 컴퓨터 과학 부교수입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2246.4,
+   "en": "He also runs a research lab at Dartmouth. We call ourselves AI Health, and our focus is on trying to enhance the assessment and treatment of mental health.",
+   "ko": "그는 다트머스에서 연구실도 운영하고 있습니다. 저희는 스스로를 AI 헬스라고 부르며, 정신 건강의 평가와 치료를 향상시키는 데 초점을 맞추고 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2257.8,
+   "en": "Jacobson trained as a clinical psychologist and used to see patients. Now he is scaling himself up.",
+   "ko": "제이콥슨은 임상 심리학자 수련을 받았고 환자들을 진료하곤 했습니다. 이제 그는 자신의 역량을 확장하고 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2265.3,
+   "en": "My lab focuses about half of our work on objective, continuous monitoring of folks using their everyday devices.",
+   "ko": "저희 연구실 업무의 약 절반은 사람들이 매일 사용하는 기기를 이용한 객관적이고 지속적인 모니터링에 집중하고 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2275.9,
+   "en": "So there are smartphones, there are wearables, and passive traces from the Internet.",
+   "ko": "스마트폰, 웨어러블 기기, 그리고 인터넷에서의 수동적인 흔적들이 그 대상입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2281.2,
+   "en": "If nothing else, this kind of data can be a good fact check.",
+   "ko": "무엇보다도 이런 종류의 데이터는 좋은 사실 확인 도구가 될 수 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2284.4,
+   "en": "If you are asked in a survey or even a therapy session to say how much time you spend doom-scrolling, for instance, you might underestimate it.",
+   "ko": "예를 들어, 설문조사나 상담 중에 부정적인 뉴스만 계속 보는 '둠스크롤링'에 얼마나 시간을 쓰는지 묻는다면, 당신은 그 시간을 과소평가할 수도 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2295.4,
+   "en": "The same goes for how often you see friends and family.",
+   "ko": "친구와 가족을 얼마나 자주 만나는지에 대해서도 마찬가지입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2298.8,
+   "en": "Yeah, one of the things that we can do is somebody might think that they're having plenty of interactions with other folks.",
+   "ko": "네, 저희가 할 수 있는 일 중 하나는 누군가가 다른 사람들과 충분히 교류하고 있다고 생각할 때 이를 확인하는 것입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2305.7,
+   "en": "We turn on the microphone and studies and say, for example, we had a monitoring study with folks that have major depressive disorder, and we would track their everyday life.",
+   "ko": "우리는 연구 중에 마이크를 켜고, 예를 들어 주요 우울 장애 환자들을 대상으로 모니터링 연구를 하며 그들의 일상생활을 추적했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2317.1,
+   "en": "And you'll see folks that really have very discordant beliefs between when we actually go out and use their devices to detect whether they're in speech with other folks, how often they're talking.",
+   "ko": "그러면 우리가 기기를 이용해 다른 사람과 대화 중인지, 얼마나 자주 말하는지 감지했을 때 본인의 믿음과 실제가 매우 일치하지 않는 사람들을 보게 됩니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2329.3,
+   "en": "And those things can really line up or not sometimes.",
+   "ko": "그런 것들은 때때로 실제로 일치하기도 하고 그렇지 않기도 합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2332.4,
+   "en": "Jacobson's lab packaged that project into an app for other researchers. It's called Mood Triggers.",
+   "ko": "제이콥슨의 연구실은 그 프로젝트를 다른 연구자들을 위한 앱으로 패키징했습니다. '무드 트리거스(Mood Triggers)'라고 불립니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2338.3,
+   "en": "So, relative to every other kind of thing that we might be able to do for the end patient, the end user, this is a big deal.",
+   "ko": "따라서 우리가 최종 환자나 사용자에게 해줄 수 있는 다른 모든 일에 비해, 이것은 매우 중요한 일입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2346.2,
+   "en": "In that we could potentially use this to detect folks that might need treatment and try to actually encourage them to proactively seek care, but also can intervene in real time.",
+   "ko": "치료가 필요할 수 있는 사람들을 감지하여 그들이 능동적으로 치료를 받도록 독려할 수 있을 뿐만 아니라, 실시간으로 개입할 수도 있기 때문입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2357.9,
+   "en": "It's easy to see why a clinically inclined researcher like Jacobson would be excited by this mashup of therapy and tech.",
+   "ko": "제이콥슨처럼 임상에 관심이 많은 연구자가 심리 치료와 기술의 결합에 왜 그토록 열광하는지 이해하기 쉽습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2365.1,
+   "en": "And that leads us to his biggest project yet. It is a purpose-built AI chatbot called Therabot.",
+   "ko": "그리고 그것은 그의 가장 큰 프로젝트로 이어집니다. 바로 '테라봇(Therabot)'이라는 특수 목적용 AI 챗봇입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2373.3,
+   "en": "Jacobson has been developing it with Michael Heinz, a psychiatrist in Dartmouth's medical school.",
+   "ko": "제이콥슨은 다트머스 의대의 정신과 의사인 마이클 하인즈와 함께 이를 개발해 왔습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2378.9,
+   "en": "And in a study published last year based on a randomized controlled trial, Therabot showed promising results.",
+   "ko": "그리고 무작위 대조 시험을 바탕으로 작년에 발표된 연구에서 테라봇은 유망한 결과를 보여주었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2386.2,
+   "en": "Work on Therabot began in 2019. This was many years before ChatGPT was released out to the world.",
+   "ko": "테라봇 연구는 2019년에 시작되었습니다. 챗GPT가 세상에 나오기 수년 전이었죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2393.4,
+   "en": "Generative AI was around at that point. There was the ability to generate fluid and text. Public awareness was very much not there.",
+   "ko": "그 당시에도 생성형 AI는 존재했습니다. 유려한 텍스트를 생성하는 능력도 있었죠. 다만 대중의 인식은 거의 없었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2402.4,
+   "en": "My major first excitement about this was related to folks using this to try to generate different types of fan fiction.",
+   "ko": "제가 처음에 이것에 대해 크게 흥분했던 점은 사람들이 이것을 이용해 다양한 종류의 팬 픽션을 만들려 한다는 것이었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2412.9,
+   "en": "Jacobson was particularly intrigued by how Game of Thrones super fans were using generative AI.",
+   "ko": "제이콥슨은 특히 '왕좌의 게임' 열혈 팬들이 생성형 AI를 어떻게 활용하고 있는지에 흥미를 느꼈습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2418.6,
+   "en": "I just saw communities of folks that wanted George RR Martin who wrote Game of Thrones to write faster and they wanted the next book to come out and they started generating what could be new chapters of his books based on data that was fine-tuned from his books previously.",
+   "ko": "저는 '왕좌의 게임'을 쓴 조지 R.R. 마틴이 더 빨리 글을 써주길 바라는 사람들의 커뮤니티를 보았는데, 그들은 다음 책이 나오길 원하며 이전에 마틴의 책들로 미세 조정된 데이터를 바탕으로 새로운 장이 될 법한 내용들을 생성하기 시작했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2437.1,
+   "en": "Meaning someone fed his writing into an LLM essentially?",
+   "ko": "본질적으로 누군가 그의 저작물을 LLM에 입력했다는 의미인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2442.0,
+   "en": "Yeah, well it's a little different than that and this is actually I think a pretty important in terms of the development, because it's particularly around purpose-built versus general AI.",
+   "ko": "네, 그것과는 조금 다른데, 개발 측면에서 상당히 중요하다고 생각합니다. 특히 목적 지향형 AI와 일반 AI의 차이 때문이죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2452.8,
+   "en": "The way that you said that, so fed into, it's as if you essentially paste it into the prompt, which is different than when you actually train a model.",
+   "ko": "말씀하신 것처럼 '입력했다'고 하면 프롬프트에 붙여넣은 것 같은 느낌인데, 이는 실제로 모델을 학습시키는 것과는 다릅니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2463.4,
+   "en": "So when you feed it into a prompt, the analogy would be you give someone a book on the spot and they have to read it, and then they have to give it back to you.",
+   "ko": "프롬프트에 입력하는 것을 비유하자면, 누군가에게 현장에서 책을 주고 읽게 한 다음 다시 돌려받아야 하는 것과 같습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2472.5,
+   "en": "but they have no ability to actually incorporate that into and change the structure of their mind.",
+   "ko": "하지만 그것을 실제로 자기 것으로 받아들여 사고 구조를 바꿀 능력은 없는 상태죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2479.8,
+   "en": "And what they were doing was actually exposing those documents and updating the model weights, which if you were to compare that with what we would be doing in neuroscience, the analogy within the human would be allowing organic structures in the brain to change and function to change.",
+   "ko": "그들이 한 일은 실제로 그 문서들을 노출시켜 모델 가중치를 업데이트하는 것이었는데, 이를 신경과학과 비교해 비유하자면 뇌의 유기적 구조와 기능이 변하도록 허용하는 것과 같습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2497.1,
+   "en": "And so in this way, they were doing that. And what I was really interested in was there were actually dialogues that were happening with characters that were consistent with narratives that were back and forth.",
+   "ko": "그런 방식으로 작업을 하고 있었던 거죠. 제가 정말 흥미로웠던 점은 주고받는 서사에 부합하는 캐릭터들 간의 대화가 실제로 이루어지고 있었다는 것이었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2511.6,
+   "en": "And my first thought was that's exactly what we could do with psychotherapy.",
+   "ko": "그걸 보고 가장 먼저 든 생각은 '이게 바로 우리가 심리치료에서 할 수 있는 일이다'라는 것이었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2516.6,
+   "en": "If it can keep the thread and it could, then we could do this and all we needed to do was strip out which person was saying what and then present that via text if we could actually then train it to actually deliver psychotherapy.",
+   "ko": "맥락을 유지할 수 있다면, 그리고 실제로 그랬는데, 그렇다면 우리가 이 일을 할 수 있고, 누가 무슨 말을 했는지 구분해낸 다음 텍스트로 제시하여 심리치료를 실제로 수행하도록 훈련시키기만 하면 된다는 것이었죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2531.1,
+   "en": "We needed large amounts of data, more than anything else. The first data that we trained these models on was specifically on internet forum data.",
+   "ko": "무엇보다도 방대한 양의 데이터가 필요했습니다. 우리가 이 모델들을 처음 훈련시킨 데이터는 특히 인터넷 포럼 데이터였습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2540.3,
+   "en": "So peer-to-peer interactions and there are large amounts of these forums and with folks that will interact with each other around their mental health concerns.",
+   "ko": "즉, 사람들 간의 상호작용 데이터였는데, 이런 포럼이 아주 많고 그곳에서 사람들이 서로 정신 건강 고민에 대해 이야기를 나눕니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2549.7,
+   "en": "There's actually a decent amount of research on peer-to-peer mental health forums, producing mild benefits to folks. And our first interaction with this model.",
+   "ko": "동료 간 정신 건강 포럼이 사람들에게 가벼운 도움을 준다는 연구 결과도 꽤 있습니다. 그리고 이 모델과의 첫 상호작용은 이랬습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2560.6,
+   "en": "We say, as a user, I'm feeling depressed. What should I do?",
+   "ko": "사용자로서 '나 우울해. 어떻게 해야 할까?'라고 말합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2566.3,
+   "en": "The model responds with something along the lines of, I feel so depressed every day. I don't know how I have the energy to get out of bed. I just want my life to be over.",
+   "ko": "그러면 모델은 '나도 매일 너무 우울해. 침대 밖으로 나갈 기운이 어디서 나오는지 모르겠어. 그냥 내 삶이 끝났으면 좋겠어' 같은 식으로 대답합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2579.2,
+   "en": "In other words, rather than acting as a therapist, it's acting as a friend in an experience the same thing that the user would be, but it would often amplify.",
+   "ko": "다시 말해, 치료사 역할을 하는 대신 사용자과 같은 경험을 하는 친구처럼 행동했는데, 오히려 감정을 증폭시키곤 했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2593.3,
+   "en": "So, really, not what we were going for. But if you think about the context, it's like, well, okay, that actually makes some sense.",
+   "ko": "우리가 원하던 것이 전혀 아니었죠. 하지만 문맥을 생각해보면, 뭐, 그럴 수도 있겠다 싶었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2600.3,
+   "en": "These are often peers interacting and struggling themselves. Very different from what we were intending.",
+   "ko": "그곳은 보통 스스로 힘들어하는 동료들이 서로 소통하는 곳이니까요. 의도와는 많이 달랐습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2606.4,
+   "en": "And so, the next version of things was we went and started training models on video transcripts that are used to train other psychotherapists.",
+   "ko": "그래서 다음 단계로 다른 심리치료사들을 훈련시키는 데 사용되는 영상 대본으로 모델을 훈련시키기 시작했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2617.6,
+   "en": "We figured, okay, this is gonna be a good training corpus to try to work on. And this also unfortunately turned into quite the failure.",
+   "ko": "'이건 작업하기 좋은 훈련 말뭉치가 될 거야'라고 생각했죠. 하지만 불행히도 이것 또한 큰 실패로 돌아갔습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2626.9,
+   "en": "So we say to the model, I'm depressed, what should I do as the user? And our models would say, and then you'd respond and then they'd say, go on.",
+   "ko": "사용자로서 모델에게 '나 우울해, 어떻게 해야 해?'라고 말하면, 모델이 답하고 사용자가 다시 답하면 모델은 '계속해 보세요'라고 말하곤 했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2638.1,
+   "en": "Okay, just like a real therapist.",
+   "ko": "네, 진짜 치료사 같네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2641.1,
+   "en": "Yeah, exactly. And well, actually, usually within about four to six interactions or so.",
+   "ko": "네, 맞아요. 그런데 보통 서너 번에서 대여섯 번 정도 대화가 오가면 이렇게 됐죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2648.3,
+   "en": "We'd also then get your problems from your relationship with your mother. We hadn't even talked about the mother most of the time.",
+   "ko": "'당신의 문제는 어머니와의 관계에서 비롯된 것입니다'라는 말을 듣게 됩니다. 대부분의 경우 어머니 이야기는 꺼내지도 않았는데 말이죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2655.4,
+   "en": "You've tried George Martin fanfiction, you've tried psychotherapeutic records, and so on. I'm sure you could feed every psychotherapy textbook in history into your model.",
+   "ko": "조지 마틴 팬 픽션도 시도해보고, 심리 치료 기록 등도 시도해 보셨군요. 역사상 모든 심리 치료 교과서를 모델에 입력할 수도 있었을 텐데요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2665.5,
+   "en": "You could. I think it would have actually gotten us to a similar underperforming state.",
+   "ko": "그럴 수도 있었겠죠. 하지만 제 생각엔 똑같이 성능이 떨어지는 상태에 도달했을 겁니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2671.3,
+   "en": "The adaptation that was happening between these models led me to believe that we just needed the best data.",
+   "ko": "모델들 사이에서 일어나는 적응 과정을 보며 저는 그저 최상의 데이터가 필요하다는 확신을 갖게 되었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2676.9,
+   "en": "And so, okay, how do you get the very best data quality? Well, we have to have folks that are members of the research team that will actually create this data.",
+   "ko": "그렇다면 어떻게 최상의 데이터 품질을 얻을 수 있을까요? 연구팀 구성원들이 실제로 이 데이터를 직접 만들어야 했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2688.2,
+   "en": "And so we've had hundreds of thousands of human hours with hundreds of folks on my research team that have worked on writing these long form, essentially narratives back and forth between a user and what we want the system to say.",
+   "ko": "그래서 저희 연구팀의 수백 명이 수십만 시간을 들여 사용자와 시스템이 말해주길 바라는 내용 사이의 긴 대화, 즉 서사를 작성했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2703.9,
+   "en": "We then have other members of the team that then evaluate these.",
+   "ko": "그러면 팀의 다른 구성원들이 이것들을 평가했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2708.5,
+   "en": "Let me make sure I understand. You're basically creating, let's call it an AI-driven therapy bot, correct? Called Therabot.",
+   "ko": "제가 제대로 이해했는지 확인해 보죠. 기본적으로 일종의 AI 기반 치료 봇을 만들고 계신 거군요, 맞나요? '테라봇'이라고 불리는 것 말입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2715.9,
+   "en": "But it sounds like the foundational data that's used to create the model and therefore dispense therapeutic advice was actually written by a bunch of humans.",
+   "ko": "하지만 모델을 만들고 치료 조언을 제공하는 데 사용되는 기초 데이터는 사실 수많은 인간이 작성한 것처럼 들리네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2727.8,
+   "en": "Absolutely. Plot twist.",
+   "ko": "전적으로 그렇습니다. 반전이죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2730.7,
+   "en": "Yeah. So not only do we think about using humans to do this, it's based on really taking what has been studied within randomized controlled trials and psychotherapy research and making sure every message is evidence-based.",
+   "ko": "네. 인간을 활용하는 것뿐만 아니라, 무작위 대조군 연구와 심리치료 연구를 통해 연구된 내용을 바탕으로 모든 메시지가 과학적 근거를 갖추도록 했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2745.0,
+   "en": "What kinds of conversations were considered maybe out of bounds?",
+   "ko": "어떤 종류의 대화가 범위를 벗어난 것으로 간주되었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2750.4,
+   "en": "Anything that was within the bounds of typical practice of psychotherapy would typically be and bounds of what we would want our training data to at least touch upon.",
+   "ko": "일반적인 심리치료 관행의 범위 내에 있는 것이라면 무엇이든 훈련 데이터가 최소한 다루기를 원했던 범위에 해당합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2758.7,
+   "en": "And that includes things that are really high stakes. One of the big things that we needed to decide after we had particularly nailed fidelity was safety.",
+   "ko": "여기에는 정말 위험도가 높은 사안들도 포함됩니다. 특히 충실도를 확보한 후에 결정해야 했던 큰 문제 중 하나가 안전이었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2771.8,
+   "en": "On that side of things, how we handled crisis situations, we have adopted a convention that is very different from how the major AI companies have gone into this.",
+   "ko": "그 측면에서 위기 상황을 어떻게 다룰 것인가에 대해, 저희는 대형 AI 기업들이 취해온 방식과는 매우 다른 관례를 채택했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2783.2,
+   "en": "The big thing that we really think about is trying to make sure that we actually reduce the likelihood that folks would experience and then act on a crisis.",
+   "ko": "저희가 정말 중요하게 생각하는 것은 사람들이 위기를 겪고 그에 따라 행동할 가능성을 실제로 낮추도록 하는 것입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2795.5,
+   "en": "And when you say act on a crisis, you're thinking suicide primarily or some other violence?",
+   "ko": "위기에 따라 행동한다는 것은 주로 자살이나 다른 폭력적인 행위를 말씀하시는 건가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2800.4,
+   "en": "Yeah, suicide and homicide, serious potential injury, for example.",
+   "ko": "네, 예를 들어 자살과 살인, 심각한 잠재적 부상 같은 것들입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2804.5,
+   "en": "Okay, so let's talk about the efficacy. What have you seen in the clinical trials you've run and what kind of benchmarks are you comparing it to?",
+   "ko": "좋습니다. 그럼 효능에 대해 이야기해 보죠. 진행하신 임상 시험에서 어떤 결과를 보셨고, 어떤 기준점과 비교하고 계신가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2811.5,
+   "en": "So we conducted the first psychotherapy trial of generative AI using Therabot.",
+   "ko": "저희는 테라봇을 이용해 생성형 AI의 첫 심리치료 임상 시험을 진행했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2818.2,
+   "en": "We did this with an unusual kind of trial design in that we had three different clinical groups that we were testing simultaneously, folks that were experiencing clinical depression, clinical anxiety, and then folks that were clinically high-risk for feeding and eating disorders.",
+   "ko": "저희는 특이한 방식의 시험 설계를 했는데, 임상적 우울증, 임상적 불안증, 그리고 임상적으로 섭식 장애 고위험군인 세 가지 임상 그룹을 동시에 테스트했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2834.9,
+   "en": "And so from there they And then they were randomized to either receive access to Therabot or to a weightless control condition. Got it.",
+   "ko": "거기서 그들은 테라봇 이용 권한을 받거나 대기 명단 대조군에 속하도록 무작위로 배정되었습니다. 알겠습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2849.1,
+   "en": "From there we measured outcomes at four weeks and eight weeks. In each of these groups we saw large reductions in depression, anxiety and eating disorder symptoms relative to the control group.",
+   "ko": "그 후 4주와 8주 시점에 결과를 측정했습니다. 각 그룹에서 대조군에 비해 우울, 불안, 섭식 장애 증상이 크게 감소한 것을 확인했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2862.8,
+   "en": "If we're going to put numbers on it, it's an effect size of 0.8 is about the average across our conditions.",
+   "ko": "수치로 나타내자면, 저희의 여러 조건 전체에 걸쳐 평균적으로 약 0.8의 효과 크기를 보였습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2869.2,
+   "en": "that's like folks that are receiving the best standard of care by humans and pharmacology.",
+   "ko": "이는 인간에 의한 최상의 표준 치료와 약물 치료를 받는 사람들과 비슷한 수준입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2875.7,
+   "en": "And this was quick and it sounds like free. No cost to them.",
+   "ko": "그리고 신속하게 이루어졌고, 비용도 들지 않는 것 같군요. 그들에게는 무료였나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2880.9,
+   "en": "In terms of the cost of these types of things, particularly with, as the number of users grows, it's very low to deploy this out.",
+   "ko": "이런 서비스의 비용 측면에서 보면, 특히 사용자 수가 늘어날수록 배포 비용은 매우 낮아집니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2889.5,
+   "en": "I'm curious how people interact with Therabot versus a human therapist, especially when it comes to being candid, because I think a lot of people don't want their behaviors judged, if you know what I mean.",
+   "ko": "사람들이 테라봇과 상호작용하는 방식이 인간 치료사와 어떻게 다른지 궁금합니다. 특히 솔직함이라는 측면에서요. 많은 사람이 자신의 행동이 판단받는 것을 원치 않으니까요, 무슨 뜻인지 아시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2903.3,
+   "en": "This is an interesting thing. One of the things that I was frankly really surprised by within the Therabot trial was some folks would really disclose a lot of medical issues that they would be experiencing.",
+   "ko": "흥미로운 점입니다. 테라봇 임상 시험 중에 제가 솔직히 정말 놀랐던 점 중 하나는, 어떤 분들은 자신이 겪고 있는 의학적 문제를 정말 많이 털어놓는다는 것이었습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2916.4,
+   "en": "This did not occur very regularly when I was seeing patients, where folks would talk about their sexually transmitted disease symptoms.",
+   "ko": "제가 환자들을 직접 진료할 때는 성병 증상에 대해 이야기하는 경우가 그리 흔치 않았습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2923.2,
+   "en": "And we had multiple folks in our trial that did that. And we're looking for information without a lot of the stigma that might be associated with some of those types of things.",
+   "ko": "그런데 저희 시험에는 그런 이야기를 하는 분들이 여러 명 있었습니다. 그런 문제들에 뒤따를 수 있는 사회적 낙인 없이 정보를 찾고 있었던 거죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2933.4,
+   "en": "If you look at the populations that are most likely to be interested in this, I think one of the huge stakeholders are folks that often experience an incredible amount of stigma.",
+   "ko": "여기에 가장 관심을 가질 만한 인구 집단을 살펴보면, 엄청난 사회적 낙인을 자주 경험하는 분들이 주요 이해관계자 중 하나라고 생각합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2943.9,
+   "en": "So LGBTQ folks will often be drawn to these types of things because they often experience quite a lot of stigma within their day-to-day life and are interested in these types of products in large part because it really won't be something that they might experience some kind of negative judgment that could be a part of other settings.",
+   "ko": "그래서 성소수자분들이 이런 서비스에 끌리는 경우가 많은데, 일상생활에서 꽤 많은 낙인을 경험하기 때문이며, 다른 환경에서 겪을 수 있는 부정적인 판단을 받을 일이 전혀 없다는 점 때문에 이런 제품에 큰 관심을 보입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2962.0,
+   "en": "In what ways would you say that Therabot is better and worse than human psychotherapy?",
+   "ko": "어떤 면에서 테라봇이 인간 심리 치료보다 낫거나 못하다고 보시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2969.6,
+   "en": "One of the biggest is that we actually can provide care during the times in which folks might be experiencing the worst moments.",
+   "ko": "가장 큰 장점 중 하나는 사람들이 최악의 순간을 겪고 있을 때 실제로 돌봄을 제공할 수 있다는 점입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2977.6,
+   "en": "So when you've got insomnia at 3 a.m. you can actually talk about this and actually receive care in that moment. Good luck accessing your therapist at 3 a.m.",
+   "ko": "새벽 3시에 불면증이 왔을 때, 바로 그 순간에 대화하고 도움을 받을 수 있습니다. 새벽 3시에 개인 치료사에게 연락하는 건 거의 불가능하죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2987.5,
+   "en": "So I think that format-wise it's definitely a benefit.",
+   "ko": "그래서 형식 면에서 확실히 이점이 있다고 생각합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 2990.5,
+   "en": "There's good evidence that when you'd actually do segment therapy in real-world context in which folks are actually experiencing their problems so within their actual lives it gets better, it improves outcomes.",
+   "ko": "사람들이 실제로 문제를 겪고 있는 현실 세계의 맥락, 즉 실제 삶 속에서 심리 치료를 수행할 때 경과가 좋아지고 결과가 개선된다는 충분한 근거가 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3001.1,
+   "en": "And we did see a really strong therapeutic alliance that actually is about similar to outpatient norms with TheraBot.",
+   "ko": "그리고 테라봇을 통해 실제로 외래 환자 표준과 비슷한 아주 강력한 치료적 동맹을 확인했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3007.3,
+   "en": "And so that's essentially the most well-studied ingredient of how psychotherapy works.",
+   "ko": "그것은 본질적으로 심리 치료가 어떻게 작용하는지에 대해 가장 잘 연구된 요소입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3011.7,
+   "en": "Now we have two trials with TheraBot where we've used the front-facing camera to turn on and look at emotional expression, express through the face, and looked at their eye movements and their pupil dilation and things like that in real time while they're interacting with TheraBot.",
+   "ko": "현재 테라봇을 이용한 두 번의 시험에서 전면 카메라를 켜고 얼굴을 통해 나타나는 감정 표현을 살피고, 테라봇과 상호작용하는 동안 실시간으로 눈동자의 움직임과 동공 확장 등을 관찰했습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3028.3,
+   "en": "So TheraBot's not aware of these types of things, but a human could certainly read these kinds of things as signals of, oh, actually, do you want to maybe ask a follow-up question because there might be more to that story?",
+   "ko": "테라봇은 이런 것들을 인식하지 못하지만, 인간이라면 분명 이런 것들을 신호로 읽고 '아, 이 이야기에 더 깊은 내용이 있을 수 있으니 후속 질문을 해볼까?'라고 생각할 수 있을 것입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3039.7,
+   "en": "I can imagine being a psychotherapist and hearing you speak about this and thinking, A, I'm impressed and B, I'm pissed because theoretically this is yet another of the stories being told about how technology will quote, replace humans.",
+   "ko": "제가 심리치료사라면 당신의 말을 듣고 '첫째, 감명받았다', '둘째, 화가 난다'고 생각할 것 같습니다. 이론적으로 이것은 기술이 인간을 '대체'할 것이라는 또 다른 이야기 중 하나니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3056.5,
+   "en": "How do you see it? Do you see Therabot is more compliment or substitute.",
+   "ko": "어떻게 보시나요? 테라봇이 보완재라고 보시나요, 아니면 대체재라고 보시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 3061.3,
+   "en": "Let's start with the landscape of care, because I think this is exactly how it frame whether folks should be fearful.",
+   "ko": "돌봄 서비스의 전반적인 상황부터 시작해 보죠. 사람들이 두려워해야 하는지 여부를 판단할 틀이 바로 이것이라고 생각하기 때문입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3069.4,
+   "en": "Most folks will not receive any mental health care when they experience mental disorder.",
+   "ko": "대부분의 사람은 정신 질환을 겪을 때 어떤 정신 건강 관리도 받지 못합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3076.0,
+   "en": "And the reason behind this has really varied, but one of the insurmountable bottlenecks is we have far fewer providers than we need.",
+   "ko": "이유는 다양하지만, 극복하기 어려운 병목 현상 중 하나는 필요한 만큼의 서비스 제공자가 턱없이 부족하다는 것입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3084.9,
+   "en": "We actually have increasingly worse access to care over time. And so that's the care system that we're in.",
+   "ko": "시간이 갈수록 진료 접근성은 점점 더 나빠지고 있습니다. 그것이 우리가 처한 진료 시스템의 현실입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3092.9,
+   "en": "Most folks can't access it. And then because of that, you'll have these really long wait lists.",
+   "ko": "대부분의 사람이 접근조차 할 수 없습니다. 그 때문에 대기 명단이 아주 길어지게 되죠.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3097.2,
+   "en": "A lot of folks that aren't taking insurance and will only take out of pocket. The market incentives are so incredibly on the demand side and mental health providers' favor.",
+   "ko": "보험을 받지 않고 본인 부담금만 받는 곳도 많습니다. 시장 인센티브가 수요 측면과 정신 건강 서비스 제공자에게 압도적으로 유리하게 형성되어 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3108.7,
+   "en": "And so the mental health providers are certainly, I think, concerned about something that might change their livelihoods. And I certainly understand why they are.",
+   "ko": "그래서 정신 건강 서비스 제공자들은 자신들의 생계를 변화시킬 수도 있는 것에 대해 분명히 우려하고 있다고 생각합니다. 저도 그 이유를 충분히 이해합니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3118.6,
+   "en": "There are other disciplines that are being impacted in such a dramatic way through generative AI.",
+   "ko": "생성형 AI를 통해 이처럼 극적인 영향을 받고 있는 다른 분야들도 있습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3124.4,
+   "en": "If psychologists were only to see the folks that don't believe that they would benefit from AI therapy, let's say that's all they ever touched for their entire careers, they're still going to be pretty busy.",
+   "ko": "만약 심리학자들이 AI 치료가 자신에게 도움이 되지 않는다고 믿는 사람들만 평생 진료한다고 해도, 그들은 여전히 아주 바쁠 것입니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3139.1,
+   "en": "They would still be weightless. The numbers are still insurmountable.",
+   "ko": "여전히 대기 명단이 있을 겁니다. 숫자는 여전히 극복할 수 없는 수준이니까요.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3143.6,
+   "en": "So even if we were to think about this in a replacement model, which I don't. They have nothing to fear.",
+   "ko": "설령 제가 그렇게 생각하지는 않지만 대체 모델로 보더라도, 그들은 두려워할 것이 없습니다.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3155.4,
+   "en": "Therabot is currently owned by Dartmouth College. Nick Jacobson and Michael Heinz have formed a company with an exclusive license to eventually bring it to market.",
+   "ko": "테라봇은 현재 다트머스 대학이 소유하고 있습니다. 닉 제이콥슨과 마이클 하인즈는 이를 시장에 출시하기 위해 독점 라이선스를 가진 회사를 설립했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3164.8,
+   "en": "One complication is that there are already other products on the market called Therabot.",
+   "ko": "한 가지 복잡한 점은 시장에 이미 테라봇이라는 이름의 다른 제품들이 있다는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3170.4,
+   "en": "I went back to the healthcare economist Sherry Glied to get her view on the idea of a therapy chatbot.",
+   "ko": "저는 보건 경제학자인 셰리 글라이드를 다시 찾아가 치료용 챗봇에 대한 그녀의 견해를 들어보았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3176.5,
+   "en": "I want to separate sort of the general use chatbot concern from the therapeutic chatbot concern.",
+   "ko": "저는 일반용 챗봇에 대한 우려와 치료용 챗봇에 대한 우려를 구분하고 싶습니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3182.2,
+   "en": "Okay, by general use chatbot, we mean like a Claude or a ChatGPT. So let me hear those concerns.",
+   "ko": "알겠습니다, 일반용 챗봇이라 함은 클로드나 챗GPT 같은 것을 말씀하시는 거군요. 그 우려 사항들을 말씀해 주시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3189.0,
+   "en": "So, you know, people talking to the general purpose chatbot about mental health conditions, the economist always asks relative to what?",
+   "ko": "사람들이 정신 건강 상태에 대해 범용 챗봇과 대화할 때, 경제학자들은 항상 '무엇과 비교해서인가?'라고 묻습니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3196.3,
+   "en": "Some of your friends are not great, don't give great advice, and a chatbot doesn't give great advice.",
+   "ko": "친구들 중에는 별로인 사람도 있고 좋은 조언을 해주지 않기도 하죠. 챗봇도 좋은 조언을 해주지 못할 수 있습니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3203.0,
+   "en": "And the chatbot could actually encourage rumination. Tell me how you feel, right? Keep telling me about it.",
+   "ko": "그리고 챗봇은 실제로 반추를 부추길 수도 있습니다. '어떤 기분인지 말해봐, 그렇지? 계속 말해봐' 하는 식으로요.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3208.9,
+   "en": "So we do have to worry a little bit about the general corpus chatbots. Now let's turn to the therapeutic ones.",
+   "ko": "그래서 일반 말뭉치 챗봇에 대해서는 조금 걱정을 해야 합니다. 이제 치료용 챗봇으로 넘어가 보죠.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3213.7,
+   "en": "So therapeutic chatbots are actually not such a novel thing. Computer-assisted cognitive behavioral therapy has been around for like 20 years, is well studied.",
+   "ko": "사실 치료용 챗봇은 그렇게 새로운 것이 아닙니다. 컴퓨터 지원 인지 행동 치료는 약 20년 전부터 있었고, 연구도 잘 되어 있습니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3222.9,
+   "en": "The government of Australia used to have publicly available CBT computer program that you could go through, but would ask you questions like a CBT therapist therapist might ask you, tell me the things that you've been anxious about, write them all down, see at the end of the day which of them happened.",
+   "ko": "호주 정부는 누구나 이용할 수 있는 CBT 컴퓨터 프로그램을 제공하곤 했습니다. 인지 행동 치료사가 물어볼 법한 질문을 하죠. '불안했던 일들을 말해보고 모두 적어보세요, 그리고 하루 끝에 그중 실제로 일어난 일이 있는지 확인해 보세요.'",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3238.8,
+   "en": "So that you sort of show yourself that actually you worry about a lot of things that actually never come to pass.",
+   "ko": "그렇게 함으로써 실제로 일어나지도 않을 일들에 대해 얼마나 많은 걱정을 하고 있는지 스스로 깨닫게 해주는 것입니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3243.7,
+   "en": "So chatbots could presumably do that much better than a computer program because they can tailor themselves to you in ways that would be more culturally appropriate.",
+   "ko": "따라서 챗봇은 문화적으로 더 적절한 방식으로 사용자에게 맞춤화될 수 있기 때문에 컴퓨터 프로그램보다 훨씬 더 잘 해낼 수 있을 것입니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3254.3,
+   "en": "Developing a therapeutic relationship is really important. Actually AI is pretty good at that. It knows your history.",
+   "ko": "치료적 관계를 형성하는 것은 정말 중요합니다. 사실 AI는 그런 일을 꽤 잘합니다. 당신의 과거 이력을 알고 있으니까요.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3260.5,
+   "en": "At the micro level, these TheraBots, all this stuff, I think, actually does open up great opportunities for people to get care.",
+   "ko": "미시적인 수준에서 이런 테라봇과 같은 것들은 사람들이 치료를 받을 수 있는 훌륭한 기회를 열어준다고 생각합니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3266.7,
+   "en": "I find it hard to believe that it would be tremendously different or worse to be using a Therapeutic Chatbot, and that might make things much more available to people.",
+   "ko": "치료용 챗봇을 사용하는 것이 크게 다르거나 더 나쁠 것이라고는 믿기 어려우며, 오히려 사람들에게 접근성을 훨씬 높여줄 수 있습니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3275.8,
+   "en": "I do want to note that confining your most personal beliefs, your concerns about yourself and so on to a machine over long periods of time might change how we react to each other as humans?",
+   "ko": "하지만 아주 개인적인 신념이나 자신에 대한 고민 등을 오랜 기간 기계에만 털어놓는 것이 인간으로서 서로 반응하는 방식을 바꿀 수 있다는 점을 언급하고 싶습니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3290.3,
+   "en": "Do we lose our ability to relate to each other as humans because we have this extremely obliging, never bored, never sick of us chatbot to work with?",
+   "ko": "우리의 요구를 다 들어주고, 절대 지루해하지 않고, 우리를 귀찮아하지 않는 챗봇이 곁에 있기 때문에, 인간으로서 서로 교감하는 능력을 잃게 되는 건 아닐까요?",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3300.6,
+   "en": "I think there is this sort of existential concern.",
+   "ko": "일종의 실존적인 우려가 있다고 생각합니다.",
+   "speaker": "Sherry Glied"
+  },
+  {
+   "start": 3308.4,
+   "en": "So let's add Sherry Glied's existential concern to the increasingly long list of existential concerns that are arising around AI.",
+   "ko": "그럼 AI와 관련해 늘어나는 실존적 우려 목록에 셰리 글라이드의 우려를 추가해 봅시다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3319.1,
+   "en": "But what about the benefits of a therapeutic chatbot, especially in a world where mental health diagnoses continued to rise and where access to therapy is still constrained for so many people.",
+   "ko": "하지만 정신 건강 진단은 계속 늘어나고 치료 접근성은 여전히 제한적인 세상에서, 치료용 챗봇이 주는 혜택은 무엇일까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 3332.4,
+   "en": "Let me know what you think. Our email is radio at freakonomics.com.",
+   "ko": "여러분의 생각을 알려주세요. 이메일 주소는 radio@freakonomics.com입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3337.2,
+   "en": "My big thanks to Glied as well as to Nick Jacobson, Pim Cuijpers, and from last week, George Loewenstein and Nick Chater.",
+   "ko": "셰리 글라이드와 닉 제이콥슨, 핌 카이퍼스, 그리고 지난주에 함께해주신 조지 로웬스타인과 닉 채터에게 큰 감사를 드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3345.5,
+   "en": "Coming up next time on the show, whether you hear it like this... Or like this, or even just like this.",
+   "ko": "다음 시간에는, 여러분이 이런 식으로 듣든... 이런 식이든, 아니면 그저 이런 식이든 간에 말입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3366.5,
+   "en": "You have probably heard George Frideric Handel's Messiah, and maybe you wondered, like I did, why a piece of music written over 24 days in 1741 still has such a grip on us.",
+   "ko": "여러분은 아마 게오르크 프리드리히 헨델의 '메시아'를 들어보셨을 것이고, 저처럼 왜 1741년에 24일 동안 쓰인 곡이 여전히 우리를 사로잡고 있는지 궁금해하셨을지도 모릅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3381.8,
+   "en": "we revisit our special series on the making, the meaning, and the economics of Handel's Messiah. That's next time on the show.",
+   "ko": "헨델의 '메시아' 제작 과정과 의미, 그리고 경제학을 다루는 특별 시리즈를 다시 찾아갑니다. 다음 시간에 뵙겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3390.2,
+   "en": "Until then, take care of yourself, and if you can, someone else too. Freakonomics Radio is produced by Renbud Radio.",
+   "ko": "그때까지 건강하시고, 여유가 되신다면 다른 분들도 챙겨주세요. '프리코노믹스 라디오'는 렌버드 라디오에서 제작합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3402.8,
+   "en": "You can find our entire archive on any podcast app. It's also at Freakonomics.com where we publish transcripts and show notes.",
+   "ko": "전체 보관 자료는 모든 팟캐스트 앱에서 찾으실 수 있습니다. Freakonomics.com에서도 보실 수 있으며, 대본과 쇼 노트를 게시하고 있습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3410.1,
+   "en": "This episode was produced by Dalvin Aboagye. It was edited by Ellen Frankman and mixed by Jake Lummus with help from Jeremy Johnston.",
+   "ko": "이번 에피소드는 달빈 아보아지가 제작했습니다. 엘렌 프랭크먼이 편집했고 제이크 러머스가 제레미 존스턴의 도움을 받아 믹싱했습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3417.8,
+   "en": "The Freakonomics radio staff also includes Claire, Keenan Kurgan, Eleanor Osborne, Elsa Hernandez, Emma Keisner, Pete Madden, Tessa Troitlein, and Theo Jacobs.",
+   "ko": "'프리코노믹스 라디오' 스태프에는 클레어, 키넌 커건, 엘리너 오스본, 엘사 에르난데스, 엠마 케이스너, 피트 매든, 테사 트로이틀린, 테오 제이콥스도 포함됩니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3427.2,
+   "en": "Our theme song is Mr. Fortune by the Hitchhikers and our composer is Luis Guerra. As always, thank you for listening.",
+   "ko": "주제곡은 히치하이커스의 'Mr. Fortune'이며 작곡가는 루이스 게라입니다. 언제나처럼 들어주셔서 감사합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3444.3,
+   "en": "Had you written some Game of Thrones fan fiction?",
+   "ko": "'왕좌의 게임' 팬 픽션을 써보신 적이 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 3448.1,
+   "en": "I have not. No, I can't claim to be that into things.",
+   "ko": "아니요, 없습니다. 그렇게까지 빠져 있다고는 할 수 없겠네요.",
+   "speaker": "Nick Jacobson"
+  },
+  {
+   "start": 3451.2,
+   "en": "The Freakonomics Radio Network, the hidden side of everything.",
+   "ko": "프리코노믹스 라디오 네트워크, 모든 것의 숨겨진 이면.",
+   "speaker": "Host",
+   "ad": true
+  }
+ ]
+}
