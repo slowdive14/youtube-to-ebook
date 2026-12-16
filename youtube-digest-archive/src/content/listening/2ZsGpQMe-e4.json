@@ -1,0 +1,1290 @@
+{
+ "id": "2ZsGpQMe-e4",
+ "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
+ "show": "The Daily",
+ "channel": "New York Times Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=2ZsGpQMe-e4",
+ "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1075c7c5-4ccc-4b20-b9ad-3f15a00061fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1075c7c5-4ccc-4b20-b9ad-3f15a00061fb&feed=Sl5CSM3S",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/2b/32/5a2b32e5-2957-f020-aaca-d2fd64b397bf/mza_1404155020736446201.jpg/600x600bb.jpg",
+ "duration": 1678,
+ "releaseDate": "2026-12-15T10:45:00Z",
+ "addedAt": "2026-12-16",
+ "segments": [
+  {
+   "start": 0.8,
+   "en": "From the New York Times, I'm Rachel Abrams, and this is The Daily.",
+   "ko": "뉴욕 타임즈에서 전해드리는 저는 레이첼 에이브럼스이고, 여기는 더 데일리입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 11.6,
+   "en": "As part of a massive push to deregulate so many parts of the federal government, the Trump administration in its second term has taken aim squarely at the EPA.",
+   "ko": "연방 정부의 많은 부분을 규제 완화하려는 대대적인 추진의 일환으로, 트럼프 행정부는 두 번째 임기에 미 환경보호국(EPA)을 정조준했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 21.4,
+   "en": "It's gutted environmental rules, it's put former industry lobbyists in charge of regulating the companies they used to advocate for.",
+   "ko": "환경 규제를 무력화했고, 이전에 옹호했던 기업들을 규제하는 업무를 전직 업계 로비스트들에게 맡겼습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 28.3,
+   "en": "And my colleague Eric Lipton wanted to know what kind of an impact all of these changes it had.",
+   "ko": "제 동료인 에릭 립튼은 이러한 모든 변화가 어떤 영향을 미쳤는지 알고 싶어 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 33.6,
+   "en": "And so he set out to answer that question by looking at one case study, one chemical plant in one Texas town, to try to understand what that plant was doing now that the EPA was looking the other way.",
+   "ko": "그래서 그는 한 가지 사례 연구, 즉 텍사스의 한 마을에 있는 화학 공장을 조사하여 EPA가 외면하고 있는 지금 그 공장이 무엇을 하고 있는지 이해하기 위해 그 질문에 대한 답을 찾아 나섰습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 56.2,
+   "en": "It's Tuesday, December 15. Eric Lipton, welcome back to the daily.",
+   "ko": "12월 15일 화요일입니다. 에릭 립튼 씨, 더 데일리에 다시 오신 것을 환영합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 67.8,
+   "en": "Thanks for having me.",
+   "ko": "초대해 주셔서 감사합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 69.1,
+   "en": "So Eric, we've had you on the show before to talk about investigations into the president and how he and his family have benefited from his power in office.",
+   "ko": "에릭, 전에도 대통령에 대한 조사와 그와 그의 가족이 재임 중 권력을 통해 어떻게 이득을 취했는지에 대해 이야기하기 위해 출연하신 적이 있죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 76.2,
+   "en": "You've spent a lot of time looking at crypto, for example, but today we are not talking about the president or his family. We are talking about air pollution.",
+   "ko": "예를 들어 가상화폐를 조사하는 데 많은 시간을 보내셨지만, 오늘은 대통령이나 그의 가족에 대해 이야기하지 않습니다. 우리는 대기 오염에 대해 이야기할 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 85.8,
+   "en": "So just tell us how you ended up pivoting to that particular topic.",
+   "ko": "어떻게 그 특정 주제로 방향을 틀게 되었는지 말씀해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 89.3,
+   "en": "What we wanted to do was to understand how the impact of the Trump presidency has extended beyond the self-dealing and wealth that has accumulated to the Trump family.",
+   "ko": "우리가 원했던 것은 트럼프 대통령직의 영향이 트럼프 가족에게 축적된 자기 거래와 부를 넘어 어떻게 확장되었는지 이해하는 것이었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 99.4,
+   "en": "And how are other players who have a self-interest, effectively manipulating the federal government to get what they want, and at times doing it in a way that actually harms the public?",
+   "ko": "그리고 사적 이익을 가진 다른 행위자들이 어떻게 연방 정부를 효과적으로 조종하여 원하는 것을 얻어내고, 때로는 실제로 대중에게 해를 끼치는 방식으로 이를 수행하고 있는지 조사하고 싶었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 111.0,
+   "en": "Because the impact of the actions that President Trump has taken go far beyond the small circle of his friends and business billionaires who have benefited.",
+   "ko": "왜냐하면 트럼프 대통령이 취한 조치들의 영향은 혜택을 입은 그의 친구들과 억만장자 사업가들이라는 좁은 원을 훨씬 넘어서기 때문입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 121.0,
+   "en": "It really reaches out across the United States and to communities in places that people work and live and breathe every day.",
+   "ko": "그 영향은 미국 전역과 사람들이 매일 일하고 살고 숨 쉬는 장소의 지역 사회에까지 미칩니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 127.5,
+   "en": "So if that was the goal, Eric, tell us a little bit about how you settled on focusing on the EPA in particular.",
+   "ko": "그것이 목표였다면, 에릭, 특히 EPA에 집중하기로 결정한 이유에 대해 조금 말씀해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 134.3,
+   "en": "What we could see from early days was that President Trump and his team had stuffed the EPA with former petrochemical lobbyists who became the regulators of the same agencies they were once regulated by.",
+   "ko": "초기부터 우리가 볼 수 있었던 것은 트럼프 대통령과 그의 팀이 EPA를 전직 석유화학 로비스트들로 채웠다는 것이었습니다. 그들은 한때 자신들을 규제했던 바로 그 기관의 규제자가 되었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 148.2,
+   "en": "And we could see clear examples of these self-interested players taking steps that were benefiting their former clients and perhaps most importantly this had real implications to the public.",
+   "ko": "그리고 우리는 이 이기적인 행위자들이 이전 고객들에게 이익이 되는 조치를 취하는 명확한 사례들을 볼 수 있었고, 아마도 가장 중요한 것은 이것이 대중에게 실질적인 영향을 미쳤다는 점입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 161.0,
+   "en": "And one chemical that we decided to focus on is named ethylene oxide. It's extremely carcinogenic and the federal government has known for years that it's been leaking in the communities.",
+   "ko": "우리가 집중하기로 한 한 가지 화학 물질은 에틸렌 옥사이드입니다. 이것은 매우 강력한 발암 물질이며 연방 정부는 이것이 지역 사회에 유출되고 있다는 사실을 수년 동안 알고 있었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 173.0,
+   "en": "And it had taken steps to try to control that problem and to protect public health. But the president then used his powers to grant exemptions to these facilities and we wanted to see how did this happen?",
+   "ko": "정부는 그 문제를 통제하고 공중 보건을 보호하기 위한 조치를 취해왔습니다. 하지만 그 후 대통령은 권한을 사용하여 이러한 시설들에 면제를 부여했고, 우리는 이것이 어떻게 일어났는지 보고 싶었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 185.3,
+   "en": "Who was involved and what were the health implications for the public?",
+   "ko": "누가 관여했는지, 그리고 대중에게 미치는 건강상의 영향은 무엇이었을까요?",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 188.7,
+   "en": "Can you just back up and explain what this chemical actually is?",
+   "ko": "잠시만 뒤로 돌아가서 이 화학 물질이 실제로 무엇인지 설명해 주실 수 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 192.4,
+   "en": "Ethylene oxide which people in the industry call ETO is massively important in American manufacturing.",
+   "ko": "업계 사람들이 ETO라고 부르는 에틸렌 옥사이드는 미국 제조업에서 엄청나게 중요합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 200.2,
+   "en": "It's used to make plastic bottles. It's used to sterilize medical devices it's used to make even, you know, AI computer chips. It's an ingredient in the chemicals that are used to make chips.",
+   "ko": "플라스틱 병을 만드는 데 사용되고, 의료 기기를 살균하는 데 사용되며, 심지어 AI 컴퓨터 칩을 만드는 데도 사용됩니다. 칩을 만드는 데 사용되는 화학 물질의 성분입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 211.1,
+   "en": "But at the same time, it's actually what's called mutagenic because what it does is it changes the cellular structure of materials that it comes into contact with.",
+   "ko": "하지만 동시에 이것은 소위 돌연변이 유발성 물질인데, 접촉하는 물질의 세포 구조를 변화시키기 때문입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 221.2,
+   "en": "And so that's why it's so powerful, but that's why it also presents a significant threat of public health.",
+   "ko": "그렇기 때문에 매우 강력하지만, 동시에 공중 보건에 중대한 위협이 되기도 합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 227.6,
+   "en": "Okay, so it's both incredibly important for multiple different sectors. You mentioned AI ships, so I imagine it's only getting more important as an ingredient, but also it sounds highly dangerous.",
+   "ko": "좋아요, 그러니까 여러 다양한 분야에서 엄청나게 중요한 거군요. AI 칩을 언급하셨으니 원료로서 점점 더 중요해질 텐데, 동시에 매우 위험하게 들리기도 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 238.3,
+   "en": "So how exactly did the EPA try to tackle regulating this or putting any kind of guardrails around this?",
+   "ko": "그렇다면 EPA는 정확히 어떻게 이것을 규제하거나 어떤 종류의 안전장치를 마련하려고 했나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 244.8,
+   "en": "Well, the EPA and federal health officials have known for many years that ETO is a health threat, but starting over a decade ago, they reassessed the health consequences of long-term exposure.",
+   "ko": "EPA와 연방 보건 당국은 ETO가 건강에 위협이 된다는 사실을 수년 동안 알고 있었지만, 10여 년 전부터 장기 노출에 따른 건강상의 영향을 재평가하기 시작했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 257.5,
+   "en": "And they actually studied workers in these chemical medical sterilizer facilities, and they looked at the frequency of which they were having certain types of cancer, breast cancer, lymphoma.",
+   "ko": "그리고 그들은 실제로 이러한 화학 의료 살균 시설의 노동자들을 연구했고, 그들이 유방암, 림프종과 같은 특정 유형의 암에 걸리는 빈도를 조사했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 268.1,
+   "en": "And they saw an elevated frequency of cancer among workers. And it led them to conclude that ethylene oxide is even more carcinogenic than they had realized.",
+   "ko": "그리고 노동자들 사이에서 암 발생 빈도가 높아진 것을 확인했습니다. 이를 통해 그들은 에틸렌 옥사이드가 생각보다 훨씬 더 강력한 발암 물질이라는 결론에 도달했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 276.9,
+   "en": "And that they needed to lower the levels of permissible ETO in the air to protect public health.",
+   "ko": "그리고 공중 보건을 보호하기 위해 대기 중 허용되는 ETO 수치를 낮춰야 한다는 결론을 내렸습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 283.9,
+   "en": "So it took them many years to first study the chemical really closely, then to work through through building a regulation which was reasonable, technologically possible and affordable, and then to mandate that.",
+   "ko": "그래서 먼저 화학 물질을 면밀히 연구하고, 합리적이고 기술적으로 가능하며 비용을 감당할 수 있는 규제를 만든 다음, 이를 의무화하는 데까지 수년이 걸렸습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 297.2,
+   "en": "And they finally reached that point in 2024.",
+   "ko": "그리고 그들은 마침내 2024년에 그 시점에 도달했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 299.5,
+   "en": "Okay. So just to underscore here, the EPA spent years coming up with what it felt was the appropriate solution for this.",
+   "ko": "좋아요. 여기서 강조하자면, EPA는 이에 대해 적절한 해결책이라고 생각되는 것을 내놓기 위해 수년을 보냈다는 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 306.4,
+   "en": "Can you just explain in a bit more detail how this new rule was supposed to actually work? Like what did it require?",
+   "ko": "이 새로운 규칙이 실제로 어떻게 작동하도록 되어 있었는지 좀 더 자세히 설명해 주실 수 있나요? 구체적으로 무엇을 요구했나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 313.0,
+   "en": "Sure. I mean, there's two basic components in the rule, incredibly complex document, but basically comes down to two things.",
+   "ko": "물론입니다. 규정에는 두 가지 기본 구성 요소가 있는데, 믿을 수 없을 정도로 복잡한 문서이지만 기본적으로는 두 가지로 요약됩니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 319.9,
+   "en": "One is that the plants have to take certain steps to reduce the leaking of ETO in the first place.",
+   "ko": "하나는 공장이 우선 ETO 누출을 줄이기 위해 특정 조치를 취해야 한다는 것입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 325.9,
+   "en": "So for example, there are pressure relief valves which when the pressure gets too high they don't want the plant to blow up. They have a valve that can release the gases into the atmosphere.",
+   "ko": "예를 들어 압력이 너무 높아졌을 때 공장이 폭발하는 것을 방지하기 위한 압력 방출 밸브가 있습니다. 가스를 대기 중으로 방출할 수 있는 밸브가 있죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 336.2,
+   "en": "So they have to change those pressure relief valves so that when the gas is released it's captured and it isn't just sent in the neighborhood but it's processed in a way that doesn't present a public health threat.",
+   "ko": "그래서 가스가 방출될 때 포획되어 인근 지역으로 그냥 보내지지 않고 공중 보건에 위협이 되지 않는 방식으로 처리되도록 그 압력 방출 밸브를 교체해야 합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 346.6,
+   "en": "Okay.",
+   "ko": "알겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 347.0,
+   "en": "The second thing is that they have to put fence line monitors around the plant just to make sure that they still are not leaking ethylene oxide into the neighborhoods.",
+   "ko": "두 번째는 인근 지역으로 에틸렌 옥사이드를 여전히 누출하지 않는지 확인하기 위해 공장 주변에 펜스라인 모니터를 설치해야 한다는 것입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 357.1,
+   "en": "And what they do is they do this monitoring regularly. If it exceeds a certain health level, they have to present the EPA with an action plan to explain what steps they're going to take to reduce those levels.",
+   "ko": "그들은 정기적으로 이 모니터링을 수행합니다. 만약 특정 건강 기준치를 초과하면, 그 수치를 낮추기 위해 어떤 조치를 취할 것인지 설명하는 실행 계획을 EPA에 제출해야 합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 368.4,
+   "en": "so that there's not a public health threat. And also the data is then put on the EPA's website so the public can see just how much ethylene oxide is floating into their backyard.",
+   "ko": "공중 보건에 위협이 되지 않도록 말이죠. 또한 그 데이터는 EPA 웹사이트에 게시되어 대중이 자신들의 뒷마당으로 얼마나 많은 에틸렌 옥사이드가 흘러 들어오는지 직접 볼 수 있게 됩니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 378.9,
+   "en": "Okay, so basically it sounds like this boils down to make sure you're not spewing chemicals into your neighbors, make sure you're monitoring it to ensure that you're actually doing it correctly.",
+   "ko": "알겠어요, 그러니까 기본적으로 이 모든 것은 이웃에게 화학 물질을 뿜어내지 않도록 하고, 그것을 올바르게 수행하고 있는지 확인하기 위해 모니터링을 하라는 것으로 요약되는군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 388.5,
+   "en": "And if you exceed any kind of limits, come up with a plan to rectify this and make sure that all of this is transparent to the EPA and to the public. Do I have that right?",
+   "ko": "그리고 한도를 초과하면 이를 시정할 계획을 세우고, 이 모든 과정을 EPA와 대중에게 투명하게 공개하라는 거죠. 제가 맞게 이해했나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 396.4,
+   "en": "That's right. That's right. Yeah, they did a really detailed study of this of how much it would cost.",
+   "ko": "맞습니다. 그렇습니다. 네, 그들은 이것이 비용이 얼마나 들지에 대해 매우 세부적인 연구를 했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 402.0,
+   "en": "They said it was approximately $150 million a year for the chemical plants that were subject to this rule.",
+   "ko": "그들은 이 규칙의 적용을 받는 화학 공장들의 경우 연간 약 1억 5천만 달러가 들 것이라고 말했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 407.8,
+   "en": "And that was less than 1% of the annual revenue of these chemical plants. So it was going to cost us some money, but it was on the margins.",
+   "ko": "그리고 그것은 이 화학 공장들의 연간 매출의 1% 미만이었습니다. 그래서 돈이 좀 들기는 하겠지만, 아주 미미한 수준이었죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 417.0,
+   "en": "And it was something that the agency felt that they could afford and that it was important for public health purposes.",
+   "ko": "그리고 그것은 기관이 그들이 감당할 수 있다고 느꼈던 부분이었고, 공중 보건 목적을 위해 중요하다고 생각한 것이었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 421.8,
+   "en": "They actually estimated that there would be more than a 90% reduction in cancer risk associated with ethylene oxide if these facilities implemented these changes.",
+   "ko": "그들은 실제로 이러한 시설들이 이러한 변화를 시행한다면 에틸렌 옥사이드와 관련된 암 위험이 90% 이상 감소할 것으로 추정했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 433.2,
+   "en": "But the chemical industry really hated it and they were determined to block this from going into effect.",
+   "ko": "하지만 화학 업계는 이를 정말 싫어했고, 이것이 시행되는 것을 막기로 결심했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 439.7,
+   "en": "I want to talk about that pushback because I understand that very few industries are going to be thrilled about paying more money to comply with regulations.",
+   "ko": "규제를 준수하기 위해 더 많은 돈을 지불하는 것을 반길 업계는 거의 없다는 점을 이해하기에, 그 반발에 대해 이야기해보고 싶습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 448.1,
+   "en": "But if indeed it is less than 1% of their revenue, what is the argument that the industry is making here?",
+   "ko": "하지만 실제로 매출의 1% 미만이라면, 업계가 여기서 내세우는 논리는 무엇인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 454.1,
+   "en": "Like, was it still just a cost argument that less than 1% was still too much or was it more complicated than that?",
+   "ko": "여전히 1% 미만도 너무 많다는 비용 논리였나요, 아니면 그보다 더 복잡한 문제였나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 460.9,
+   "en": "The industry had a lot of arguments, dozens of them. First of all, they felt like they were already doing a responsible job as stewards of public health.",
+   "ko": "업계에는 수십 가지의 많은 논리가 있었습니다. 우선, 그들은 자신들이 이미 공중 보건의 관리자로서 책임감 있게 업무를 수행하고 있다고 느꼈습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 470.3,
+   "en": "They also said that the EPA did not have the legal authority to reassess this risk, which which is a little crazy to think that, you know, if you have scientific capacity to figure out that something is an even greater carcinogen, then you realize that you shouldn't do that?",
+   "ko": "그들은 또한 EPA가 이 위험을 재평가할 법적 권한이 없다고 말했는데, 어떤 물질이 훨씬 더 큰 발암 물질이라는 것을 알아낼 과학적 능력이 있음에도 그렇게 해서는 안 된다고 생각하는 것은 좀 황당하지 않나요?",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 483.8,
+   "en": "Yeah, I thought that was their job.",
+   "ko": "네, 그게 그들의 업무라고 생각했는데요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 485.2,
+   "en": "Right. But the industry argued that they didn't have the legal right to do this reassessment. They think that the assessment is actually wrong and that they're being too demanding.",
+   "ko": "맞습니다. 하지만 업계는 그들이 이 재평가를 할 법적 권리가 없다고 주장했습니다. 그들은 평가가 실제로 잘못되었고, 요구가 너무 지나치다고 생각합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 493.4,
+   "en": "Can you just explain a little bit about how demanding it actually is? What's the EPA asking for? How are they evaluating this?",
+   "ko": "실제로 얼마나 까다로운지 조금만 설명해 주시겠어요? EPA는 무엇을 요구하고 있나요? 그들은 이것을 어떻게 평가하고 있죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 499.5,
+   "en": "And then what exactly is the industry saying is too onerous?",
+   "ko": "그리고 업계가 구체적으로 너무 부담스럽다고 말하는 것은 무엇인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 503.0,
+   "en": "The EPA has a standard that applies to lots of toxic chemicals that they don't want to see more than one in 10,000 additional cases of cancer as a result of long-term exposure to a particular toxin.",
+   "ko": "EPA는 많은 독성 화학 물질에 적용되는 표준을 가지고 있는데, 특정 독소에 장기간 노출된 결과로 만 명 중 한 명 이상의 추가 암 발생 사례가 나오는 것을 원치 않습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 516.0,
+   "en": "And with ETO, it can be no more than 11 parts per trillion in the air over a prolonged period, which is a really, really low number.",
+   "ko": "그리고 ETO의 경우, 장기간 동안 공기 중 수치가 11ppt(1조 분의 11)를 넘지 않아야 하는데, 이는 정말 낮은 수치입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 523.2,
+   "en": "And so, you know, it's sort of the equivalent of like 22 drops in a 32-foot long pool of of ETO, which the industry argued is ridiculously low.",
+   "ko": "그러니까, 32피트 길이의 수영장에 ETO 22방울이 떨어진 것과 같은 수준인데, 업계는 이것이 터무니없이 낮다고 주장했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 532.7,
+   "en": "They said it's so low that it's almost at a background level. And that's what the industry really went after.",
+   "ko": "그들은 그것이 너무 낮아서 거의 자연 상태의 배경 수준이라고 말했습니다. 그리고 그것이 업계가 정말로 물고 늘어진 부분이었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 538.1,
+   "en": "They sued the EPA and they lost that battle in court. But then something massively changed. And that's that Donald Trump won the election.",
+   "ko": "그들은 EPA를 고소했고 법정 싸움에서 졌습니다. 하지만 그 후 무언가 크게 바뀌었습니다. 바로 도널드 트럼프가 선거에서 승리한 것입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 551.6,
+   "en": "This was a huge moment for the industry because suddenly they had someone going into the White House who they knew was gonna be much more receptive to their arguments.",
+   "ko": "자신들의 주장을 훨씬 더 잘 들어줄 사람이 백악관에 들어간다는 것을 알게 되었기에, 이는 업계에 엄청난 순간이었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 560.8,
+   "en": "So what exactly happens after you sworn in?",
+   "ko": "그렇다면 취임 후에는 정확히 어떤 일이 일어납니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 563.6,
+   "en": "It actually starts before he's sworn in. They send him a letter as President-elect Trump, and they ask him to reconsider these requirements.",
+   "ko": "사실 취임 전부터 시작됩니다. 그들은 트럼프 당선인에게 편지를 보내 이러한 요구 사항들을 재검토해달라고 요청합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 572.1,
+   "en": "And then, you know, within a matter of days after he arrives back in Washington, they submit a formal petition asking him to use to take the extraordinary step, something that's never happened before in the history of the Clean Air Act.",
+   "ko": "그리고 그가 워싱턴으로 돌아온 지 며칠 만에, 대기오염방지법 역사상 전례가 없는 이례적인 조치를 취해달라는 공식 청원서를 제출합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 583.5,
+   "en": "There's this provision in there that no president has ever used to use what's called the, you know, a presidential exemption.",
+   "ko": "그 안에는 소위 '대통령 면제'라고 불리는, 어떤 대통령도 사용한 적 없는 조항이 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 589.2,
+   "en": "It's sort of the equivalent of a pardon to use his power to give a pardon to the chemical industry to say you don't have to follow this new regulation.",
+   "ko": "이것은 화학 업계에 사면을 주는 것과 비슷한 권한인데, '이 새로운 규정을 따를 필요가 없다'고 말하는 것입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 597.8,
+   "en": "I will grant you a pardon. You don't have to worry about the fence line monitoring. You don't have to worry about the upgrades at your plants for two years at least. And maybe I'll renew that for another two years.",
+   "ko": "면제를 승인하겠습니다. 펜스라인 모니터링은 걱정하지 마세요. 적어도 2년 동안은 공장 업그레이드에 대해 걱정할 필요 없습니다. 그리고 어쩌면 2년 더 연장해줄 수도 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 607.8,
+   "en": "And do you have any sense, Eric, of how Trump responded to these pleas, to these documents, these messages that I take it you've seen?",
+   "ko": "그리고 에릭, 귀하가 보셨을 법한 이러한 청원과 문서들, 메시지들에 대해 트럼프가 어떻게 반응했는지 짐작이 가시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 613.9,
+   "en": "Yeah. We have thousands of pages of emails as this is going back and forth. We actually collected 450,000 pages worth of emails of the EPA.",
+   "ko": "네. 이 논의가 오가는 동안 수천 페이지의 이메일이 있었습니다. 우리는 실제로 45만 페이지에 달하는 EPA 이메일을 수집했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 622.1,
+   "en": "Did you read all of those?",
+   "ko": "그걸 다 읽으셨나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 623.4,
+   "en": "We used AI to read a lot of them, but we did read our red thousands of pages of them, for sure.",
+   "ko": "AI를 사용해 상당 부분을 읽었지만, 확실히 저희도 수천 페이지는 직접 읽었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 629.1,
+   "en": "Wow.",
+   "ko": "와우.",
+   "speaker": "Host"
+  },
+  {
+   "start": 629.4,
+   "en": "And what's happening is that President Trump is so receptive to this argument that when he names the EPA administrator, the people they're putting in to run the Office of Air and Radiation, which is in charge of this rule,",
+   "ko": "트럼프 대통령이 이 주장을 너무나 잘 받아들여서, EPA 청장을 지명할 때 이 규칙을 담당하는 대기방사선국을 운영하기 위해 투입한 사람들이,",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 642.3,
+   "en": "actually are former industry lobbyists who had worked for companies that were fighting the rule to try to block it in the first place.",
+   "ko": "사실 애초에 그 규칙을 막으려고 싸웠던 기업들을 위해 일했던 전직 업계 로비스트들이라는 점입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 649.1,
+   "en": "So all of a sudden that people who have been fighting the rule become the regulators who are being asked to roll the rollback.",
+   "ko": "그래서 갑자기 그 규칙과 싸워온 사람들이 규제 완화를 요구받는 규제자가 된 것입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 654.6,
+   "en": "Eric, what incentive does the Trump administration or does President Trump have to help the chemical industry in this way?",
+   "ko": "에릭, 트럼프 행정부나 트럼프 대통령이 이런 식으로 화학 업계를 도울 어떤 유인이 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 660.5,
+   "en": "Well, there's no question that President Trump since he returned to office has been pushing very hard to try to rebuild American manufacturing.",
+   "ko": "트럼프 대통령이 취임 이후 미국 제조업 재건을 위해 매우 강력하게 밀어붙여 왔다는 점에는 의심의 여지가 없습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 667.9,
+   "en": "And the manufacturers were arguing that they needed these rollbacks to make more products domestically.",
+   "ko": "그리고 제조업자들은 더 많은 제품을 국내에서 생산하기 위해 이러한 규제 완화가 필요하다고 주장하고 있었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 673.4,
+   "en": "And I think he probably really believes that. And maybe if they have lower costs for regulation, maybe they will make more products here in the United States.",
+   "ko": "그는 아마 진심으로 그렇게 믿고 있을 겁니다. 규제 비용이 낮아지면 미국에서 더 많은 제품을 만들지도 모른다고요.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 680.3,
+   "en": "And there was also a financial component to this. The head of the trade association that represents medical sterilizers that use ETO in their facilities, he makes a million dollar contribution to one of Trump's super PACs.",
+   "ko": "그리고 여기에는 금전적인 요소도 있었습니다. 시설에서 ETO를 사용하는 의료 살균기 업계를 대표하는 무역 협회장이 트럼프의 슈퍼 팩 중 하나에 백만 달러를 기부했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 693.4,
+   "en": "And next thing you know, he's at Mar-a-Lago having dinner with the president of the United States.",
+   "ko": "그리고 다음 순간, 그는 마라라고에서 미국 대통령과 저녁 식사를 하고 있었죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 697.0,
+   "en": "And does all of that lobbying, all of that influence, Does that actually end up working after some of these people are installed at the EPA?",
+   "ko": "그 모든 로비와 영향력이 이 사람들이 EPA에 임명된 후에 실제로 효과가 있었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 704.3,
+   "en": "Do they actually get what they want about the rollback for this rule?",
+   "ko": "그들이 이 규칙의 완화에 대해 원했던 것을 실제로 얻었습니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 707.9,
+   "en": "Yes. In the summer of 2025, President Trump started to issue these exemptions, giving a two-year pass to these facilities.",
+   "ko": "네. 2025년 여름, 트럼프 대통령은 이 시설들에 2년의 유예를 주는 면제 조치를 내리기 시작했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 715.2,
+   "en": "and saying you don't have to put in the fence line monitoring right away and you don't have to do these upgrades immediately to reduce the releases of these chemicals.",
+   "ko": "펜스라인 모니터링을 당장 설치할 필요가 없고, 화학 물질 배출을 줄이기 위한 업그레이드를 즉시 할 필요도 없다고 말하면서요.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 723.8,
+   "en": "And 70 different chemical plants across the United States got these exemptions.",
+   "ko": "그리고 미국 전역의 70개 화학 공장이 이러한 면제 혜택을 받았습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 727.2,
+   "en": "And there's actually over 200 facilities overall that President Trump exempted from the Clean Air Act rules. And it was a huge victory for the industry.",
+   "ko": "트럼프 대통령이 대기오염방지법 규칙에서 면제해준 시설은 전체적으로 200개가 넘습니다. 업계로서는 큰 승리였죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 740.3,
+   "en": "But it left us with an open question. What does this mean in small towns and cities across the United States where these chemical plants are situated?",
+   "ko": "하지만 우리에게는 해결되지 않은 질문이 남았습니다. 이러한 화학 공장들이 위치한 미국 전역의 작은 마을과 도시들에게 이것은 무엇을 의미할까요?",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 750.2,
+   "en": "What does it mean for the neighbors who live there and are they now going to be exposed to carcinogens that they don't even really know about?",
+   "ko": "그곳에 사는 이웃들에게는 어떤 의미이며, 그들은 이제 자신들도 잘 모르는 발암 물질에 노출되게 되는 것일까요?",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 758.2,
+   "en": "And so we decided we really needed an answer to that question and we had to figure out a way to do it. We'll be right back.",
+   "ko": "그래서 우리는 그 질문에 대한 답이 정말 필요하다고 결정했고, 방법을 찾아야 했습니다. 잠시 후에 돌아오겠습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 775.8,
+   "en": "What's amazing about the the Neo frame is like if you look at it, it's actually easier to read than any other watch This one to me is that it's a very classy piece.",
+   "ko": "네오 프레임의 놀라운 점은, 직접 보시면 다른 어떤 시계보다 읽기가 더 쉽다는 거예요. 저에게 이 제품은 아주 고급스러운 작품입니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 785.5,
+   "en": "It's very sleek I was just sitting here, you know kind of thinking while you're speaking like the 1920s That's a hundred years ago, right 1929 or if and that looks effectively the same as the one from 1929",
+   "ko": "아주 매끈하죠. 당신이 말하는 동안 여기 앉아서 생각했는데, 1920년대면 100년 전이잖아요? 1929년 디자인과 사실상 똑같아 보여요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 796.1,
+   "en": "Listen to her framers from Audemars Piguet now. Only your favorite podcast platform.",
+   "ko": "지금 오데마 피게의 '허 프레이머즈'를 들어보세요. 즐겨 듣는 팟캐스트 플랫폼에서만 만나보실 수 있습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 802.2,
+   "en": "See how excited I'm a boo? It's got a little higher just now. 33 Presidents. I called the President out for 30 in the morning, and he answered.",
+   "ko": "제가 얼마나 신났는지 보이세요? 방금 조금 더 흥분했어요. 33명의 대통령. 새벽 3시에 대통령을 불러냈는데 응답하셨죠.",
+   "speaker": "Ad",
+   "ad": true
+  },
+  {
+   "start": 810.0,
+   "en": "Seven decades in space. We want to see what's beyond the next start. A thousand consumer product guides. Today I am testing seven mattresses.",
+   "ko": "우주 진출 70년. 우리는 다음 별 너머에 무엇이 있는지 보고 싶습니다. 천 개의 소비재 가이드. 오늘 저는 7개의 매트리스를 테스트하고 있습니다.",
+   "speaker": "Ad",
+   "ad": true
+  },
+  {
+   "start": 817.9,
+   "en": "60 Super Sundays. They were probably the best team in the league every single year. 53,500 puzzles. I use a different starting word every day.",
+   "ko": "60번의 슈퍼 선데이. 그들은 매년 아마도 리그 최고의 팀이었을 겁니다. 53,500개의 퍼즐. 저는 매일 다른 시작 단어를 사용합니다.",
+   "speaker": "Ad",
+   "ad": true
+  },
+  {
+   "start": 825.6,
+   "en": "25,000 recipes. And I love a one can recipe because I don't love washing cans. The New York Times, celebrating 175 years of helping you understand the world and make the most of each day.",
+   "ko": "25,000개의 레시피. 그리고 저는 통조림 씻는 걸 안 좋아해서 원캔 레시피를 사랑해요. 뉴욕 타임즈, 175년 동안 당신이 세상을 이해하고 하루를 최대한 활용하도록 도와왔습니다.",
+   "speaker": "Ad",
+   "ad": true
+  },
+  {
+   "start": 838.6,
+   "en": "Subscribe now for a special offer at nytimes.com slash subscribe.",
+   "ko": "지금 nytimes.com/subscribe에서 특별 혜택으로 구독하세요.",
+   "speaker": "Ad",
+   "ad": true
+  },
+  {
+   "start": 845.8,
+   "en": "Okay, so Eric, you have this question. What does the pausing of this rule mean for these communities around these plants?",
+   "ko": "좋아요, 에릭, 당신은 이런 의문을 가졌죠. 이 규칙의 중단이 공장 주변 지역 사회에 어떤 의미가 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 850.9,
+   "en": "How did you go about figuring out how to start tackling that or even figure out where to go?",
+   "ko": "이 문제를 어떻게 해결하기 시작했는지, 혹은 어디로 가야 할지 어떻게 결정했나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 854.9,
+   "en": "Well, my colleague Maxine Jastlow and I started by reaching out to some of the top air pollution experts in United States, people who actually have devices that can do this kind of monitoring.",
+   "ko": "제 동료 맥신 재슬로와 저는 미국 최고의 대기 오염 전문가들, 즉 이러한 종류의 모니터링을 수행할 수 있는 장비를 실제로 갖춘 사람들에게 연락하는 것부터 시작했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 867.5,
+   "en": "There's one guy, Pete DiCarlo at Johns Hopkins University that has an incredible laboratory that does this kind of work.",
+   "ko": "존스 홉킨스 대학의 피트 디카를로라는 분이 계신데, 이런 종류의 연구를 하는 훌륭한 연구실을 운영하고 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 874.1,
+   "en": "There's also a group called the Environmental Integrity Project and we reached out to them and to others and began a conversation as to how could we go about trying to figure out what the levels of this toxic chemical are in the air.",
+   "ko": "또한 '환경 청렴 프로젝트'라는 단체도 있는데, 그들과 다른 사람들에게 연락하여 공기 중의 이 독성 화학 물질 농도를 어떻게 파악할 수 있을지에 대해 대화를 시작했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 886.5,
+   "en": "and what plant should we go to to answer that question.",
+   "ko": "그리고 그 질문에 답하기 위해 어떤 공장에 가야 할지도 논의했죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 890.8,
+   "en": "And so how did you decide about those plants and which ones to focus on?",
+   "ko": "그렇다면 그 공장들은 어떻게 결정했고 어떤 곳에 집중했나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 894.8,
+   "en": "Well we went to the National Emissions Inventory that the EPA has and we looked at which plant actually releases the most ETO in the United States.",
+   "ko": "우리는 EPA의 전국 배출량 목록을 조사했고, 미국에서 실제로 ETO를 가장 많이 배출하는 공장이 어디인지 찾아봤습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 904.0,
+   "en": "And that was the Indorama Ventures Facility in Port Neches, Texas. It's a huge facility and it's one of the single biggest manufacturers of of ethylene oxide in the United States.",
+   "ko": "그곳은 텍사스주 포트 네치스에 있는 인도라마 벤처스 시설이었습니다. 거대한 시설이고 미국에서 에틸렌 옥사이드를 가장 많이 생산하는 제조업체 중 하나입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 914.4,
+   "en": "And it's also set up right in the middle of this beautiful small town of Port Neches. The middle school is a few blocks away.",
+   "ko": "그리고 이 공장은 포트 네치스라는 아름답고 작은 마을 한복판에 자리 잡고 있습니다. 중학교도 불과 몇 블록 떨어져 있죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 922.6,
+   "en": "And the most recent data showed that it had released eight tons of ethylene oxide in 2023. And it was by far the largest source of ethylene oxide releases in the United States.",
+   "ko": "가장 최근 데이터에 따르면 2023년에 8톤의 에틸렌 옥사이드를 배출했습니다. 미국에서 단연코 가장 큰 에틸렌 옥사이드 배출원이었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 934.7,
+   "en": "Once you actually figure out where you want to go, what did you decide to do when you were there? What was the question that you had?",
+   "ko": "어디로 갈지 정하고 나서, 그곳에 가서 무엇을 하기로 했나요? 당신이 가졌던 질문은 무엇이었습니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 940.6,
+   "en": "The EPA rule, as adopted in 2024, required that as of July of 2026, the Port Neches facility install fence line monitors.",
+   "ko": "2024년에 채택된 EPA 규칙에 따르면, 2026년 7월부터 포트 네치스 시설은 펜스라인 모니터를 설치해야 했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 950.0,
+   "en": "that would be evaluating whether or not dangerous levels of ethylene oxide was going into the neighborhoods.",
+   "ko": "위험한 수준의 에틸렌 옥사이드가 인근 지역으로 유출되는지 여부를 평가하기 위해서였죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 956.7,
+   "en": "So we said to ourselves, let's install the fence line monitors ourselves and see what the levels are because President Trump had said, don't worry, you don't need to do it.",
+   "ko": "그래서 우리는 트럼프 대통령이 '걱정 마세요, 할 필요 없습니다'라고 말했으니, 우리가 직접 펜스라인 모니터를 설치해서 수치가 어떤지 확인해 보자고 생각했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 964.9,
+   "en": "So you basically wanted a role play as the EPA?",
+   "ko": "그러니까 기본적으로 EPA 역할을 대신 해보고 싶으셨던 거군요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 968.0,
+   "en": "Yeah, that's pretty much it.",
+   "ko": "네, 거의 그렇습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 969.4,
+   "en": "Okay, so you've got your scientists, you've got your city, you know what you're going, what did you actually do when you got there? What did the monitoring actually look like?",
+   "ko": "좋아요, 과학자들도 섭외했고, 도시도 정했고, 갈 곳도 아시니까 실제로 그곳에 도착해서 무엇을 하셨나요? 모니터링은 구체적으로 어떤 식이었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 978.8,
+   "en": "So the EPA basically requires that you set up these canisters, which were small devices that went on the ground, and they would suck it in air for 24 hours.",
+   "ko": "EPA는 기본적으로 지면에 놓는 작은 장치인 캐니스터를 설치하도록 요구하는데, 이것들은 24시간 동안 공기를 빨아들입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 987.0,
+   "en": "and then you would send them to a specialized laboratory that would evaluate how much ETO was in the air, and they build an average, and you're supposed to have less than 11 parts per trillion in the air.",
+   "ko": "그런 다음 이를 전문 연구실로 보내 공기 중 ETO 양을 평가하고 평균값을 산출하는데, 공기 중 수치가 11ppt 미만이어야 합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 997.1,
+   "en": "But the scientists that we effectively partnered with, they wanted to take it a step farther. They didn't want to just replicate the EPA's required canister system.",
+   "ko": "하지만 저희와 협력한 과학자들은 한 걸음 더 나아가고 싶어 했습니다. 단순히 EPA가 요구하는 캐니스터 시스템을 복제하는 것에 그치고 싶지 않았죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1007.2,
+   "en": "So in addition to the canisters, they brought in three other devices. Super highly technical electronic devices that could continuously monitor the air, instantaneously make readings.",
+   "ko": "그래서 캐니스터 외에도 다른 세 가지 장치를 가져왔습니다. 공기를 지속적으로 모니터링하고 즉각적으로 수치를 읽을 수 있는 초고도의 기술이 집약된 전자 장치들이었죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1019.2,
+   "en": "And these three devices were basically an insurance policy to make sure that there's just all kinds of redundancy so that they could be convinced that if the canisters detected ethylene oxide that they were 100% sure that it was there.",
+   "ko": "이 세 가지 장치는 기본적으로 보험과 같았습니다. 모든 종류의 중복 장치를 두어 캐니스터에서 에틸렌 옥사이드가 감지되었을 때 그것이 거기에 있다는 것을 100% 확신할 수 있게 하기 위함이었죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1031.5,
+   "en": "So all of this equipment set up it's used for one week in August and weeks later they're compiling all this data and then we have a conference call.",
+   "ko": "그래서 이 모든 장비를 설치해 8월에 일주일 동안 사용했고, 몇 주 후 데이터를 취합한 뒤 화상 회의를 가졌습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1039.6,
+   "en": "and they say guess what we were really unsure how this was going to play out we actually discussed you know who knows what's going to happen here maybe they're being completely responsible and the levels are not high.",
+   "ko": "과학자들이 말하더군요. '이게 어떻게 결과가 나올지 정말 확신이 없었어요. 어쩌면 공장이 완전히 책임감 있게 운영되고 있어서 수치가 높지 않을 수도 있다고 생각했죠.'",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1048.3,
+   "en": "but that's not what they found and it was pretty startling what they found.",
+   "ko": "하지만 그들이 발견한 것은 그렇지 않았고, 그 결과는 꽤 놀라웠습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1052.4,
+   "en": "Which was what?",
+   "ko": "그게 무엇이었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1053.6,
+   "en": "They found that after 11 p.m. on August 19th in particular, something appeared to happen.",
+   "ko": "그들은 특히 8월 19일 밤 11시 이후에 무슨 일이 발생한 것으로 보인다는 사실을 발견했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1060.3,
+   "en": "and there was this enormous spike in ethylene oxide in the air that just sent it magnitudes above what the public health level was and all of the devices registered the spike.",
+   "ko": "공기 중 에틸렌 옥사이드 수치가 엄청나게 치솟아 공중 보건 기준치를 수 배나 초과했고, 모든 장치가 이 급증을 기록했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1071.3,
+   "en": "And it just is effectively off the charts with the amount of ethylene oxide in the air.",
+   "ko": "대기 중 에틸렌 옥사이드의 양이 사실상 측정 범위를 벗어난 수준이었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1082.1,
+   "en": "Okay, so you find these extraordinarily high levels and you're able to actually pinpoint it to one night in particular where you could see this chemical just kind of spewing out into the air.",
+   "ko": "좋아요, 그러니까 당신은 이 엄청나게 높은 수치를 발견했고, 이 화학 물질이 공중으로 뿜어져 나오는 것을 볼 수 있었던 특정 밤을 실제로 정확히 짚어낼 수 있었다는 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1091.0,
+   "en": "Yeah. And not only during that one period in August 19th, but that throughout most of the week, the monitors that were set up to the north of the plant and the east of the plant on both sides,",
+   "ko": "네. 그리고 8월 19일 그 한 시기뿐만 아니라, 일주일 중 대부분의 시간 동안 공장 북쪽과 동쪽 양쪽에 설치된 모니터들이,",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1100.3,
+   "en": "they detected elevated levels of ethylene oxide far above the 11 parts per trillion suggesting that there was an elevated cancer risk in this community.",
+   "ko": "11ppt를 훨씬 초과하는 높은 수준의 에틸렌 옥사이드를 감지했는데, 이는 이 지역 사회의 암 위험이 높아졌음을 시사합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1110.1,
+   "en": "Actually went to Indorama and there's a very nice woman that's a spokeswoman there that that I've been had a friendly conversations with. And I presented the information to her.",
+   "ko": "사실 인도라마에 직접 갔었고, 그곳에는 제가 친근하게 대화를 나눠온 아주 친절한 여성 대변인이 있었습니다. 그녀에게 정보를 제시했죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1119.4,
+   "en": "I asked her, did you guys have some type of an upset at the facility? She said they were unaware of any upset.",
+   "ko": "시설에 무슨 문제가 있었냐고 물었더니, 그녀는 어떤 문제도 인지하지 못했다고 말했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1124.8,
+   "en": "They said they couldn't explain it, but they were gonna look into it. And they didn't dispute the numbers, but they said they didn't understand what had happened.",
+   "ko": "설명할 수는 없지만 조사해 보겠다고 하더군요. 수치를 부정하지는 않았지만, 무슨 일이 일어났는지 이해하지 못하겠다고 했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1131.9,
+   "en": "You had said earlier that the testing that you guys did went above and beyond what the EPA was doing.",
+   "ko": "앞서 당신은 당신들이 한 테스트가 EPA가 하던 것 이상이었다고 말씀하셨습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1137.0,
+   "en": "So I just wanna be clear, would what you have found been detected by the EPA and would it have triggered some kind of response?",
+   "ko": "그래서 분명히 짚고 넘어가고 싶은데, 당신이 발견한 것이 EPA에 의해 감지되었을까요? 그리고 그것이 어떤 종류의 반응을 이끌어냈을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1145.6,
+   "en": "So the short answer is yes. The canister system as required under EPA would have detected this.",
+   "ko": "짧게 대답하자면 '네'입니다. EPA 규정에 따른 캐니스터 시스템으로도 이를 감지했을 것입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1151.3,
+   "en": "And if it occurred with some regularity, the plant would have been required as a result of the rule to do a root cause analysis and take action to reduce these emissions.",
+   "ko": "그리고 만약 이것이 어느 정도 정기적으로 발생했다면, 공장은 규칙에 따라 근본 원인 분석을 실시하고 이러한 배출을 줄이기 위한 조치를 취해야 했을 것입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1160.9,
+   "en": "Eric, what's happening? You mentioned that there's a school near this plant, but can you just give us a little bit more of a sense of how much this plant is in the community?",
+   "ko": "에릭, 무슨 일인가요? 공장 근처에 학교가 있다고 하셨는데, 이 공장이 지역 사회에 얼마나 깊숙이 들어와 있는지 좀 더 자세히 알려주실 수 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1169.1,
+   "en": "and like just sort of who is exposed to this place on a day-to-day basis?",
+   "ko": "그리고 일상적으로 누가 이 장소에 노출되나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1173.3,
+   "en": "Yeah, I mean, I spent a total of four or five days down there over two different trips. My name is Eric Lipton. I'm a newspaper reporter. I'm writing a story about the facility there in Indorama.",
+   "ko": "네, 두 번의 출장에 걸쳐 그곳에서 총 4~5일을 보냈습니다. 제 이름은 에릭 립튼입니다. 신문 기자이고, 이곳 인도라마 시설에 대한 기사를 쓰고 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1183.4,
+   "en": "There are thousands of people that live right nearby the plant. I wanted to come and get the voice of people. I see you got all these bikes. I got three kids myself. I got three boys.",
+   "ko": "공장 바로 근처에 수천 명의 사람들이 살고 있습니다. 사람들의 목소리를 듣고 싶었습니다. 자전거가 참 많네요. 저도 아이가 셋이고 아들이 셋입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1191.8,
+   "en": "You know, many of these people, if they don't themselves work in the plant, they have a relative that works in the plant or is a contractor at the plant.",
+   "ko": "아시다시피, 이곳 사람들 중 많은 이들이 직접 공장에서 일하지 않더라도 공장에서 일하거나 계약직으로 일하는 친척이 있습니다.",
+   "speaker": "Neighbor 1"
+  },
+  {
+   "start": 1198.0,
+   "en": "You want to make money around here, you're going to be in the pipeline or the plants or one of those.",
+   "ko": "여기서 돈을 벌고 싶다면 파이프라인이나 공장 같은 곳에서 일해야 하죠.",
+   "speaker": "Neighbor 1"
+  },
+  {
+   "start": 1203.8,
+   "en": "I probably would have figured things out differently or leave in a different place. I mean my dad worked in the plants.",
+   "ko": "아마 다른 방법을 찾거나 다른 곳으로 떠났을 거예요. 제 아버지도 공장에서 일하셨거든요.",
+   "speaker": "Neighbor 2"
+  },
+  {
+   "start": 1210.1,
+   "en": "It's actually quite startling how close people are and the homes that they live in.",
+   "ko": "사람들과 그들이 사는 집이 공장과 얼마나 가까운지 정말 놀라울 정도입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1214.8,
+   "en": "I was kind of worried a little bit that sometimes when that flare lights off or shakes the windows and sometimes my kids are older, the winds are blowing the right way.",
+   "ko": "가끔 그 불꽃이 타오르거나 창문이 흔들릴 때면 좀 걱정이 됐어요. 우리 애들도 이제 컸고, 바람이 우리 쪽으로 불 때도 있거든요.",
+   "speaker": "Neighbor 3"
+  },
+  {
+   "start": 1224.6,
+   "en": "There's one street that I was on where they face the fence and it's right across the street. There's a few times a week those players go off the ground. I mean they light up a hole. Thanks God.",
+   "ko": "제가 가본 한 거리에서는 집들이 울타리를 마주 보고 있었는데, 바로 길 건너편이었어요. 일주일에 몇 번씩 그 불꽃이 솟구치죠. 정말 온 동네를 환하게 밝혀요. 맙소사.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1235.0,
+   "en": "And the soccer balls and footballs are sitting in the yard and the kids bikes and right across the street the flares are burning where the chemical is at certain times being released.",
+   "ko": "마당에는 축구공과 럭비공, 아이들 자전거가 놓여 있고, 바로 길 건너편에서는 특정 시간에 화학 물질이 방출되면서 불꽃이 타고 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1245.8,
+   "en": "And did the people that you spoke to, did they have any idea that any of this was going on?",
+   "ko": "당신이 대화한 사람들은 이런 일이 벌어지고 있다는 사실을 알고 있었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1250.4,
+   "en": "I walked the streets around the plant for over several days. What would happen was the EPA had evaluated this chemical called ethylene oxide that they make across the street.",
+   "ko": "며칠 동안 공장 주변 거리를 걸었습니다. 어떤 일이 벌어지고 있었냐면, EPA가 길 건너편에서 생산하는 에틸렌 옥사이드라는 화학 물질을 평가했다는 것이었죠.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1260.4,
+   "en": "Knocking on front doors and talking to people about what was happening. If you know that they make ethylene oxide, is that...no, okay. I didn't know.",
+   "ko": "현관문을 두드리고 사람들에게 무슨 일이 일어나고 있는지 물었습니다. 저기서 에틸렌 옥사이드를 만든다는 걸 아시나요? 아니요, 몰랐어요.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1268.0,
+   "en": "And most of the people encountered, they were not aware that the EPA had required the plant to install fence line monitors.",
+   "ko": "그리고 제가 만난 대부분의 사람들은 EPA가 공장에 펜스라인 모니터를 설치하도록 요구했다는 사실을 모르고 있었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1275.9,
+   "en": "I haven't heard anything about it. I ain't heard nothing on local news.",
+   "ko": "그거에 대해선 들어본 적 없어요. 지역 뉴스에서도 아무 소리 못 들었고요.",
+   "speaker": "Neighbor 1"
+  },
+  {
+   "start": 1278.5,
+   "en": "And they were not aware that President Trump had granted an exemption that said don't worry you don't need to do it.",
+   "ko": "그리고 그들은 트럼프 대통령이 '할 필요 없으니 걱정 말라'는 면제 조치를 내렸다는 사실도 모르고 있었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1289.8,
+   "en": "There's also a lot of fear. There's a lot of people who openly say I wonder if the breast cancer that I had or that my neighbor has or the lymphoma is related to this.",
+   "ko": "두려움도 큽니다. '내가 앓았던 유방암이나 이웃의 유방암, 림프종이 이것과 관련이 있는 건 아닐까'라고 대놓고 말하는 사람들이 많습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1301.0,
+   "en": "a lot of questions in their minds and fear that maybe that their health is being impacted.",
+   "ko": "그들의 마음속에는 수많은 의문이 있고, 어쩌면 자신들의 건강이 영향을 받고 있을지도 모른다는 두려움이 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1305.3,
+   "en": "You know, we've talked about moving, moving, you know, away from so close to the different plants. And you have to work for it. Yeah. A block away. Right.",
+   "ko": "공장들에서 좀 떨어진 곳으로 이사하는 것에 대해 이야기해 왔어요. 하지만 그러려면 돈을 벌어야 하죠. 네, 한 블록 거리니까요. 그렇죠.",
+   "speaker": "Neighbor 3"
+  },
+  {
+   "start": 1314.9,
+   "en": "They've long worried, potentially, that the plant represented a threat to their health.",
+   "ko": "그들은 공장이 자신들의 건강에 위협이 될 수도 있다는 사실을 오랫동안 걱정해 왔습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1319.5,
+   "en": "I love his neighborhood. But, you know, I'd rather be away from the plants, you know.",
+   "ko": "전 이 동네가 좋아요. 하지만 공장들하고는 좀 떨어져 있고 싶네요.",
+   "speaker": "Neighbor 2"
+  },
+  {
+   "start": 1326.6,
+   "en": "OK. And as you said, Indorama didn't dispute the results of any of your testing. I wonder if you could tell us about the EPA's response to everything you did.",
+   "ko": "알겠습니다. 그리고 말씀하신 대로 인도라마 측은 당신의 테스트 결과에 대해 이의를 제기하지 않았죠. 당신이 한 모든 일에 대한 EPA의 반응은 어떠했는지 궁금합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1334.3,
+   "en": "So we also sent the results to the EPA, a summary of them, asked them, was this a matter of concern? Do they feel that they're doing enough to protect the people who live in the community?",
+   "ko": "그래서 우리도 EPA에 결과 요약본을 보내서 이것이 우려할 만한 일인지, 지역 사회 주민들을 보호하기 위해 충분한 조치를 취하고 있다고 생각하는지 물었습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1344.5,
+   "en": "And I was actually somewhat surprised by their answer because they did not dispute the accuracy of the numbers or the fact that there might be a problem.",
+   "ko": "그들의 답변에 다소 놀랐는데, 수치의 정확성이나 문제가 있을 수 있다는 사실에 대해 이의를 제기하지 않았기 때문입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1352.0,
+   "en": "What they said instead was that Indorama still has an obligation to comply with the chemical plant rules that were in place before the EPA tightened them.",
+   "ko": "대신 그들은 인도라마가 EPA가 규제를 강화하기 전부터 시행되던 화학 공장 규칙을 준수할 의무가 여전히 있다고 말했습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1361.2,
+   "en": "And it implied to me that maybe this is something they might even follow up on.",
+   "ko": "이는 그들이 이 문제를 추후에 다시 다룰 수도 있다는 의미로 저에게 들렸습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1365.3,
+   "en": "Eric, you started this reporting with this question about what happens to a community if a rule about a plant in the community goes away.",
+   "ko": "에릭, 당신은 지역 사회의 공장에 대한 규칙이 사라지면 지역 사회에 어떤 일이 일어나는지에 대한 질문으로 이 취재를 시작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1374.0,
+   "en": "You got at least one week's worth of answers, but I just sort of wonder what your overall answer to this question is in this moment.",
+   "ko": "최소 일주일치에 대한 답은 얻으셨는데, 지금 이 시점에서 이 질문에 대한 당신의 전반적인 답은 무엇인지 궁금합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1381.1,
+   "en": "I mean, what we got was an indication that there's maybe a significant health threat to people that live in the Port Neches area.",
+   "ko": "제 말은, 우리가 얻은 것은 포트 네치스 지역에 사는 사람들에게 중대한 건강 위협이 있을 수도 있다는 징후였습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1387.9,
+   "en": "But what we don't know is just how persistent this elevated level of ETO is.",
+   "ko": "하지만 우리가 모르는 것은 이 높아진 ETO 수치가 얼마나 지속적인가 하는 점입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1393.1,
+   "en": "And it's a mystery because President Trump has given them an exemption that eliminated the requirement that they do continuous fence line monitoring.",
+   "ko": "트럼프 대통령이 지속적인 펜스라인 모니터링 요건을 없애주는 면제 조치를 내렸기 때문에 이는 미궁에 빠져 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1401.0,
+   "en": "So the people that live there have no way of knowing whether or not every day that they're breathing in air that is effectively potentially giving them cancer.",
+   "ko": "그래서 그곳에 사는 사람들은 자신들이 매일 들이마시는 공기가 사실상 잠재적으로 암을 유발할 수 있는지 알 길이 없습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1408.5,
+   "en": "And you can argue over what should be the parts per trillion that are allowed of a particular toxin in the air.",
+   "ko": "대기 중 특정 독소의 허용 수치를 몇 ppt로 정해야 할지에 대해서는 논쟁할 수 있습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1413.9,
+   "en": "But the notion that you need to at least know that you need to have fence line monitoring I think that what we found through these tests is that this is information the public really needs to know.",
+   "ko": "하지만 최소한 알아야 한다는 생각, 즉 펜스라인 모니터링이 필요하다는 사실에 대해서는 이번 테스트를 통해 우리가 발견한 것처럼 대중이 정말로 알아야 할 정보라고 생각합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1425.0,
+   "en": "and I was really struck when we got these results when I was back out there walking the streets talking to people I've done a lot of stories in the second Trump administration",
+   "ko": "결과가 나오고 다시 그곳으로 가서 거리를 걸으며 사람들과 대화할 때 정말 큰 충격을 받았습니다. 저는 트럼프 2기 행정부에서 많은 기사를 썼습니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1435.1,
+   "en": "a lot of things about the enrichment of the Trump family and members of his cabinet getting richer But I really actually think this is one of the most important bits of reporting that I've done in the two years since Trump returned.",
+   "ko": "트럼프 가족의 재산 증식과 내각 구성원들이 더 부유해지는 것에 대한 많은 기사들이었죠. 하지만 트럼프 복귀 후 2년 동안 제가 한 취재 중 이것이 가장 중요한 것 중 하나라고 생각합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1447.1,
+   "en": "The implications for this community in Port Neches. This is really big and this matters.",
+   "ko": "포트 네치스의 이 지역 사회에 미칠 영향들. 이것은 정말 중대하고 중요한 문제입니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1452.7,
+   "en": "And we get so distracted with the kind of stuff that's happening in Washington every week that these kinds of things are happening behind the scenes.",
+   "ko": "우리는 매주 워싱턴에서 일어나는 일들에 너무 정신이 팔려 배후에서 이런 일들이 벌어지고 있다는 사실을 놓치곤 합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1458.9,
+   "en": "And it's important to bring attention to them as well.",
+   "ko": "이런 일들에도 관심을 기울이는 것이 중요합니다.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1464.2,
+   "en": "Eric Lipton, thank you so much.",
+   "ko": "에릭 립튼 씨, 정말 감사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1466.5,
+   "en": "Thank you for having me, Rachel.",
+   "ko": "초대해 주셔서 감사합니다, 레이첼.",
+   "speaker": "Eric Lipton"
+  },
+  {
+   "start": 1474.6,
+   "en": "We'll be right back.",
+   "ko": "잠시 후에 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1475.4,
+   "en": "Hey, it's Tanya Stotensky from New York Times Cooking, and I'm in the kitchen making a few of my favorite weeknight recipes.",
+   "ko": "안녕하세요, 뉴욕 타임즈 쿠킹의 타냐 스토텐스키입니다. 지금 부엌에서 제가 좋아하는 평일 저녁 레시피 몇 가지를 만들고 있어요.",
+   "speaker": "Tanya Stotensky",
+   "ad": true
+  },
+  {
+   "start": 1483.1,
+   "en": "Let's start with Alexa Weibel's Creamy Spicy Tomato Beans and Greens. This is probably one of the most delicious ways to glow up two cans of beans from your pantry.",
+   "ko": "알렉사 와이벨의 '크리미 스파이시 토마토 빈즈 앤 그린즈'부터 시작해 보죠. 팬트리에 있는 콩 통조림 두 개를 가장 맛있게 변신시킬 수 있는 방법 중 하나일 거예요.",
+   "speaker": "Tanya Stotensky",
+   "ad": true
+  },
+  {
+   "start": 1491.3,
+   "en": "You need really only one or two fresh ingredients. Our onions are looking good, so now it is time to add our sun-dried tomatoes, and we're about five minutes away from dinner.",
+   "ko": "신선한 재료는 한두 가지만 있으면 됩니다. 양파가 잘 익었으니 이제 선드라이 토마토를 넣을 차례네요. 저녁 식사까지 약 5분 남았습니다.",
+   "speaker": "Tanya Stotensky",
+   "ad": true
+  },
+  {
+   "start": 1501.4,
+   "en": "New York Times Cooking has you covered with recipes you actually want to make from people you can trust. So come cut with us at nytcooking.com.",
+   "ko": "뉴욕 타임즈 쿠킹은 신뢰할 수 있는 사람들이 만든, 여러분이 정말 만들고 싶어 할 레시피들을 제공합니다. nytcooking.com에서 저희와 함께 요리해 보세요.",
+   "speaker": "Tanya Stotensky",
+   "ad": true
+  },
+  {
+   "start": 1510.5,
+   "en": "Here's what else you need to know today. President Putin, you choose to start this war.",
+   "ko": "오늘 알아야 할 다른 소식들입니다. 푸틴 대통령님, 당신은 이 전쟁을 시작하기로 선택했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1516.7,
+   "en": "We listened and you explained why you started this war. So you can end it any day. Why not today?",
+   "ko": "우리는 당신이 왜 이 전쟁을 시작했는지 설명을 들었습니다. 그러니 당신은 언제든 전쟁을 끝낼 수 있습니다. 오늘 끝내는 건 어떨까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1525.5,
+   "en": "European leaders strongly criticized Russian President Vladimir Putin at the start of the annual G20 summit, calling on him to end the war in Ukraine.",
+   "ko": "유럽 지도자들은 연례 G20 정상회의 시작과 함께 러시아의 블라디미르 푸틴 대통령을 강력히 비판하며 우크라이나 전쟁을 종식할 것을 촉구했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1533.9,
+   "en": "even as President Trump, the meeting's host, almost excluded Ukraine from the gathering.",
+   "ko": "회의 주최자인 트럼프 대통령이 회의에서 우크라이나를 거의 배제했음에도 불구하고 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1539.7,
+   "en": "The leaders of Britain, France, Italy, and the EU each called on Putin to end the war in their opening remarks.",
+   "ko": "영국, 프랑스, 이탈리아 및 EU의 지도자들은 각자 개회사에서 푸틴에게 전쟁을 끝낼 것을 촉구했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1546.5,
+   "en": "There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin.",
+   "ko": "지금 살상을 끝내고 영구적인 휴전을 가져올 수 있는 사람은 단 한 명, 바로 푸틴 대통령입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1554.7,
+   "en": "While Putin spoke by video to make the case for both the war and an end to Russia's economic isolation.",
+   "ko": "한편 푸틴은 화상을 통해 전쟁의 정당성과 러시아의 경제적 고립 종식을 주장했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1560.9,
+   "en": "Very often we hear condemnation of allegedly an illegal invasion of Russian troops into Ukraine. I would like to point out that it's not an invasion of Russian troops.",
+   "ko": "우리는 소위 러시아군의 우크라이나 불법 침공에 대한 비난을 매우 자주 듣습니다. 저는 그것이 러시아군의 침공이 아니라는 점을 분명히 하고 싶습니다.",
+   "speaker": "Vladimir Putin"
+  },
+  {
+   "start": 1574.1,
+   "en": "Putin had not addressed the G20 summit since 2023.",
+   "ko": "푸틴은 2023년 이후 G20 정상회의에서 연설한 적이 없었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1579.3,
+   "en": "And a Brooklyn judge ruled on Monday that a 17-year-old charged in the fatal subway beating of Jackie Leong, a Chinese immigrant, should stand trial as an adult.",
+   "ko": "그리고 브루클린의 한 판사는 월요일, 중국인 이민자 재키 렁을 지하철에서 때려 숨지게 한 혐의로 기소된 17세 소년이 성인으로서 재판을 받아야 한다고 판결했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1589.6,
+   "en": "in a case that ignited a national debate over juvenile crime and revived safety fears among many Asian Americans.",
+   "ko": "이 사건은 청소년 범죄에 대한 전국적인 논쟁을 불러일으켰고 많은 아시아계 미국인들 사이에서 안전에 대한 공포를 다시 불러일으켰습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1598.7,
+   "en": "The judge said the teenager, Nizaya Gettis, who pleaded not guilty on Monday, could not be tried in family court,",
+   "ko": "판사는 월요일에 무죄를 주장한 십대 청소년 니자야 게티스가 가정법원에서 재판을 받을 수 없다고 말했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1606.2,
+   "en": "where he would face significantly less time and detention if the judge found he committed the offenses.",
+   "ko": "가정법원에서는 판사가 유죄를 인정하더라도 훨씬 적은 구금 기간에 처해질 수 있기 때문입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1613.7,
+   "en": "Today's episode was produced by Caitlin O'Keefe and Rochelle Bonja, was helped from Jack D'Isidoro and Michael Simon Johnson.",
+   "ko": "오늘 에피소드는 케이틀린 오키프와 로셸 본자가 제작했으며, 잭 디시도로와 마이클 사이먼 존슨의 도움을 받았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1620.4,
+   "en": "It was edited by Annie Minoff, was helped from Michael Benoist, contains music by Elisheba Ittoop, Diane Wong, and Marian Lozano, who was engineered by Chris Wood, and our theme music is by Wonderly.",
+   "ko": "애니 미노프가 편집하고 마이클 브누아가 도왔으며, 엘리셰바 이투프, 다이앤 웡, 마리안 로자노의 음악이 포함되었습니다. 엔지니어링은 크리스 우드가 맡았고, 주제곡은 원덜리의 곡입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1637.8,
+   "en": "That's it for the Daily. I'm Rachel Abrams. See you tomorrow.",
+   "ko": "오늘 더 데일리는 여기까지입니다. 저는 레이첼 에이브럼스였습니다. 내일 뵙겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1647.9,
+   "en": "For years, New York City was home to one of the country's best-known thoroughbred racetracks, Aqueduct.",
+   "ko": "수년 동안 뉴욕시는 미국에서 가장 잘 알려진 서러브레드 경마장 중 하나인 애퀴덕트의 본거지였습니다.",
+   "speaker": "Sarah Koenig",
+   "ad": true
+  },
+  {
+   "start": 1653.7,
+   "en": "And as a kid, I spent many a Saturday at Aqueduct out with my dad, sometimes, but grudgingly. Earlier this year, I saw Aqueduct was gonna close for good.",
+   "ko": "어릴 적 저는 토요일이면 아버지와 함께 애퀴덕트에서 시간을 보내곤 했습니다. 가끔은 마지못해 따라갔지만요. 올해 초, 저는 애퀴덕트가 영구적으로 폐쇄될 것이라는 소식을 들었습니다.",
+   "speaker": "Sarah Koenig",
+   "ad": true
+  },
+  {
+   "start": 1662.1,
+   "en": "So I went back to do a story about it, and I brought my brother, John along. It's like Chernobyl after the after the accident.",
+   "ko": "그래서 그곳에 대한 이야기를 취재하기 위해 다시 찾아갔고, 제 동생 존도 데려갔습니다. 사고 후의 체르노빌 같더군요.",
+   "speaker": "Sarah Koenig",
+   "ad": true
+  },
+  {
+   "start": 1669.6,
+   "en": "The smart money said, I wasn't gonna have strong feelings about this track's demise. That's this week on Metro with me, Sarah Koenig. Listen, wherever you get your podcasts.",
+   "ko": "전문가들은 제가 이 트랙의 종말에 대해 큰 감흥이 없을 거라고 말했죠. 이번 주 '메트로'에서 저 사라 쾨니히와 함께 확인해 보세요. 팟캐스트를 듣는 어디에서나 들으실 수 있습니다.",
+   "speaker": "Sarah Koenig",
+   "ad": true
+  }
+ ]
+}
