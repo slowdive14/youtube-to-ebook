@@ -1,0 +1,2101 @@
+{
+ "id": "pod-e0058350bb57",
+ "title": "400 years of sweetness",
+ "show": "Throughline",
+ "channel": "NPR",
+ "videoUrl": "",
+ "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/e0c371c4-00c7-4a68-8f1f-dafaef288d38/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=e0c371c4-00c7-4a68-8f1f-dafaef288d38&feed=gvAZ3nqF&t=podcast&e=nx-s1-6080189&p=510333&d=3138&size=50217882",
+ "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1847x1847+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2F41%2F5fa0f6284c90b2c2f57b39e0d626%2F741e601c-144b-4817-99fc-f98ba99e73cd.jpeg",
+ "duration": 3435,
+ "releaseDate": "2026-12-17T08:05:01.000Z",
+ "addedAt": "2026-12-17",
+ "segments": [
+  {
+   "start": 0.2,
+   "en": "This week on Machine Gods, a tech news roundup we call Pantor as Box.",
+   "ko": "이번 주 '머신 가즈'에서는 '판토르의 상자'라 불리는 테크 뉴스 요약을 전해드립니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 4.9,
+   "en": "We're making edible batteries. I need to deliver a PSA to not eat batteries.",
+   "ko": "우리는 먹을 수 있는 배터리를 만들고 있습니다. 배터리를 먹지 말라는 공익 광고를 해야겠네요.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 9.2,
+   "en": "Unless there are these ones. No, I'm not even sure if you want to eat these batteries.",
+   "ko": "이 배터리가 아니라면 말이죠. 아니, 사실 여러분이 이 배터리를 먹고 싶어 할지도 모르겠네요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 12.8,
+   "en": "I want to see the tests. As the FDA weighed in on this, the latest surprises unleashed by the tech industry on Machine Gods from NPR.",
+   "ko": "테스트 결과를 보고 싶군요. FDA가 의견을 제시한 가운데, NPR의 '머신 가즈'에서 테크 산업이 선보인 최신 소식들을 전합니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 24.7,
+   "en": "We are in the thick of the holiday season, which, if you're like me, means an abundance of sweets.",
+   "ko": "우리는 지금 연말 연시의 한복판에 있습니다. 저와 비슷하시다면, 이는 단것이 넘쳐난다는 뜻이기도 하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 30.2,
+   "en": "sweets, shortbread, gingerbread, sugar cookies, cakes and pies, mounds of chocolate, seemingly everywhere. Plus, all those sugary festive drinks.",
+   "ko": "사탕, 쇼트브레드, 진저브레드, 설탕 쿠키, 케이크와 파이, 산더미 같은 초콜릿이 어디에나 있는 것 같습니다. 설탕 가득한 축제 음료들도 마찬가지고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 40.5,
+   "en": "It is a lot of sugary. And we thought a perfect chance to revisit this history of how sweetness took over the American diet. Enjoy.",
+   "ko": "설탕이 정말 많죠. 그래서 우리는 달콤함이 어떻게 미국인의 식단을 장악했는지 그 역사를 다시 살펴볼 완벽한 기회라고 생각했습니다. 즐겁게 들어주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 57.3,
+   "en": "Eight times in my life I've run into grass waste. This is Richard Manning, talking to us from Montana.",
+   "ko": "살면서 8번이나 풀 쓰레기를 마주쳤습니다. 몬태나에서 우리와 이야기 나누고 있는 리처드 매닝입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 64.9,
+   "en": "He's a journalist. He's also the author of Against the Grain, How Agriculture Has High Jack Civilization.",
+   "ko": "그는 기자입니다. 또한 '곡물에 반대하며: 농업은 어떻게 문명을 하이재킹했는가'의 저자이기도 하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 72.4,
+   "en": "And back in 1996, he was working on a book about the business of agriculture.",
+   "ko": "그리고 1996년 당시, 그는 농업 비즈니스에 관한 책을 집필 중이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 78.0,
+   "en": "In the process of reporting that book, he decided he needed to go to the mecca of America's corn industry to meet its king.",
+   "ko": "그 책을 취재하는 과정에서, 그는 미국 옥수수 산업의 메카로 가서 그 왕을 만나야겠다고 결심했습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 86.6,
+   "en": "So I got on the train in Montana and rode the Empire Builder.",
+   "ko": "그래서 저는 몬태나에서 기차를 타고 '엠파이어 빌더' 노선을 이용했습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 90.5,
+   "en": "A train that took him east all the way through North Dakota, Minnesota, Wisconsin, and eventually to a little town called Decatur.",
+   "ko": "그 기차는 노스다코타, 미네소타, 위스콘신을 거쳐 동쪽으로 달려 마침내 디케이터라는 작은 마을에 도착했습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 98.5,
+   "en": "Decatur. Decatur, Illinois, which was ground zero, ADM's headquarters.",
+   "ko": "디케이터요. 일리노이주 디케이터는 ADM 본사가 있는 핵심 본거지였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 105.2,
+   "en": "ADM stands for Archer Daniels Midland. They were one of the biggest farming businesses in the U.S. at that time, and Richard was hunting for an interview with their CEO.",
+   "ko": "ADM은 '아처 대니얼스 미들랜드'의 약자입니다. 당시 미국에서 가장 큰 농업 기업 중 하나였고, 리처드는 그들의 CEO와 인터뷰하기 위해 공을 들이고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 116.0,
+   "en": "So he gets off the train, checked into the motel, and put in the call.",
+   "ko": "그래서 그는 기차에서 내려 모텔에 짐을 풀고 전화를 걸었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 120.0,
+   "en": "I said, hey, I want to talk to Dwayne Andreas. I got a secretary.",
+   "ko": "드웨인 안드레아스와 이야기하고 싶다고 말했죠. 비서가 전화를 받더군요.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 124.6,
+   "en": "You may have never heard of him, but in the 1970s, Dwayne Andreas was one of the biggest names in the US.",
+   "ko": "들어본 적 없으실 수도 있지만, 1970년대에 드웨인 안드레아스는 미국에서 가장 유명한 인물 중 하나였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 131.0,
+   "en": "He was a politically connected CEO of one of the country's biggest companies. He was friends with American presidents and world leaders, and he rarely did interviews.",
+   "ko": "그는 미국 최대 기업 중 하나의 CEO로서 정치권과 밀접하게 연결되어 있었습니다. 미국 대통령들과 세계 지도자들의 친구였으며, 인터뷰는 거의 하지 않았죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 141.5,
+   "en": "He was mysterious and probably wanted to keep it that way. You know, you didn't have to talk.",
+   "ko": "그는 신비주의였고 아마 계속 그렇게 남길 원했을 겁니다. 굳이 말을 할 필요가 없었으니까요.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 146.6,
+   "en": "He had a PR department. They were doing those wonderful ads, and that's all he wanted people to see. He didn't want the curtain, but there's no reason he'd talk to me. None.",
+   "ko": "홍보 부서가 있었고, 그들은 훌륭한 광고들을 만들었죠. 그게 그가 사람들에게 보여주고 싶어 한 전부였습니다. 장막을 걷고 싶어 하지 않았고, 저와 대화할 이유도 전혀 없었습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 155.3,
+   "en": "So Richard goes out to get some dinner, and honestly, at this point, he thinks he has zero chance of getting a call back.",
+   "ko": "그래서 리처드는 저녁을 먹으러 나갔고, 솔직히 이 시점에서 그는 다시 전화를 받을 가능성이 전혀 없다고 생각했습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 162.1,
+   "en": "I had almost no hope of meeting Duane Andres. Got back to my maternal room, and there's a phone message.",
+   "ko": "드웨인 안드레아스를 만날 희망이 거의 없었습니다. 방으로 돌아왔더니 전화 메시지가 와 있더군요.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 173.5,
+   "en": "This is a message for Richard Manning. Please call back to Archer Daniel Midland at 2-1-7.",
+   "ko": "리처드 매닝 씨를 위한 메시지입니다. 217번으로 아처 대니얼스 미들랜드에 다시 전화해 주십시오.",
+   "speaker": "Host"
+  },
+  {
+   "start": 181.2,
+   "en": "There's no recording, but here's how he remembers it. Call back the number. Hey man, I said, this is Richard Manning returning this.",
+   "ko": "녹음된 건 없지만, 그는 이렇게 기억합니다. 그 번호로 전화를 걸었죠. '이봐요, 리처드 매닝입니다. 전화 주셔서 다시 걸었습니다'라고요.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 189.4,
+   "en": "You call and got a secretary of course and said just a moment. Richard thought he was just going to get a spokesperson.",
+   "ko": "전화를 걸면 당연히 비서가 연결되었고, 잠시만 기다려 달라고 했죠. 리처드는 그저 대변인과 연결될 거라고 생각했습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 197.2,
+   "en": "And if he was lucky, maybe he would get Martin Andreas, the brother of Duane Andreas, who would then offer no comment and then Richard would hang up and do another night or two in before heading back to Montana.",
+   "ko": "운이 좋으면 드웨인 안드레아스의 형제인 마틴 안드레아스와 연결되어 '노 코멘트'라는 말을 듣고, 몬태나로 돌아가기 전 하룻밤 정도 더 묵고 끝날 거라 생각했죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 211.3,
+   "en": "But then... A few seconds later, voice comes on the line. Hello? It's kind of gruff voices.",
+   "ko": "그런데... 몇 초 후, 수화기 너머로 목소리가 들렸습니다. '여보세요?' 약간 거친 목소리였죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 218.1,
+   "en": "Manning, this is Andreas. No, Mark Andreas, thank you. No, this is Dwayne Andreas.",
+   "ko": "'매닝, 안드레아스입니다.' 아니, '마크 안드레아스 씨, 감사합니다.' '아뇨, 드웨인 안드레아스입니다.'",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 226.2,
+   "en": "You'd buy a no expectation of that being the voice on the other side of the phone given how elusive he was. I was floored. I was absolutely floored.",
+   "ko": "그가 얼마나 신비주의였는지를 생각하면 그 목소리가 전화기 너머에서 들릴 거라고는 전혀 예상하지 못했습니다. 정말 깜짝 놀랐습니다. 완전히요.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 233.9,
+   "en": "Richard had just gotten an invite from Dwayne Andreas himself to come visit the ADM offices.",
+   "ko": "리처드는 방금 드웨인 안드레아스 본인으로부터 ADM 사무실을 방문해 달라는 초대를 받았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 239.3,
+   "en": "So he gets in his car and drives there and sees a regular old office building. Look kind of like 1950s Soviet walk architecture.",
+   "ko": "그래서 차를 타고 그곳으로 달려갔는데, 평범하고 오래된 사무실 건물이 보이더군요. 마치 1950년대 소련의 건물 같은 느낌이었습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 250.6,
+   "en": "When he walks in, it doesn't get any flashier. But right away he notices something.",
+   "ko": "안으로 들어갔을 때도 특별히 화려하지 않았습니다. 하지만 즉시 무언가를 발견했죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 256.5,
+   "en": "There was at the front door, I think, to statue a Ronald Reagan. The company was also fond of quoting John F. Kennedy in its public materials.",
+   "ko": "정문에 로널드 레이건 동상이 있었던 것 같아요. 그 회사는 또한 홍보 자료에 존 F. 케네디의 말을 인용하는 것을 좋아했습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 265.2,
+   "en": "You know, ask not what your country can do for you. Andres worked with politicians from both sides of the aisle as long as it benefited ADM.",
+   "ko": "'국가가 당신을 위해 무엇을 할 수 있는지 묻지 마십시오' 같은 말이죠. 안드레아스는 ADM에 이득이 된다면 여야를 가리지 않고 정치인들과 협력했습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 274.2,
+   "en": "And then there was his appearance. Nothing spectacular. He was ordinarily dressed like a Lutheran minister with a, I think, a blazer or something.",
+   "ko": "그의 외모도 특별할 게 없었습니다. 평범하게 루터교 목사처럼 블레이저 같은 것을 입고 있었죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 284.6,
+   "en": "Hey, remind me of an Irish bartender in some ways. But when Andres started talking, Richard saw the businessman come out.",
+   "ko": "어떤 면에서는 아일랜드 바텐더를 떠올리게 하더군요. 하지만 안드레아스가 입을 열자, 리처드는 그의 사업가적인 면모를 보았습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 294.7,
+   "en": "very blunt, very direct, and kind of ponacious, right out front. And right away, this is the kind of source I like.",
+   "ko": "매우 무뚝뚝하고 직설적이었으며, 상당히 공격적이었습니다. 전 바로 제가 좋아하는 유형의 취재원이라는 걸 알았죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 303.1,
+   "en": "Because I don't care if I disagree with anything he says. It's not the point. The point is he's going to be blunt with me.",
+   "ko": "그의 말에 동의하지 않더라도 상관없었기 때문입니다. 그게 중요한 게 아니니까요. 중요한 건 그가 나에게 솔직하게 말할 거라는 점이었습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 308.8,
+   "en": "It wasn't like frisking a seal. Frisking a seal. He didn't beat around the bush in the slightest in the interview.",
+   "ko": "비협조적인 사람을 상대하는 것 같지 않았습니다. 그는 인터뷰 내내 조금도 말을 돌리지 않았습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 317.2,
+   "en": "Richard couldn't believe that he was sitting there jotting down notes while Dwayne Andreas spoke openly and bluntly about the business of agriculture and politics.",
+   "ko": "리처드는 드웨인 안드레아스가 농업 비즈니스와 정치에 대해 탁 터놓고 무뚝뚝하게 이야기하는 동안 자신이 앉아서 메모를 하고 있다는 사실이 믿기지 않았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 326.5,
+   "en": "Because as Richard told us, Andreas was the one guy. He was at the very pinnacle.",
+   "ko": "리처드가 말했듯 안드레아스는 바로 그 한 사람이었기 때문입니다. 그는 정점에 서 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 333.9,
+   "en": "He was the top person, one person at the top of the pyramid of industrial agriculture.",
+   "ko": "그는 산업화된 농업이라는 피라미드 꼭대기에 있는 단 한 명의 최고 정점이었습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 339.2,
+   "en": "So I could look at this whole system that was on the ground through the entire midsection of the country.",
+   "ko": "그래서 저는 이 나라의 중부 전체에 걸쳐 현장에 퍼져 있는 이 시스템 전체를 조망할 수 있었습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 344.8,
+   "en": "And if you trace it up through the farmer, the guy the farmer sells to, who mills, who goes on up level on level, You get Dwayne Andreas.",
+   "ko": "농부로부터 시작해 그 농부가 파는 사람, 제분업자, 그리고 계속해서 단계를 올라가다 보면 결국 드웨인 안드레아스를 만나게 됩니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 354.4,
+   "en": "Richard spent hours there with Dwayne, just chatting it up. When we were talking about free market, he says lots of nonsense.",
+   "ko": "리처드는 그곳에서 드웨인과 수다를 떨며 몇 시간을 보냈습니다. 우리가 자유 시장에 대해 이야기할 때 그는 말도 안 되는 소리라고 했죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 362.4,
+   "en": "There's no such thing as free market and agriculture. No free market in agriculture.",
+   "ko": "농업에서 자유 시장 같은 건 없다는 겁니다. 농업에는 자유 시장이 없다고요.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 371.9,
+   "en": "Dwayne Andreas used that philosophy to make ADM a multi-billion dollar corporation.",
+   "ko": "드웨인 안드레아스는 그 철학을 이용해 ADM을 수십억 달러 규모의 기업으로 만들었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 377.7,
+   "en": "And this didn't just come through selling corn to make popcorn or corn on the cob.",
+   "ko": "그리고 이것은 단순히 팝콘용 옥수수나 옥수수 대를 팔아서 얻은 것이 아니었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 381.2,
+   "en": "up, he helped devise a scheme to make corn into sugar, a plan that would earn ADM billions and change the way everyone eats around the world.",
+   "ko": "나아가 그는 옥수수를 설탕으로 만드는 계획을 고안하는 데 도움을 주었고, 이 계획은 ADM에 수십억 달러를 벌어다 주었으며 전 세계 사람들의 식습관을 바꾸어 놓았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 391.8,
+   "en": "But Dwayne Andreas wasn't reinventing the wheel. He was the next step in a 400 year process that took sugar from a rare delicacy for the wealthy to a part of our everyday lives, our culture and our bodies,",
+   "ko": "하지만 드웨인 안드레아스가 완전히 새로운 것을 만든 건 아니었습니다. 그는 부유층을 위한 희귀한 별미였던 설탕이 우리 일상, 문화 그리고 우리 몸의 일부가 되기까지의 400년 과정에서 다음 단계였을 뿐입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 406.0,
+   "en": "a process that began began on the brutal sugar plantations of Haiti and was eventually marketed to everyone, confronting us all with an impossible moral dilemma.",
+   "ko": "아이티의 잔인한 설탕 농장에서 시작되어 결국 모든 사람에게 마케팅되었으며, 우리 모두에게 불가능한 도덕적 딜레마를 안겨준 그 과정 말입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 418.6,
+   "en": "In this episode of Throughline from NPR, we're going to jump through time and space to visit the people who've schemed and those who've suffered to bring us sweetness.",
+   "ko": "NPR의 스루라인 이번 에피소드에서는 시공간을 뛰어넘어, 우리에게 달콤함을 가져다주기 위해 계획을 세운 사람들과 고통받은 사람들을 만나보려 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 430.4,
+   "en": "This is Irene calling from Everett, Washington.",
+   "ko": "워싱턴주 에버렛에서 전화하는 아이린입니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 451.9,
+   "en": "I just spent the last couple of months listening to every episode of this podcast and honestly, I'm not sure what I'm going to do with all of the time that I have and I'm really sad about it.",
+   "ko": "지난 몇 달 동안 이 팟캐스트의 모든 에피소드를 들었는데요, 솔직히 이제 남는 시간에 뭘 해야 할지 모르겠어서 정말 슬퍼요.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 461.9,
+   "en": "You're listening to Trueline from NPR. This message comes from the Dateline Original podcast, The Jeweler.",
+   "ko": "여러분은 NPR의 스루라인을 듣고 계십니다. 이 메시지는 데이트라인 오리지널 팟캐스트 '더 주얼러'에서 전해드립니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 468.7,
+   "en": "A South Carolina Jeweler's wife dies, sparking a decade-long mystery. Keith Morrison takes listeners inside the search for answers. Search The Jeweler to follow now.",
+   "ko": "사우스캐롤라이나의 한 보석상의 아내가 사망하며 10년 넘게 이어지는 미스터리가 시작됩니다. 키스 모리슨이 답변을 찾는 과정을 들려드립니다. 지금 바로 '더 주얼러'를 검색해 팔로우하세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 478.8,
+   "en": "Headlines designed to mislead deepbakes, errors that never get corrected. in a noisy world, NPR is your reality check, where you tune in to tune out the chaos.",
+   "ko": "오해를 불러일으키는 헤드라인, 딥페이크, 절대 수정되지 않는 오류들. 시끄러운 세상 속에서 NPR은 여러분의 현실 확인 수단이 되어 혼란에서 벗어나게 해줍니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 491.5,
+   "en": "Support the network that keeps your community connected and informed. Visit donate.npr.org and thank you.",
+   "ko": "여러분의 커뮤니티가 연결되고 정보를 얻을 수 있게 해주는 네트워크를 지원해 주세요. donate.npr.org를 방문해 주세요. 감사합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 500.5,
+   "en": "This week I'm here and now anytime. Batteries, the size of shipping containers are backing up the grid.",
+   "ko": "이번 주 '히어 앤 나우 애니타임'입니다. 컨테이너 크기의 배터리들이 전력망을 지원하고 있습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 506.5,
+   "en": "And networks of smaller backyard batteries are helping too. We can push that button, tell the batteries to dispatch and to take these homes loads off of the grid.",
+   "ko": "그리고 뒷마당의 작은 배터리 네트워크도 도움을 주고 있죠. 버튼만 누르면 배터리가 가동되어 이 집들의 부하를 전력망에서 분리할 수 있습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 515.9,
+   "en": "America's battery boom. That's this week I'm hearing now anytime. Listen on the NPR app or anywhere you listen to podcasts.",
+   "ko": "미국의 배터리 붐. 이번 주 '히어 앤 나우 애니타임'에서 다룹니다. NPR 앱이나 팟캐스트를 듣는 곳 어디에서나 들어보세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 524.2,
+   "en": "This is Dave Davies from Fresh Air. I interviewed a former FBI agent about the six months he spent interrogating Saddam Hussein.",
+   "ko": "'프레시 에어'의 데이브 데이비스입니다. 사담 후세인을 심문하며 보낸 6개월에 대해 전직 FBI 요원을 인터뷰했습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 532.4,
+   "en": "The details he shares are astonishing. Like how the Iraqi dictator was afraid of flying, or how he held Saddam's IV bag while he got sick.",
+   "ko": "그가 공유한 세부 사항은 놀랍습니다. 이라크 독재자가 비행을 무서워했다거나, 그가 아플 때 사담의 링거 백을 들어주었던 일 같은 것들 말이죠.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 540.3,
+   "en": "At that moment I was thinking I do not get paid enough for this. Listen on the NPR app or wherever you listen to Fresh Air.",
+   "ko": "그 순간 '내가 이 짓을 하려고 이 월급을 받나' 하는 생각이 들었죠. NPR 앱이나 '프레시 에어'를 듣는 곳 어디에서나 들어보세요.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 548.7,
+   "en": "Part 1. The Circular Trade. Okay. Okay. Okay. Let's do this.",
+   "ko": "제1부. 순환 무역. 좋습니다, 시작하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 564.3,
+   "en": "Okay, so I'm in the parking lot of Winco Foods in Shoreline, Washington, which is just a little bit north of where I live.",
+   "ko": "자, 저는 지금 워싱턴주 쇼어라인에 있는 윈코 푸드 주차장에 있습니다. 제가 사는 곳에서 조금 북쪽이죠.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 573.0,
+   "en": "This is Anya Steinberg. She's a producer here at Through Line and we recently sent her on a mission to the grocery store.",
+   "ko": "이분은 아냐 스타인버그입니다. 스루라인의 프로듀서인데, 최근에 식료품점으로 미션을 보냈습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 583.0,
+   "en": "Okay, so what we're doing right now is I'm gonna take you guys grocery shopping with me and basically just a normal grocery trip, but I'm gonna see like how much sugar I would buy in a week's worth of groceries.",
+   "ko": "좋아요, 지금 우리가 하려는 건 여러분을 저와 함께 장보기에 데려가는 거예요. 기본적으로 평범한 장보기지만, 일주일 치 식료품에 설탕이 얼마나 들어있는지 보려고 합니다.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 596.9,
+   "en": "Yeah, that's right. Anya is going on some really wonka-type journey into the deep abyss of American sugar shopping.",
+   "ko": "맞습니다. 아냐는 미국 설탕 쇼핑의 깊은 심연으로 향하는, 정말 윌리 윙카 같은 여정을 떠납니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 605.3,
+   "en": "And the best part of this will be that I look like an idiot walking around the store talking to myself.",
+   "ko": "이 일의 백미는 제가 가게를 돌아다니며 혼잣말을 하는 바보처럼 보일 거라는 점이죠.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 612.2,
+   "en": "Well, not totally to herself. She's got a few of her roommates, Nelly and Sierra, who you'll hear in the background with her.",
+   "ko": "뭐, 완전히 혼자는 아닙니다. 룸메이트인 넬리와 시에라가 함께 있는데, 배경음으로 그들의 목소리가 들릴 거예요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 620.1,
+   "en": "Okay, so here's the mission exactly. They had to check the nutritional label of everything they throw in their cart.",
+   "ko": "좋아요, 미션은 정확히 이렇습니다. 카트에 담는 모든 물건의 영양 성분 표시를 확인해야 해요.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 626.7,
+   "en": "And then at the end basically tally up the total grams of sugar in the food they bought. Simple. So they started with the produce.",
+   "ko": "그러고 나서 마지막에 구매한 식품의 총 설탕 함량을 합산하는 거죠. 간단해요. 그래서 농산물 코너부터 시작했습니다.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 635.1,
+   "en": "Bananas. They're for smoothies. Do you want a lemon? Oh yeah. Okay. I don't know. You can have even more than one. Daughter? I don't know.",
+   "ko": "바나나. 스무디용이에요. 레몬 원해? 어, 그래. 좋아. 모르겠네. 한 개보다 더 가져도 돼. 딸? 모르겠어.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 645.6,
+   "en": "But then they went to the other aisles of the store. The place where all the processed foods are the bread sweet cereals drinks and this is where it got interesting",
+   "ko": "하지만 그러고 나서 그들은 다른 통로로 이동했습니다. 가공식품, 빵, 달콤한 시리얼, 음료가 있는 곳인데, 여기서부터 흥미로워졌습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 663.1,
+   "en": "I'm saying the sauces that I like no I'm sad I used to have a Reese's Puffs addiction I'm gonna eat some bread. That's a lot.",
+   "ko": "내가 좋아하는 소스들인데 안 돼, 슬프네요. 예전에 리세스 퍼프 중독이었거든요. 빵 좀 먹을 거예요. 양이 많네요.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 671.8,
+   "en": "This one has five. Oh my god. I'm Graham. I'm Wasabi peas, sugar in the bulk section. Honey, mustard, barbecue chips. Sugar.",
+   "ko": "이건 5그램이야. 세상에. 난 그레이엄이야. 와사비 완두콩, 벌크 섹션에도 설탕이 있네. 허니 머스터드, 바비큐 칩. 설탕.",
+   "speaker": "Sierra"
+  },
+  {
+   "start": 686.2,
+   "en": "Okay, this ice cream has about as much sugar in one serving as the yogurt does. No way. And this is. Holy shit. Who knew?",
+   "ko": "좋아요, 이 아이스크림 1회 제공량에는 요거트만큼의 설탕이 들어있어요. 말도 안 돼. 그리고 이건... 세상에, 누가 알았겠어요?",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 696.4,
+   "en": "Might as well just eat ice cream with granola instead of me. Why do I even try to be healthy? And when they were done, they went to the checkout, they added up all the sugar.",
+   "ko": "나 대신 그래놀라 얹은 아이스크림이나 먹는 게 낫겠어요. 왜 건강해지려고 노력하는 걸까요? 다 끝난 후 계산대로 가서 설탕 함량을 모두 더해봤습니다.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 707.1,
+   "en": "Mac and cheese, 4 grams of sugar, hot dog buns, 3 grams of sugar, tomato ketchup, 4 grams of sugar in a tablespoon.",
+   "ko": "맥앤치즈 설탕 4그램, 핫도그 번 설탕 3그램, 토마토 케첩 한 큰술에 설탕 4그램.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 715.8,
+   "en": "Nature Valley granola bars, 11 honey nut Cheerios, and this was the result. We bought 1,434 grams of sugar total, and that's the week's worth of groceries.",
+   "ko": "네이처 밸리 그래놀라 바 11그램, 허니 너트 치리오스. 결과는 이랬습니다. 총 1,434그램의 설탕을 샀고, 이게 일주일 치 식료품 분량입니다.",
+   "speaker": "Anya Steinberg"
+  },
+  {
+   "start": 730.0,
+   "en": "For Anya and her roommates, this works out to about 71 grams of sugar per person per day.",
+   "ko": "아냐와 그녀의 룸메이트들에게 이는 1인당 하루 약 71그램의 설탕을 섭취하는 셈입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 737.5,
+   "en": "That's about the average for most Americans. But it's also nearly triple the number the American Heart Association recommends.",
+   "ko": "이건 대부분의 미국인 평균 수치입니다. 하지만 미국 심장 협회가 권장하는 양의 거의 세 배에 달하는 수치이기도 하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 757.9,
+   "en": "Sugar hasn't always been in everything. In fact, for most of human history, most people only really had a few options to sweeten food. Things like honey or dates.",
+   "ko": "설탕이 항상 모든 것에 들어있었던 건 아닙니다. 사실 인류 역사의 대부분 동안, 사람들은 음식을 달게 할 수 있는 선택지가 꿀이나 대추야자 같은 몇 가지뿐이었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 768.8,
+   "en": "But once sugar started spreading, it went fast. Sugar cane was first cultivated in New Guinea and Southeast Asia thousands of years ago.",
+   "ko": "하지만 설탕이 퍼지기 시작하자 속도는 빨랐습니다. 사탕수수는 수천 년 전 뉴기니와 동남아시아에서 처음 재배되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 780.4,
+   "en": "Then it made it to South Asia and the Middle East.",
+   "ko": "그 후 남아시아와 중동으로 전해졌습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 783.4,
+   "en": "And by the Middle Ages, in Baghdad, one of the biggest wealthiest cities in the world, there was a legit cookbook containing recipes that used sugar.",
+   "ko": "그리고 중세 시대, 세계에서 가장 크고 부유한 도시 중 하나였던 바그다드에는 설탕을 사용한 레시피가 담긴 정식 요리책이 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 792.9,
+   "en": "There's a saffron rice cream, actually, that sounds incredible. Eventually, sugar reached Europe and West Africa, but this was not for the average person. Sugar was for the rich.",
+   "ko": "사프란 라이스 크림도 있는데, 정말 맛있을 것 같네요. 결국 설탕은 유럽과 서아프리카에 도달했지만, 일반인을 위한 것은 아니었습니다. 설탕은 부자들의 전유물이었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 804.6,
+   "en": "A status symbol, very, very wealthy people's stuff. This is Elizabeth Abbott. I'm a writer and an historian.",
+   "ko": "부의 상징이었고, 아주 부유한 사람들만의 것이었죠. 엘리자베스 애벗입니다. 작가이자 역사학자입니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 811.7,
+   "en": "And she wrote a book called, Sugar, A Bittersweet History. Elizabeth says that sugar was used by rich people to flex, to show off their wealth.",
+   "ko": "그녀는 '설탕, 달콤 씁쓸한 역사'라는 책을 썼습니다. 엘리자베스는 부자들이 부를 과시하기 위해 설탕을 사용했다고 말합니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 820.9,
+   "en": "For example, you might have a feast and all the cutlery and all the dishes would be made out of sugar. And then when you were finished the food, you would eat the plate and eat the cutlery.",
+   "ko": "예를 들어 연회를 열면 모든 식기나 접시를 설탕으로 만들 수 있었습니다. 그러고 나서 음식을 다 먹으면 접시와 식기까지 먹어버리는 식이었죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 833.2,
+   "en": "You might have a life-size statue of an elephant or a forest or a castle made of sugar.",
+   "ko": "실물 크기의 코끼리나 숲, 혹은 성을 설탕으로 만들 수도 있었습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 839.7,
+   "en": "People were willing to pay anything for it, especially in Europe.",
+   "ko": "사람들은 그것을 위해 무엇이든 지불할 용의가 있었고, 특히 유럽에서 그랬습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 843.2,
+   "en": "They craved it and there was demand for it and that demand of course was welcomed and exploited by producers of sugar cane or would be producers of sugar cane.",
+   "ko": "그들은 설탕을 갈망했고 수요가 있었죠. 물론 그 수요는 사탕수수 생산자나 생산자가 되려는 사람들에게 환영받고 이용되었습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 859.0,
+   "en": "Sugar cane grows best in warm tropical climates so European traders needed to go to Africa or Asia to get it.",
+   "ko": "사탕수수는 따뜻한 열대 기후에서 가장 잘 자라기 때문에 유럽 상인들은 이를 얻기 위해 아프리카나 아시아로 가야 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 866.6,
+   "en": "In the 14 and 1500s Portuguese traders tried to establish their own sugar plantations on islands off the coast of West Africa.",
+   "ko": "1400년대와 1500년대에 포르투갈 상인들은 서아프리카 연안의 섬들에 자신들만의 설탕 농장을 세우려 노력했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 874.7,
+   "en": "And when the Europeans began to colonize the Americas, they brought their sugar plantations with them. And this triggered one of the darkest chapters in human history.",
+   "ko": "그리고 유럽인들이 아메리카 대륙을 식민지화하기 시작했을 때, 그들은 설탕 농장을 함께 가져왔습니다. 그리고 이것은 인류 역사상 가장 어두운 장 중 하나를 촉발했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 900.8,
+   "en": "It was the sugar plantations of Brazil and the Caribbean that really kick started the transatlantic slave trade.",
+   "ko": "대서양 노예 무역을 본격적으로 시작하게 만든 것은 바로 브라질과 카리브해의 설탕 농장이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 908.2,
+   "en": "Hundreds of thousands of enslaved Africans were brought to produce the sugar that would be sold to Europeans.",
+   "ko": "유럽인들에게 팔릴 설탕을 생산하기 위해 수십만 명의 아프리카 노예들이 끌려왔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 915.0,
+   "en": "And then it started filtering down and the The idea was if we can get poorer people to eat it, we'll sell way more.",
+   "ko": "그러다가 점점 아래로 퍼지기 시작했습니다. 더 가난한 사람들이 먹게 할 수 있다면 훨씬 더 많이 팔 수 있을 거라는 생각이었죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 923.1,
+   "en": "So instead of selling it to rich people at a very high price, we'll sell it to way more people, but we have to have a lower price they can't afford it otherwise.",
+   "ko": "그래서 부자들에게 아주 비싼 가격에 파는 대신, 훨씬 더 많은 사람에게 팔되 가격을 낮춰야 했습니다. 그렇지 않으면 그들이 살 수 없었으니까요.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 945.8,
+   "en": "It was that desire to sell more sugar faster in the European market that started the process which leads to a worldwide cultural addiction to sweetness.",
+   "ko": "유럽 시장에서 더 많은 설탕을 더 빨리 팔고자 하는 그 욕망이 전 세계적인 문화적 단맛 중독으로 이어지는 과정을 시작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 955.9,
+   "en": "because it's in the 1700s, in the Americas, where sugar became an internationally traded commodity, more and more available to more and more people.",
+   "ko": "1700년대 아메리카에서 설탕이 국제적으로 거래되는 상품이 되면서 점점 더 많은 사람이 이를 접할 수 있게 되었기 때문입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 966.3,
+   "en": "In fact, at one point in the early 1700s, nearly half of the world's sugar was produced by enslaved Africans on one island in the Caribbean.",
+   "ko": "사실 1700년대 초반 한때는 전 세계 설탕의 거의 절반이 카리브해의 한 섬에서 아프리카 노예들에 의해 생산되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 977.2,
+   "en": "Planners in Sendoming, which is colonial Haiti, they are able to develop algorithmic formula formula that says that it is cheaper to work an enslaved African to death within seven years than to invest in purchasing a fresh saltwater African from Africa.",
+   "ko": "식민지 아이티인 생도맹그의 계획가들은 아프리카에서 온 새로운 흑인 노예를 사는 것보다 기존 노예를 7년 안에 죽을 때까지 부리는 것이 더 저렴하다는 계산법을 개발할 수 있었습니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1000.0,
+   "en": "This is Natalie Frederick Pierre. I am an assistant professor of African diaspora history at Howard University.",
+   "ko": "나탈리 프레데릭 피에르입니다. 하워드 대학교에서 아프리카 디아스포라 역사를 가르치는 조교수입니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1007.8,
+   "en": "Natalie's specialty is Haiti in the 1700s. She says that sugar plantations on the island are where early forms of modern industrial agriculture were born.",
+   "ko": "나탈리의 전문 분야는 1700년대의 아이티입니다. 그녀는 이 섬의 설탕 농장이 현대 산업 농업의 초기 형태가 탄생한 곳이라고 말합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1018.2,
+   "en": "Sugar cane was planted, harvested, and processed on these massive plantations where life for the enslaved was brutal.",
+   "ko": "노예들의 삶이 잔혹했던 이 거대한 농장에서 사탕수수가 심어지고 수확되고 가공되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1028.4,
+   "en": "Part of the reason their lifespans were so short was because of the hectic and frenetic pace of processing sugar cane into sugar.",
+   "ko": "그들의 수명이 그렇게 짧았던 이유 중 하나는 사탕수수를 설탕으로 가공하는 과정이 너무나도 급박하고 광적으로 진행되었기 때문입니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1041.3,
+   "en": "Sugar is a very difficult crop. It's known as the Thirsty crop and it's very demanding.",
+   "ko": "설탕은 매우 까다로운 작물입니다. '목마른 작물'로 알려져 있으며 일손이 아주 많이 필요하죠.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1049.7,
+   "en": "In Haiti, on the western half of Hispaniola, it began with clearing the land. It's one of the largest Caribbean islands, but it's also very mountainous.",
+   "ko": "히스파니올라 섬의 서쪽 절반인 아이티에서, 그 시작은 땅을 개간하는 것이었습니다. 카리브해에서 가장 큰 섬 중 하나이지만 매우 산이 많기도 하죠.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1061.0,
+   "en": "So we just need to imagine the labor it took for enslaved African people to clear mountainous land, to create pathways for these mega plantations, to be created.",
+   "ko": "그러니 아프리카 노예들이 산지를 개간하고, 이 거대 농장을 만들기 위한 길을 내는 데 얼마나 많은 노동력이 들었을지 상상해 보십시오.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1073.5,
+   "en": "It was all on the backs of slaves. They had to work until they literally couldn't anymore.",
+   "ko": "모든 것이 노예들의 희생 위에 있었습니다. 그들은 말 그대로 더 이상 움직일 수 없을 때까지 일해야 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1081.3,
+   "en": "Enslaved people are waking up before dawn, so this is anywhere between 3.30am. Latest, 6am. You're up, you're on the fields.",
+   "ko": "노예들은 새벽 전, 대략 오전 3시 30분에서 늦어도 6시 사이에 일어납니다. 일어나자마자 들판으로 나가는 거죠.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1094.0,
+   "en": "They had to work from, you know, before sun up to after sundown.",
+   "ko": "해 뜨기 전부터 해 진 후까지 일해야 했습니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1097.6,
+   "en": "Half a million people were enslaved in Haiti. Generation after generation would endure these unimaginable conditions to make sure the world got its sugar.",
+   "ko": "아이티에는 50만 명의 사람들이 노예로 살았습니다. 세대에 걸쳐 전 세계가 설탕을 얻을 수 있도록 상상할 수 없는 환경을 견뎌야 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1119.1,
+   "en": "It was hot. It wasn't just the weather. There was so much burning. Imagine on top of the heat you have to be burning cane and burning fields and so on and you're fleeing rats and snakes.",
+   "ko": "더웠습니다. 날씨 때문만은 아니었습니다. 태우는 일이 너무 많았거든요. 더위 속에서 사탕수수를 태우고 밭을 태우고, 쥐와 뱀을 피해 다녀야 한다고 상상해 보세요.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1132.2,
+   "en": "You know it was awful. Then it was time to plant. Everything was very, very almost industrially done.",
+   "ko": "정말 끔찍했습니다. 그러고 나면 심을 때가 오죠. 모든 것이 거의 산업적으로 이루어졌습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1141.1,
+   "en": "Everything was in a straight line, must be this far apart. White supervisors would go through the land and they'd mark it off with sort of knotted strings.",
+   "ko": "모든 것은 일직선으로 정해진 간격만큼 떨어져 있어야 했습니다. 백인 감독관들이 땅을 지나며 매듭지어진 끈으로 표시를 해두었죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1150.4,
+   "en": "And you had to do it there and you'd do it really fast and you had to do it really well. It had to be a certain depth and a certain width had to be really well done and you'd get, you know, serious trouble and whipped if you did it wrong.",
+   "ko": "그곳에 심어야 했고, 아주 빠르고 정확하게 해야 했습니다. 특정 깊이와 넓이로 아주 잘해야 했으며, 잘못하면 심각한 곤경에 처하거나 채찍질을 당했습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1162.7,
+   "en": "The next step was ready in the soil for planting cane tops. They would have to, it wasn't just to put the cane top in there.",
+   "ko": "다음 단계는 사탕수수 끝부분을 심기 위해 흙을 준비하는 것이었습니다. 그냥 꽂기만 하는 게 아니었죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1170.5,
+   "en": "They had to put it in with manure, a seaweed or sludge, something that would fertilize it before they covered it with earth.",
+   "ko": "흙으로 덮기 전에 거름이나 해조류, 슬러지 같은 비료 역할을 할 것들을 함께 넣어야 했습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1179.8,
+   "en": "After a year, the sugar cane was ready to harvest, which began another brutal phase.",
+   "ko": "1년 후, 사탕수수는 수확할 준비가 되었고, 이는 또 다른 잔혹한 단계의 시작이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1185.1,
+   "en": "These sugar cane stalks are on average between 5 feet to 12 feet long. These are massive stalks of cane. And how are they cutting them down? They're cutting them with machetes.",
+   "ko": "사탕수수 줄기는 평균 5피트에서 12피트 길이입니다. 정말 거대한 줄기죠. 이걸 어떻게 베어낼까요? 마체테 칼로 베어냅니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1203.5,
+   "en": "Every inch of what you did, every second of your day, pretty much, programmed and timed and counted. It was all quantified.",
+   "ko": "행동 하나하나, 하루의 매 순간이 거의 프로그래밍되고 시간이 측정되며 계산되었습니다. 모든 것이 수치화되었죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1211.6,
+   "en": "This is causing a lot of enslaved laborers limbs to be cut off accidentally because of the pace of the labor.",
+   "ko": "노동 속도 때문에 많은 노예 노동자들의 팔다리가 실수로 잘려 나가는 일이 빈번했습니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1220.5,
+   "en": "Once the sugar cane stocks are harvested, then they're processed into sugar, on site, at the plantation, in facilities that contain dangerous cauldrons with boiling water.",
+   "ko": "사탕수수 줄기가 수확되면, 농장 현장의 끓는 물이 담긴 위험한 솥이 있는 시설에서 설탕으로 가공됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1231.1,
+   "en": "So they had to boil it, and this was where the head boiler, he made a mistake, he could ruin an entire field of sugar.",
+   "ko": "그걸 끓여야 했는데, 만약 책임자가 실수라도 하면 사탕수수 밭 전체 분량의 설탕을 망칠 수도 있었습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1241.0,
+   "en": "These mills are very, very dangerous. You have to stay alert in order to not lose a limb or to not fall into it because in order, like I want to give you the image of the English Chinese sweet.",
+   "ko": "이 분쇄기들은 매우 위험합니다. 팔다리를 잃지 않거나 안으로 빠지지 않으려면 계속 정신을 바짝 차려야 합니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1255.5,
+   "en": "Like you need to really get in there. And if the other person who is attending to part of that milling machine is lapses for 30 seconds, you're in there and you're being mauled.",
+   "ko": "정말로 안쪽까지 깊숙이 손을 넣어야 하거든요. 분쇄기의 다른 부분을 맡은 사람이 30초만 방심해도, 당신은 그 안으로 빨려 들어가 짓이겨지게 됩니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1267.7,
+   "en": "So in many of the images we have from the 18th and 19th centuries, you see all of these enslaved laborers who are disabled as a result of processing sugar.",
+   "ko": "그래서 우리가 가진 18세기와 19세기의 많은 이미지 속에는 설탕 가공 과정에서 장애를 입은 수많은 노예 노동자들이 보입니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1289.4,
+   "en": "On large plantations, the cutting, milling, boiling distilling cycle went on day and night for five months.",
+   "ko": "대규모 농장에서는 베기, 분쇄, 끓이기, 증류의 순환이 5개월 동안 밤낮없이 계속되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1296.5,
+   "en": "So if you had different fields being planted different times, it never stopped. It was said by a sugar scholar, Sidney Mintz, to be probably the first, you know, assembly line in history.",
+   "ko": "다른 밭에 다른 시기에 심었다면 작업은 멈추지 않았습니다. 설탕 학자 시드니 민츠는 이것이 아마 역사상 최초의 조립 라인이었을 것이라고 말했습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1319.6,
+   "en": "And the proto-assembly lines of Caribbean sugar plantations helped fuel the burgeoning economies of Europe.",
+   "ko": "그리고 카리브해 설탕 농장의 이 초기 조립 라인들은 신흥 유럽 경제에 활력을 불어넣었습니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1325.7,
+   "en": "Slavery in the Americas is one of the engines that births modern capitalism.",
+   "ko": "아메리카의 노예 제도는 현대 자본주의를 탄생시킨 엔진 중 하나입니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1333.8,
+   "en": "In that, the cash crop production of coffee, indigo, tobacco, sugar generate massive amounts of wealth for European countries.",
+   "ko": "커피, 인디고, 담배, 설탕 같은 환금 작물 생산이 유럽 국가들에 막대한 부를 창출해 주었기 때문입니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1346.2,
+   "en": "Sugar is a calorie dense product that European monarchs and then governments quickly come to learn, function as stimulants to keep their workers alert.",
+   "ko": "설탕은 칼로리가 높은 제품으로, 유럽 군주들과 정부는 이것이 노동자들의 각성 상태를 유지하는 자극제 역할을 한다는 것을 금방 알아차렸습니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1363.7,
+   "en": "The Industrial Revolution meant that people were, they were working 12, 14, 16 hours away from home. They couldn't. They physically couldn't do it if they didn't have, you know, sustaining food.",
+   "ko": "산업 혁명은 사람들이 집을 떠나 12시간, 14시간, 16시간씩 일해야 함을 의미했습니다. 영양가 있는 음식이 없었다면 그들은 신체적으로 버틸 수 없었을 겁니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1375.5,
+   "en": "The calorie denseness of sugar surpasses something like cabbage, which was a staple of the European diet before this cash crop emerges.",
+   "ko": "설탕의 칼로리 밀도는 이 환금 작물이 등장하기 전 유럽 식단의 주식이었던 양배추 같은 것보다 훨씬 높습니다.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1388.2,
+   "en": "Some historians have argued that sugar enables the Industrial Revolution in Europe, and it's this circular trade. It's all linked to each other and it's generating massive profits.",
+   "ko": "일부 역사학자들은 설탕이 유럽의 산업 혁명을 가능하게 했다고 주장합니다. 이것이 바로 순환 무역입니다. 모든 것이 서로 연결되어 막대한 이익을 창출하고 있는 것이죠.",
+   "speaker": "Natalie Frederick Pierre"
+  },
+  {
+   "start": 1432.5,
+   "en": "Now it's the 1970s. We're in farm country in the US. And here, the farming has turned into a kind of factory driven by machines, fertilizers, and pesticides.",
+   "ko": "이제 1970년대입니다. 우리는 미국의 농촌 지역에 있습니다. 이곳의 농업은 기계, 비료, 농약에 의해 운영되는 일종의 공장처럼 변했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1445.0,
+   "en": "Here sugar doesn't fuel the profits. Instead, it's crops like wheat, soy, and corn. Producers are thriving. But of course, there's also a cost.",
+   "ko": "여기서는 설탕이 수익을 주도하지 않습니다. 대신 밀, 콩, 옥수수 같은 작물들이 그 역할을 하죠. 생산자들은 번창하고 있습니다. 하지만 물론 대가도 따릅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1457.1,
+   "en": "And it's done by factory farming, which means that you strip the ground down to zero.",
+   "ko": "그것은 공장형 농업에 의해 이루어지는데, 이는 땅을 완전히 깎아낸다는 뜻입니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1463.0,
+   "en": "You put a very highly engineered seed on top of a specific amount of water in a specific amount of fertilizer, and you take off those crops at the end. It's all about high yield of corn.",
+   "ko": "특정량의 물과 비료 위에 고도로 정교하게 설계된 씨앗을 뿌리고, 마지막에 그 작물을 수확합니다. 오로지 옥수수의 고수확이 목표죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1476.1,
+   "en": "Since World War II, farmers had increasingly relied on big corporations to sell at the scale they needed to. Companies like Archer Daniels Midland, AKA ADM, run by Dwayne Andreas.",
+   "ko": "2차 세계 대전 이후 농부들은 필요한 규모로 판매하기 위해 대기업에 점점 더 의존하게 되었습니다. 드웨인 안드레아스가 운영하는 ADM 같은 회사들 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1488.7,
+   "en": "It was also beginning to be the era of contract farming where people like ADM would go to farmers and say here's a contract, here's exactly how you will grow the wheat,",
+   "ko": "ADM 같은 회사들이 농부들에게 가서 계약서를 내밀며 밀을 어떻게 재배할지, 비료를 얼마나 사용할지 정확히 지시하는 계약 농업의 시대가 시작되고 있었습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1498.4,
+   "en": "here's how much fertilizer you will apply to it, here's the price we will pay you in the fall when you produce. So they are essentially robots.",
+   "ko": "가을에 생산하면 얼마를 주겠다고 미리 정하는 거죠. 그래서 농부들은 본질적으로 로봇이나 다름없습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1507.2,
+   "en": "And that area of industrial agriculture was the habitat for ADM.",
+   "ko": "그리고 그 산업 농업의 영역이 바로 ADM의 서식지였습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1513.0,
+   "en": "That they could then exploit that because they had control, they had regularity, they had predictability, and they had uniformity. And they had corn.",
+   "ko": "그들은 통제력, 규칙성, 예측 가능성, 그리고 균일성을 가졌기에 이를 이용할 수 있었습니다. 그리고 그들에겐 옥수수가 있었죠.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1523.2,
+   "en": "It was corn that you can keep forever in a bin and grind up and sell as a bunch of different products and process food.",
+   "ko": "저장고에 영원히 보관했다가 갈아서 다양한 제품과 가공식품으로 팔 수 있는 옥수수 말입니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1530.3,
+   "en": "Dwayne Andreas was basically a corn dealer. He had intimately come to know it for 20 or 30 years and learned how to play that game perfectly.",
+   "ko": "드웨인 안드레아스는 기본적으로 옥수수 딜러였습니다. 그는 20~30년 동안 옥수수를 깊이 이해했고 그 게임을 완벽하게 수행하는 법을 배웠습니다.",
+   "speaker": "Richard Manning"
+  },
+  {
+   "start": 1547.3,
+   "en": "Coming up, Dwayne Andreas plays the game and wins.",
+   "ko": "이어지는 이야기에서 드웨인 안드레아스가 어떻게 승리하는지 보시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1563.7,
+   "en": "There's Patrick from Frankfurt, Illinois, and you're listening to Thru Line from NPR.",
+   "ko": "일리노이주 프랑크푸르트에서 온 패트릭입니다. NPR의 스루라인을 듣고 계십니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1568.5,
+   "en": "So I work in a warehouse and unloading shipping containers and blood and boxes around all day. It could be pretty fact-ing work, but it's a lot more palatable when I know that I can sit down and watch and listen to some really compelling history.",
+   "ko": "저는 창고에서 하루 종일 컨테이너 하역 작업을 하고 박스를 옮깁니다. 꽤 힘든 일일 수 있지만, 앉아서 정말 흥미로운 역사를 들을 수 있다는 걸 알면 훨씬 견딜 만합니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1581.1,
+   "en": "Just a story. It's that time of the year again. It's our fourth annual I Bammies, the It's Been A Minute Culture Awards.",
+   "ko": "이야기 하나 하죠. 다시 그 시기가 돌아왔습니다. 제4회 연례 'I Bammies', 즉 'It's Been A Minute' 문화 시상식입니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1590.3,
+   "en": "And this year we're doing it big. All this week, we'll be featuring our favorite moments of the year, the year's biggest winners and losers, and what made up the culture of 2026.",
+   "ko": "올해는 크게 준비했습니다. 이번 주 내내 우리가 가장 좋아했던 올해의 순간들, 승자와 패자, 그리고 2026년의 문화를 만든 것들을 소개합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1600.8,
+   "en": "Listen to it's been a minute on the NPR app or whatever you get your podcasts.",
+   "ko": "NPR 앱이나 팟캐스트를 듣는 어디에서든 'It's Been A Minute'을 들어보세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1606.1,
+   "en": "Tis the season to gather around the table with family and get unsolicited advice about your finances and health.",
+   "ko": "가족과 함께 식탁에 둘러앉아 재정과 건강에 대해 원치 않는 조언을 듣게 되는 계절입니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1613.1,
+   "en": "But there's an alternative the LifeKit podcast has research back tips on everything from investing to strength training. Listen to LifeKit wherever you get your podcasts.",
+   "ko": "하지만 대안이 있습니다. 'LifeKit' 팟캐스트는 투자부터 근력 운동까지 모든 것에 대해 연구 결과에 기반한 팁을 제공합니다. 팟캐스트를 듣는 어디에서든 'LifeKit'을 들어보세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1624.3,
+   "en": "Big news stories don't always break on your schedule, but with the NPR app, news, culture, and podcasts are ready when you want them in your pocket. Download the NPR app today.",
+   "ko": "중요한 뉴스가 항상 여러분의 일정에 맞춰 터지지는 않지만, NPR 앱과 함께라면 뉴스, 문화, 팟캐스트를 주머니 속에서 원할 때 언제든 즐길 수 있습니다. 오늘 NPR 앱을 다운로드하세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1639.7,
+   "en": "This message comes from NPR sponsor, the NPR Wine Club, a place to find boutique wines from around the world and bottles inspired by popular NPR shows, as well as to explore the producers, regions, and exciting stories that bring each selection to life.",
+   "ko": "이 메시지는 NPR 후원사인 'NPR 와인 클럽'에서 전해드립니다. 전 세계의 부티크 와인과 인기 NPR 쇼에서 영감을 받은 와인들을 만나고, 각 와인을 탄생시킨 생산자와 지역, 흥미로운 이야기를 탐험할 수 있는 곳입니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1654.6,
+   "en": "Whether you buy a few bottles or join the club, all purchases support NPR programming and help fund quality reporting. You can learn more at nprwineclub.org. Must be 21 or older to purchase.",
+   "ko": "몇 병을 구매하시든 클럽에 가입하시든, 모든 구매는 NPR 프로그램을 지원하고 양질의 보도를 위한 자금이 됩니다. nprwineclub.org에서 더 자세히 알아보세요. 구매는 21세 이상이어야 합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1667.2,
+   "en": "Part 2. The medium is delicious.",
+   "ko": "제2부. 매체는 달콤하다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1671.1,
+   "en": "In the 1700s and 1800s, as Haiti was producing massive amounts of sugar, the price of the commodity dropped. For working class people it became first accessible then essential.",
+   "ko": "1700년대와 1800년대 아이티가 막대한 양의 설탕을 생산하면서 설탕 가격이 하락했습니다. 노동자 계급에게 설탕은 먼저 접하기 쉬운 것이 되었다가 나중에는 필수품이 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1686.4,
+   "en": "Many factory families lived almost completely on sugar, tea, bread, and jam.",
+   "ko": "많은 노동자 가정이 거의 전적으로 설탕, 차, 빵, 잼으로 연명했습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1692.5,
+   "en": "But here's the thing, even though all of this sugar was being consumed in Europe, it still wasn't enough to take up all the supply being produced on sugar plantations.",
+   "ko": "하지만 문제는 유럽에서 이 모든 설탕이 소비되고 있었음에도 불구하고, 설탕 농장에서 생산되는 모든 공급량을 감당하기에는 여전히 충분하지 않았다는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1702.1,
+   "en": "So companies in the sugar trade were gonna need to figure out new ways to package and sell their product. And that is where the marketing comes in.",
+   "ko": "그래서 설탕 무역 회사들은 제품을 포장하고 판매할 새로운 방법을 찾아야 했습니다. 바로 여기서 마케팅이 등장합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1711.7,
+   "en": "Really the history of sugar is in many ways the history of fantastic marketing.",
+   "ko": "정말로 설탕의 역사는 여러모로 환상적인 마케팅의 역사입니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1718.5,
+   "en": "Of people who had an interest in selling more of this product, figuring out ways to get people to consume more sugar.",
+   "ko": "이 제품을 더 많이 파는 데 관심이 있는 사람들이 사람들이 더 많은 설탕을 소비하게 할 방법을 고안해낸 것이죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1745.0,
+   "en": "For example, in the 1840s, before you started having mass sugar everywhere, hard candy was one way of getting into people.",
+   "ko": "예를 들어, 모든 곳에 설탕이 쏟아져 나오기 전인 1840년대에는 딱딱한 사탕이 사람들에게 다가가는 한 가지 방법이었습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1753.6,
+   "en": "Mothers, give children clients, let them have an everyday for their recess lunch. Teach them to enjoy it. It's delicious.",
+   "ko": "'어머니들, 아이들에게 사탕을 주어 매일 쉬는 시간 점심으로 먹게 하세요. 즐기도록 가르치세요. 맛있습니다'라고 말이죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1761.3,
+   "en": "It lasts quite long. You can sell it in individually really tiny quantities. You could get people addicted to it. You could start with children. And there was now the concept of marketing to children. This is very, very new.",
+   "ko": "사탕은 꽤 오래가고 아주 작은 양으로 개별 판매가 가능했습니다. 사람들을 중독시킬 수 있었고 아이들부터 시작할 수 있었죠. 이제 아이들을 대상으로 한 마케팅 개념이 생긴 건데, 이건 아주 새로운 시도였습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1775.9,
+   "en": "Aside from being the most deliciously tasteful chocolate candy, Clines has real, nutrative value. Every bar the children eat is equivalent to drinking a Tumperful of sweet, creamy milk.",
+   "ko": "가장 맛있는 초콜릿 캔디일 뿐만 아니라, 클라인즈는 실제 영양가도 풍부합니다. 아이들이 먹는 바 하나는 달콤하고 크리미한 우유 한 잔을 마시는 것과 같습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1787.2,
+   "en": "All the marketing they were doing in magazines and and newspapers was having an impact. They were changing the way we speak.",
+   "ko": "그들이 잡지와 신문에서 했던 모든 마케팅은 큰 영향을 미쳤습니다. 우리의 말투까지 바꿔놓았죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1794.8,
+   "en": "Shiggery products were being connected to the idea of happiness or love, a sentimental value that matches the physical feeling you get when you eat sugar.",
+   "ko": "설탕 제품들은 행복이나 사랑이라는 개념, 즉 설탕을 먹었을 때 느끼는 신체적 기분과 일치하는 감성적 가치와 연결되었습니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1804.4,
+   "en": "Before you didn't court someone with candy, you courted them from brushing your teeth, maybe, and washing your hands and being nice and maybe memorizing some poetry.",
+   "ko": "예전에는 사탕으로 구애하지 않았습니다. 양치질을 잘하거나, 손을 씻거나, 친절하게 대하거나, 시를 암송하는 식으로 구애했죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1814.5,
+   "en": "Now you would bring them something, some chocolates, and in a box, I mean, and my God, you were absolutely irresistible.",
+   "ko": "이제는 상자에 담긴 초콜릿 같은 것을 가져다주게 되었고, 그러면 정말 거부할 수 없는 사람이 되는 거였죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1821.6,
+   "en": "Teller now, teller often, love does not live by calendars alone. Give Whitman's chocolates. It's the thoughtful thing to do.",
+   "ko": "지금 말하세요, 자주 말하세요. 사랑은 달력만으로 유지되지 않습니다. 휘트먼 초콜릿을 선물하세요. 사려 깊은 행동입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1830.2,
+   "en": "Look what you call people, sweetheart, sugar, honey. We call people that because that means we like them.",
+   "ko": "사람들을 부르는 말을 보세요. 스위트하트, 슈가, 허니. 우리가 상대를 좋아하기 때문에 그렇게 부르는 겁니다.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1838.9,
+   "en": "You don't say, I wonder what he means by sweetheart. He doesn't mean you piece of shit, right? He means something wonderful.",
+   "ko": "'스위트하트가 무슨 뜻이지?'라고 고민하지 않잖아요. 욕을 하는 게 아니니까요. 아주 멋진 의미죠.",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1847.2,
+   "en": "These advertisements were among the first of their kind, right there at the birth of modern marketing. And one of the first innovators was a company called Cadbury.",
+   "ko": "이러한 광고들은 현대 마케팅의 탄생과 함께 나타난 최초의 형태였습니다. 그리고 최초의 혁신가 중 하나는 캐드버리라는 회사였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1863.0,
+   "en": "Yeah, that Cadbury. Cadbury Eggs. It was first established in 1824 by John Cadbury in Birmingham, England.",
+   "ko": "네, 그 캐드버리입니다. 캐드버리 에그요. 1824년 영국 버밍엄에서 존 캐드버리가 처음 설립했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1871.5,
+   "en": "He began by selling tea, coffee, and hot chocolate from a small store.",
+   "ko": "그는 작은 가게에서 차, 커피, 핫초코를 파는 것으로 시작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1876.3,
+   "en": "But over time, Cadbury grew into a multinational corporation that sold all kinds of sugar filled products from Easter eggs to milk chocolate bars.",
+   "ko": "하지만 시간이 흐르면서 캐드버리는 부활절 달걀부터 밀크 초콜릿 바까지 온갖 설탕 함유 제품을 판매하는 다국적 기업으로 성장했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1885.9,
+   "en": "And almost from the beginning, Cadbury understood that the way a product was presented and marketed was essential.",
+   "ko": "그리고 거의 처음부터 캐드버리는 제품이 어떻게 보여지고 마케팅되는지가 필수적이라는 것을 이해하고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1893.4,
+   "en": "How about the box of chocolates? How about it being beautiful? How about it being meaningful? How about it being gorgeous? How about it being expensive? Tied with a ribbon?",
+   "ko": "초콜릿 상자는 어떤가요? 아름답고, 의미 있고, 화려하고, 비싸 보이는 건 어때요? 리본으로 묶여 있다면요?",
+   "speaker": "Elizabeth Abbott"
+  },
+  {
+   "start": 1906.2,
+   "en": "In 1861, Cadbury created fancy boxes, a decorated box of chocolates, and in 1868 they were sold in boxes in the shape of a heart for Valentine's Day.",
+   "ko": "1861년 캐드버리는 장식된 초콜릿 상자인 '팬시 박스'를 만들었고, 1868년에는 밸런타인데이를 위해 하트 모양 상자에 담아 판매했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1919.0,
+   "en": "These quickly became an iconic symbol of love. This is very clever thought that marketers today would probably be very, very envious of if they sat in parse exactly how it was done.",
+   "ko": "이것들은 금세 사랑의 상징이 되었습니다. 오늘날의 마케터들이 당시의 기법을 정확히 분석해 본다면 정말 부러워할 만한 아주 영리한 발상이었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1936.1,
+   "en": "Over the course of the 19th century, Cadbury became known for clever advertising and beautiful packaging. Its chocolates were sold around the world.",
+   "ko": "19세기에 걸쳐 캐드버리는 영리한 광고와 아름다운 포장으로 이름을 알렸습니다. 그들의 초콜릿은 전 세계에서 팔렸죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1945.7,
+   "en": "But there was another thing about John Cadbury and his family. They were Quakers and they were abolitionists.",
+   "ko": "하지만 존 캐드버리와 그의 가족에게는 또 다른 면이 있었습니다. 그들은 퀘이커교도였고 노예제 폐지론자들이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1954.0,
+   "en": "Abolitionists were at the top of a business dominated by slave trade sugar.",
+   "ko": "노예 무역 설탕이 지배하던 비즈니스의 정점에 폐지론자들이 있었던 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1959.4,
+   "en": "Now, there's no direct evidence that the Cadbury's bought slave sugar, but they did buy cocoa from a Portuguese colony that used indentured servants after slavery was outlawed.",
+   "ko": "캐드버리 가문이 노예 설탕을 샀다는 직접적인 증거는 없지만, 노예제가 금지된 후 계약 하인을 부리던 포르투갈 식민지에서 코코아를 사들인 적은 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1971.2,
+   "en": "And eventually, under public pressure, they stopped. But the Cadbury moral dilemma points to something we must all contend with.",
+   "ko": "그리고 결국 대중의 압력에 못 이겨 중단했죠. 하지만 캐드버리의 도덕적 딜레마는 우리 모두가 맞서야 할 문제를 시사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1979.6,
+   "en": "What level of brutality and exploitation will we accept as a society in order to get the the things we want but do not need. A question that haunts every part of this story.",
+   "ko": "우리가 원하지만 꼭 필요하지는 않은 것을 얻기 위해, 사회로서 어느 정도의 잔혹함과 착취를 묵인할 것인가 하는 문제입니다. 이 이야기의 모든 부분에 따라다니는 질문이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2029.1,
+   "en": "The nation's meat market and bread basket. Five of the plain states are part of the corn belt. Farming's gotten a lot more complicated since I was a boy.",
+   "ko": "국가의 육류 시장이자 곡창 지대입니다. 5개 평원 주가 옥수수 지대에 속합니다. 농업은 제가 어릴 때보다 훨씬 더 복잡해졌습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2043.0,
+   "en": "We're sure more mechanized now. This is from an educational video made by Coronet Films in the 1970s that was shown to kids in some schools around the country.",
+   "ko": "이제는 확실히 더 기계화되었습니다. 이것은 1970년대에 '코로넷 필름'이 제작하여 전국의 학교 아이들에게 보여주었던 교육용 영상의 일부입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2052.5,
+   "en": "And those decisions we used to make my experience or the almanac or just feelings in our bones. Now we make some of them with the help of college professors and computers.",
+   "ko": "경험이나 연감, 혹은 직감에 의존해 내리던 결정들을 이제는 대학 교수와 컴퓨터의 도움을 받아 내립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2064.0,
+   "en": "By the late 1970s, the farming industry in the U.S. had become a huge complex system. And the federal government was underwriting most of it by providing subsidies.",
+   "ko": "1970년대 후반에 이르러 미국의 농업은 거대하고 복잡한 시스템이 되었습니다. 그리고 연방 정부는 보조금을 지급함으로써 그 대부분을 뒷받침하고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2075.5,
+   "en": "Subsidies are basically sums of money granted by the government to industries.",
+   "ko": "보조금은 기본적으로 정부가 산업에 제공하는 자금입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2079.8,
+   "en": "During the Great Depression, the U.S. government gave subsidies to farmers around the country to help them stay in business and protect them from the volatility of the market.",
+   "ko": "대공황 기간 동안 미국 정부는 전국의 농부들이 사업을 유지하고 시장 변동성으로부터 보호받을 수 있도록 보조금을 지급했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2088.3,
+   "en": "But they kind of became permanent. One of the impacts has been that subsidies have almost become a guarantee for farmers that no matter what happens in the market, they will get paid.",
+   "ko": "하지만 그것이 일종의 영구적인 제도가 되었습니다. 그 영향 중 하나는 시장 상황과 관계없이 수익이 보장된다는 확신을 농부들에게 심어준 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2099.1,
+   "en": "And this encouraged farmers to produce more and more every year.",
+   "ko": "이는 농부들이 매년 점점 더 많은 양을 생산하도록 장려했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2102.8,
+   "en": "Because so much of the food you buy has been freeze dried, homogenized, sterilized, debultified, stabilized, pressurized, and advertised. subsidized.",
+   "ko": "여러분이 사는 많은 식품이 동결 건조, 균질화, 살균, 안정화, 가압, 광고 과정을 거쳤으며 보조금 혜택을 받았기 때문입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2112.1,
+   "en": "Subsidies tend to favor large scale operations that grow only one thing. And in the corn belt, it was, well, corn.",
+   "ko": "보조금은 한 가지 작물만 재배하는 대규모 농장에 유리한 경향이 있습니다. 그리고 옥수수 지대에서는, 당연히 옥수수였죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2120.9,
+   "en": "Billions of dollars in subsidies meant American farmers could pump out billions of bushels of corn a year.",
+   "ko": "수십억 달러의 보조금은 미국 농부들이 연간 수십억 부셸의 옥수수를 쏟아낼 수 있음을 의미했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2126.8,
+   "en": "This transition from local to massive industrial agriculture was one that ADM CEO Dwayne Andreas knew all too well.",
+   "ko": "지역 농업에서 거대 산업 농업으로의 이러한 전환은 ADM의 CEO 드웨인 안드레아스가 너무나 잘 알고 있는 것이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2145.4,
+   "en": "He grew ordinary Iowa guy who got involved in early kind of embryonic forms of agribusiness.",
+   "ko": "그는 아그리비즈니스의 초기 형태에 관여하게 된 평범한 아이오와 청년으로 자랐습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2154.2,
+   "en": "Dwayne Andreas was born in 1918, the fifth of six children in a Mennonite family. He grew up on his family's farm in Iowa.",
+   "ko": "드웨인 안드레아스는 1918년 메노파 가정의 6남매 중 다섯째로 태어났습니다. 그는 아이오와에 있는 가족 농장에서 자랐습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2163.7,
+   "en": "Farming was in the water, and business was in his blood. Dwayne never finished college.",
+   "ko": "농업은 일상이었고 비즈니스는 타고난 것이었습니다. 드웨인은 대학을 졸업하지 않았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2170.8,
+   "en": "Instead, he dropped out to work at a family business that they would eventually sell to the agricultural giant, Cargill, and that launched his journey into the industry of agriculture.",
+   "ko": "대신 그는 자퇴하고 가족 사업을 도왔는데, 나중에 그 사업을 농업 대기업 카길에 매각하면서 농업 산업에서의 여정을 시작하게 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2182.5,
+   "en": "And then he worked his way up in the business at a couple of different companies before he actually bought into ADM and then ran that up into what it became.",
+   "ko": "그 후 몇몇 회사에서 경력을 쌓은 뒤 실제로 ADM의 지분을 사들여 지금의 규모로 키워냈습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2191.6,
+   "en": "You know, this guy is like a high roller who explicitly figures out how to make money from government programs.",
+   "ko": "아시다시피 이 사람은 정부 프로그램을 통해 돈을 버는 방법을 명확히 꿰고 있는 거물과 같습니다.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2201.1,
+   "en": "This is Tom Philpot. I was for many years, the food and agriculture coordinator from Mother Jones magazine, and I'm now a researcher at the Center for Adivable Future at Johns Hopkins University.",
+   "ko": "톰 필포트입니다. 오랫동안 '마더 존스' 잡지의 식품 및 농업 코디네이터였고, 지금은 존스 홉킨스 대학교의 '살기 좋은 미래를 위한 센터' 연구원입니다.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2213.7,
+   "en": "Tom says Dwayne Andreas understood the game. He figured out how to leverage tax breaks in government subsidies to reap profits for ADM.",
+   "ko": "톰은 드웨인 안드레아스가 게임의 규칙을 이해하고 있었다고 말합니다. 그는 세금 감면과 정부 보조금을 활용해 ADM의 이익을 거두는 법을 알아냈습니다.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2222.4,
+   "en": "His political connections are just, I mean, absolute legend. and at least starting in the 80s, he was hearing this critique that, you know, your company is based on corporate welfare.",
+   "ko": "그의 정치적 인맥은 정말 전설적입니다. 적어도 80년대부터 그는 당신의 회사가 기업 복지에 기반하고 있다는 비판을 듣고 있었습니다.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2236.3,
+   "en": "You are a creature of the government. He did not give a damn. He would almost embrace that.",
+   "ko": "정부가 만든 산물이라는 비판 말이죠. 그는 전혀 신경 쓰지 않았습니다. 오히려 그런 점을 수용했죠.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2243.0,
+   "en": "He was like the forest gump of 1970s politics. He was everywhere. He even had an indirect role in the Nixon Watergate scandal.",
+   "ko": "그는 1970년대 정치계의 포레스트 검프 같았습니다. 어디에나 있었죠. 심지어 닉슨의 워터게이트 스캔들에도 간접적인 역할이 있었습니다.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2251.7,
+   "en": "Andreas was close to Nixon, and a $25,000 check he'd written to a Nixon fundraiser and a bank account used by the Watergate burglars.",
+   "ko": "안드레아스는 닉슨과 가까웠고, 그가 닉슨의 모금 행사를 위해 쓴 25,000달러짜리 수표가 워터게이트 절도범들이 사용한 은행 계좌에서 발견되었습니다.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2260.8,
+   "en": "There wasn't like a memo on the bottom of the checks and said, you used this to break into the Watergate too. But he wrote that check. And he did all of this strategically.",
+   "ko": "수표 하단에 '이걸로 워터게이트에 침입하세요'라고 적힌 메모는 없었지만, 어쨌든 그는 그 수표를 썼습니다. 그리고 이 모든 것을 전략적으로 해냈죠.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2271.2,
+   "en": "This is like a very smart investment for him. Like you invest a dollar in politicians, you probably get $20 back in profit.",
+   "ko": "그에게 이것은 매우 현명한 투자였습니다. 정치인에게 1달러를 투자하면 수익으로 아마 20달러를 돌려받는 식이었죠.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2280.2,
+   "en": "ADM was unusual in Washington because they hired no lobbyists in Washington and that was because they didn't need to. Dwayne Andreas was essentially their walking, talking, lobbyists.",
+   "ko": "ADM은 워싱턴에서 로비스트를 고용하지 않았다는 점에서 특이했습니다. 그럴 필요가 없었기 때문이죠. 드웨인 안드레아스 자체가 걸어 다니는 로비스트였으니까요.",
+   "speaker": "Tom Philpot"
+  },
+  {
+   "start": 2295.3,
+   "en": "And when crisis struck, Andreas was ready. Coming up, Dwayne Andreas gets a gift from the agricultural gods, uses his political chops to turn corn into sugar, and fills our bodies with a new kind of sweetness.",
+   "ko": "그리고 위기가 닥쳤을 때, 안드레아스는 준비되어 있었습니다. 이어지는 내용에서 드웨인 안드레아스가 어떻게 옥수수를 설탕으로 바꾸고 우리 몸을 새로운 종류의 달콤함으로 채우는지 확인해 보세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2312.8,
+   "en": "Hi, I'm Thomas Haus and I'm calling for my taxonomy lab in Esther, Alaska and you're listening to Throughline from NPR.",
+   "ko": "안녕하세요, 알래스카 에스터에 있는 분류학 실험실에서 전화하는 토마스 하우스입니다. 여러분은 NPR의 스루라인을 듣고 계십니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 2338.3,
+   "en": "Molly Graham remembers being told that if she climbed the corporate staircase, she'd be rewarded with success and stability.",
+   "ko": "몰리 그레이엄은 기업의 사다리를 오르면 성공과 안정이라는 보상을 받을 거라는 말을 들었던 것을 기억합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 2346.7,
+   "en": "That promise is long gone. I now say you either learn how to jump off the stairs or you're going to get pushed off at some point.",
+   "ko": "그 약속은 사라진 지 오래입니다. 이제 저는 사다리에서 뛰어내리는 법을 배우거나 언젠가 밀려나게 될 거라고 말합니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 2355.1,
+   "en": "That's on the TED Radio Hour podcast. Listen on the NPR app or wherever you get your podcasts.",
+   "ko": "'TED 라디오 아워' 팟캐스트의 내용입니다. NPR 앱이나 팟캐스트를 듣는 어디에서든 들어보세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 2361.8,
+   "en": "Harry Potter is back again, and lifelong fans are trying to figure out what to do with the controversial politics of the Wizarding World's Creator.",
+   "ko": "해리 포터가 다시 돌아왔고, 오랜 팬들은 마법 세계 제작자의 논란 많은 정치적 입장 앞에서 어떻게 해야 할지 고민하고 있습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 2374.4,
+   "en": "While there are a lot of people who are like, I don't care, and there are a lot of people who are like, I'm done. There are a lot of people who live in between.",
+   "ko": "상관없다는 사람도 많고 끝났다는 사람도 많지만, 그 사이에서 고민하는 사람들도 아주 많습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 2381.7,
+   "en": "That's on Code Switch from NPR. This message comes from the NPR Wine Club, which has generated over $1.75 million to support NPR, whether buying a few bottles or joining the club.",
+   "ko": "NPR의 '코드 스위치' 내용입니다. 이 메시지는 NPR을 지원하기 위해 175만 달러 이상을 기부한 'NPR 와인 클럽'에서 전해드립니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 2394.9,
+   "en": "Learn more at NPRwineclub.org. Must be 21 or older to purchase.",
+   "ko": "nprwineclub.org에서 더 자세히 알아보세요. 구매는 21세 이상이어야 합니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 2401.6,
+   "en": "The Fifth Century. In the 1970s, the US was shaken by a crisis.",
+   "ko": "5세기. 1970년대에 미국은 위기로 흔들리고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2411.9,
+   "en": "Oil prices have been more than doubled by the oil-producing nations of the Middle East.",
+   "ko": "중동 산유국들에 의해 유가가 두 배 이상 올랐습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2416.4,
+   "en": "Some countries in the Middle East imposed a strict oil embargo, drastically limiting the amount of oil they exported to the U.S.",
+   "ko": "일부 중동 국가들이 엄격한 석유 금수 조치를 내려 미국으로 수출하는 석유량을 대폭 제한했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2424.8,
+   "en": "Gas prices shot through the roof. And as we all know, when gas prices rise, American voters get pissed.",
+   "ko": "휘발유 가격이 천정부지로 치솟았습니다. 우리 모두 알다시피 휘발유 가격이 오르면 미국 유권자들은 화가 납니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2432.8,
+   "en": "I have said to myself and to others that this is a Pearl Harbor again, as far as the United States is concerned, because of the fact that it envisions a whole change in our lifestyle, a whole change in the way this country has been built.",
+   "ko": "저는 미국에 관한 한 이것이 제2의 진주만이라고 자신과 다른 사람들에게 말해왔습니다. 왜냐하면 이것이 우리 생활 방식의 전면적인 변화, 이 나라가 세워진 방식의 전면적인 변화를 예견하고 있기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2445.3,
+   "en": "Americans were demanding that the U.S. become less reliant on Middle Eastern oil.",
+   "ko": "미국인들은 미국이 중동 석유에 덜 의존하게 되기를 요구하고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2450.3,
+   "en": "Many energy planners fear that this reliance could have grave foreign policy and economic problems for us in the years ahead.",
+   "ko": "많은 에너지 계획가들은 이러한 의존도가 향후 몇 년 동안 우리에게 심각한 외교 정책 및 경제적 문제를 야기할 수 있다고 우려하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2457.3,
+   "en": "And that meant the American President Jimmy Carter had a problem he needed solved quickly.",
+   "ko": "그것은 지미 카터 미국 대통령에게 신속하게 해결해야 할 문제가 생겼음을 의미했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2463.8,
+   "en": "Luckily for President Carter where much of America saw crisis, one man saw an opportunity.",
+   "ko": "카터 대통령에게 다행스럽게도 미국의 많은 사람들이 위기를 보았을 때 한 남자는 기회를 보았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2477.3,
+   "en": "And subsidized me to make ethanol.",
+   "ko": "그리고 제가 에탄올을 만들 수 있도록 보조금을 주었습니다.",
+   "speaker": "Dwayne Andreas (Archival)"
+  },
+  {
+   "start": 2481.3,
+   "en": "Dwayne Andreas was close with Carter, and he proposed solving the energy crisis with ethanol, a super pure form of alcohol made from corn.",
+   "ko": "드웨인 안드레아스는 카터와 가까웠고, 그는 옥수수로 만든 초순수 알코올인 에탄올로 에너지 위기를 해결하자고 제안했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2490.8,
+   "en": "Ethanol could be mixed with gasoline and used as fuel, which could help stretch the US's oil supply further.",
+   "ko": "에탄올을 휘발유와 혼합하여 연료로 사용할 수 있었고, 이는 미국의 석유 공급을 더 늘리는 데 도움이 될 수 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2497.0,
+   "en": "Give me tax breaks for every gallon of ethanol I make and I'll improve energy independence. Independence.",
+   "ko": "제가 만드는 에탄올 1갤런당 세금 감면 혜택을 주시면 제가 에너지 자립도를 높이겠습니다. 자립 말입니다.",
+   "speaker": "Dwayne Andreas (Archival)"
+  },
+  {
+   "start": 2506.0,
+   "en": "What's Texaco doing in a field of corn? Not growing it.",
+   "ko": "텍사코가 옥수수 밭에서 뭘 하고 있는 걸까요? 옥수수를 재배하는 게 아닙니다.",
+   "speaker": "Commercial (Archival)"
+  },
+  {
+   "start": 2510.0,
+   "en": "Texaco's making gasahol. It's a mixture of 90% Texaco unleaded gasoline and 10% ethanol made from renewable crops like corn.",
+   "ko": "텍사코는 가소홀을 만들고 있습니다. 텍사코 무연 휘발유 90%와 옥수수 같은 재생 가능한 작물로 만든 에탄올 10%의 혼합물입니다.",
+   "speaker": "Commercial (Archival)"
+  },
+  {
+   "start": 2519.9,
+   "en": "Gasahol can't replace gasoline.",
+   "ko": "가소홀은 휘발유를 완전히 대체할 수는 없습니다.",
+   "speaker": "Commercial (Archival)"
+  },
+  {
+   "start": 2522.0,
+   "en": "President Carter supported the idea. And for Dwayne Andreas, it was perfect.",
+   "ko": "카터 대통령은 그 아이디어를 지지했습니다. 그리고 드웨인 안드레아스에게 그것은 완벽했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2527.0,
+   "en": "ADM had a new stream of taxes and business for another corn product. and Carter could take credit for addressing gas prices.",
+   "ko": "ADM은 또 다른 옥수수 제품을 위한 새로운 세금 혜택과 비즈니스 경로를 갖게 되었습니다. 그리고 카터는 유가 문제 해결의 공로를 인정받을 수 있었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2534.8,
+   "en": "Crisis was an opportunity for Andreas. But at some point, every crisis comes to an end.",
+   "ko": "위기는 안드레아스에게 기회였습니다. 하지만 어느 시점에서는 모든 위기가 끝나기 마련입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2545.7,
+   "en": "Gas prices go from the stratosphere down to really cheap again.",
+   "ko": "휘발유 가격이 성층권까지 치솟았다가 다시 정말 저렴해집니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2551.1,
+   "en": "ethanol no longer makes very much sense when the countries are washing gas.",
+   "ko": "나라마다 휘발유가 넘쳐날 때 에탄올은 더 이상 큰 의미가 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2555.8,
+   "en": "He's got this problem where he's invested in these ethanol factories, but there's not enough demand to really keep them humming.",
+   "ko": "그는 이 에탄올 공장들에 투자했지만, 공장을 계속 가동할 만큼 충분한 수요가 없다는 문제에 직면합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2562.0,
+   "en": "And then Dwayne Andreas comes up with a second sweeter idea.",
+   "ko": "그리고 드웨인 안드레아스는 두 번째로 더 달콤한 아이디어를 떠올립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2566.7,
+   "en": "I can use these same factories that I produce ethanol with to create high fructose corn syrup.",
+   "ko": "에탄올을 생산하던 바로 그 공장들을 사용하여 액상과당을 만들 수 있습니다.",
+   "speaker": "Dwayne Andreas (Archival)"
+  },
+  {
+   "start": 2573.2,
+   "en": "High fructose corn syrup was originally invented in the 1950s as a sweetener alternative, but it never really got big.",
+   "ko": "액상과당은 원래 1950년대에 감미료 대안으로 발명되었지만, 큰 인기를 끌지는 못했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2581.9,
+   "en": "By the time Dwayne Andreas stumbled across it, it was a product in search of a use. He just had to figure out how to sell it.",
+   "ko": "드웨인 안드레아스가 그것을 우연히 발견했을 때, 그것은 용도를 찾고 있는 제품이었습니다. 그는 그저 그것을 어떻게 팔지 고민하면 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2590.2,
+   "en": "So he's got this product and it's a sweetener and it's really, really sweet. But the problem is that it's too expensive.",
+   "ko": "그는 감미료이면서 정말 아주 단 이 제품을 가지고 있었습니다. 하지만 문제는 가격이 너무 비싸다는 것이었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2597.9,
+   "en": "He can't sell it at a price that's competitive with regular old king sugar.",
+   "ko": "그는 일반적인 설탕과 경쟁할 수 있는 가격에 그것을 팔 수 없었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2602.2,
+   "en": "So ADM has to come up with another scheme and pull on more political levers to find a way to make high fructose corn syrup a viable business.",
+   "ko": "그래서 ADM은 액상과당을 수익성 있는 사업으로 만들기 위해 또 다른 계획을 세우고 더 많은 정치적 수단을 동원해야 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2620.0,
+   "en": "And the President of the United States. President Ronald Reagan steps up to a podium.",
+   "ko": "그리고 미국 대통령이 등장합니다. 로널드 레이건 대통령이 연단에 오릅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2625.5,
+   "en": "It's a crisp fall day and he's wearing a long tan coat over his usual suit and tie.",
+   "ko": "상쾌한 가을날, 그는 평소의 양복과 넥타이 위에 긴 황갈색 코트를 입고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2632.2,
+   "en": "At the podium, he's dwarfed by an enormous metal bin behind him. A bin filled to the brim with corn.",
+   "ko": "연단에서 그는 뒤에 있는 거대한 금속 통에 비해 작아 보입니다. 그 통은 옥수수로 가득 차 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2640.0,
+   "en": "This is quite a show you're putting on here. What a pleasure it is for me to be back home in Illinois.",
+   "ko": "여기서 대단한 행사를 열고 계시군요. 고향인 일리노이에 다시 오게 되어 정말 기쁩니다.",
+   "speaker": "Ronald Reagan (Archival)"
+  },
+  {
+   "start": 2646.6,
+   "en": "He's speaking to a crowd gathered at a family run farm in the heart of America's corn belt.",
+   "ko": "그는 미국 옥수수 지대의 중심부에 있는 가족 경영 농장에 모인 군중에게 연설하고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2651.6,
+   "en": "Year after year, here in the Midwest, you produced from your rich black earth a bountiful harvest called the American equivalent of the oil riches in the Persian Gulf.",
+   "ko": "해마다 이곳 중서부에서 여러분은 비옥한 검은 토양으로부터 페르시아만의 석유 부와 맞먹는 풍성한 수확을 거두어 주셨습니다.",
+   "speaker": "Ronald Reagan (Archival)"
+  },
+  {
+   "start": 2663.2,
+   "en": "Ronald Reagan defeated Jimmy Carter in 1980 and became president in 1981. His presidential campaign was full of patriotism.",
+   "ko": "로널드 레이건은 1980년에 지미 카터를 꺾고 1981년에 대통령이 되었습니다. 그의 대통령 선거 운동은 애국심으로 가득 차 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2671.4,
+   "en": "It was aimed at the hearts of farmers in America's heartland all across the Midwest on the campaign trail he promised to put profit back in farming and put farmers' interest above the world market.",
+   "ko": "그것은 미국 중서부 전역의 농심을 겨냥했습니다. 선거 운동 과정에서 그는 농업에 다시 수익을 가져다주고 농민의 이익을 세계 시장보다 우선시하겠다고 약속했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2684.6,
+   "en": "In other words, he promised to make America great again. And for Dwayne Andreas, this rhetoric presented another opportunity.",
+   "ko": "다시 말해, 그는 미국을 다시 위대하게 만들겠다고 약속했습니다. 그리고 드웨인 안드레아스에게 이 수사는 또 다른 기회를 제공했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2693.3,
+   "en": "Jimmy Carter leaves office in 1980. Ronald Reagan takes over. You know, for most people, that's a big contrast.",
+   "ko": "지미 카터가 1980년에 퇴임합니다. 로널드 레이건이 집권하죠. 아시다시피 대부분의 사람들에게 그것은 큰 대조입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2701.7,
+   "en": "To Dwayne Andreas, he is just a political power player. He's just as tight with Ronald Reagan.",
+   "ko": "드웨인 안드레아스에게 레이건은 그저 또 다른 정치적 권력자일 뿐입니다. 그는 로널드 레이건과도 매우 긴밀한 관계입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2708.6,
+   "en": "And so he goes to work with his lobbying to create a quota on sugar.",
+   "ko": "그래서 그는 설탕에 대한 수입 할당제를 만들기 위해 로비를 시작합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2716.1,
+   "en": "A quota on sugar. Basically, Dwayne Andreas's plan was to promote the idea of putting limits on foreign sugar to protect domestic sugar companies.",
+   "ko": "설탕 쿼터. 기본적으로 드웨인 안드레아스의 계획은 국내 설탕 회사를 보호하기 위해 외국산 설탕에 제한을 두는 아이디어를 추진하는 것이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2729.7,
+   "en": "There's this history of colonialism and slavery on the Caribbean. and with decolonization in the 20th century, there's still these awful sugar plantations that are able to produce sugar really cheap.",
+   "ko": "카리브해에는 식민주의와 노예 제도의 역사가 있습니다. 그리고 20세기 탈식민지화와 함께 여전히 설탕을 아주 저렴하게 생산할 수 있는 끔찍한 설탕 농장들이 존재합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2743.6,
+   "en": "And this sugar is coming in and sort of overwhelming the American market.",
+   "ko": "그리고 이 설탕이 들어와서 미국 시장을 압도하고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2748.6,
+   "en": "Sugar producers in states like Florida are organizing. Like, how can we stop this? And they get a key ally in Dwayne Andreas.",
+   "ko": "플로리다 같은 주의 설탕 생산자들이 조직을 결성합니다. 어떻게 하면 이걸 막을 수 있을까 고민하던 차에 드웨인 안드레아스라는 핵심 우군을 얻게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2757.8,
+   "en": "He throws his support behind them. Like, yeah, absolutely. Absolutely, we got to put Florida's sugar farmers first. We got to slow down the importing of foreign sugar.",
+   "ko": "그는 그들을 전폭적으로 지원합니다. 맞습니다, 당연하죠. 플로리다 설탕 농민을 우선시해야 합니다. 외국산 설탕 수입을 늦춰야 합니다라고 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2767.5,
+   "en": "So what the sugar quota does is this is only a certain amount of, and a rather small amount of foreign sugar can come into the United States.",
+   "ko": "따라서 설탕 쿼터가 하는 일은 아주 적은 양의 외국산 설탕만이 미국으로 들어올 수 있게 제한하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2776.0,
+   "en": "And once you hit that quota, imports of sugar are banned. And so that is protecting the domestic sugar industry.",
+   "ko": "일단 그 할당량을 채우면 설탕 수입이 금지됩니다. 그렇게 국내 설탕 산업을 보호하는 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2782.8,
+   "en": "But you might be asking, why would Dwayne Andreas do that?",
+   "ko": "하지만 왜 드웨인 안드레아스가 그런 일을 했는지 궁금하실 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2787.5,
+   "en": "Yeah, why would he help the competition in the sweetener market?",
+   "ko": "네, 왜 그가 감미료 시장의 경쟁자를 돕겠습니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2792.0,
+   "en": "It's because he's thinking bigger.",
+   "ko": "그가 더 큰 구상을 하고 있었기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2797.9,
+   "en": "It turns out that because there's this quota in place, it raises the price of sugar because American producers are no longer competing with producers on the Caribbean.",
+   "ko": "쿼터가 시행되면 미국 생산자들이 더 이상 카리브해의 생산자들과 경쟁하지 않아도 되기 때문에 설탕 가격이 올라가게 된다는 사실이 밝혀졌습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2809.3,
+   "en": "And so all of a sudden it was make high fructose corn syrup all that more competitive.",
+   "ko": "그 결과 갑자기 액상과당의 경쟁력이 훨씬 더 높아진 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2812.9,
+   "en": "So the price of sugar rises fairly steeply and now suddenly high fructose corn syrup is cheaper than conventional sugar and it's also a liquid.",
+   "ko": "설탕 가격이 꽤 가파르게 오르자 갑자기 액상과당이 기존 설탕보다 저렴해졌고, 게다가 액체 상태였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2826.2,
+   "en": "A liquid that could go into pretty much any processed food.",
+   "ko": "거의 모든 가공식품에 들어갈 수 있는 액체 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2830.2,
+   "en": "And he immediately starts making deals with Coca-Cola and other soft-drink manufacturers. You've got to try this stuff. It's cheaper. It's blindingly sweet. We only have to use so much of it.",
+   "ko": "그는 즉시 코카콜라를 비롯한 청량음료 제조업체들과 거래를 시작합니다. 이걸 써보세요. 더 저렴합니다. 눈이 번쩍 뜨일 정도로 달아요. 조금만 써도 됩니다라고 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2843.2,
+   "en": "If you were Coca-Cola, you didn't care if it was cane sugar or high-fructose corn syrup. You didn't care as long as you still can hook somebody.",
+   "ko": "당신이 코카콜라라면 사탕수수 설탕인지 액상과당인지 상관하지 않았을 겁니다. 누군가를 여전히 사로잡을 수만 있다면 상관없었겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2851.7,
+   "en": "So it just became cheaper. And then slowly other industries start to find uses for it.",
+   "ko": "그래서 그냥 더 저렴해진 겁니다. 그리고 서서히 다른 산업들도 그 용도를 찾기 시작합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2858.9,
+   "en": "It goes in the baked goods, TV dinner makers. It just takes this market by storm.",
+   "ko": "제과 제빵, 냉동식품 제조에 쓰이게 됩니다. 이 시장을 휩쓸어버린 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2866.9,
+   "en": "And what about the sugar industry? Did they realize they were being duped?",
+   "ko": "그럼 설탕 업계는 어땠나요? 자신들이 속았다는 걸 깨달았을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2871.5,
+   "en": "I think the sugar industry was none too pleased with this development, but they, you know, they made their deal with the devil and they lived with it.",
+   "ko": "설탕 업계도 이런 상황이 전혀 기쁘지 않았겠지만, 아시다시피 악마와 거래를 한 셈이니 감수하며 지냈을 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2880.5,
+   "en": "The strategy works. Within a few years, High Fructose Corn syrup captures the sweetener market. It doubled in use by 1985.",
+   "ko": "전략은 통했습니다. 몇 년 만에 액상과당이 감미료 시장을 점유했습니다. 1985년까지 사용량이 두 배로 늘어났습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2889.7,
+   "en": "The American diet was transformed and sweetness would never be the same.",
+   "ko": "미국인의 식단은 변화했고 단맛은 이전과 같지 않을 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2894.7,
+   "en": "High fructose corn syrup isn't used as much today as it was in the late 1980s, but high fructose corn syrup and other corn-based sweeteners still make up a big portion of the sweetener market.",
+   "ko": "오늘날 액상과당은 1980년대 후반만큼 많이 사용되지는 않지만, 액상과당과 기타 옥수수 기반 감미료는 여전히 감미료 시장의 큰 부분을 차지하고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2914.6,
+   "en": "And per capita, Americans are among the biggest consumers of sweeteners in the world.",
+   "ko": "그리고 1인당 기준으로 미국인은 세계에서 감미료를 가장 많이 소비하는 사람들 중 하나입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2920.0,
+   "en": "An excessive consumption of these sweeteners is associated with all kinds of health problems like obesity, diabetes, and high cholesterol.",
+   "ko": "이러한 감미료의 과도한 섭취는 비만, 당뇨병, 고콜레스테롤과 같은 온갖 종류의 건강 문제와 관련이 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2928.1,
+   "en": "You could argue that they've changed our bodies, our sense of taste and even the way our societies function.",
+   "ko": "그것들이 우리의 몸, 미각, 심지어 우리 사회가 작동하는 방식까지 변화시켰다고 주장할 수 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2934.5,
+   "en": "And it all happened behind the scenes.",
+   "ko": "그리고 이 모든 일은 보이지 않는 곳에서 일어났습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2937.5,
+   "en": "Industrial agriculture allowed for the mass production and distribution of corn-based sweeteners.",
+   "ko": "기업형 농업을 통해 옥수수 기반 감미료의 대량 생산과 유통이 가능해졌습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2943.2,
+   "en": "The results of that process are delicious and enticing, even seductive. Yet we rarely get to truly understand its costs.",
+   "ko": "그 과정의 결과물은 맛있고 매혹적이며, 심지어 유혹적이기까지 합니다. 하지만 우리는 그 비용에 대해 제대로 이해하는 경우가 거의 없습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2952.5,
+   "en": "And this was the case even back in the 1700s when the world began its love affair with sugar.",
+   "ko": "이것은 전 세계가 설탕과 사랑에 빠지기 시작했던 1700년대에도 마찬가지였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2957.6,
+   "en": "While Europeans were chugging their sugar-filled coffee and tea, people on the other side of the world in Haiti were suffering and dying to produce it.",
+   "ko": "유럽인들이 설탕 가득한 커피와 차를 마시는 동안, 지구 반대편 아이티 사람들은 그것을 생산하기 위해 고통받고 죽어가고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2973.8,
+   "en": "The productivity of sugar in colonial Haiti was a direct result of the violence meted out on the people who became Haitian.",
+   "ko": "식민지 아이티에서의 설탕 생산성은 아이티인이 된 사람들에게 가해진 폭력의 직접적인 결과였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2987.5,
+   "en": "But the bill for these sins would eventually have to be paid.",
+   "ko": "하지만 이 죄들에 대한 대가는 결국 치러야 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2990.4,
+   "en": "In 1791, after generations of death and misery, the Haitian people rose up and revolted.",
+   "ko": "1791년, 수 세대에 걸친 죽음과 고통 끝에 아이티 사람들은 일어나 반란을 일으켰습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3005.0,
+   "en": "I think there's a direct correlation between that type of violence and the success of the Haitian Revolution.",
+   "ko": "저는 그런 종류의 폭력과 아이티 혁명의 성공 사이에 직접적인 상관관계가 있다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3013.6,
+   "en": "The lived memory of that type of experience, it created one choice. Liberty or death.",
+   "ko": "그런 종류의 경험에 대한 생생한 기억은 하나의 선택을 만들어 냈습니다. 자유가 아니면 죽음을 달라는 것이었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3038.2,
+   "en": "The Haitian carried out for liberation from the oppressive, violent life that Europe's insatiable demands for sugar and profit had created.",
+   "ko": "아이티인들은 설탕과 이윤에 대한 유럽의 탐욕스러운 요구가 만들어낸 억압적이고 폭력적인 삶으로부터의 해방을 위해 싸웠습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3047.7,
+   "en": "What's ironic about that in a sardonic sense is that these same machetes that were used to cut down sugar cane are, during the Haitian Revolution, one of the primary weapons that these formerly enslaved laborers have to fight against the British, Spanish and French militaries.",
+   "ko": "냉소적인 의미에서 아이러니한 점은 사탕수수를 베는 데 사용되었던 바로 그 마체테가 아이티 혁명 기간 동안 이 전직 노예 노동자들이 영국, 스페인, 프랑스 군대에 맞서 싸우는 주요 무기 중 하나가 되었다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3067.0,
+   "en": "The Haitian Revolution was the first of its kind in the Western Hemisphere. It shocked the Western world.",
+   "ko": "아이티 혁명은 서반구에서 일어난 최초의 혁명이었습니다. 그것은 서구 세계를 충격에 빠뜨렸습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3082.5,
+   "en": "This thing, sugar, that provided easy calories and enjoyment was the source of such human misery.",
+   "ko": "간편한 칼로리와 즐거움을 제공했던 설탕이라는 물건이 그토록 인간적인 비극의 근원이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3089.0,
+   "en": "It was a moral contradiction that people had to grapple with. This grappling is one of the most fascinating part of enlightenment text.",
+   "ko": "그것은 사람들이 씨름해야 했던 도덕적 모순이었습니다. 이러한 고뇌는 계몽주의 텍스트에서 가장 매혹적인 부분 중 하나입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3098.7,
+   "en": "Alas, said Candide, it is the madness of maintaining that everything is right when it is wrong.",
+   "ko": "아아, 캉디드가 말했습니다. 그것은 틀렸을 때 모든 것이 옳다고 주장하는 광기입니다.",
+   "speaker": "Candide (Archival)"
+  },
+  {
+   "start": 3105.0,
+   "en": "The 18th century French philosopher Voltaire wrote a book called Candide, in which there's an episode where the main character witnesses the horror of a sugar plantation in the Caribbean when he meets a disfigured enslaved man on the road.",
+   "ko": "18세기 프랑스 철학자 볼테르는 '캉디드'라는 책을 썼는데, 거기서 주인공이 길에서 불구가 된 노예 남자를 만나 카리브해 설탕 농장의 공포를 목격하는 에피소드가 나옵니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3118.8,
+   "en": "When we work at the sugar canes and the mill snatched hold of a finger, they cut off the hand. And when we attempt to run away, they cut off the leg. Both cases have happened to me.",
+   "ko": "우리가 사탕수수밭에서 일하다가 제분기에 손가락이 끼이면 그들은 손을 잘라버립니다. 그리고 도망치려 하면 다리를 잘라버리죠. 저에게는 두 가지 일이 모두 일어났습니다.",
+   "speaker": "Enslaved Man (Archival)"
+  },
+  {
+   "start": 3130.5,
+   "en": "This is the price at which you eat sugar in Europe.",
+   "ko": "이것이 바로 당신들이 유럽에서 설탕을 먹는 대가입니다.",
+   "speaker": "Enslaved Man (Archival)"
+  },
+  {
+   "start": 3134.1,
+   "en": "They're debating these things because though they can intellectually philosophize about the relationship between the coffee and the sugar that is at their desk, are you going to give up that? Are you really going to give that up?",
+   "ko": "그들이 이런 문제들을 논쟁하는 이유는, 책상 위에 놓인 커피와 설탕의 관계에 대해 지적으로 철학화할 수는 있지만, 과연 그것을 포기할 수 있겠느냐는 것입니다. 정말로 그것을 포기할 건가요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3152.4,
+   "en": "After the Haitian Revolution, the answer was no. The world did not give up sugar. The machine didn't stop churning.",
+   "ko": "아이티 혁명 이후 대답은 '아니오'였습니다. 세상은 설탕을 포기하지 않았습니다. 기계는 멈추지 않았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3161.2,
+   "en": "The technology that sugar planters learned in Haiti, they simply leave colonial Haiti and come to the US, they come to Cuba, they just migrate with the technology and unfortunately their enslaved people.",
+   "ko": "설탕 재배자들이 아이티에서 배운 기술을 가지고 그들은 단순히 식민지 아이티를 떠나 미국으로, 쿠바로 옵니다. 그 기술과 불행히도 노예들을 데리고 이주한 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3183.2,
+   "en": "So there are massive swaths of people who fought in the Haitian Revolution who end up dying in in what becomes the Louisiana territories or in Cuba because capitalism is gonna capitalism and sugar by this point is such a necessary part of the Atlantic diet.",
+   "ko": "그래서 아이티 혁명에서 싸웠던 수많은 사람들이 결국 루이지애나 영토나 쿠바에서 죽게 되었습니다. 자본주의는 자본주의의 길을 갈 것이고, 이 시점의 설탕은 대서양 연안 식단에서 필수적인 부분이었기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3207.6,
+   "en": "The genius of the system is that you don't think about any of that when you're enjoying it.",
+   "ko": "시스템의 천재성은 당신이 즐길 때 그 어떤 것도 생각하지 않게 만든다는 점입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3213.7,
+   "en": "We have this system that is in place that we are all part of. We were born into this system where we have all these really unhealthy foods at our disposal very cheap.",
+   "ko": "우리는 우리 모두가 속해 있는 이 시스템 안에 있습니다. 우리는 이 건강에 해로운 음식들을 아주 저렴하게 이용할 수 있는 시스템 속에서 태어났습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3229.2,
+   "en": "So there's a strong systematic heart of it, but systems don't arise out of nowhere. They're made by people and I think it's really important for us to, as we look at these systems and we examine them, who are the people that were behind them?",
+   "ko": "강력한 시스템적 핵심이 있지만, 시스템은 난데없이 나타나지 않습니다. 그것은 사람들이 만든 것이며, 우리가 이 시스템을 바라보고 조사할 때 그 배후에 누가 있었는지 아는 것이 정말 중요하다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3246.4,
+   "en": "Who are the architects of these systems?",
+   "ko": "이 시스템의 설계자들은 누구일까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3249.2,
+   "en": "How do you condense five centuries of a product's evolution and then tell the low-income descendants of the initial producers the same product that caused the enslavement of your ancestors is one of the leading causes to the illnesses that predominate.",
+   "ko": "한 제품의 5세기에 걸친 진화를 어떻게 압축하고, 초기 생산자의 저소득층 후손들에게 당신 조상들을 노예로 만들었던 바로 그 제품이 오늘날 만연한 질병의 주요 원인 중 하나라고 말할 수 있을까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3277.6,
+   "en": "Because they're individual choices, but they're also structures that make those choices feasible.",
+   "ko": "왜냐하면 그것은 개인의 선택이기도 하지만, 그러한 선택을 가능하게 만드는 구조이기도 하기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 3312.1,
+   "en": "That's it for this week's show. I'm Rund Abdelfatah, and you've been listening to Throughline from NPR.",
+   "ko": "이번 주 방송은 여기까지입니다. 저는 룬드 압델파타이고, 지금까지 NPR의 '스루라인'을 들으셨습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3318.1,
+   "en": "Throughline was created by me and Ramtin Arablouei. This episode was produced by me and Ramtin and...",
+   "ko": "'스루라인'은 저와 람틴 아라블루이가 만들었습니다. 이번 에피소드는 저와 람틴, 그리고...",
+   "speaker": "Host"
+  },
+  {
+   "start": 3324.0,
+   "en": "Lawrence Wu. Julie Kane. Anya Steinberg. Yolanda Sangweni. Casey Minor. Cristina Kim. Devin Katayama. Sanjukta Padar. Olivia Chilcote.",
+   "ko": "로렌스 우, 줄리 케인, 안야 스타인버그, 욜란다 상웨니, 케이시 마이너, 크리스티나 김, 데빈 카타야마, 산주크타 파다르, 올리비아 칠코트가 함께 제작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3335.5,
+   "en": "Thanks also to Thames TV for archival tape, and to Tamar Charney, Micah Ratner, Sierra Takushi, Nelly Jazlin, Lane Paplan-Levinson, and Anya Grundmann.",
+   "ko": "아카이브 테이프를 제공해 주신 Thames TV와 타마르 차니, 미카 래트너, 시에라 타쿠시, 넬리 재즐린, 레인 파플란-레빈슨, 안야 그룬드만에게도 감사드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3347.1,
+   "en": "With special thanks to our voice actors, Steve Moore, Bergen Hoff, Olivia Chilcote, and Devin Katayama.",
+   "ko": "성우 스티브 무어, 버겐 호프, 올리비아 칠코트, 데빈 카타야마에게 특별히 감사드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3354.2,
+   "en": "This episode was mixed by Alex Drejewski. music for this episode was composed by Ramtin and his band Drop Electric, which includes",
+   "ko": "이번 에피소드의 믹싱은 알렉스 드레쥬스키가 맡았습니다. 이번 에피소드의 음악은 람틴과 그의 밴드 '드롭 일렉트릭'이 작곡했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3363.5,
+   "en": "Anya Mizani, Navid Marvi, Sho Fujiwara, and finally if you have an idea or like something you heard on the show, please write us at throughline at NPR.org.",
+   "ko": "안야 미자니, 나비드 마르비, 쇼 후지와라가 멤버로 있습니다. 마지막으로, 아이디어가 있거나 방송 내용 중 좋았던 부분이 있다면 throughline@npr.org로 메일을 보내주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3374.4,
+   "en": "We love hearing from you. Thanks for listening.",
+   "ko": "여러분의 의견을 기다립니다. 들어주셔서 감사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3392.0,
+   "en": "Stay tuned for the following announcements and messages from our sponsors.",
+   "ko": "이어지는 공지사항과 후원사 메시지에 귀를 기울여 주세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3395.6,
+   "en": "Feel like you missed the movie Everyone's Arguing About? Haven't heard the album that's an obsession for everyone and their mother?",
+   "ko": "모두가 논쟁하는 그 영화를 놓친 것 같나요? 모든 사람과 그들의 어머니까지 열광하는 그 앨범을 아직 못 들어보셨나요?",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3403.0,
+   "en": "Pop Culture Happy Hour gets you up to speed on the movies, music and TV shows taking over the conversation so you can know what everyone's talking about and have something to say about it.",
+   "ko": "'팝 컬처 해피 아워'는 대화를 점령하고 있는 영화, 음악, TV 쇼에 대한 최신 정보를 제공하여 여러분이 모든 사람의 화제에 대해 알고 그에 대해 할 말이 있게 해줍니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3413.2,
+   "en": "Listen to Pop Culture Happy Hour on the NPR app or wherever you get your podcasts.",
+   "ko": "NPR 앱이나 팟캐스트를 이용하는 어디에서나 '팝 컬처 해피 아워'를 들어보세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3420.0,
+   "en": "This message comes from the NPR Wine Club, which generated over $1.75 million to support NPR.",
+   "ko": "이 메시지는 NPR을 지원하기 위해 175만 달러 이상의 수익을 창출한 NPR 와인 클럽에서 전해드립니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 3427.5,
+   "en": "Whether buying a few bottles or joining the club, learn more at NPRwineclub.org must be 21 or older to purchase.",
+   "ko": "와인 몇 병을 구매하시든 클럽에 가입하시든, nprwineclub.org에서 자세히 알아보세요. 구매하려면 21세 이상이어야 합니다.",
+   "speaker": "Host",
+   "ad": true
+  }
+ ]
+}
