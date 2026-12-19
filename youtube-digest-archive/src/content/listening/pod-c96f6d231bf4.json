@@ -1,0 +1,2151 @@
+{
+ "id": "pod-c96f6d231bf4",
+ "title": "How to Outsmart Holiday Stress with Dr. Carey Morewedge",
+ "show": "The Happiness Lab with Dr. Laurie Santos",
+ "channel": "Pushkin Industries",
+ "videoUrl": "",
+ "audioUrl": "https://pdrl.fm/e76c46/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/9810e5b1-72dc-4a18-ad2b-b51f0103d093/audio.mp3?utm_source=Podcast&in_playlist=d623ef0b-3fee-4c26-b815-ae32006cd739",
+ "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/9810e5b1-72dc-4a18-ad2b-b51f0103d093/image.jpg?t=1797177571&size=Large",
+ "duration": 2656,
+ "releaseDate": "2026-12-14T08:00:00.000Z",
+ "addedAt": "2026-12-19",
+ "segments": [
+  {
+   "start": 0.0,
+   "en": "This is an iHeart podcast. Guaranteed human.",
+   "ko": "이것은 iHeart 팟캐스트입니다. 사람이 직접 제작했습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 4.5,
+   "en": "This is Malcolm Gladwell from Revisionist History. The world is overwhelmed with noise, outrage cycles, shallow takes, and a culture that rewards certainty over understanding.",
+   "ko": "Revisionist History의 말콤 글래드웰입니다. 세상은 소음, 분노의 순환, 얕은 생각들, 그리고 이해보다 확신을 중시하는 문화로 가득 차 있습니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 16.1,
+   "en": "If you're frustrated by these facets of modern life, then you should listen to the Big Think interview. Every week, Big Think releases deep dives presented by the world's biggest thinkers.",
+   "ko": "만약 여러분이 이러한 현대 생활의 단면들에 좌절감을 느낀다면, Big Think 인터뷰를 들어보셔야 합니다. 매주 Big Think는 세계 최고의 사상가들이 참여하는 심층 토론을 공개합니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 26.4,
+   "en": "Whether it's understanding the inner workings of black holes or exploring how to have better relationships, the Big Think interview will equip you with what you need to better understand yourself, the world, and the universe.",
+   "ko": "블랙홀의 내부 작동 원리를 이해하는 것이든, 더 나은 관계를 맺는 방법을 탐구하는 것이든, Big Think 인터뷰는 여러분 자신과 세상, 그리고 우주를 더 잘 이해하는 데 필요한 지식을 제공할 것입니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 40.4,
+   "en": "You can listen to the Big Think interview on Spotify, Apple Podcasts, YouTube, or wherever you get your podcasts. Pushkin.",
+   "ko": "스포티파이, 애플 팟캐스트, 유튜브 등 팟캐스트를 듣는 곳이라면 어디에서나 Big Think 인터뷰를 들으실 수 있습니다. Pushkin 제공.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 60.0,
+   "en": "Hey, happiness lab listeners. We're currently smack dab in the middle of what is supposed to be the most wonderful time of the year.",
+   "ko": "안녕하세요, Happiness Lab 청취자 여러분. 우리는 지금 일 년 중 가장 멋진 시간이어야 할 시기의 한복판에 와 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 65.8,
+   "en": "But for many of us, the holiday season can actually be a time of stress. There's the challenge of gift-giving and worries about family squabbles.",
+   "ko": "하지만 우리 중 많은 이들에게 연말연시 휴가철은 사실 스트레스의 시간이 될 수 있습니다. 선물 증정이라는 과제와 가족 간의 말다툼에 대한 걱정이 있죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 73.7,
+   "en": "There are financial pressures and social expectations. We don't like to admit it, but the holiday season can be kind of tough.",
+   "ko": "경제적 압박과 사회적 기대도 있습니다. 인정하고 싶지는 않지만, 휴가철은 꽤 힘들 수 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 80.8,
+   "en": "But, as I always say, when times are tough, behavioral science can help.",
+   "ko": "하지만 제가 항상 말하듯이, 상황이 힘들 때 행동 과학이 도움이 될 수 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 85.1,
+   "en": "And that's why I was so excited to bring back one of my favorite behavioral science buddies, judgment and decision-making expert Dr. Carey Morewedge.",
+   "ko": "그래서 제가 가장 좋아하는 행동 과학 동료 중 한 명이자 판단 및 의사 결정 전문가인 캐리 모어웨지 박사님을 다시 모시게 되어 정말 기뻤습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 93.0,
+   "en": "Last week, Carey told us about all the cool new findings that he covered in his new book, Possessions: How we think about our stuff and ourselves as we own less and use more.",
+   "ko": "지난주에 캐리는 그의 신간 '소유물(Possessions): 소유는 줄고 사용은 늘어가는 시대에 우리가 물건과 자신을 생각하는 방식'에서 다룬 멋진 새로운 발견들에 대해 이야기해주었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 102.6,
+   "en": "But this week, I've asked Carey to use his behavioral science insights to help us tackle our holiday challenges.",
+   "ko": "하지만 이번 주에는 캐리에게 그의 행동 과학적 통찰력을 이용해 우리가 휴가철의 어려움을 해결하도록 도와달라고 요청했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 108.9,
+   "en": "What does behavioral science say about happier gift-giving and dealing with dinner table strife and putting together holiday traditions that don't suck?",
+   "ko": "더 행복한 선물하기, 저녁 식탁에서의 갈등 대처하기, 그리고 엉망이지 않은 휴가 전통을 만드는 것에 대해 행동 과학은 무엇이라고 말할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 116.5,
+   "en": "Well, get ready for Carey's expert behavioral science guide to happier holidays.",
+   "ko": "자, 더 행복한 휴일을 위한 캐리의 전문가적인 행동 과학 가이드를 만나보실 준비를 하세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 122.9,
+   "en": "Our minds are constantly telling us what to do to be happy, but what if our minds are wrong?",
+   "ko": "우리의 마음은 행복해지기 위해 무엇을 해야 할지 끊임없이 말해주지만, 만약 우리 마음이 틀렸다면 어떨까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 127.4,
+   "en": "What if our minds are lying to us, leading us away from all really make us happy?",
+   "ko": "우리의 마음이 우리에게 거짓말을 하고 있고, 우리를 정말로 행복하게 만드는 것들로부터 멀어지게 하고 있다면 어떨까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 131.9,
+   "en": "The good news is that understanding the science of the mind can point us all back in the right direction. You're listening to the Happiness Lab with Dr. Laurie Santos.",
+   "ko": "좋은 소식은 마음의 과학을 이해하면 우리 모두를 다시 올바른 방향으로 안내할 수 있다는 것입니다. 여러분은 로리 산토스 박사와 함께하는 Happiness Lab을 듣고 계십니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 144.4,
+   "en": "You have a Santa hat, does that mean you're a fan of the holidays?",
+   "ko": "산타 모자를 쓰고 계시네요, 휴일을 좋아하신다는 뜻인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 147.5,
+   "en": "Oh, for we fans of the holidays. Totally.",
+   "ko": "오, 우리 휴일 팬들에게는 말이죠. 그럼요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 150.6,
+   "en": "As soon as the Halloween costumes are packed away, some time around November 1st.",
+   "ko": "11월 1일쯤 할로윈 의상을 정리하자마자 시작이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 155.2,
+   "en": "Oh no, you're one of those people. It's not November 1st because there's a Halloween fan.",
+   "ko": "오 안 돼요, 그런 분들 중 한 명이시군요. 할로윈 팬들이 있기 때문에 11월 1일부터는 아니거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 159.1,
+   "en": "I want the Halloween season to last as long as possible. And you're like, no, stop. It's still Halloween.",
+   "ko": "저는 할로윈 시즌이 가능한 한 오래 지속되길 바라거든요. 그런데 당신은 '아니야, 멈춰. 아직 할로윈이야'라고 하는 것 같네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 163.8,
+   "en": "Yeah. I'm sorry. But you like the Mariah Carey going on the stereo.",
+   "ko": "네. 미안해요. 하지만 오디오에서 머라이어 캐리 노래가 나오는 건 좋잖아요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 169.8,
+   "en": "As soon as Halloween is over, my kids just cannot wait another day.",
+   "ko": "할로윈이 끝나자마자 우리 아이들은 단 하루도 더 기다리지 못해요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 174.0,
+   "en": "And so do you think this is a time of year when we could be using all the knowledge that we have of behavioral science? You're doing better?",
+   "ko": "그래서 이 시기가 우리가 가진 모든 행동 과학 지식을 활용할 수 있는 때라고 생각하시나요? 더 잘 지내고 계신가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 179.5,
+   "en": "Yeah. I think behavioral science is really good at helping us remember what the holidays are good for.",
+   "ko": "네. 저는 행동 과학이 휴일이 무엇에 좋은지 기억하도록 돕는 데 정말 유용하다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 185.2,
+   "en": "It's very easy to get pulled into things like the gifts or the schedule, the decorations, logistics, but the real value of the holidays are experiences and relationships.",
+   "ko": "선물이나 일정, 장식, 물류 같은 것들에 휩쓸리기 매우 쉽지만, 휴일의 진정한 가치는 경험과 관계에 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 196.0,
+   "en": "The things we do together that tend to make us really happier than the gifts that we receive and also the relationships that we strengthen and that get renewed and formed through these kinds of rituals.",
+   "ko": "우리가 받는 선물보다 우리를 정말로 더 행복하게 만드는 것은 함께 하는 일들이며, 또한 이런 종류의 의례를 통해 강화되고 새롭게 형성되는 관계들입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 208.3,
+   "en": "One domain where behavioral science can be especially effective for improving the holidays is when it comes to being a better gift giver.",
+   "ko": "휴일을 개선하기 위해 행동 과학이 특히 효과적일 수 있는 한 분야는 더 나은 선물 제공자가 되는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 213.7,
+   "en": "We can fight about whether gift giving is a good thing or whether we should have it, but we're all doing it. And so I think we want to do it well.",
+   "ko": "선물을 주는 것이 좋은 일인지, 아니면 해야 하는지에 대해 논쟁할 수 있겠지만, 우리 모두는 그렇게 하고 있습니다. 그래서 저는 우리가 그것을 잘하고 싶어 한다고 생각합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 219.7,
+   "en": "And one of the problems with doing it well is that research shows that there's this cognitive gap between the giver and the recipient. Explain what that gap is and why it matters.",
+   "ko": "그리고 잘하기 힘든 문제 중 하나는 연구 결과에 따르면 주는 사람과 받는 사람 사이에 인지적 격차가 존재한다는 것입니다. 그 격차가 무엇인지, 왜 중요한지 설명해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 228.9,
+   "en": "Yeah, gift giving is really hard because it's a perspective-taking problem. You're trying to imagine what will delight another person and ideally make them feel seen by you.",
+   "ko": "네, 선물하기는 관점 수용의 문제이기 때문에 정말 어렵습니다. 상대방을 기쁘게 하고, 이상적으로는 상대방이 당신에게 이해받고 있다고 느끼게 할 만한 것이 무엇일지 상상해야 하니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 238.7,
+   "en": "But that's hard because we naturally start from ourselves, right? We have to cross some gap between what we think is a good gift, what we like, and what they would actually value.",
+   "ko": "하지만 그게 어려운 이유는 우리가 본능적으로 우리 자신으로부터 시작하기 때문입니다, 그렇죠? 우리가 좋은 선물이라고 생각하는 것, 우리가 좋아하는 것과 그들이 실제로 가치 있게 여길 것 사이의 간극을 넘어야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 249.6,
+   "en": "So good gift giving requires knowing a person, and it also requires us to effortfully correct away from our own perspective.",
+   "ko": "그래서 좋은 선물하기는 그 사람을 아는 것이 필요하고, 또한 우리의 관점에서 벗어나려는 의식적인 노력이 필요합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 257.7,
+   "en": "And so you've done all this lovely work that we talked about in the last episode about possessions and how we think about possessions.",
+   "ko": "그래서 당신은 지난 에피소드에서 우리가 이야기했던 소유물과 우리가 소유물을 생각하는 방식에 대한 훌륭한 연구들을 해오셨죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 264.1,
+   "en": "I'm curious if that can help us become a better gift giver. For example, some of the work you've done talks about the importance of possessions and how they connect with our identity.",
+   "ko": "그것이 우리가 더 나은 선물 제공자가 되는 데 도움이 될 수 있는지 궁금합니다. 예를 들어, 당신의 연구 중 일부는 소유물의 중요성과 그것들이 우리의 정체성과 어떻게 연결되는지에 대해 이야기하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 273.3,
+   "en": "Can we use that aspect of possessions to give better gifts?",
+   "ko": "더 나은 선물을 주기 위해 소유물의 그러한 측면을 활용할 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 276.4,
+   "en": "Yeah, so people like gifts more when they reflect something about who they are. And for a gift to really feel like 'mine', you have to form this bond between the object and the self.",
+   "ko": "네, 사람들은 선물이 자신의 정체성을 반영할 때 더 좋아합니다. 그리고 선물이 정말 '내 것'처럼 느껴지려면 그 물건과 자아 사이에 유대감을 형성해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 286.7,
+   "en": "And that happens pretty quickly. So if I gave you a mug, you're going to think it's more valuable than if I just showed it to you, right?",
+   "ko": "그리고 그것은 꽤 빨리 일어납니다. 만약 제가 당신에게 머그컵을 준다면, 그냥 보여주기만 했을 때보다 더 가치 있다고 생각하게 될 거예요, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 296.6,
+   "en": "But it can happen faster if it's also connected to something that is another part of your identity.",
+   "ko": "하지만 그것이 당신 정체성의 다른 부분과 연결되어 있다면 더 빨리 일어날 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 301.8,
+   "en": "So imagine, like I put a picture of your mom on the mug, right? If mom's on the mug, like that mug is yours immediately.",
+   "ko": "상상해 보세요, 제가 머그컵에 당신 어머니의 사진을 넣었다고 칩시다. 어머니 사진이 머그컵에 있으면 그 컵은 즉시 당신의 것이 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 308.9,
+   "en": "And those kinds of personalized gifts where it's really giving you something that's already connected to something that you own, whether it's a team you love or a place you've been to or a passion that you have...",
+   "ko": "그리고 당신이 좋아하는 팀이든, 가본 장소든, 열정을 가진 일이든, 이미 당신이 가진 무언가와 연결된 것을 주는 그런 종류의 맞춤형 선물은...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 323.4,
+   "en": "...a gift that connects to those other kinds of aspects of self is one that is easier for you to feel attached to instantaneously.",
+   "ko": "...자아의 다른 측면들과 연결되는 선물은 당신이 즉각적으로 애착을 느끼기 더 쉽습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 332.9,
+   "en": "So we should be giving gifts that connect the receiver with something else. What about the personalization part? Because that feels a little cheesy.",
+   "ko": "그렇다면 받는 사람을 다른 무언가와 연결해 주는 선물을 줘야겠군요. 하지만 개인 맞춤형이라는 부분은 어떨까요? 좀 유치하게 느껴지기도 하거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 341.9,
+   "en": "If you get me like a Boston mug, you know, I love Boston, I live in Boston, that's great. But if you get me a mug with my mom's picture on it or my name on it that feels a little more extreme.",
+   "ko": "당신이 저에게 보스턴 머그컵을 준다면, 제가 보스턴을 좋아하고 거기 사니까 좋죠. 하지만 제 어머니 사진이나 제 이름이 적힌 머그컵을 준다면 그건 좀 과하다는 느낌이 들어요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 351.2,
+   "en": "So personalization has sort of two kinds of components. And marketers tend to think about personalization when we try to do that as preference matching.",
+   "ko": "개인 맞춤화에는 두 가지 종류의 구성 요소가 있습니다. 마케터들은 우리가 그런 시도를 할 때 맞춤화를 선호도 일치라고 생각하는 경향이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 361.8,
+   "en": "So one of the reasons why these huge online websites do so well is because they can offer people a variety of things that really narrow down as close as possible to exactly what they want.",
+   "ko": "이 거대한 온라인 웹사이트들이 잘 되는 이유 중 하나는 사람들이 정확히 원하는 것에 가능한 한 가깝게 범위를 좁힌 다양한 것들을 제안할 수 있기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 374.0,
+   "en": "The type of personalization that you're talking about is banking on that kind of proximity to your preferences, but also leveraging these other attachments that you would have.",
+   "ko": "당신이 말하는 유형의 맞춤화는 선호도에 대한 근접성에 의존하면서도, 당신이 가진 다른 애착들을 활용하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 385.4,
+   "en": "And you could see this in marketing too all the time. So why do we put Michael Jordan on Wheaties? People like Michael Jordan.",
+   "ko": "마케팅에서도 이런 점을 항상 볼 수 있습니다. 왜 위티스 시리얼 상자에 마이클 조던을 넣을까요? 사람들이 마이클 조던을 좋아하기 때문이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 391.6,
+   "en": "And so if Michael Jordan is on a Wheaties box, that positive feeling towards Michael Jordan gets transferred towards the cereal.",
+   "ko": "그래서 마이클 조던이 위티스 상자에 있으면, 마이클 조던에 대한 긍정적인 감정이 시리얼로 전이됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 397.9,
+   "en": "Sometimes those positive feelings come from just like really particular odd aspects about ourselves. Tell me about this name letter effect.",
+   "ko": "때때로 그런 긍정적인 감정들은 우리 자신의 아주 특별하고 이상한 면에서 오기도 합니다. 이 '이름 글자 효과'에 대해 말씀해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 404.9,
+   "en": "Yeah, so people tend to have a self-enhancing view of the world, right? So if you ask people about letters in the alphabet and their relative preferences...",
+   "ko": "네, 사람들은 세상을 자기 강화적인 관점으로 보는 경향이 있습니다. 그래서 사람들에게 알파벳 글자들과 그에 대한 상대적인 선호도를 물어보면...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 416.0,
+   "en": "...what we find is that people like the letters that their names begin with, their initials, more than the other letters in the alphabet.",
+   "ko": "...우리가 발견한 것은 사람들이 자신의 이름이 시작되는 글자, 즉 이니셜을 알파벳의 다른 글자들보다 더 좋아한다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 424.6,
+   "en": "So if I say to you, Laurie, do you like the letter L or the letter Z more? But L is like just objectively a better letter than Z, but yes, I do like the letter L more.",
+   "ko": "저에게 로리(Laurie)니까 L이 좋냐 Z가 좋냐고 물으신다면, L은 객관적으로도 Z보다 나은 글자 같지만, 네, 저는 L을 더 좋아해요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 433.6,
+   "en": "Okay. And then what about S or Q?",
+   "ko": "좋아요. 그럼 S와 Q 중에는요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 436.7,
+   "en": "I do like S better. Sorry. Yeah. Yeah. Totally. I get it. I get it.",
+   "ko": "S가 더 좋네요. 미안해요. 네, 네. 완전히 이해했어요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 440.4,
+   "en": "So. And so the idea is that if we were to harness that, maybe even just like put our own letter on something, we might even value it more.",
+   "ko": "그래서 아이디어는 우리가 그것을 활용해서, 무언가에 우리 자신의 글자를 넣기만 해도 그것을 더 가치 있게 여길 수 있다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 447.4,
+   "en": "Like every old clothing catalog where you can initial things, right? So you get the beach tote bag with your initials on it, right? And then you like it more.",
+   "ko": "이니셜을 새길 수 있는 예전 의류 카탈로그들처럼 말이죠, 그렇죠? 이니셜이 새겨진 비치 토트백을 받으면 더 좋아하게 되죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 457.1,
+   "en": "You got a robe with your initials on it. Maybe you like it more. If I gave you a robe with the wrong initials. Would you be excited about it?",
+   "ko": "이니셜이 새겨진 가운을 받으면 아마 더 좋아할 거예요. 만약 제가 잘못된 이니셜이 새겨진 가운을 드린다면 기분이 좋으시겠어요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 463.7,
+   "en": "No, this happens if you go to those stores that have the personalized things. There's always like the names that don't get picked up very much and they're just like they're on sale.",
+   "ko": "아니요, 개인 맞춤형 물건을 파는 가게에 가면 이런 일이 일어납니다. 항상 잘 팔리지 않는 이름들이 있고, 그런 것들은 그냥 세일 품목이 되죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 473.6,
+   "en": "Yeah, or the license plate with Laurie spelled a different way. Well, everybody spells it L-O-R-I.",
+   "ko": "네, 아니면 로리라는 이름 철자가 다르게 적힌 번호판 같은 거요. 글쎄요, 다들 L-O-R-I라고 쓰잖아요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 478.2,
+   "en": "So I had a lot of childhood experiences of getting the like, whatever the tourist thing was with L-O-R-I. Yeah, that feels really disturbing doesn't it? Trauma.",
+   "ko": "그래서 저는 어린 시절에 L-O-R-I라고 적힌 관광 상품 같은 걸 받은 경험이 많아요. 네, 그거 정말 기분 나쁜 일이죠, 안 그래요? 트라우마죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 486.5,
+   "en": "Another way to get people to like stuff more is to have them put more work or effort into those things. In our last conversation, we spoke about the IKEA effect.",
+   "ko": "사람들이 물건을 더 좋아하게 만드는 또 다른 방법은 그 물건에 더 많은 노동이나 노력을 들이게 하는 것입니다. 지난 대화에서 우리는 이케아 효과에 대해 이야기했었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 495.1,
+   "en": "Can you remind listeners what that is?",
+   "ko": "청취자분들을 위해 그게 무엇인지 다시 한번 설명해 주시겠어요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 496.8,
+   "en": "Sure. So the basic idea is that for something to feel mine, we invest more of ourselves in it.",
+   "ko": "물론이죠. 기본 아이디어는 무언가가 내 것이라고 느껴지기 위해 우리가 그 안에 우리 자신을 더 많이 투자한다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 503.2,
+   "en": "The IKEA effect is capitalizing on this, and it tries to help explain why you might like something like furniture more when you assemble it than when it's made for you.",
+   "ko": "이케아 효과는 이 점을 활용하는데, 가구를 완성된 상태로 샀을 때보다 직접 조립했을 때 왜 더 좋아하게 되는지 설명하는 데 도움을 줍니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 512.4,
+   "en": "And so does this translate to gifts because it seems like the implication is like you should give people stuff that they put together.",
+   "ko": "그렇다면 이것이 선물에도 적용될까요? 왜냐하면 함축된 의미는 사람들에게 직접 조립해야 하는 물건을 선물해야 한다는 것처럼 들리거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 518.7,
+   "en": "Oh, this is such a double-edged sword. It works when the person who receives it gets it...",
+   "ko": "오, 이건 정말 양날의 검입니다. 받는 사람이 그것을 이해하고 받을 때는 효과가 있지만...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 525.5,
+   "en": "...but I can tell you as a parent, like my former father-in-law used to give my children toys that were like 10 years too old for them.",
+   "ko": "...부모로서 말씀드리자면, 제 옛 장인어른은 제 아이들에게 아이들 나이보다 10살은 더 많은 아이들이 가지고 놀 법한 장난감을 주곤 하셨어요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 535.1,
+   "en": "So I would spend the entire holidays like assembling some battlebot or Lego device. It has to be the recipient that put it together.",
+   "ko": "그래서 저는 휴일 내내 배틀봇이나 레고 장치를 조립하며 보내곤 했죠. 반드시 받는 사람이 직접 조립해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 540.9,
+   "en": "Yeah. Otherwise, it's like resentment and some hard feelings.",
+   "ko": "네. 안 그러면 억울함과 나쁜 감정만 생기겠죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 544.9,
+   "en": "What about gifts that it's not the recipient that's putting the work into, the person who's eventually going to own it? What about gifts that the giver puts lots of work into?",
+   "ko": "물건을 결국 소유하게 될 받는 사람이 아니라, 주는 사람이 정성을 쏟은 선물은 어떨까요? 주는 사람이 많은 노력을 들인 선물 말이에요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 553.6,
+   "en": "How does that affect our liking of gifts?",
+   "ko": "그것이 우리가 선물을 좋아하는 마음에 어떤 영향을 미치나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 555.6,
+   "en": "Yeah. So we have a general belief that working for things makes them better. And that's a normal kind of phenomenon economically, right?",
+   "ko": "네. 우리는 무언가를 위해 노력하는 것이 그것을 더 좋게 만든다는 일반적인 믿음을 가지고 있습니다. 경제적으로도 정상적인 현상이죠, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 564.2,
+   "en": "So if you have to work harder, you should ask for more wages. But we tend to overgeneralize this into what we call an effort heuristic.",
+   "ko": "더 열심히 일해야 한다면 더 많은 임금을 요구해야 하죠. 하지만 우리는 이것을 소위 '노력 휴리스틱'이라고 부르는 것으로 과도하게 일반화하는 경향이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 571.8,
+   "en": "And so the idea is that just by virtue of putting more time into a thing, it is better.",
+   "ko": "그래서 단순히 어떤 일에 더 많은 시간을 쏟았다는 이유만으로 그것이 더 좋다고 생각하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 576.9,
+   "en": "So if a piece of artwork took four hours to make, we think it's not as valuable as if it took the artist 36 hours to make, even if it's the same art.",
+   "ko": "예를 들어, 어떤 예술 작품을 만드는 데 4시간이 걸렸다면, 설령 똑같은 작품이라 하더라도 작가가 36시간 동안 만든 것보다 가치가 떨어진다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 585.7,
+   "en": "And so the idea of like me investing more time in this should make you feel like it is worth more in your eyes as well.",
+   "ko": "그래서 제가 이 일에 더 많은 시간을 투자했다는 사실이 당신의 눈에도 그것이 더 가치 있게 느껴지도록 만들어야 한다는 생각인 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 592.9,
+   "en": "So you want to drop like it took you a long time to shop for that, are you? It took me 12 hours to make this.",
+   "ko": "그러니까 '그걸 사러 다니는 데 오래 걸렸다'고 넌지시 말하고 싶은 건가요? '이걸 만드는 데 12시간이나 걸렸어'라고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 599.3,
+   "en": "So that's using effort justification in the amount of time we spend on gifts to make them better.",
+   "ko": "네, 그것은 선물을 더 좋게 만들기 위해 선물을 고르거나 만드는 데 들인 시간으로 '노력 정당화'를 활용하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 604.5,
+   "en": "Another thing we might want to pay attention to is like the amount of gifts we're getting and how that could be affecting our liking of it.",
+   "ko": "우리가 주의를 기울여야 할 또 다른 점은 우리가 받는 선물의 양과 그것이 선호도에 어떤 영향을 미칠 수 있는지입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 611.2,
+   "en": "And I know this is something that you've looked at before and that a lot of economists have studied this idea of diminishing marginal utility.",
+   "ko": "그리고 이것은 당신이 전에 살펴본 적이 있고 많은 경제학자가 연구한 '한계 효용 체감'이라는 개념이라는 것을 알고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 617.2,
+   "en": "How might that play into how many gifts we should be getting people?",
+   "ko": "그것이 우리가 사람들에게 얼마나 많은 선물을 줘야 하는지에 어떤 영향을 미칠까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 620.7,
+   "en": "Sure. Let's look at the phenomena first and then see how it applies in this context.",
+   "ko": "물론이죠. 먼저 현상을 살펴본 다음 이 문맥에 어떻게 적용되는지 봅시다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 625.9,
+   "en": "Diminishing marginal utility is the idea that more of a reward or more of a pain, each unit has less of an impact.",
+   "ko": "한계 효용 체감이란 보상이 늘어나거나 고통이 늘어날 때, 각 단위가 주는 영향이 점점 줄어든다는 개념입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 634.7,
+   "en": "For example, winning $10 is awesome. Winning $110 isn't any better than winning $100.",
+   "ko": "예를 들어, 10달러를 따는 것은 아주 기분 좋은 일이죠. 하지만 110달러를 따는 것이 100달러를 따는 것보다 훨씬 더 기쁘지는 않습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 641.0,
+   "en": "And so that $10 relative to zero feels like a big number, but $10 relative to 100 feels like nothing, right? And so that kind of idea applies to gifts.",
+   "ko": "그래서 0달러일 때의 10달러는 큰 숫자로 느껴지지만, 100달러일 때의 10달러는 아무것도 아닌 것처럼 느껴지죠, 그렇죠? 그런 아이디어가 선물에도 적용됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 655.5,
+   "en": "So there's some point in the pile of gifts that a kid might be unwrapping at which like the next gift brings little or no joy, right? They're just unwrapping because there are more gifts there.",
+   "ko": "그래서 아이가 선물을 풀 때, 다음 선물이 거의 혹은 전혀 기쁨을 주지 못하는 지점이 생깁니다. 그냥 선물이 더 있으니까 푸는 것뿐이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 665.9,
+   "en": "And so the idea is like you would want to focus more on giving a few really great gifts, things that people need, things that have meaning.",
+   "ko": "그래서 제 생각은 사람들이 필요로 하는 것, 의미가 있는 것 등 정말 훌륭한 몇 가지 선물을 주는 데 더 집중하는 것이 좋다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 675.1,
+   "en": "The kind of gift I like to give is something that's a little nicer than what people would buy for themselves or gifts that remind them of something that's meaningful to them...",
+   "ko": "제가 주기 좋아하는 선물은 사람들이 스스로 사는 것보다 조금 더 좋은 것이나, 그들에게 의미 있는 무언가를 상기시켜 주는 선물입니다...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 683.7,
+   "en": "...like your relationship with them or someone they care about or someplace that they've been.",
+   "ko": "...그들과의 관계라든가, 그들이 아끼는 사람 혹은 그들이 가본 장소 같은 것들 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 688.5,
+   "en": "So when we think about diminishing marginal utility, it just suggests that more isn't always better, but more effort, more personalization, more care, that can be better even in a smaller number of gifts.",
+   "ko": "따라서 한계 효용 체감을 생각할 때, 단순히 양이 많다고 항상 좋은 것은 아닙니다. 하지만 더 많은 노력, 더 많은 개인화, 더 많은 배려는 적은 수의 선물이라도 더 좋을 수 있음을 시사합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 698.8,
+   "en": "Yeah, and I think we can also use it strategically in other ways too. We can think about it in terms of gift giving and in gift buying.",
+   "ko": "네, 그리고 저는 우리가 그것을 다른 방식으로도 전략적으로 사용할 수 있다고 생각합니다. 선물을 주는 측면과 선물을 사는 측면에서 생각할 수 있죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 705.9,
+   "en": "So in the gift giving realm, my family had a really nice tradition of opening some presents on Christmas Eve and some on Christmas day.",
+   "ko": "선물을 주는 영역에서는, 저희 가족은 크리스마스 이브에 몇 개의 선물을 열고 크리스마스 당일에 나머지를 여는 아주 좋은 전통이 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 713.8,
+   "en": "And so there's two occasions the gifts are spread out across. And so it's fighting diminishing marginal utility because you're getting two sets of gains instead of one.",
+   "ko": "선물들이 두 번의 기회에 나뉘어지는 것이죠. 그래서 한 번에 얻는 이득 대신 두 번의 이득을 얻게 되어 한계 효용 체감에 맞서게 됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 722.8,
+   "en": "You can apply the same logic in reverse to the way that you buy gifts. So what I tend to do is make a list of all the things I want to buy.",
+   "ko": "선물을 사는 방식에도 같은 논리를 반대로 적용할 수 있습니다. 제가 주로 하는 방식은 사고 싶은 모든 것의 목록을 만드는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 730.9,
+   "en": "And then I try to buy them all at once within an hour. Right? Because the buying is not the gain, happy part. It's the like paying, it's a pain.",
+   "ko": "그리고 한 시간 안에 그것들을 모두 한꺼번에 사려고 노력합니다. 왜냐하면 구매 자체는 이득이나 행복한 부분이 아니니까요. 그것은 지불하는 것, 즉 고통에 가깝죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 738.3,
+   "en": "It's not really great. You're like, how much does Play-Doh cost? Yeah. So that kind of combination of losses makes them more palatable.",
+   "ko": "정말 유쾌한 일은 아니죠. '플레이도우가 얼마지?' 이런 식이니까요. 그래서 그런 종류의 손실을 결합하면 훨씬 견디기 수월해집니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 746.0,
+   "en": "So you want to split your gains of as many presents as possible split up across time. You want to combine the bad stuff about the holidays, whether that's present buying or other things.",
+   "ko": "따라서 가능한 한 많은 선물의 기쁨은 시간적으로 분산시키고 싶을 것이고, 선물 구매나 다른 일들과 같은 휴일의 좋지 않은 일들은 하나로 묶고 싶을 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 756.0,
+   "en": "Your work on possessions also shows that there's lots of reasons to prioritize doing over having. Talk about the value of giving experiential versus material gifts.",
+   "ko": "소유물에 대한 당신의 연구는 또한 소유하는 것보다 행하는 것을 우선시해야 할 많은 이유가 있음을 보여줍니다. 물질적인 선물과 비교하여 경험적인 선물을 주는 것의 가치에 대해 이야기해 봅시다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 766.1,
+   "en": "There are three reasons I think experiences often make better gifts. So one is experiences unfold and change. So we don't adapt to them quite as quickly as we adapt to things.",
+   "ko": "경험이 더 나은 선물이 되는 데에는 세 가지 이유가 있다고 생각합니다. 첫째는 경험은 펼쳐지고 변화한다는 것입니다. 그래서 우리는 물건에 적응하는 것만큼 경험에 빨리 적응하지 않습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 775.8,
+   "en": "So if I buy a car, it's static. It stays the same. It's the best at the beginning, right?",
+   "ko": "차를 산다면 그것은 고정되어 있습니다. 똑같은 상태로 유지되죠. 처음 살 때가 가장 좋습니다, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 782.0,
+   "en": "If I go on a trip instead, like the trip has all kinds of changes throughout the experience. And so you don't adapt to it quite as quickly.",
+   "ko": "반면 여행을 간다면, 여행은 경험 내내 온갖 변화가 일어납니다. 그래서 당신은 그것에 그렇게 빨리 적응하지 않습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 790.7,
+   "en": "The second thing is experiences often end shorter and on a high note. And so we tend to remember them better.",
+   "ko": "두 번째는 경험은 흔히 짧게 끝나며 가장 즐거운 순간에 마무리된다는 점입니다. 그래서 우리는 그것들을 더 잘 기억하는 경향이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 797.2,
+   "en": "So that same car, I'm going to keep for a long time until it stops working. Yeah, it's not great at the moment you sell it.",
+   "ko": "반면 차는 작동을 멈출 때까지 오랫동안 소유하게 되죠. 네, 차를 파는 시점은 그렇게 좋지 않습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 803.2,
+   "en": "No, it's not like the day you bought it. You sell it like the last day that you have it. And so it has whatever imperfections the world has brought to it.",
+   "ko": "아니요, 산 날과 같을 수 없죠. 차를 가진 마지막 날의 상태로 팔게 되니까요. 그래서 세상이 가져다준 온갖 결함이 묻어있게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 812.9,
+   "en": "And those are burned into your memory forever, right? And third, experiences are usually shared and possessions that are more material tend not to have that kind of shared component.",
+   "ko": "그리고 그것들은 영원히 기억에 남게 되죠, 그렇죠? 셋째로, 경험은 대개 공유되지만 물질적인 소유물은 그런 공유의 요소를 가지지 않는 경우가 많습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 824.0,
+   "en": "It's more fun when it's 'we' than 'me'.",
+   "ko": "'나'보다는 '우리'일 때가 더 즐겁습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 826.4,
+   "en": "One problem with experiential gifts though is that sometimes to do the experience the recipient has to like do this extra stuff.",
+   "ko": "하지만 경험적인 선물의 한 가지 문제는 때때로 그 경험을 하기 위해 받는 사람이 추가적인 일을 해야 한다는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 833.6,
+   "en": "For example, I've sometimes been given these really sweet gifts of like say getting like a massage or something like that, but then I have to like book the massage and have to plan it out.",
+   "ko": "예를 들어, 저는 가끔 마사지를 받는 것 같은 정말 달콤한 선물을 받곤 했지만, 제가 직접 마사지를 예약하고 계획을 짜야 했거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 841.7,
+   "en": "Yeah, you want to give experiences that don't require people to do extra work.",
+   "ko": "네, 사람들에게 추가적인 노동을 요구하지 않는 경험을 선물해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 847.2,
+   "en": "So like a great experiential gift would be like doing a prepared trip to some destination or a concert that they really want to go to and you're driving them there.",
+   "ko": "그러니까 훌륭한 경험적 선물은 준비된 여행지로 떠나는 여행이나, 그들이 정말 가고 싶어 하는 콘서트에 당신이 직접 운전해서 데려다주는 것 같은 것이겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 856.4,
+   "en": "A gift is not a gift when it requires people to expend money or do extra labor.",
+   "ko": "사람들에게 돈을 쓰게 하거나 추가적인 노동을 하게 한다면 그것은 선물이 아닙니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 860.9,
+   "en": "Another great thing about experiences is that it feels good to anticipate when they're coming. They give us this sense of anticipatory joy, something to look forward to.",
+   "ko": "경험의 또 다른 멋진 점은 그것이 다가오기를 기다릴 때 기분이 좋다는 것입니다. 경험은 우리에게 기대하는 즐거움, 즉 고대할 무언가를 줍니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 871.2,
+   "en": "How can we harness more of that as gift givers in general?",
+   "ko": "일반적으로 선물 제공자로서 그런 즐거움을 어떻게 더 활용할 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 874.9,
+   "en": "Sure, so behavioral scientists often think about the value of an option as its total utility.",
+   "ko": "물론이죠, 행동 과학자들은 종종 선택의 가치를 전체 효용으로 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 880.3,
+   "en": "So those are all the good feelings, bad feelings that you have before, during, and after the experience. And then before and the aftermath are a lot, you see this a lot in negative events.",
+   "ko": "그것은 경험 전, 도중, 그리고 후에 느끼는 모든 좋은 감정과 나쁜 감정들을 포함합니다. 부정적인 사건에서는 전후의 감정이 큰 비중을 차지하는 것을 자주 볼 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 892.1,
+   "en": "So people are often really stressed when they're about to lose a job. And they may be actually more stressed when they're about to lose the job than on the day they lose it.",
+   "ko": "예를 들어, 사람들은 직장을 잃기 직전에 정말 스트레스를 많이 받습니다. 그리고 실제로 직장을 잃는 당일보다 직장을 잃기 직전에 더 스트레스를 받을 수도 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 900.6,
+   "en": "And the same logic applies to good experiences, right? So if you have something wonderful coming up, like you got a ticket to the Eras Tour, right?",
+   "ko": "그리고 같은 논리가 좋은 경험에도 적용됩니다, 그렇죠? 만약 에라스 투어 티켓을 구한 것처럼 멋진 일이 다가오고 있다면요, 안 그래요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 908.7,
+   "en": "In that kind of case, you might not want that concert to happen the day you buy the ticket, you might want a week or a month to think about that experience.",
+   "ko": "그런 경우라면 티켓을 산 날 바로 콘서트가 열리기를 원치 않을 수도 있습니다. 그 경험을 생각하며 한 주나 한 달 정도 시간을 보내고 싶어 하겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 917.7,
+   "en": "Totally true. There was a Christmas-era concert. You wouldn't want to open the thing and be like 'We're driving there right now.' You want it to be in February or March.",
+   "ko": "완전 공감해요. 크리스마스 시즌에 열리는 콘서트가 있다면요. 선물을 열자마자 '지금 당장 거기로 운전해서 가자'는 식은 원치 않을 거예요. 2월이나 3월쯤이길 바라겠죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 925.2,
+   "en": "You want a little time to let it gestate in your brain. Yeah. Just to think about what you're going to do, the experience you're going to have.",
+   "ko": "뇌 속에서 그것이 무르익을 시간이 좀 필요하니까요. 네. 당신이 무엇을 할지, 어떤 경험을 하게 될지 그냥 생각해보는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 933.4,
+   "en": "We see in this context that people try to accelerate negative events. If I'm going to get an electric shock, I want it now instead of waiting.",
+   "ko": "이런 맥락에서 우리는 사람들이 부정적인 사건은 앞당기려 한다는 것을 알 수 있습니다. 전기 충격을 받아야 한다면 기다리는 대신 지금 당장 받고 싶어 하죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 941.9,
+   "en": "And I'll take a bigger shock now to not have to wait. And we also see it in positive events.",
+   "ko": "기다리지 않기 위해서라면 지금 더 큰 충격을 받겠다고 하기도 하죠. 그리고 긍정적인 사건에서도 이를 볼 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 946.8,
+   "en": "So there's this famous study where people imagine kissing their favorite movie star and people want to wait to do that experience. They don't want to have it right away.",
+   "ko": "사람들이 가장 좋아하는 영화배우와 키스하는 상상을 하는 유명한 연구가 있는데, 사람들은 그 경험을 하기 위해 기다리고 싶어 합니다. 당장 하고 싶어 하지 않죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 955.6,
+   "en": "And so how can we help our gift recipients build stuff up over time?",
+   "ko": "그렇다면 선물을 받는 사람들이 시간을 두고 기대감을 쌓아갈 수 있도록 어떻게 도울 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 959.8,
+   "en": "It's kind of like the TripAdvisor experience, right? So you book a hotel and there's pictures of it and then they can go and see the pictures before they do that and have a simulation in advance.",
+   "ko": "트립어드바이저의 경험과 비슷합니다. 호텔을 예약하면 사진이 있고, 실제로 가기 전에 그 사진들을 보며 미리 시뮬레이션을 해볼 수 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 969.9,
+   "en": "And so giving people some cues to help them simulate what the experience might be like could be a way to help facilitate that kind of savoring.",
+   "ko": "따라서 사람들에게 그 경험이 어떨지 시뮬레이션하는 데 도움이 되는 단서들을 주는 것이 그런 종류의 즐거움을 만끽하도록 돕는 방법이 될 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 979.4,
+   "en": "You also mentioned this idea that in economics we think of the whole extent of the purchase right before when you get the thing.",
+   "ko": "또한 경제학에서는 물건을 받기 직전부터 구매의 전 과정으로 생각한다는 아이디어도 언급하셨죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 986.7,
+   "en": "And then for an experience maybe even after, how can we help people get post-experience joy?",
+   "ko": "그리고 경험의 경우 어쩌면 그 이후까지도요. 사람들이 경험 후에도 즐거움을 느낄 수 있도록 어떻게 도울 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 992.4,
+   "en": "You can do simple things like have a photograph. You can have a reminder. You can talk about the experience later on...",
+   "ko": "사진을 찍어두는 것 같은 간단한 일을 할 수 있습니다. 상기시켜 주는 물건을 가질 수도 있고요. 나중에 그 경험에 대해 이야기를 나눌 수도 있죠...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 999.8,
+   "en": "or you might have a ritual where you have a different similar kind of experience every year with your loved ones and friends.",
+   "ko": "아니면 매년 사랑하는 가족, 친구들과 함께 비슷하지만 다른 경험을 하는 의례를 만들 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1006.9,
+   "en": "I love this idea because as a gift giver, I think you can help with that, right? Text them a picture of it.",
+   "ko": "저는 이 아이디어가 마음에 드는데, 선물 제공자로서 그런 부분을 도와줄 수 있을 것 같거든요, 그렇죠? 사진을 문자로 보내주는 식으로요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1011.9,
+   "en": "So remember, you got this, had this cool experience from Christmas and it pops the joy back up for people.",
+   "ko": "'기억나지? 크리스마스 때 이런 멋진 경험을 했잖아'라고 하면 사람들에게 다시 기쁨이 솟아나게 하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1017.5,
+   "en": "Okay, so that's a focus more on experiences rather than material things. But let's say we're going to give a material gift because we know someone really wants it.",
+   "ko": "좋아요, 물질적인 것보다 경험에 더 집중하는 것이군요. 하지만 누군가가 정말 원한다는 것을 알기 때문에 물질적인 선물을 주기로 했다고 가정해 봅시다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1025.3,
+   "en": "A problem as you pointed out in your book is that in the modern environment we have all these choices. Let's say I want to give somebody a book.",
+   "ko": "박사님의 책에서 지적했듯이 문제는 현대 환경에 선택지가 너무 많다는 것입니다. 누군가에게 책을 선물하고 싶다고 해보죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1030.6,
+   "en": "I could go with the digital version or the physical book. Based on your research, I have a pretty good idea of which one you're going to go with, but tell our listeners what your choice would be and why.",
+   "ko": "디지털 버전으로 줄 수도 있고 종이책으로 줄 수도 있습니다. 박사님의 연구에 따르면 저는 당신이 어떤 것을 선택할지 짐작이 가지만, 청취자분들께 당신의 선택은 무엇일지, 그리고 그 이유는 무엇인지 말씀해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1039.8,
+   "en": "Yeah, books are a great example because they're one form of content that hasn't fully gone digital. So most of the music that we listen to these days is through streaming.",
+   "ko": "네, 책은 아직 완전히 디지털화되지 않은 콘텐츠의 한 형태이기 때문에 훌륭한 예시입니다. 요즘 우리가 듣는 대부분의 음악은 스트리밍을 통해서죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1048.9,
+   "en": "But when people want to buy an album, they're more likely to buy a record than buy the digital download. And I think the same thing applies to these books as gifts.",
+   "ko": "하지만 사람들이 앨범을 사고 싶어 할 때, 디지털 다운로드보다는 레코드를 살 가능성이 더 높습니다. 선물로서의 책에도 같은 원리가 적용된다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1059.1,
+   "en": "So if I give you the physical book, it says a little bit more about who I think you are. It says a little bit more about like how I see you in terms of your identity than if I give you the digital book.",
+   "ko": "그래서 만약 제가 당신에게 종이책을 준다면, 그것은 제가 당신을 어떤 사람으로 생각하는지에 대해 조금 더 많은 것을 말해줍니다. 디지털 책을 줄 때보다 당신의 정체성 측면에서 제가 당신을 어떻게 보는지 더 잘 보여주죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1072.6,
+   "en": "And so the digital book, you don't really feel as close a connection to, you don't feel it's 'mine' as much. And so that kind of the joy that you'll get out of the physical book will probably be greater.",
+   "ko": "디지털 책의 경우에는 그렇게 긴밀한 연결감을 느끼지 못하고, '내 것'이라는 느낌도 덜합니다. 그래서 종이책을 통해 얻는 기쁨이 아마 더 클 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1082.3,
+   "en": "A final question I often get from listeners is this idea of the permanence of gifts.",
+   "ko": "청취자분들에게 자주 받는 마지막 질문은 선물의 영구성이라는 개념입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1086.9,
+   "en": "Sometimes we're in a position where we're going to buy somebody something, I'm at the store and the person's like, 'Oh, do you want a gift receipt?'",
+   "ko": "가끔 누군가에게 줄 물건을 사러 가게에 갔을 때 점원이 '오, 선물 영수증 필요하세요?'라고 묻는 상황이 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1092.2,
+   "en": "And I go through this moment of like, well, should I get the gift receipt? What are the pros and cons of giving somebody something that they could in theory give back?",
+   "ko": "그때 저는 '음, 선물 영수증을 받아야 할까?' 하는 고민에 빠지게 됩니다. 이론적으로 돌려줄 수도 있는 물건을 선물하는 것의 장단점은 무엇일까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1098.5,
+   "en": "Where does behavioral science weigh in on this?",
+   "ko": "행동 과학은 이에 대해 어떻게 생각하나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1100.3,
+   "en": "So there's an amazing study by Jane Ebert and Dan Gilbert. Jane did this for her dissertation.",
+   "ko": "제인 에버트와 댄 길버트가 진행한 놀라운 연구가 있습니다. 제인이 그녀의 박사 학위 논문을 위해 한 연구였죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1105.7,
+   "en": "So she started a photography course and all these students enrolled in the photography course and she taught them to develop film.",
+   "ko": "그녀는 사진 코스를 개설했고 많은 학생이 등록했습니다. 그녀는 학생들에게 필름 인화하는 법을 가르쳤죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1114.4,
+   "en": "And then she made up this incredible lie where she basically told them that after they developed their two favorite pictures, that one of them would be sent to England for this record archive.",
+   "ko": "그러고 나서 그녀는 놀라운 거짓말을 했습니다. 학생들이 가장 좋아하는 사진 두 장을 인화한 후, 그중 한 장은 영국에 있는 기록 보관소로 보내질 것이라고 말한 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1125.8,
+   "en": "And they had to choose which photograph they wanted to keep and which one she would send on.",
+   "ko": "그리고 학생들은 어떤 사진을 소장하고 어떤 사진을 보낼지 선택해야 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1130.2,
+   "en": "And so people picked their favorite photograph and the sort of wrinkle in this experiment was if they could keep it or if they could return it.",
+   "ko": "사람들은 자신이 가장 좋아하는 사진을 골랐고, 이 실험의 묘미는 그 사진을 소유할 수 있는지 혹은 나중에 바꿀 수 있는지에 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1139.8,
+   "en": "And so what she measured afterwards was how much people liked the photograph. And she found that people were happier with the photograph that they couldn't return.",
+   "ko": "그 후에 그녀가 측정한 것은 사람들이 그 사진을 얼마나 좋아하느냐였습니다. 결과적으로 사람들은 다시 바꿀 수 없는 사진에 대해 더 행복해한다는 것을 발견했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1147.4,
+   "en": "So in this photo study when Jane gave the participants in some sense like a gift receipt like 'I'll just return it at any time' they stopped liking their photos a little bit more.",
+   "ko": "그렇다면 이 사진 연구에서 제인이 참가자들에게 어떤 의미로는 선물 영수증처럼 '언제든 돌려줄 수 있다'고 했을 때, 그들은 자신의 사진을 덜 좋아하게 된 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1157.0,
+   "en": "Yeah, so like when these things are final, right? It undergoes this kind of dissonance that you don't get when there's a reversibility to the decision.",
+   "ko": "네, 그러니까 결정이 최종적일 때 말이죠. 결정에 가역성이 있을 때와는 달리, 결정을 번복할 수 없을 때 일어나는 일종의 인지 부조화 과정을 겪게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1166.4,
+   "en": "Because I just have to like this photo, I chose it. It's mine forever. Now I'm stuck with it.",
+   "ko": "'나는 이 사진을 좋아해야만 해, 내가 선택했으니까. 이건 영원히 내 거야. 이제 물릴 수 없어'라고 생각하게 되는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1170.2,
+   "en": "Yeah. And there's other research really that's really interesting that shows that despite this effect, people will still pay money to keep doors open.",
+   "ko": "네. 그리고 이런 효과에도 불구하고 사람들은 여전히 선택의 문을 열어두기 위해 기꺼이 돈을 지불한다는 정말 흥미로운 다른 연구들도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1178.3,
+   "en": "People will pay extra to have the ability to return things. And so we're kind of undermining our happiness with what we hold on to.",
+   "ko": "사람들은 물건을 반품할 수 있는 권리를 위해 추가 비용을 냅니다. 그래서 우리는 우리가 가진 물건으로 인한 행복을 스스로 깎아먹고 있는 셈이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1186.9,
+   "en": "but as a gift giver, you want to force people to own that thing.",
+   "ko": "하지만 선물 제공자로서 당신은 사람들이 그 물건을 온전히 소유하게 만들고 싶어 하죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1190.9,
+   "en": "Yeah, burn the receipt. Yeah. Gift receipts big no from the perspective of behavioral science.",
+   "ko": "네, 영수증을 태워버리세요. 네. 행동 과학의 관점에서 볼 때 선물 영수증은 절대 금물이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1196.4,
+   "en": "Yeah. So I'm curious, especially as somebody who studies possessions and now we're having this conversation in the holidays, do you remember the best gift you were ever given?",
+   "ko": "네. 궁금한 게 있는데, 특히 소유물을 연구하시는 분으로서 연말연시 휴가 중에 이런 대화를 나누고 있자니, 지금까지 받은 선물 중 최고의 선물이 기억나시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1204.9,
+   "en": "Mm. I don't remember the best gift I was ever given, but I was given a great gift for my birthday.",
+   "ko": "음. 지금까지 받은 최고의 선물이 무엇이었는지는 기억나지 않지만, 이번 생일에 정말 훌륭한 선물을 하나 받았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1210.9,
+   "en": "Oh, what was that?",
+   "ko": "오, 그게 뭐였나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1211.7,
+   "en": "So I had sent a friend throughout the year different photographs of like times we were spending together and my kids and what I was doing.",
+   "ko": "제가 일 년 내내 친구에게 우리가 함께 보낸 시간이나 제 아이들, 제가 하고 있는 일들에 대한 사진들을 보내주었거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1221.6,
+   "en": "And then lo and behold on my birthday she gave me a book that had every photograph I'd sent her over the year.",
+   "ko": "그런데 세상에, 제 생일에 그 친구가 제가 일 년 동안 보냈던 모든 사진이 담긴 책을 선물해 주었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1229.9,
+   "en": "That's awesome.",
+   "ko": "정말 멋지네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1230.9,
+   "en": "It was really thoughtful because not only had she put labor into it and thought about like what was important to me but it was also like pictures of my kids, trips that we'd taken together.",
+   "ko": "그 친구가 정성을 쏟고 저에게 무엇이 중요한지 고민했을 뿐만 아니라, 제 아이들의 사진과 우리가 함께 다녀온 여행 사진들이 담겨 있어서 정말 사려 깊은 선물이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1243.8,
+   "en": "So all of that really made it an amazing gift.",
+   "ko": "그 모든 것들이 어우러져 정말 놀라운 선물이 되었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1248.1,
+   "en": "It's time for a quick break. But when we return, Carey and I will discuss what behavioral science says about creating happier holiday gatherings.",
+   "ko": "잠시 쉬어가겠습니다. 돌아오면 캐리와 함께 더 행복한 휴가 모임을 만드는 것에 대해 행동 과학이 무엇이라 말하는지 이야기 나눠보겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1255.6,
+   "en": "The Happiness Lab, we'll be right back.",
+   "ko": "Happiness Lab, 잠시 후에 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1263.7,
+   "en": "This is Malcolm Gladwell from Revisionist History. The world is overwhelmed with noise, outrage cycles, shallow takes, and a culture that rewards certainty over understanding.",
+   "ko": "Revisionist History의 말콤 글래드웰입니다. 세상은 소음, 분노의 순환, 얕은 생각들, 그리고 이해보다 확신을 중시하는 문화로 가득 차 있습니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1274.4,
+   "en": "If you're frustrated by these facets of modern life, then you should listen to the Big Think interview. Every week, Big Think releases deep dives presented by the world's biggest thinkers.",
+   "ko": "만약 여러분이 이러한 현대 생활의 단면들에 좌절감을 느낀다면, Big Think 인터뷰를 들어보셔야 합니다. 매주 Big Think는 세계 최고의 사상가들이 참여하는 심층 토론을 공개합니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1286.5,
+   "en": "Whether it's understanding the inner workings of black holes or exploring how to have better relationships, the Big Think interview will equip you with what you need to better understand yourself, the world, and the universe.",
+   "ko": "블랙홀의 내부 작동 원리를 이해하는 것이든, 더 나은 관계를 맺는 방법을 탐구하는 것이든, Big Think 인터뷰는 여러분 자신과 세상, 그리고 우주를 더 잘 이해하는 데 필요한 지식을 제공할 것입니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1299.7,
+   "en": "You can listen to the Big Think interview on Spotify, Apple podcasts, YouTube, or wherever you get your podcasts.",
+   "ko": "스포티파이, 애플 팟캐스트, 유튜브 등 팟캐스트를 듣는 곳이라면 어디에서나 Big Think 인터뷰를 들으실 수 있습니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1310.0,
+   "en": "Another part of the holiday season that behavioral science can help us do better with is learning how to host better gatherings.",
+   "ko": "행동 과학이 우리가 더 잘할 수 있게 도와줄 수 있는 휴가철의 또 다른 부분은 더 나은 모임을 주최하는 법을 배우는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1316.0,
+   "en": "One of the biggest things that mess up my hosting, or at least my enjoyment of hosting, is all the social comparison out there.",
+   "ko": "제 주최 능력, 혹은 적어도 주최하는 즐거움을 망치는 가장 큰 요인 중 하나는 주변의 사회적 비교입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1323.0,
+   "en": "Like I'm planning some Christmas spread and then I go on Pinterest and I look at all the good Christmas spreads and I'm just never going to make like a Martha Stewart level spread.",
+   "ko": "크리스마스 만찬을 계획하고 있다가 핀터레스트에 들어가서 잘 차려진 크리스마스 상들을 보면, 저는 절대 마사 스튜어트 수준의 만찬을 만들 수 없을 것 같거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1332.4,
+   "en": "And then I feel crappy and then nothing I do is going to measure up. What would behavioral science tell me I should do differently?",
+   "ko": "그러면 기분이 안 좋아지고 제가 하는 어떤 것도 기대에 못 미칠 것 같죠. 행동 과학은 제가 무엇을 다르게 해야 한다고 말해줄까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1338.3,
+   "en": "Yeah, I think we evaluate things relative to our expectations. So if your target is to outdo Martha Stewart, that's a recipe for disaster.",
+   "ko": "네, 제 생각에 우리는 우리의 기대치에 비추어 사물을 평가합니다. 그래서 만약 당신의 목표가 마사 스튜어트를 능가하는 것이라면, 그것은 재앙으로 가는 지름길입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1346.5,
+   "en": "I'm trying to... You're trying to say...",
+   "ko": "제가 하려는 건... 당신이 말하려는 건...",
+   "speaker": "Host"
+  },
+  {
+   "start": 1347.9,
+   "en": "No, seriously, like anything you do will feel like it falls short, right? There's no way that you can achieve perfection.",
+   "ko": "아니, 진심으로요. 당신이 무엇을 하든 부족하게 느껴질 거예요, 그렇죠? 완벽을 달성할 수 있는 방법은 없으니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1354.4,
+   "en": "And maybe a way to think about it is to set different kinds of goals, right? So this holiday I'll spend time with my family, this holiday I'll see friends, I'll play with my kids.",
+   "ko": "그리고 어쩌면 다른 종류의 목표를 세우는 것이 한 방법일 수 있습니다, 그렇죠? 이번 휴가에는 가족과 시간을 보내겠다, 이번 휴가에는 친구들을 만나겠다, 아이들과 놀아주겠다 하는 식으로요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1364.8,
+   "en": "These are the kinds of expectations that you can actually meet, and they're gonna be better recipes for happiness.",
+   "ko": "이런 것들은 당신이 실제로 충족시킬 수 있는 기대치이며, 행복을 위한 더 나은 비결이 될 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1370.2,
+   "en": "They also seem to be expectations that don't fall prey as much to social comparison.",
+   "ko": "또한 그것들은 사회적 비교의 희생양이 덜 되는 기대치인 것 같네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1374.6,
+   "en": "Like I don't know how much Martha Stewart's like hanging with her family, you know, and so it's like I don't see as much the expectation I'm setting for myself online.",
+   "ko": "마사 스튜어트가 그녀의 가족과 얼마나 시간을 보내는지 저는 모르잖아요. 그래서 제가 스스로에게 세운 기대치가 온라인상에서 그렇게 눈에 띄지 않죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1382.6,
+   "en": "It's not as visible, so the comparison doesn't hurt me as much.",
+   "ko": "그렇게 가시적이지 않으니까 비교 때문에 입는 상처도 적고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1385.6,
+   "en": "It's less of a vertical comparison and more of a horizontal one, right? Those are Martha Stewart's friends and family. I have my own.",
+   "ko": "수직적 비교보다는 수평적 비교에 가깝죠, 그렇죠? 그들은 마사 스튜어트의 친구와 가족이고, 저에겐 저만의 사람들이 있으니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1394.6,
+   "en": "I think I'm happier with my family than Martha Stewart. No disrespect to Martha.",
+   "ko": "저는 마사 스튜어트보다 제 가족과 함께할 때 더 행복하다고 생각합니다. 마사를 무시하는 건 아니고요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1398.6,
+   "en": "Yeah. Although hanging with Snoop Dogg would be awesome.",
+   "ko": "네. 하지만 스눕 독이랑 같이 노는 건 정말 멋질 거예요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1400.8,
+   "en": "That's true. Snoop, if you're out there, if you want to come to Christmas at the Santos's, we will have a big party.",
+   "ko": "맞아요. 스눕, 혹시 듣고 있다면 산토스네 크리스마스 파티에 오고 싶으면 오세요, 성대하게 파티를 열 테니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1407.6,
+   "en": "Okay. So that's social comparison and hosting. Another thing we can do to make our events better is to harness something we talked about earlier in our conversation about gifts, this idea of anticipatory joy.",
+   "ko": "좋아요. 그게 사회적 비교와 주최에 관한 것이군요. 모임을 더 좋게 만들기 위해 할 수 있는 또 다른 일은 선물에 대한 앞선 대화에서 언급했던 것, 즉 기대하는 즐거움이라는 아이디어를 활용하는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1417.9,
+   "en": "How can we harness the 'before' part of the event to get the folks who are coming to our events more excited?",
+   "ko": "행사 '전' 단계를 어떻게 활용해서 모임에 오는 사람들을 더 설레게 만들 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1423.7,
+   "en": "Okay, so the holidays are great at this. So the parties, the music, the cookies, the decoration, all of that is part of anticipating the experiences and part of the joy before the big day arrives, right?",
+   "ko": "네, 휴일은 이 점에 아주 탁월합니다. 파티, 음악, 쿠키, 장식, 이 모든 것이 경험을 기대하는 과정이며 큰 날이 오기 전 즐거움의 일부입니다, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1434.7,
+   "en": "And in some ways, I think we get more happiness from the buildup of the holidays than the day itself.",
+   "ko": "그리고 어떤 면에서는 휴일 당일보다 휴일을 준비하며 기대감을 쌓아가는 과정에서 더 많은 행복을 얻는다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1439.0,
+   "en": "This is also making me realize that I shouldn't be grudging you on November 1st through December 25th, like listening to the Mariah Carey and having this stuff in the stores...",
+   "ko": "이 말을 들으니 11월 1일부터 12월 25일까지 머라이어 캐리 노래를 듣거나 가게에 물건들이 깔려 있는 것에 대해 당신을 원망하면 안 되겠다는 생각이 드네요...",
+   "speaker": "Host"
+  },
+  {
+   "start": 1448.2,
+   "en": "...because I guess that's also another way that we anticipate what's coming up.",
+   "ko": "...왜냐하면 그것 또한 우리가 다가올 일을 기대하는 또 다른 방식일 테니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1452.2,
+   "en": "Yeah, my kids, like making gingerbread cookies is like 'the holidays' and they would be very upset if we didn't complete all of these steps.",
+   "ko": "네, 우리 아이들에게 진저브레드 쿠키를 만드는 것이 곧 '휴일'이고, 만약 우리가 이 모든 단계를 다 거치지 않는다면 아이들은 매우 속상해할 거예요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1460.8,
+   "en": "All this discussion really makes me think that we should be doing this more.",
+   "ko": "이 모든 논의를 통해 우리가 이런 일들을 더 많이 해야겠다는 생각이 드네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1463.8,
+   "en": "Like if your holiday is kind of stuck in these few days, maybe you need to add in more things that you can anticipate in advance of them. Like remind yourself about the parts that you like that are coming up.",
+   "ko": "만약 당신의 휴가가 며칠 안 되는 기간에만 갇혀 있다면, 미리 기대할 수 있는 일들을 더 많이 추가해야 할지도 몰라요. 다가올 일 중에서 좋아하는 부분들을 스스로에게 상기시키는 것처럼요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1474.7,
+   "en": "There's an extreme, right? We don't need to buy things for Christmas in January.",
+   "ko": "극단적인 경우도 있겠지만요, 그렇죠? 1월부터 크리스마스 물건을 살 필요는 없으니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1479.9,
+   "en": "But as much as we begrudge people who get like a pumpkin spice latte in August, Carey... that could be like a way of celebrating fall, right?",
+   "ko": "하지만 8월부터 펌킨 스파이스 라떼를 마시는 사람들을 원망하긴 해도, 캐리... 그건 가을을 축하하는 하나의 방식일 수 있잖아요, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1492.6,
+   "en": "And so our culture is trying to figure out ways to really help people savor these experiences.",
+   "ko": "그래서 우리 문화는 사람들이 이러한 경험들을 정말로 즐길 수 있도록 돕는 방법들을 찾으려 노력하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1500.6,
+   "en": "And some of it's like really capitalistic, but a lot of it is more wholesome. And so you can kind of make that decision for yourself.",
+   "ko": "그중 일부는 정말 자본주의적이지만, 많은 부분은 더 건전합니다. 그러니 스스로 결정을 내릴 수 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1508.0,
+   "en": "And if you find yourself doing something because you think it would look good to an audience, that's probably not a kind of celebratory activity to pay money for.",
+   "ko": "만약 단지 남들에게 잘 보이기 위해 무언가를 하고 있다면, 그것은 돈을 지불할 만한 가치가 있는 축하 활동은 아닐 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1519.8,
+   "en": "But if you find that this is something that is meaningful for you or for people you love, then it seems like that's a way to bring more joy.",
+   "ko": "하지만 만약 이것이 당신 자신이나 당신이 사랑하는 사람들에게 의미 있는 일이라는 것을 알게 된다면, 그것은 더 많은 기쁨을 가져다주는 방법이 될 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1528.0,
+   "en": "One of the things we talked about was this idea of effort justification or sweat utility. The more time and effort we put into something, we like it better.",
+   "ko": "우리가 이야기했던 것 중 하나는 '노력 정당화' 혹은 '땀의 효용'이라는 아이디어였습니다. 우리가 무언가에 더 많은 시간과 노력을 들이면 그것을 더 좋아하게 된다는 것이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1536.4,
+   "en": "How can we use that principle to make our holidays better?",
+   "ko": "우리의 휴일을 더 좋게 만들기 위해 그 원리를 어떻게 활용할 수 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1540.2,
+   "en": "Yeah, I think that those kinds of things that we do for other people can often bring us a lot of joy.",
+   "ko": "네, 다른 사람들을 위해 하는 그런 종류의 일들이 종종 우리에게 큰 기쁨을 가져다줄 수 있다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1546.2,
+   "en": "If we put work into making cookies or making something special, decorating a tree, or wrapping a present that can be a way to feel like we're doing something for someone else...",
+   "ko": "우리가 쿠키를 만들거나 특별한 것을 만들고, 나무를 장식하거나 선물을 포장하는 데 공을 들인다면 그것은 누군가를 위해 무언가를 하고 있다고 느끼는 방법이 될 수 있고...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1559.0,
+   "en": "...and to see more value in the gift that we're giving.",
+   "ko": "...우리가 주는 선물의 가치를 더 크게 느끼게 해줄 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1562.2,
+   "en": "They may not see that though. You may have to announce your effort and whether or not that's self-serving or not is up to you.",
+   "ko": "상대방은 그것을 모를 수도 있겠지만요. 당신의 노력을 직접 알려야 할 수도 있는데, 그것이 자기 과시적인지 아닌지는 당신이 판단할 몫이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1569.2,
+   "en": "But I think a big point too is that we sometimes take this a little too far.",
+   "ko": "하지만 또 다른 중요한 점은 우리가 가끔 이것을 너무 과하게 받아들인다는 점입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1572.6,
+   "en": "So I think a lot of times we put so much pressure on ourselves to make these perfect kinds of events that we are spending more time preparing for the events than enjoying them.",
+   "ko": "완벽한 행사를 만들어야 한다는 압박감을 스스로에게 너무 많이 주어서, 정작 행사를 즐기기보다 준비하는 데 더 많은 시간을 보내는 경우가 많다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1584.5,
+   "en": "And even as the event is unfolding, we're still in the role of logistics coordinator. We're cleaning before we're ending the event before it even ends because we're worried about all the work we need to do to put the holidays away.",
+   "ko": "심지어 행사가 진행되는 중에도 우리는 여전히 물류 담당자 역할을 하고 있죠. 행사가 끝나기도 전에 정리를 걱정하며 미리 청소를 시작하기도 하니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1598.0,
+   "en": "Yeah. And I think we have to really focus on like we have this gift of this time with people who are really important to us.",
+   "ko": "맞아요. 그리고 우리는 우리에게 정말 소중한 사람들과 함께하는 이 시간이라는 선물을 받은 것에 정말 집중해야 한다고 생각해요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1604.8,
+   "en": "And so it's certainly good to put effort and labor into things that we find to be meaningful. But if you don't find something to be meaningful, it's okay to outsource it.",
+   "ko": "그래서 우리가 의미 있다고 생각하는 일에 노력과 수고를 들이는 것은 분명 좋은 일입니다. 하지만 의미를 느끼지 못하는 일이라면 외부에 맡겨도 괜찮습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1614.7,
+   "en": "But if you try to make all dimensions perfect, that's a recipe for stressing yourself out. Whereas if you just focus on like, okay, this part is a meaningful tradition to me, I'm going to do this.",
+   "ko": "하지만 모든 면을 완벽하게 만들려고 노력한다면 그것은 스스로 스트레스를 자초하는 비결이 될 뿐입니다. 반면 '좋아, 이 부분은 나에게 의미 있는 전통이니까 내가 직접 하겠어'라고 집중한다면요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1625.1,
+   "en": "Let me think about what else I can let someone else do. That is a balance that we can seek a little more.",
+   "ko": "다른 것은 누군가에게 맡겨도 될지 생각해 보는 거죠. 그것이 우리가 좀 더 추구해야 할 균형입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1631.9,
+   "en": "And I think that part about letting somebody else do something is really important because if the guests that you have coming to your event put in some sweat equity, they might like it more too.",
+   "ko": "그리고 누군가에게 일을 맡기는 부분은 정말 중요하다고 생각하는데, 당신의 모임에 오는 손님들이 어느 정도 정성을 보태면 그들도 그 모임을 더 좋아하게 될 수 있기 때문입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1641.1,
+   "en": "And I think this is something I always get wrong. People will always ask, 'Oh, can I bring something?' 'No, no, no, like I'm the perfect host and I'll do everything.'",
+   "ko": "이 점은 제가 항상 실수하는 부분인 것 같아요. 사람들이 항상 '오, 제가 뭐 좀 가져갈까요?'라고 물으면 저는 '아뇨, 아뇨, 아뇨, 제가 완벽한 호스트니까 제가 다 할게요'라고 하거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1647.2,
+   "en": "But with the behavioral science is like, no, actually ask them to bring something. They'll feel more invested in your event if they're participating in it with their own effort in some ways.",
+   "ko": "하지만 행동 과학에 따르면 '아니요, 실제로 그들에게 무언가를 가져오라고 하세요'라고 하죠. 그들이 어떤 방식으로든 자신의 노력으로 참여한다면 당신의 행사에 더 몰입하게 될 테니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1655.7,
+   "en": "Yeah. So we had this lovely Thanksgiving tradition where my mom would basically have me and my friends and their families and then any foreign visiting student in upstate New York who's alone for Thanksgiving at our home.",
+   "ko": "네. 저희에겐 아주 멋진 추수감사절 전통이 있었는데, 어머니께서 저와 제 친구들, 그들의 가족들, 그리고 뉴욕 북부에서 추수감사절을 혼자 보내는 외국인 유학생들을 저희 집으로 초대하시곤 했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1669.4,
+   "en": "And everyone brought things and my mom would make the same stuff every year and it was amazing. But also people would like help clean up at the end.",
+   "ko": "모두가 무언가를 가져왔고 어머니는 매년 같은 음식을 만드셨는데 정말 멋졌습니다. 또한 사람들은 마지막에 정리를 도와주는 것을 좋아했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1676.3,
+   "en": "And there would be like a line of people washing dishes at the end of the night. Everyone would be like in the kitchen talking and like helping clean up together.",
+   "ko": "밤이 끝날 무렵이면 설거지를 하려는 사람들이 줄을 서 있곤 했습니다. 모두가 주방에서 함께 이야기하며 청소를 돕곤 했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1682.9,
+   "en": "And so that kind of shared experience becomes a way to get closer to each other.",
+   "ko": "그래서 그런 종류의 공유된 경험이 서로 더 가까워지는 방법이 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1687.4,
+   "en": "So another classic behavioral science effect is this phenomenon, noticed as the peak-end effect, which is literally an effect about ways that we can make experiences better.",
+   "ko": "행동 과학의 또 다른 고전적인 효과는 '절정 대미 효과(peak-end effect)'로 알려진 현상인데, 이것은 말 그대로 경험을 더 좋게 만들 수 있는 방법에 대한 효과입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1697.6,
+   "en": "What's the peak-end effect and how do you think we can use it in our holiday events to make it...?",
+   "ko": "절정 대미 효과란 무엇이며, 휴가 행사에서 그것을 어떻게 활용할 수 있다고 생각하시나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1701.4,
+   "en": "Oh, I use this all the time.",
+   "ko": "오, 저는 이걸 항상 사용합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1702.7,
+   "en": "Do you really? Okay.",
+   "ko": "정말인가요? 좋네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1703.7,
+   "en": "Okay, so the peak-end effect is the basic idea that we don't evaluate things according to their average goodness or badness.",
+   "ko": "좋아요, 절정 대미 효과의 기본 개념은 우리가 사물을 그것의 평균적인 좋고 나쁨에 따라 평가하지 않는다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1710.8,
+   "en": "We tend to, in retrospect and memory, think about things in terms of like the best or worst moments and the end.",
+   "ko": "우리는 회상하고 기억할 때 사물을 가장 좋았거나 나빴던 순간, 그리고 마지막 순간에 따라 생각하는 경향이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1719.8,
+   "en": "So when you think about a vacation, you think about, you know, the most exquisite moment that you spent on the beach, right? And that's the peak. That's the peak awesomeness.",
+   "ko": "휴가를 생각할 때 해변에서 보낸 가장 아름다운 순간을 떠올리게 되죠, 그렇죠? 그것이 절정(peak)입니다. 최고의 멋진 순간이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1728.4,
+   "en": "Yeah. And how you felt like as you're leaving.",
+   "ko": "네. 그리고 떠날 때 기분이 어땠는지도요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1731.8,
+   "en": "And so rather than try to make every moment of the party amazing, right, have a couple key moments where everyone's trying to gather together.",
+   "ko": "그래서 파티의 모든 순간을 멋지게 만들려고 애쓰기보다는, 모두가 함께 모이는 몇 가지 핵심적인 순간을 만드세요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1741.0,
+   "en": "And it's okay if, like, some of the time you're just talking to one or two people and having a deep conversation with them that is a way to really enjoy those experiences too.",
+   "ko": "그리고 때로는 그냥 한두 명과 깊은 대화를 나누는 것도 괜찮습니다. 그것 또한 그 경험들을 진정으로 즐기는 방법이니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1751.2,
+   "en": "So this is so powerful in our events because I think as a host, you can get into this mindset of like all these little parts matter and all the little things...",
+   "ko": "행사에서 이 점은 정말 강력한데, 호스트로서 모든 사소한 부분과 작은 일들이 다 중요하다고 생각하는 함정에 빠질 수 있기 때문입니다...",
+   "speaker": "Host"
+  },
+  {
+   "start": 1757.0,
+   "en": "...but it's like actually after the fact, I remember just going to get rid of most of it and just going to pick the one awesome thing that mattered and kind of how things ended.",
+   "ko": "...하지만 사실 지나고 나면 대부분은 잊히고, 중요했던 한 가지 멋진 일과 어떻게 끝났는지만 기억하게 되죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1764.8,
+   "en": "Yeah. And you want to leave a party while everyone's having fun. You don't wait until the party is painful or exhausting to call out a close, right?",
+   "ko": "네. 그리고 모두가 즐거워할 때 파티를 끝내고 싶을 것입니다. 파티가 고통스럽거나 피곤해질 때까지 기다렸다가 끝내지는 않겠죠, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1774.3,
+   "en": "And so it's fine for guests to leave when that moment is for them, right? And it's fine to say to everyone, 'This is so amazing, but I have to sleep tonight' and call it a night.",
+   "ko": "그래서 손님들이 자신에게 적절한 시점에 떠나는 것은 괜찮습니다, 그렇죠? 또한 모두에게 '정말 즐거웠지만, 오늘 밤 잠을 좀 자야 해서 이만 끝낼게요'라고 말하는 것도 괜찮습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1785.9,
+   "en": "A final way we can use behavioral science to make our events better is to remember that the way we document our events actually changes how we experience them.",
+   "ko": "우리의 행사를 더 좋게 만들기 위해 행동 과학을 활용하는 마지막 방법은 우리가 행사를 기록하는 방식이 실제로는 우리가 그것을 경험하는 방식을 바꾼다는 점을 기억하는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1794.0,
+   "en": "You've talked about this in your book. What do you mean there?",
+   "ko": "박사님의 책에서도 이 점을 언급하셨죠. 어떤 의미인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1797.1,
+   "en": "Yeah, so I give the example of running, right? Let's say that you're out in the morning, the sun is rising, you hauled yourself out of bed and you're jogging around the pond.",
+   "ko": "네, 달리기를 예로 들어보겠습니다. 아침에 해가 뜨고 있고, 억지로 침대에서 일어나 연못 주변을 조깅하고 있다고 해보죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1807.6,
+   "en": "And you can see a beautiful sunrise and the birds are singing and everything's gorgeous. And you're like, 'Okay, like I have to document this moment.'",
+   "ko": "아름다운 일출이 보이고 새들은 노래하고 있으며 모든 것이 화창합니다. 당신은 '좋아, 이 순간을 기록해야겠어'라고 생각하겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1817.5,
+   "en": "Take a picture of you with like the gorgeous sunrise behind you and the birds and the trees and everything. So there are two ways this goes.",
+   "ko": "화려한 일출과 새, 나무 등을 배경으로 당신의 사진을 찍습니다. 여기서 두 가지 길이 생깁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1826.9,
+   "en": "One is you're taking this picture to better remember the event later. And if you're doing that, it will help you remember the event later better.",
+   "ko": "하나는 나중에 이 일을 더 잘 기억하기 위해 사진을 찍는 것입니다. 만약 그렇게 한다면 실제로 나중에 그 일을 더 잘 기억하도록 도와줄 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1835.9,
+   "en": "It's going to draw your attention to visual components of the experience. You're going to pay more attention to those things and you'll better be able to recall the experience later on.",
+   "ko": "그것은 경험의 시각적인 구성 요소들에 주의를 집중시키게 할 것입니다. 당신은 그런 것들에 더 주의를 기울일 것이고 나중에 그 경험을 더 잘 회상할 수 있게 되겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1845.3,
+   "en": "But if you're taking out your camera to photograph yourself and the birds and the trees and the lawn and the sunrise to broadcast that on social media...",
+   "ko": "하지만 소셜 미디어에 올리기 위해 당신 자신과 새, 나무, 잔디, 일출을 찍으려고 카메라를 꺼낸다면...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1855.6,
+   "en": "...in that kind of case, you're not thinking about the experience that you're having, you're thinking about how it will be evaluated.",
+   "ko": "...그런 경우에는 당신이 하고 있는 경험에 대해 생각하는 것이 아니라, 그것이 어떻게 평가될지를 생각하게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1862.3,
+   "en": "You're thinking about, 'How do I look? How is the camera angle? Is the lighting right?'",
+   "ko": "'내가 어떻게 보이지? 카메라 각도는 어떻지? 조명이 적당한가?' 이런 생각을 하게 되는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1866.7,
+   "en": "And so that interrupts the flow of the experience and you're thinking about the evaluative component rather than the experience that you're having and it's going to disrupt your happiness and enjoyment with it.",
+   "ko": "그래서 그것이 경험의 흐름을 방해하고, 당신은 당신이 겪고 있는 경험보다는 평가적인 요소에 대해 생각하게 되어 그로부터 얻는 행복과 즐거움을 방해하게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1878.2,
+   "en": "Yeah, this happened recently. I was visiting my dad who is out in Arizona and we were making breakfast together.",
+   "ko": "네, 최근에 그런 일이 있었어요. 애리조나에 계신 아버지를 방문해서 함께 아침 식사를 만들고 있었거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1884.6,
+   "en": "And my dad's wife was like, 'Oh, we should take a picture of you guys making the waffles together.' And like before we were just making the waffles and it was like kind of fun because we were joking around making waffles.",
+   "ko": "아버지의 부인이 '오, 당신들이 함께 와플 만드는 사진을 찍어야겠어요'라고 하셨죠. 그전까지만 해도 그냥 와플을 만들면서 농담도 하고 즐거웠거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1893.4,
+   "en": "But then as soon as the camera came out, I was like, 'Oh my God, what does my hair look like? What am I wearing?' Like I was immediately out of the experience when I started to do that.",
+   "ko": "하지만 카메라가 나오자마자 저는 '세상에, 내 머리 모양이 어떻지? 내가 뭘 입고 있더라?' 하는 생각이 들었어요. 그렇게 시작하자마자 저는 그 경험에서 즉시 빠져나와 버렸죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1900.0,
+   "en": "And I feel like that was just a trip when I was visiting my dad. But like in the holidays, those things take on even bigger stakes because both we want more of the memories from the holidays...",
+   "ko": "그저 아버지를 방문했을 때의 일이었지만, 휴가철에는 그런 일들이 훨씬 더 중요해집니다. 휴가의 기억을 더 많이 남기고 싶기도 하고...",
+   "speaker": "Host"
+  },
+  {
+   "start": 1909.2,
+   "en": "...but also the evaluative perfectionism stuff comes up in even bigger ways, too.",
+   "ko": "...평가적인 완벽주의 같은 것들이 훨씬 더 큰 방식으로 나타나기 때문이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1914.5,
+   "en": "Yeah, and my remedy for looking terrible in pictures is looking at them five years later. You just like a bankroll of things.",
+   "ko": "네, 사진에서 엉망으로 보이는 것에 대한 제 처방은 5년 뒤에 그 사진을 보는 것입니다. 그냥 상황들을 쌓아두는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1922.4,
+   "en": "Yeah, just don't look at them for a couple of years.",
+   "ko": "네, 그냥 몇 년 동안은 그 사진을 보지 마세요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1925.4,
+   "en": "It's time for another quick break. But when we return, I'll have Carey share some behavioral science that can help us with a final problem that comes up during the holidays, overloaded schedules.",
+   "ko": "잠시 더 쉬어가겠습니다. 돌아오면 캐리가 휴가철에 발생하는 마지막 문제인 과도한 일정 관리에 도움이 될 행동 과학 지식을 공유해 줄 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1935.8,
+   "en": "We'll hear how the science of decision making can help us fight holiday busyness when the Happiness Lab returns in a moment.",
+   "ko": "잠시 후 Happiness Lab이 다시 돌아오면 의사 결정 과학이 어떻게 휴가의 분주함과 싸우는 데 도움이 되는지 들어보겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1947.6,
+   "en": "This is Malcolm Gladwell from Revisionist History. The world is overwhelmed with noise, outrage cycles, shallow takes, and a culture that rewards certainty over understanding.",
+   "ko": "Revisionist History의 말콤 글래드웰입니다. 세상은 소음, 분노의 순환, 얕은 생각들, 그리고 이해보다 확신을 중시하는 문화로 가득 차 있습니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1959.1,
+   "en": "If you're frustrated by these facets of modern life, then you should listen to the Big Think interview. Every week, Big Think releases deep dives presented by the world's biggest thinkers.",
+   "ko": "만약 여러분이 이러한 현대 생활의 단면들에 좌절감을 느낀다면, Big Think 인터뷰를 들어보셔야 합니다. 매주 Big Think는 세계 최고의 사상가들이 참여하는 심층 토론을 공개합니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1970.5,
+   "en": "Whether it's understanding the inner workings of black holes or exploring how to have better relationships, the Big Think interview will equip you with what you need to better understand yourself, the world, and the universe.",
+   "ko": "블랙홀의 내부 작동 원리를 이해하는 것이든, 더 나은 관계를 맺는 방법을 탐구하는 것이든, Big Think 인터뷰는 여러분 자신과 세상, 그리고 우주를 더 잘 이해하는 데 필요한 지식을 제공할 것입니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1983.6,
+   "en": "You can listen to the Big Think interview on Spotify, Apple Podcasts, YouTube, or wherever you get your podcasts.",
+   "ko": "스포티파이, 애플 팟캐스트, 유튜브 등 팟캐스트를 듣는 곳이라면 어디에서나 Big Think 인터뷰를 들으실 수 있습니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 1994.3,
+   "en": "So another big problem that comes up in the holidays is we take on way too much stuff.",
+   "ko": "휴가철에 생기는 또 다른 큰 문제는 우리가 너무 많은 일을 떠맡는다는 점입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1998.7,
+   "en": "During the holidays is usually the time that I hate past me the most because I'm like, I had past me signed up to make like all these cookies and go to all these events and do all this travel, et cetera, et cetera, et cetera.",
+   "ko": "휴가철은 주로 제가 과거의 저를 가장 미워하는 때이기도 한데, 제가 이 모든 쿠키를 만들고, 행사에 참여하고, 여행을 가도록 예약을 다 해두었기 때문이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2010.6,
+   "en": "And so this is a problem that lots of folks have during the holidays. It's also a problem that behavioral scientists have talked about a lot.",
+   "ko": "이것은 많은 사람이 휴가철에 겪는 문제입니다. 또한 행동 과학자들이 많이 논의해 온 문제이기도 하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2017.7,
+   "en": "Explain why behavioral scientists are so obsessed with these planning fallacy moments.",
+   "ko": "행동 과학자들이 왜 이런 '계획 오류(planning fallacy)'의 순간들에 그렇게 집착하는지 설명해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2021.1,
+   "en": "Yeah, so the planning fallacy is basically where we think that things will take less time than they do.",
+   "ko": "네, 계획 오류란 기본적으로 어떤 일이 실제보다 시간이 덜 걸릴 것이라고 생각하는 현상입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2027.7,
+   "en": "And the classic examples of that are like the Big Dig in Boston. We thought it would take like $2 billion and ended up taking $23 billion.",
+   "ko": "그것의 전형적인 사례는 보스턴의 빅 디그(Big Dig) 공사 같은 것입니다. 우리는 20억 달러가 들 것으로 예상했지만 결국 230억 달러가 들었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2037.2,
+   "en": "We really are giving way too many bosses. Okay. No, no, it's good. It's good. It's good. All journalism is local.",
+   "ko": "정말 보스턴 얘기를 많이 하시네요. 좋아요. 아뇨, 아뇨, 괜찮아요. 좋네요. 모든 저널리즘은 지역적이니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2045.0,
+   "en": "Yeah. So, but the problem with the holidays, we tend to like overstuff the holidays because we underestimate how long each of these things will take.",
+   "ko": "네. 하지만 휴가의 문제는 우리가 각각의 일들이 얼마나 걸릴지 과소평가하기 때문에 일정을 너무 빽빽하게 채우는 경향이 있다는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2054.8,
+   "en": "So shopping, baking, decorating, wrapping, each one seems like totally manageable and incidental on its own.",
+   "ko": "쇼핑, 베이킹, 장식, 포장, 각각은 그 자체로 완전히 관리 가능하고 사소해 보입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2062.7,
+   "en": "But when you like put them together, they can consume your whole holiday season. And those are usually not the fun part.",
+   "ko": "하지만 그것들을 한데 모아놓으면 당신의 휴가 시즌 전체를 다 써버릴 수 있습니다. 그리고 그것들은 대개 즐거운 부분이 아니죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2068.8,
+   "en": "No.",
+   "ko": "맞아요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2069.6,
+   "en": "The problem is like you're not thinking about the traffic, your tired kids, not having scotch tape, right?",
+   "ko": "문제는 교통 정체나 피곤해하는 아이들, 스카치테이프가 없는 상황 같은 것들을 생각하지 않는다는 것입니다, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2075.5,
+   "en": "The recipe that takes twice as long as it said it would, or like the thing that you messed up and have to redo.",
+   "ko": "말했던 것보다 두 배나 더 걸리는 레시피라든가, 실수해서 다시 해야 하는 일 같은 것들 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2082.2,
+   "en": "And so if you can think about ways to outsource some of those kinds of tasks, like I love making gingerbread cookies with my kids.",
+   "ko": "그래서 그런 종류의 업무 중 일부를 외부에 맡길 방법을 생각할 수 있다면 좋습니다. 예를 들어, 저는 아이들과 진저브레드 쿠키 만드는 것을 좋아합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2091.1,
+   "en": "I don't wanna outsource that, but I'm not the most amazing person at wrapping presents. So if I can get someone to do that for me, that's amazing, right?",
+   "ko": "그 일을 외부에 맡기고 싶지는 않지만, 저는 선물 포장을 그렇게 잘하는 사람은 아닙니다. 그래서 만약 누군가 저 대신 그 일을 해줄 수 있다면 정말 멋진 일이죠, 안 그래요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2099.0,
+   "en": "And so what are the things that bring you joy, hold on to those and the things that don't, try to see if there's more efficient ways to do them.",
+   "ko": "따라서 당신에게 기쁨을 주는 일들은 직접 하고, 그렇지 않은 일들은 더 효율적으로 처리할 수 있는 방법이 있는지 찾아보세요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2107.1,
+   "en": "I mean, this fits so nicely with work by folks like Ashley Whillans at Harvard Business School and others who find that the more money you can spend to get back time, the better.",
+   "ko": "하버드 경영대학원의 애슐리 윌런스 같은 분들의 연구와도 아주 잘 맞네요. 시간을 되찾기 위해 더 많은 돈을 쓸수록 더 좋다는 연구 결과 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2115.3,
+   "en": "That is always money well spent, but it's especially money well spent in the holidays.",
+   "ko": "그것은 항상 가치 있는 소비이지만, 특히 휴가철에는 더욱 그렇습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2119.4,
+   "en": "But you bring up this really important point, which is like you don't want to outsource the things that you love. You have to notice the stuff that matters to you.",
+   "ko": "하지만 당신은 당신이 좋아하는 일을 외부에 맡기고 싶지 않다는 정말 중요한 점을 언급하셨어요. 당신에게 무엇이 중요한지 알아차려야 하죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2126.7,
+   "en": "Apparently you love the gingerbread housemaking. I'm big into the cookie making, but I like to buy the kit.",
+   "ko": "보아하니 당신은 진저브레드 하우스 만들기를 좋아하시는군요. 저는 쿠키 만드는 것을 아주 좋아하지만, 키트를 사는 걸 좋아해요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2131.4,
+   "en": "So it's like, I do the work to put it together enough that it feels like mine. It's like the IKEA effect for gingerbread houses, but I don't have to bake all the parts.",
+   "ko": "그러니까 제 것처럼 느껴질 만큼만 제가 직접 조립하는 거죠. 진저브레드 하우스에 대한 이케아 효과와 같지만, 모든 부품을 제가 구울 필요는 없는 거예요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2139.7,
+   "en": "Oh, we're not making the whole house. We make the gingerbread cookie.",
+   "ko": "오, 저희는 집 전체를 만들지는 않아요. 진저브레드 쿠키를 만들죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2143.2,
+   "en": "Oh, just the men.",
+   "ko": "오, 그냥 사람 모양 쿠키요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2144.1,
+   "en": "Yeah, we got our house from Trader Joe's.",
+   "ko": "네, 집은 트레이더 조에서 샀어요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2146.1,
+   "en": "Okay. Any other strategies for managing schedules in the holidays?",
+   "ko": "알겠습니다. 휴가철 일정을 관리하기 위한 다른 전략이 더 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2151.8,
+   "en": "Yeah, I would say that if there are things that are important to you that you don't want to miss, like pre-commitment is really good.",
+   "ko": "네, 놓치고 싶지 않은 중요한 일들이 있다면 '사전 약속(pre-commitment)'이 정말 유용하다고 말씀드리고 싶습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2159.0,
+   "en": "So like say that your friend is having a party and you are kind of on the fence about going to that.",
+   "ko": "예를 들어 친구가 파티를 여는데 갈까 말까 고민 중이라고 해보죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2164.5,
+   "en": "If you think that's going to be really important to your relationship with them or that is something that you do want to attend, like saying in advance that you'll be there is a way to get yourself like out of your pajamas and into the flow.",
+   "ko": "만약 그것이 그들과의 관계에 정말 중요하거나 당신이 꼭 참석하고 싶은 일이라고 생각된다면, 미리 가겠다고 말해두는 것이 잠옷을 벗고 휴가의 흐름 속으로 뛰어들게 만드는 방법이 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2178.4,
+   "en": "So you tell them that you RSVP yes and now you feel like you can't not go.",
+   "ko": "그러니까 참석하겠다고 회신을 해버리면 이제 안 갈 수 없게 느껴진다는 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2181.9,
+   "en": "Yeah, we're going to do this.",
+   "ko": "네, '우리는 이걸 할 거야'라고 하는 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2183.3,
+   "en": "Yeah. I think another thing I like to do is to pre-commit the time around things, right?",
+   "ko": "네. 제가 즐겨 하는 또 다른 방법은 일 전후의 시간을 미리 확보해 두는 것입니다, 그렇죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2188.6,
+   "en": "Like if I'm going to a party, say, but I know that that day could creep up and I could have a lot of stuff moving up to it, it's like just ahead of time put in the calendar, like the few hours before that.",
+   "ko": "예를 들어 파티에 가기로 했는데 그날이 다가오면서 할 일이 많아질 수 있다는 걸 안다면, 미리 그 몇 시간 전의 시간을 달력에 표시해 두는 거예요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2198.9,
+   "en": "So I can like get my head clear and get dressed and give myself some space to enjoy things.",
+   "ko": "그렇게 해서 머리를 식히고 옷을 차려입고 즐길 수 있는 여유를 스스로에게 주는 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2203.2,
+   "en": "So it's like when you have events pre-commit the time that's around those events to just give yourself like a buffer.",
+   "ko": "그러니까 행사가 있을 때 그 행사 주변의 시간을 미리 확보해서 스스로에게 완충 지대를 주는 것이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2209.1,
+   "en": "Yeah. Or if you think about like there's certain aspects of your daily routine that help you a lot, like exercise or being in nature or having a cup of coffee...",
+   "ko": "네. 아니면 운동이나 자연 속에 있는 것, 또는 커피 한 잔을 마시는 것처럼 당신에게 큰 도움이 되는 일상의 루틴들이 있다면...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2218.3,
+   "en": "put those on your calendar so that you make sure that you have time to fit those in and don't feel like you're only just in full Mariah Carey land for like two months.",
+   "ko": "그런 것들을 달력에 기록해서 반드시 그 시간을 확보하세요. 그래야 두 달 내내 온전히 머라이어 캐리의 세계에만 갇혀 있는 것 같은 기분이 들지 않을 거예요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2229.7,
+   "en": "This is so critical because I feel like sometimes people talk about like how stressed they get in the holidays and people sometimes get sick in the holidays and they're just kind of in a bad mood in the holidays.",
+   "ko": "이건 정말 중요해요. 왜냐하면 가끔 사람들이 휴가철에 얼마나 스트레스를 받는지, 때로는 아프기도 하고 기분이 좋지 않다고 이야기하는 걸 느끼거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2239.3,
+   "en": "And I often ask like, well, are you sleeping? Have you gone to the gym? And of course, those things are all falling by the wayside, but that's how we make ourselves feel healthy and happy during the holidays.",
+   "ko": "그러면 저는 종종 묻죠. '잠은 잘 자나요? 운동은 하러 가나요?' 당연히 그런 것들은 뒷전으로 밀려나 있겠지만, 그것들이야말로 우리가 휴가 동안 건강하고 행복하게 느끼도록 만드는 방법이거든요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2247.9,
+   "en": "It's not just what holiday events are. It's like the normal life stuff around the holiday events too.",
+   "ko": "단순히 어떤 휴가 행사가 있느냐가 아니라, 휴가 행사 주변의 평범한 일상들도 중요한 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2252.9,
+   "en": "Yeah, and it's kind of finding your balance. So it feels amazing to see your family, but you're also concentrating all of that time with them into a short period of time.",
+   "ko": "네, 일종의 균형을 찾는 과정입니다. 가족을 보는 것은 멋진 일이지만, 그들과 보내는 그 모든 시간을 짧은 기간에 집중시키게 되죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2263.2,
+   "en": "like diminishing marginal utility works on that too. And you may enjoy time with your parents, your siblings, or like your nieces and nephews more if you have like an hour at the gym interrupting that...",
+   "ko": "거기에도 한계 효용 체감 법칙이 적용됩니다. 그래서 부모님, 형제자매, 혹은 조카들과 보내는 시간 중간에 체육관에서 한 시간을 보내는 것이...",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2275.9,
+   "en": "than if it's just like unending for days, right?",
+   "ko": "며칠 동안 쉼 없이 계속되는 것보다 그 시간을 더 즐겁게 해줄 수 있습니다, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2279.1,
+   "en": "And that gets to a final thing I wanted to talk about, which is the expectations we have about that family time.",
+   "ko": "그리고 그것이 제가 이야기하고 싶었던 마지막 주제인 가족과 함께하는 시간에 대한 우리의 기대로 이어집니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2284.9,
+   "en": "You know, you're rocking this Santa hat, you get the Mariah Carey going. It seems like you have positive expectations about how the holidays are going to go.",
+   "ko": "보시다시피 산타 모자도 쓰고 머라이어 캐리 노래도 틀고 계시잖아요. 휴가가 어떻게 흘러갈지에 대해 긍정적인 기대를 하고 계신 것 같아요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2293.1,
+   "en": "But I hear from so many listeners who don't, who are literally dreading this time and spending a lot of their anticipation time, not in joy, but just in rumination about what's going to happen.",
+   "ko": "하지만 그렇지 않은 청취자분들의 이야기도 많이 듣습니다. 말 그대로 이 시기를 두려워하고, 기다리는 시간의 상당 부분을 즐거움이 아닌 장차 일어날 일에 대한 반추로 보내는 분들이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2303.1,
+   "en": "I'm going to have that conversation with Uncle So-and-So, and it's going to go badly. Or ahead of the holidays, they're just dreading it.",
+   "ko": "'그 삼촌이랑 또 그런 대화를 나누게 되겠지, 그리고 분명히 기분이 나빠질 거야' 같은 거죠. 혹은 휴가 전부터 그냥 그걸 두려워하고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2309.8,
+   "en": "And you've done some lovely work on the power of simulation that we can use that advanced time to simulate things in positive ways. Tell me about that work.",
+   "ko": "그리고 당신은 우리가 미리 그 시간을 이용해 상황을 긍정적인 방식으로 시뮬레이션할 수 있다는 시뮬레이션의 힘에 대해 훌륭한 연구를 하셨죠. 그 연구에 대해 말씀해 주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2317.6,
+   "en": "Yeah, so this is looking at how we think about things in prospect versus how we experience them.",
+   "ko": "네, 이것은 우리가 사물을 미리 생각하는 방식과 실제 경험하는 방식을 살펴보는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2324.1,
+   "en": "And when we tend to think about things in advance, whether a good thing or a bad thing, we take a really extreme view.",
+   "ko": "우리가 좋은 일이든 나쁜 일이든 미리 생각할 때, 우리는 매우 극단적인 관점을 취하는 경향이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2330.4,
+   "en": "And so when we think about the holidays too, if we have a positive or negative lens, we tend to exaggerate and set that as our expectation for what will happen.",
+   "ko": "그래서 휴가를 생각할 때도 긍정적이든 부정적이든 어떤 렌즈를 가지고 있느냐에 따라 일어날 일을 과장하고 그것을 기대치로 설정하게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2339.2,
+   "en": "And it doesn't really pan out as often. Like our typical experience is not the best or the worst.",
+   "ko": "하지만 실제로는 그렇게 흘러가지 않는 경우가 많습니다. 우리의 일반적인 경험은 최고도 최악도 아니거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2345.4,
+   "en": "And so if you feel like this is happening to you, a useful kind of tool that you can think about is to think about three holidays that you had or more holidays.",
+   "ko": "만약 당신에게 이런 일이 일어나고 있다고 느껴진다면, 유용한 도구 중 하나는 당신이 보냈던 지난 세 번 이상의 휴가를 떠올려 보는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2356.6,
+   "en": "So those are going to be a more representative sample for you of what the experience will be like.",
+   "ko": "그것들이 실제 경험이 어떨지에 대해 당신에게 훨씬 더 대표성 있는 표본이 될 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2362.8,
+   "en": "And you can take some comfort in knowing that like, if the holidays are a stressful time for you, they're going to be probably less stressful than you imagine.",
+   "ko": "만약 휴가가 당신에게 스트레스가 되는 시간이라 하더라도, 아마 당신이 상상하는 것보다는 덜 스트레스를 받을 것이라는 사실에서 어느 정도 위안을 얻을 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2370.5,
+   "en": "It's worth remembering that your mind is picking out the most extreme event. And it's hard for your mind to think of like the fourth least extreme event.",
+   "ko": "당신의 마음이 가장 극단적인 사건만을 골라내고 있다는 점을 기억할 가치가 있습니다. 당신의 마음이 적당히 나빴던 사건 같은 것은 떠올리기 힘들거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2377.3,
+   "en": "We've all been through lots of holidays, but we're not thinking through the medium level bad ones. We're only thinking about the worst ones.",
+   "ko": "우리 모두 수많은 휴가를 겪어왔지만, 적당히 안 좋았던 일들은 깊이 생각하지 않습니다. 오직 최악의 순간들만 생각할 뿐이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2383.4,
+   "en": "Yeah. And the other aspect too is that lots of things interfere with those kinds of bad experiences.",
+   "ko": "네. 그리고 또 다른 측면은 많은 일들이 그런 종류의 나쁜 경험들을 방해하기도 한다는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2389.4,
+   "en": "In 2024, for example, I had a really difficult holiday. My kids were away from me for the first time ever, and I was really worried about what that would feel like.",
+   "ko": "예를 들어 2024년에 저는 정말 힘든 휴가를 보냈습니다. 아이들이 생전 처음으로 저와 떨어져 있었고, 저는 그 기분이 어떨지 정말 걱정했었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2399.2,
+   "en": "And then I broke up that time by spending time with my cousins and then going on a trip with a friend. And those kinds of experiences where a distraction and a joy.",
+   "ko": "그리고 저는 사촌들과 시간을 보내고 친구와 여행을 가면서 그 시간을 쪼갰습니다. 그리고 그런 종류의 경험들은 기분 전환이자 기쁨이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2409.8,
+   "en": "And so you aren't thinking just about the downside, you can also have good things to break that up as well.",
+   "ko": "그래서 나쁜 면만 생각하지 않고, 그런 상황을 타개할 좋은 일들도 가질 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2416.1,
+   "en": "And this gets to another positive benefit of healthy mental simulation, which is that we can come up with strategies to deal with things better.",
+   "ko": "그리고 이것은 건강한 마음속 시뮬레이션의 또 다른 긍정적인 이점으로 이어지는데, 바로 우리가 상황에 더 잘 대처하기 위한 전략을 세울 수 있다는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2424.2,
+   "en": "There's lots of work showing that mentally simulating when you're looking for if then plans to do things better works really well for making things go better.",
+   "ko": "'만약 ~라면' 식의 계획을 찾아 더 잘하려고 마음속으로 시뮬레이션하는 것이 일을 더 잘 풀리게 하는 데 매우 효과적이라는 많은 연구 결과가 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2432.8,
+   "en": "Yeah, and you can think about if I'm going to be in the situation, what am I going to do?",
+   "ko": "네, 그리고 내가 그런 상황에 처하게 된다면 무엇을 할 것인지 생각해 볼 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2437.0,
+   "en": "And what are some things that help me get out of that? Like is it exercise? Is it having some coffee?",
+   "ko": "그리고 거기서 벗어나는 데 도움이 되는 것들은 무엇일까요? 운동인가요? 커피 한 잔인가요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2442.5,
+   "en": "Is it calling someone I love? What can I do if I feel in a particular state?",
+   "ko": "내가 사랑하는 사람에게 전화를 거는 것인가요? 특정 상태에 놓였을 때 내가 무엇을 할 수 있을까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2446.8,
+   "en": "You also have evidence that mental simulation can be a good way not to overindulge in terms of what we eat during the holiday season.",
+   "ko": "또한 마음속 시뮬레이션이 연휴 기간 동안 음식을 과하게 섭취하지 않는 좋은 방법이 될 수 있다는 증거도 가지고 계시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2454.1,
+   "en": "Yeah, like Thanksgiving is a killer for me because my mom makes amazing food and it's there in the refrigerator.",
+   "ko": "네, 추수감사절은 제게 치명적인데요, 어머니께서 정말 맛있는 음식을 만들어 주시고 그게 냉장고에 그대로 있거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2459.6,
+   "en": "Am I there with my cousin in his kids and like we're hanging out and you could think about thought in some ways acts as a substitute for experiences.",
+   "ko": "사촌과 조카들과 함께 어울려 지내면서, 어떤 면에서는 생각이 경험을 대체하는 역할을 한다고 생각할 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2470.2,
+   "en": "So a video game is a simulation of having the experience in life, right? And it's compelling and it evokes emotions and evokes reactions.",
+   "ko": "비디오 게임은 인생에서의 경험을 시뮬레이션하는 것이죠, 그렇죠? 그리고 그것은 흥미진진하며 감정과 반응을 불러일으킵니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2479.9,
+   "en": "And similarly we can see that like imagination can sometimes act as a substitute for experience.",
+   "ko": "마찬가지로 상상력이 때로는 경험의 대용품 역할을 할 수 있다는 것을 알 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2486.3,
+   "en": "And so in these experiments we're looking at this in the domain of food and we found that people who imagined eating a food repeatedly like 30 times ate less of that food later on when we gave it to them than people who imagined eating only a few times or not at all.",
+   "ko": "그래서 이 실험들에서 음식 분야를 살펴본 결과, 음식을 먹는 상상을 30번 정도 반복한 사람들은 상상을 거의 하지 않았거나 전혀 하지 않은 사람들보다 나중에 그 음식을 주었을 때 덜 먹는다는 것을 발견했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2500.6,
+   "en": "So, Carey, do you think we can have a happier holiday season if we're armed with all these behavioral science tools? Have they made a difference in your life?",
+   "ko": "케리, 이런 행동 과학 도구들로 무장한다면 우리가 더 행복한 연휴를 보낼 수 있을 것이라고 생각하시나요? 이것들이 당신의 삶에 변화를 주었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2507.0,
+   "en": "Yeah. I think behavioral science can help us focus our expectations, goals, and spending on the things that are actually more likely to make us happy.",
+   "ko": "네. 행동 과학이 우리의 기대, 목표, 지출을 실제로 우리를 더 행복하게 만들 가능성이 높은 것들에 집중하는 데 도움을 줄 수 있다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2514.3,
+   "en": "In a way, it's about comparing what we might do rationally with what we actually do.",
+   "ko": "어떤 면에서는 우리가 이성적으로 할 수 있는 일과 실제로 하는 일을 비교하는 것에 관한 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2518.6,
+   "en": "And these gaps that we've talked about between our expectations and our feelings, what we buy and what we value, what we plan and what we can actually do reveal practical ways to have a happier holiday.",
+   "ko": "그리고 우리의 기대와 감정, 우리가 사는 것과 소중히 여기는 것, 우리가 계획하는 것과 실제로 할 수 있는 것 사이에서 우리가 이야기한 이런 격차들은 더 행복한 연휴를 보낼 수 있는 실질적인 방법들을 보여줍니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2529.5,
+   "en": "And, Carey, I know that there's one holiday gift that we should all be giving, which is your new book so we can learn about the power of possession.",
+   "ko": "그리고 케리, 우리 모두가 해야 할 연휴 선물이 하나 있다는 것을 알고 있습니다. 소유의 힘에 대해 배울 수 있는 당신의 신간이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2535.4,
+   "en": "Yeah, it's called Possessions and it comes out on January 19th in the whole. But you can order it now for the Christmas season.",
+   "ko": "네, '소유(Possessions)'라는 책이고 1월 19일에 출간됩니다. 하지만 크리스마스 시즌을 위해 지금 주문하실 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2540.8,
+   "en": "Yeah, it's available for pre-order and the holidays are actually a perfect window into to it because the best gifts are never just objects, right?",
+   "ko": "네, 예약 주문이 가능하며 연휴는 사실 이 책을 들여다보기에 완벽한 시기입니다. 가장 좋은 선물은 결코 단순한 물건이 아니니까요, 그렇죠?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2547.7,
+   "en": "They're reminders of our relationships and our identities, our memories, and who we care about.",
+   "ko": "그것들은 우리의 관계와 정체성, 기억, 그리고 우리가 아끼는 사람들을 상기시켜 주는 것들입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2553.0,
+   "en": "And the book is really about why the things we own become part of us and how understanding that can help us live better.",
+   "ko": "그리고 이 책은 왜 우리가 소유한 물건들이 우리의 일부가 되는지, 그리고 그것을 이해하는 것이 어떻게 우리가 더 나은 삶을 사는 데 도움이 될 수 있는지에 관한 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2558.8,
+   "en": "And since it's not ready, you get some anticipatory joy of thinking about all the things you're going to learn, all the new experiences you have.",
+   "ko": "그리고 아직 책이 준비되지 않았기 때문에, 여러분이 배우게 될 모든 것들과 갖게 될 모든 새로운 경험들을 생각하며 기대에 찬 즐거움을 느낄 수 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2566.1,
+   "en": "Huge thanks to Carey for sharing his insights and for helping us all have a happier holiday season.",
+   "ko": "통찰력을 공유해 주시고 우리 모두가 더 행복한 연휴를 보낼 수 있도록 도와주신 케리 씨에게 큰 감사를 드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2571.4,
+   "en": "And if you're looking for the perfect gift for someone in your life, I highly recommend checking out Carey's forthcoming book Possessions, how we think about our stuff and ourselves as we own less and use more.",
+   "ko": "그리고 주변 사람을 위한 완벽한 선물을 찾고 계신다면, 곧 출간될 케리의 저서 '소유(Possessions): 우리가 덜 소유하고 더 많이 사용하면서 물건과 자신에 대해 생각하는 법'을 확인해 보시길 강력히 추천합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2582.3,
+   "en": "It's available for pre-order right now.",
+   "ko": "지금 바로 예약 주문이 가능합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2585.6,
+   "en": "The Happiness Lab is about to head on our own little hiatus for the rest of the holiday season, but we look forward to seeing you with new episodes when we return in the new year.",
+   "ko": "행복 연구소(The Happiness Lab)는 남은 연휴 기간 동안 잠시 휴식기에 들어가지만, 새해에 새로운 에피소드로 다시 뵙기를 고대하겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2594.0,
+   "en": "Until then, happy holidays and here's to an amazing 2021.",
+   "ko": "그때까지 행복한 연휴 보내시고, 멋진 2021년을 맞이하시길 바랍니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2608.0,
+   "en": "This is Malcolm Gladwell from Revisionist History. The world is overwhelmed with outrage cycles, shallow takes, and a culture that rewards certainty over understanding.",
+   "ko": "저는 '리비저니스트 히스토리(Revisionist History)'의 말콤 글래드웰입니다. 세상은 분노의 사이클, 얕은 식견, 그리고 이해보다 확신을 보상하는 문화로 가득 차 있습니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 2619.6,
+   "en": "If you're frustrated by these facets of modern life, then you should listen to the Big Think interview.",
+   "ko": "현대 생활의 이러한 측면들 때문에 답답하시다면, '빅 싱크 인터뷰(Big Think interview)'를 들어보셔야 합니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 2624.8,
+   "en": "Every week, Big Think releases deep dives presented by the world's biggest thinkers.",
+   "ko": "매주 '빅 싱크'는 세계 최고의 사상가들이 발표하는 심층 분석을 공개합니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 2630.8,
+   "en": "Whether it's understanding the inner workings of black holes or exploring how to have better relationships, the Big Think interview will equip you with what you need to better understand yourself, the world, and the universe.",
+   "ko": "블랙홀의 내부 작동 원리를 이해하는 것이든, 더 나은 관계를 맺는 방법을 탐구하는 것이든, '빅 싱크 인터뷰'는 여러분 자신과 세상, 그리고 우주를 더 잘 이해하는 데 필요한 것을 갖추게 해줄 것입니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 2644.0,
+   "en": "You can listen to the big think interview on Spotify, Apple Podcasts, YouTube, or wherever you get your podcasts.",
+   "ko": "스포티파이, 애플 팟캐스트, 유튜브 또는 팟캐스트를 듣는 모든 곳에서 '빅 싱크 인터뷰'를 들으실 수 있습니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  },
+  {
+   "start": 2651.7,
+   "en": "This is an iHeart Podcast. Guaranteed Human.",
+   "ko": "이것은 iHeart 팟캐스트입니다. 인간이 보장합니다.",
+   "speaker": "Malcolm Gladwell",
+   "ad": true
+  }
+ ]
+}
