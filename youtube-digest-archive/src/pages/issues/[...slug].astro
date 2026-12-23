@@ -108,15 +108,15 @@ const episodeCount = issue.data.articles?.length ?? 0;
 		</section>
 	</article>
 
-	<!-- Dictionary lookup popup -->
-	<button id="dict-trigger" class="dict-trigger" hidden aria-label="Look up definition">
-		<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-		<span>사전</span>
+	<!-- Translation popup -->
+	<button id="dict-trigger" class="dict-trigger" hidden aria-label="선택한 부분 번역">
+		<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2M11.5 5c-1 4-3.8 7-7.5 8.5M6 8.5c1.2 2.2 3 3.9 5.5 5M12.5 21l4.5-10 4.5 10M14 18h6"/></svg>
+		<span>번역</span>
 	</button>
 	<div id="dict-popup" class="dict-popup" hidden>
 		<div class="dict-popup-header">
 			<span id="dict-popup-word" class="dict-popup-word"></span>
-			<button id="dict-popup-close" class="dict-popup-close" aria-label="Close">&times;</button>
+			<button id="dict-popup-close" class="dict-popup-close" aria-label="닫기">&times;</button>
 		</div>
 		<div id="dict-popup-body" class="dict-popup-body"></div>
 	</div>
@@ -538,7 +538,7 @@ const episodeCount = issue.data.articles?.length ?? 0;
 </script>
 
 <script>
-	// === Dictionary Lookup (text selection → Gemini API) ===
+	// === Translate a selection (text selection → /api/define → Gemini) ===
 	document.addEventListener('DOMContentLoaded', () => {
 		const content = document.querySelector('.markdown-content');
 		if (!content) return;
@@ -640,7 +640,7 @@ const episodeCount = issue.data.articles?.length ?? 0;
 				? currentSelection.substring(0, 40) + '...'
 				: currentSelection;
 			popupWord.textContent = displayText;
-			popupBody.innerHTML = '<div class="dict-loading"><span class="dict-spinner"></span> 검색 중...</div>';
+			popupBody.innerHTML = '<div class="dict-loading"><span class="dict-spinner"></span> 번역 중…</div>';
 
 			hideTrigger();
 
@@ -652,23 +652,32 @@ const episodeCount = issue.data.articles?.length ?? 0;
 				});
 
 				if (!res.ok) {
-					const err = await res.json();
-					popupBody.textContent = err.error || '오류가 발생했습니다';
+					const err = await res.json().catch(() => ({}));
+					popupBody.textContent = err.error || '번역을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.';
 					return;
 				}
 
 				const data = await res.json();
 				// Parse the structured response into HTML
 				const lines = data.result.split('\n').filter(l => l.trim());
-				popupBody.innerHTML = lines.map(line => {
+				// Built as nodes, not HTML: the text is a model's answer about
+				// whatever was selected, so it must never be read as markup.
+				popupBody.replaceChildren(...lines.map(line => {
+					const entry = document.createElement('div');
+					entry.className = 'dict-entry';
 					const match = line.match(/^\[(.+?)\]\s*(.+)/);
 					if (match) {
-						return `<div class="dict-entry"><span class="dict-label">${match[1]}</span> ${match[2]}</div>`;
+						const label = document.createElement('span');
+						label.className = 'dict-label';
+						label.textContent = match[1];
+						entry.append(label, ' ' + match[2]);
+					} else {
+						entry.textContent = line;
 					}
-					return `<div class="dict-entry">${line}</div>`;
-				}).join('');
+					return entry;
+				}));
 			} catch {
-				popupBody.textContent = '네트워크 오류. 다시 시도해주세요.';
+				popupBody.textContent = '인터넷 연결을 확인하고 다시 시도해 주세요.';
 			}
 		});
 

@@ -6,6 +6,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev", "--prefix", "youtube-digest-archive"],
       "port": 4321
+    },
+    {
+      "name": "archive-ai",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["--env-file=.env", "youtube-digest-archive/node_modules/astro/astro.js", "dev", "--root", "youtube-digest-archive"],
+      "port": 4321
     }
   ]
 }

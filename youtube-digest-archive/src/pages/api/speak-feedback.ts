@@ -1,6 +1,7 @@
 export const prerender = false;
 
 import type { APIRoute } from 'astro';
+import { askGemini } from '../../lib/gemini';
 
 // Audio container types Gemini accepts (codecs param is stripped before check)
 const ALLOWED_MIME = new Set([
@@ -178,42 +179,25 @@ export const POST: APIRoute = async ({ request }) => {
   }
 
   try {
-    const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`,
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [
-            {
-              parts: written
-                ? [{ text: prompt }]
-                : [
-                    { text: prompt },
-                    { inlineData: { mimeType: baseMime, data: audioBase64 } },
-                  ],
-            },
-          ],
-          generationConfig: {
-            temperature: 0.3,
-            maxOutputTokens: 1000,
-            responseMimeType: 'application/json',
-            thinkingConfig: { thinkingLevel: 'MINIMAL' },
-          },
-        }),
-      }
-    );
-
-    if (!res.ok) {
-      const errText = await res.text();
-      console.error('Gemini API error:', errText.slice(0, 300));
-      return json({ error: 'AI service error' }, 502);
-    }
-
-    const data = await res.json();
-    const parts = data?.candidates?.[0]?.content?.parts || [];
-    const answerPart = parts.filter((p: any) => !p.thought).pop();
-    const raw = answerPart?.text || parts[parts.length - 1]?.text || '';
+    const answer = await askGemini(apiKey, {
+      contents: [
+        {
+          parts: written
+            ? [{ text: prompt }]
+            : [
+                { text: prompt },
+                { inlineData: { mimeType: baseMime, data: audioBase64 } },
+              ],
+        },
+      ],
+      generationConfig: {
+        temperature: 0.3,
+        maxOutputTokens: 1000,
+        responseMimeType: 'application/json',
+      },
+    });
+    if (!answer.ok) return json({ error: answer.message }, 502);
+    const raw = answer.text;
 
     let feedback: any;
     try {

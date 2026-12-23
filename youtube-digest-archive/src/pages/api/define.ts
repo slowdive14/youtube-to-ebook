@@ -1,6 +1,7 @@
 export const prerender = false;
 
 import type { APIRoute } from 'astro';
+import { askGemini } from '../../lib/gemini';
 
 export const POST: APIRoute = async ({ request }) => {
   const apiKey = process.env.GEMINI_API_KEY || import.meta.env.GEMINI_API_KEY;
@@ -54,47 +55,13 @@ Respond in this exact format (no markdown, plain text):
 
 Keep it concise. No English explanations.`;
 
-  try {
-    const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`,
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            temperature: 0.3,
-            maxOutputTokens: isWord ? 512 : 1024,
-            thinkingConfig: { thinkingLevel: 'MINIMAL' },
-          },
-        }),
-      }
-    );
+  const answer = await askGemini(apiKey, {
+    contents: [{ parts: [{ text: prompt }] }],
+    generationConfig: { temperature: 0.3, maxOutputTokens: isWord ? 512 : 1024 },
+  });
 
-    if (!res.ok) {
-      const errText = await res.text();
-      console.error('Gemini API error:', errText);
-      return new Response(JSON.stringify({ error: 'AI service error' }), {
-        status: 502,
-        headers: { 'Content-Type': 'application/json' },
-      });
-    }
-
-    const data = await res.json();
-    // Gemini 2.5 thinking models: parts[0] may be thought, actual answer is the last non-thought part
-    const parts = data?.candidates?.[0]?.content?.parts || [];
-    const answerPart = parts.filter((p: any) => !p.thought).pop();
-    const result = answerPart?.text || parts[parts.length - 1]?.text || '';
-
-    return new Response(JSON.stringify({ result }), {
-      status: 200,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  } catch (err) {
-    console.error('Gemini fetch error:', err);
-    return new Response(JSON.stringify({ error: 'Failed to reach AI service' }), {
-      status: 502,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
+  return new Response(JSON.stringify(answer.ok ? { result: answer.text } : { error: answer.message }), {
+    status: answer.ok ? 200 : 502,
+    headers: { 'Content-Type': 'application/json' },
+  });
 };
