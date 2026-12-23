@@ -2,6 +2,7 @@ export const prerender = false;
 
 import type { APIRoute } from 'astro';
 import { askGemini } from '../../lib/gemini';
+import { refuse } from '../../lib/guard';
 
 // Audio container types Gemini accepts (codecs param is stripped before check)
 const ALLOWED_MIME = new Set([
@@ -120,6 +121,9 @@ Respond with ONLY a JSON object (no markdown):
 List at most 3 real mistakes; use [] if there were none.`;
 
 export const POST: APIRoute = async ({ request }) => {
+  const refused = refuse(request);
+  if (refused) return refused;
+
   const apiKey = process.env.GEMINI_API_KEY || import.meta.env.GEMINI_API_KEY;
   if (!apiKey) {
     return json({ error: 'API key not configured' }, 500);

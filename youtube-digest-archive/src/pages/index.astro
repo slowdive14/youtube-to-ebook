@@ -19,6 +19,13 @@ const issueDay = (date: string | Date): string =>
 // shows every matching episode, extras included.
 const PREVIEW = 4;
 
+// The list opens with this many issues; "더 보기" adds as many again. All of
+// them stay in the page, so search and the filters still cover everything.
+const PAGE = 20;
+
+const monthOf = (date: string | Date): string => issueDay(date).slice(0, 7);
+const monthLabel = (month: string): string => `${month.slice(0, 4)}년 ${Number(month.slice(5))}월`;
+
 const totalEpisodes = issues.reduce((n, i) => n + (i.data.articles?.length ?? 0), 0);
 
 // One chip per category that has any episodes, counted in episodes: an issue
@@ -39,9 +46,9 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 	<section class="archive-hero">
 		<h1>보는 대신,<br />읽는 <em>영어</em>.</h1>
 		<p>
-			유튜브 영상을 영어 기사로 옮겨 영어·한국어로 나란히 싣습니다.
+			팟캐스트와 유튜브 영상을 영어 기사로 옮겼습니다.
+			에피소드마다 영어와 한국어를 바꿔 가며 읽고, 모르는 말은 드래그해 바로 번역해 보세요.
 			지금까지 {issues.length}호, 에피소드 {totalEpisodes}편.
-			본문은 대목마다 요약만 보이고, 누르면 전문이 열립니다.
 		</p>
 	</section>
 
@@ -68,6 +75,7 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 							<span class="cat-dot" aria-hidden="true"></span>{c.label} <span class="cat-count">{c.count}</span>
 						</button>
 					))}
+					<button type="button" class="cat-chip unread-chip" id="unread-only" aria-pressed="false">안 읽은 호만</button>
 				</nav>
 			)}
 			<p class="search-status" id="search-status" aria-live="polite"></p>
@@ -84,6 +92,8 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 			<ul class="issue-list" id="issue-list">
 				{issues.map((issue, index) => {
 					const day = issueDay(issue.data.date);
+					const month = monthOf(issue.data.date);
+					const opensMonth = index === 0 || monthOf(issues[index - 1].data.date) !== month;
 					const dateObj = new Date(issue.data.date);
 					const formattedDate = dateObj.toLocaleDateString('ko-KR', {
 						year: 'numeric',
@@ -101,7 +111,13 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 					const haystack = [issue.data.subject, day, formattedDate].join(' ').toLowerCase();
 
 					return (
-						<li>
+						<>
+						{opensMonth && (
+							<li class="month-head" data-month={month} hidden={index >= PAGE}>
+								<h2>{monthLabel(month)}</h2>
+							</li>
+						)}
+						<li data-month={month} hidden={index >= PAGE}>
 							<a
 								href={`/issues/${issue.id}`}
 								class="issue-card"
@@ -115,7 +131,7 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 									<span class="issue-flag" data-read-flag hidden>읽음</span>
 								</div>
 
-								<h2 class="issue-title">{issue.data.subject}</h2>
+								<h3 class="issue-title">{issue.data.subject}</h3>
 
 								{articles.length > 0 && (
 									<ol class="issue-contents">
@@ -149,14 +165,21 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 
 							<ul class="issue-hits" data-hits-for={issue.id} hidden></ul>
 						</li>
+						</>
 					);
 				})}
 			</ul>
 
+			<button type="button" class="more-btn" id="more" data-page={PAGE} hidden={issues.length <= PAGE}>
+				더 보기 <span id="more-left">{issues.length - PAGE}호 남음</span>
+			</button>
+
 			<div class="search-empty" id="search-empty" hidden>
-				<strong>검색 결과가 없습니다</strong>
-				<span>다른 낱말로 찾아보세요.</span>
+				<strong>해당하는 호가 없습니다</strong>
+				<span id="search-empty-hint">다른 낱말로 찾아보세요.</span>
 			</div>
+
+			<noscript><style>.issue-list > li[hidden] {`{ display: list-item !important }`} .more-btn {`{ display: none !important }`}</style></noscript>
 		</>
 	)}
 </BaseLayout>
@@ -189,7 +212,10 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 	//      box is focused (and on idle), long before anyone finishes typing.
 	// The category chips narrow both layers to one subject's episodes, and
 	// the choice lives in ?cat= so a filtered list can be linked and survives
-	// the back button.
+	// the back button. "안 읽은 호만" drops the issues already opened.
+	//
+	// Whatever matches is shown a page at a time. How far the list was opened
+	// is kept for the tab, so coming back from an issue doesn't fold it again.
 	document.addEventListener('DOMContentLoaded', () => {
 		const input = document.getElementById('issue-search') as HTMLInputElement | null;
 		const clear = document.getElementById('search-clear');
@@ -212,16 +238,34 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 				cats: (card.dataset.cats || '').split('|'),
 				eps: Array.from(card.querySelectorAll<HTMLElement>('.issue-contents > li')),
 				rest: card.querySelector<HTMLElement>('[data-rest]'),
+				month: row.dataset.month || '',
 				title,
 				titleText: title?.textContent || '',
 				hits: row.querySelector('.issue-hits') as HTMLElement,
 			};
 		});
 
-		const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-chip'));
+		const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-chip[data-cat]'));
 		const known = new Set(chips.map((c) => c.dataset.cat || ''));
 		let cat = new URLSearchParams(location.search).get('cat') || '';
 		if (!known.has(cat)) cat = '';
+
+		const monthHeads = Array.from(list.querySelectorAll<HTMLElement>('.month-head'));
+		const more = document.getElementById('more') as HTMLButtonElement;
+		const moreLeft = document.getElementById('more-left')!;
+		const emptyHint = document.getElementById('search-empty-hint')!;
+		const unreadChip = document.getElementById('unread-only');
+		const PAGE = Number(more.dataset.page);
+		const OPENED = 'archive-opened';
+		let opened = PAGE;
+		let unread = false;
+		let read = new Set<string>();
+		try {
+			opened = Math.max(PAGE, Number(sessionStorage.getItem(OPENED)) || PAGE);
+			read = new Set(JSON.parse(localStorage.getItem('yt-digest-read-issues') || '[]'));
+		} catch {
+			/* no storage: first page, nothing marked read */
+		}
 
 		let index: Map<string, Item[]> | null = null;
 		let loading = false;
@@ -319,23 +363,30 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 			let shown = 0;
 			let hitCount = 0;
 			let epCount = 0;
+			const months = new Set<string>();
 
 			for (const item of items) {
 				const catEps = cat ? item.eps.filter((li) => li.dataset.cat === cat) : item.eps;
 				const found = sectionHits(item, term);
 				const match =
-					catEps.length > 0 &&
+					(catEps.length > 0 || (!cat && !term)) &&
+					!(unread && read.has(item.id)) &&
 					(!term ||
 						(!cat && item.hay.includes(term)) ||
 						catEps.some((li) => (li.dataset.search || '').includes(term)) ||
 						found.length > 0);
 
-				item.row.hidden = !match;
-				if (!match) continue;
+				if (match) {
+					shown++;
+					hitCount += found.length;
+					epCount += catEps.length;
+				}
+				// Counted above even when it's past the opened pages.
+				const visible = match && shown <= opened;
+				item.row.hidden = !visible;
+				if (!visible) continue;
+				months.add(item.month);
 
-				shown++;
-				hitCount += found.length;
-				epCount += catEps.length;
 				for (const li of item.eps) {
 					li.hidden = cat ? li.dataset.cat !== cat : li.classList.contains('is-extra');
 				}
@@ -346,21 +397,44 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 				paintHits(item, term, found);
 			}
 
+			for (const head of monthHeads) head.hidden = !months.has(head.dataset.month || '');
+			more.hidden = shown <= opened;
+			moreLeft.textContent = `${shown - opened}호 남음`;
+
 			if (clear) clear.hidden = !raw;
-			if (empty) empty.hidden = shown > 0 || (!raw && !cat);
+			if (empty) empty.hidden = shown > 0;
+			emptyHint.textContent = raw ? '다른 낱말로 찾아보세요.' : unread ? '여기 있는 호는 모두 읽었어요.' : '';
 			if (status) {
 				const chip = chips.find((c) => (c.dataset.cat || '') === cat);
 				const label = cat && chip ? esc(chip.dataset.label || '') : '';
 				if (!raw) {
-					status.innerHTML = label ? `${label} · 에피소드 <b>${epCount}</b>편` : '';
+					status.innerHTML = label
+						? `${label} · 에피소드 <b>${epCount}</b>편`
+						: unread ? `안 읽은 호 <b>${shown}</b>개` : '';
 				} else {
 					const detail = hitCount > 0 ? ` · 본문 ${hitCount}곳` : index ? '' : ' · 본문 검색 준비 중…';
-					status.innerHTML = `${label ? `${label} · ` : ''}<b>${shown}</b>개 호${detail}`;
+					status.innerHTML = `${label ? `${label} · ` : ''}호 <b>${shown}</b>개${detail}`;
 				}
 			}
 		}
 
-		function setCategory(next: string) {
+		/** A different question starts again from the first page. */
+		function open(count: number) {
+			opened = count;
+			try {
+				sessionStorage.setItem(OPENED, String(count));
+			} catch {}
+			run();
+		}
+
+		more.addEventListener('click', () => open(opened + PAGE));
+		unreadChip?.addEventListener('click', () => {
+			unread = !unread;
+			unreadChip.setAttribute('aria-pressed', String(unread));
+			open(PAGE);
+		});
+
+		function setCategory(next: string, count = PAGE) {
 			cat = next;
 			// A card's headline is its first episode's title, often another
 			// subject's — under a filter the matching episodes take its place.
@@ -372,7 +446,7 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 			if (cat) url.searchParams.set('cat', cat);
 			else url.searchParams.delete('cat');
 			history.replaceState(history.state, '', url);
-			run();
+			open(count);
 		}
 
 		for (const chip of chips) {
@@ -382,23 +456,24 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 				setCategory(next === cat ? '' : next);
 			});
 		}
-		if (cat) setCategory(cat);
+		if (cat) setCategory(cat, opened);
+		else if (opened > PAGE) run();
 
 		// No debounce: this is a few thousand substring checks, cheaper than
 		// the frame a rAF would wait for.
-		input.addEventListener('input', run);
+		input.addEventListener('input', () => open(PAGE));
 
 		input.addEventListener('keydown', (e) => {
 			if (e.key === 'Escape') {
 				input.value = '';
-				run();
+				open(PAGE);
 			}
 		});
 
 		clear?.addEventListener('click', () => {
 			input.value = '';
 			input.focus();
-			run();
+			open(PAGE);
 		});
 
 		// "/" focuses search, the way every archive should behave.

@@ -14,8 +14,9 @@
   --paper-deep: #f3efe5;
   --card-bg: #fffefb;
   --text-color: #17150f;
-  --text-muted: #6e675c;
-  --text-faint: #9a9186;
+  /* Both readable as small text (4.5:1 or better) on every paper tone. */
+  --text-muted: #5f584e;
+  --text-faint: #716a5f;
 
   /* --- Rules & edges --- */
   --divider-color: #e6e0d3;
@@ -56,6 +57,13 @@
   box-sizing: border-box;
 }
 
+/* A class that sets `display` beats the browser's own [hidden] rule, which left
+   things showing that scripts had hidden: "읽음" on every issue, an empty streak
+   badge, the typing box. Hidden means hidden. */
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
@@ -72,6 +80,9 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  /* Korean breaks between words, not inside them; a long URL may still break. */
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 main {
@@ -157,13 +168,26 @@ a:hover {
   color: var(--accent-color);
 }
 
-.masthead-tag {
-  font-size: 11px;
+.masthead-link {
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--text-faint);
+  color: var(--text-muted);
+  text-decoration: none;
   white-space: nowrap;
+}
+
+.masthead-link:hover {
+  color: var(--accent-color);
+}
+
+.masthead-count {
+  margin-left: 2px;
+  padding: 1px 7px;
+  font-size: 12px;
+  color: var(--accent-deep);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
 }
 
 .site-footer {
@@ -500,6 +524,48 @@ a:hover {
   font-size: 13px;
 }
 
+.month-head h2 {
+  margin: 22px 0 -4px;
+  font-size: 19px;
+  font-variation-settings: 'opsz' 24;
+  color: var(--text-muted);
+}
+
+.month-head:first-child h2 {
+  margin-top: 0;
+}
+
+.unread-chip {
+  margin-left: auto;
+}
+
+.more-btn {
+  display: block;
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid var(--divider-color);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.more-btn:hover {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.more-btn span {
+  margin-left: 4px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
 /* Under a category filter the issue headline (its first episode's title,
    often another subject) gives way to the matching episodes. */
 .is-filtered .issue-title {
@@ -811,8 +877,9 @@ mark.hit {
   letter-spacing: -0.028em;
 }
 
-.markdown-content > h1:first-child {
-  margin-top: 8px;
+/* The heading's own margin would add to the attribution quote's. */
+.ep-lang > blockquote + h1 {
+  margin-top: 34px;
 }
 
 .markdown-content h2 {
@@ -829,9 +896,125 @@ mark.hit {
   letter-spacing: -0.015em;
 }
 
-/* Language dividers — set as a small standalone rule, not a heading. */
-.markdown-content h2.lang-divider,
-.lang-section > h2:first-child {
+/* --- Episodes: one column per language, one of them showing --- */
+.episode {
+  margin-top: 84px;
+  scroll-margin-top: 0;
+}
+
+.episode:first-child {
+  margin-top: 0;
+}
+
+.episode[data-lang='en'] > .ep-lang[data-lang='ko'],
+.episode[data-lang='ko'] > .ep-lang[data-lang='en'] {
+  display: none;
+}
+
+/* Stays in reach through the whole episode: switching mid-article is the point. */
+.ep-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 26px;
+  padding: 9px 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--divider-color);
+}
+
+.ep-bar-info {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ep-bar-info b {
+  margin-right: 5px;
+  font-family: var(--font-display);
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.ep-bar-only {
+  flex: none;
+}
+
+.lang-switch {
+  flex: none;
+  display: flex;
+  padding: 3px;
+  background: var(--paper-deep);
+  border-radius: 999px;
+}
+
+.lang-switch button {
+  padding: 7px 15px;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.lang-switch button:hover {
+  color: var(--text-color);
+}
+
+.lang-switch button[aria-pressed='true'] {
+  color: #fff;
+  background: var(--accent-color);
+}
+
+.ep-lang h1,
+.ep-lang h2,
+.ep-lang h3 {
+  scroll-margin-top: 72px;
+}
+
+/* Sections are cards of their own now; a full article break between them
+   only made the page longer. */
+.markdown-content .ep-lang > hr {
+  margin: 36px 0;
+}
+
+.markdown-content .ep-lang > hr + h2 {
+  margin-top: 0;
+}
+
+/* The episode summary is already the short version, so it isn't folded. */
+.ep-summary {
+  margin: 0 0 26px;
+  padding: 18px 20px;
+  font-size: 16px;
+  line-height: 1.68;
+  background: var(--intro-bg);
+  border-radius: 12px;
+}
+
+.markdown-content .ep-summary p {
+  margin: 0 0 0.9em;
+}
+
+.markdown-content .ep-summary p:last-child {
+  margin-bottom: 0;
+}
+
+/* Language dividers — only on a page the episode grouping left alone. */
+.markdown-content h2.lang-divider {
   display: flex;
   align-items: center;
   gap: 14px;
@@ -845,8 +1028,7 @@ mark.hit {
   letter-spacing: 0.22em;
 }
 
-.markdown-content h2.lang-divider::after,
-.lang-section > h2:first-child::after {
+.markdown-content h2.lang-divider::after {
   content: '';
   flex: 1;
   height: 1px;
@@ -1302,6 +1484,27 @@ mark.hit {
     -webkit-tap-highlight-color: transparent;
   }
 
+  .mobile-lang {
+    flex: none;
+    height: 32px;
+    margin-right: 10px;
+    padding: 0 13px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--accent-color);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* The fixed bar already carries the switch here. */
+  .ep-bar {
+    position: static;
+  }
+
   .mobile-toc-current {
     overflow: hidden;
     text-overflow: ellipsis;
@@ -1357,42 +1560,30 @@ mark.hit {
     list-style: none;
   }
 
-  .mtoc-lang-divider {
-    position: sticky;
-    top: 0;
-    z-index: 1;
-    padding: 9px 16px 6px;
-    font-size: 10.5px;
-    font-weight: 700;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--text-faint);
-    background: var(--card-bg);
-  }
-
   .mtoc-group-toggle {
     display: flex;
     align-items: flex-start;
-    width: 100%;
-    padding: 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-    text-align: left;
-    -webkit-tap-highlight-color: transparent;
   }
 
   .mtoc-chevron {
     display: grid;
     place-items: center;
-    width: 30px;
-    padding-top: 11px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
     flex-shrink: 0;
-    color: var(--text-faint);
+    color: var(--text-muted);
+    background: none;
+    border: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .mtoc-chevron svg {
     transition: transform 0.2s ease;
   }
 
-  .mtoc-group-toggle[aria-expanded='true'] .mtoc-chevron {
+  .mtoc-chevron[aria-expanded='true'] svg {
     transform: rotate(90deg);
   }
 
@@ -1437,10 +1628,11 @@ mark.hit {
     padding-top: 48px;
   }
 
-  .markdown-content h1,
-  .markdown-content h2,
-  .markdown-content h3 {
-    scroll-margin-top: 58px;
+  .episode,
+  .ep-lang h1,
+  .ep-lang h2,
+  .ep-lang h3 {
+    scroll-margin-top: 62px;
   }
 }
 
@@ -1565,6 +1757,30 @@ mark.hit {
   border-radius: 999px;
 }
 
+.dict-popup-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--divider-color);
+}
+
+.dict-popup-foot button {
+  padding: 4px 8px;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.dict-popup-foot button:hover {
+  color: var(--warm);
+}
+
 .dict-loading {
   display: flex;
   align-items: center;
@@ -1585,6 +1801,112 @@ mark.hit {
   to {
     transform: rotate(360deg);
   }
+}
+
+/* ============================================================
+   단어장
+   ============================================================ */
+
+.words-head {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 48px 0 20px;
+}
+
+.words-head h1 {
+  margin: 0 0 10px;
+  font-size: clamp(28px, 5vw, 40px);
+}
+
+.words-head p {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--text-muted);
+}
+
+.words-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.words-tools span {
+  margin-right: auto;
+}
+
+.words-list {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.word {
+  padding: 20px 0;
+  border-top: 1px solid var(--divider-color);
+}
+
+.word-top {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.word-text {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.word-btn {
+  flex: none;
+  padding: 6px 9px;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.word-btn:hover {
+  color: var(--accent-color);
+}
+
+.word-answer {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.is-quiz .word-answer {
+  cursor: pointer;
+  filter: blur(7px);
+  user-select: none;
+  transition: filter 0.15s ease;
+}
+
+.is-quiz .word-answer.is-shown {
+  filter: none;
+}
+
+.word-sentence {
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.word-from {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 13px;
 }
 
 /* ============================================================
@@ -1610,6 +1932,10 @@ mark.hit {
 
   .archive-hero {
     padding: 34px 0 24px;
+  }
+
+  .unread-chip {
+    margin-left: 0;
   }
 
   .issue-card {

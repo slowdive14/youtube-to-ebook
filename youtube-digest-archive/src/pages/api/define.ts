@@ -2,8 +2,12 @@ export const prerender = false;
 
 import type { APIRoute } from 'astro';
 import { askGemini } from '../../lib/gemini';
+import { refuse } from '../../lib/guard';
 
 export const POST: APIRoute = async ({ request }) => {
+  const refused = refuse(request);
+  if (refused) return refused;
+
   const apiKey = process.env.GEMINI_API_KEY || import.meta.env.GEMINI_API_KEY;
   if (!apiKey) {
     return new Response(JSON.stringify({ error: 'API key not configured' }), {
@@ -22,8 +26,9 @@ export const POST: APIRoute = async ({ request }) => {
     });
   }
 
-  const { text, context } = body;
-  if (!text || text.length > 500) {
+  const { text } = body;
+  const context = typeof body.context === 'string' ? body.context.slice(0, 900) : '';
+  if (typeof text !== 'string' || !text.trim() || text.length > 500) {
     return new Response(JSON.stringify({ error: 'Text required (max 500 chars)' }), {
       status: 400,
       headers: { 'Content-Type': 'application/json' },
@@ -31,8 +36,21 @@ export const POST: APIRoute = async ({ request }) => {
   }
 
   const isWord = text.trim().split(/\s+/).length <= 3;
+  // The Korean article can be selected too; then the learner wants the English.
+  const isKorean = /[가-힣]/.test(text);
 
-  const prompt = isWord
+  const prompt = isKorean
+    ? `You are a Korean-English translation assistant for Korean learners of English.
+
+The user selected: "${text}"
+${context ? `Context: "${context}"` : ''}
+
+Respond in this exact format (no markdown, plain text):
+[영어] (Natural English for the selected text as it is used in this context)
+[표현] (1 sentence in Korean on the key English expression or nuance)
+
+Keep it concise.`
+    : isWord
     ? `You are an English-Korean dictionary assistant for Korean learners.
 
 The user selected: "${text}"

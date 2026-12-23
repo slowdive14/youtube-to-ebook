@@ -46,7 +46,7 @@ const issueDay = (rawIssueDate instanceof Date)
 <BaseLayout title={`오늘의 한 마디 - ${formattedDate}`}>
 	<div class="speak" data-issue-date={issueDay}>
 		<header class="speak-head">
-			<a href={`/issues/${issue.id}`} class="speak-back">&larr; Back to article</a>
+			<a href={`/issues/${issue.id}`} class="speak-back">&larr; 기사로 돌아가기</a>
 			<h1>오늘의 한 마디</h1>
 			<p class="speak-date">{formattedDate}{sp.topic ? ` · ${sp.topic}` : ''}</p>
 			<div id="streak" class="streak" hidden></div>
@@ -496,11 +496,11 @@ const issueDay = (rawIssueDate instanceof Date)
 		.speak-back { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; }
 		.speak-date { color: var(--text-muted); font-size: 0.9rem; }
 		.section-title { font-size: 1.15rem; margin: 1.6rem 0 0.6rem; }
-		.section-sub { font-size: 0.85rem; color: var(--text-muted); font-weight: 400; }
+		.section-sub { display: block; margin-top: 0.15rem; font-family: var(--font-body); font-size: 0.85rem; color: var(--text-muted); font-weight: 400; letter-spacing: 0; }
 		.card { background: var(--card-bg); box-shadow: var(--card-shadow); border-radius: 12px; padding: 1.25rem 1.4rem; margin: 0.7rem 0; }
 		.ladder-card { padding: 1rem 1.2rem; }
 		.lp-pattern { font-size: 1.05rem; font-weight: 700; color: var(--accent-color); margin-bottom: 0.6rem; }
-		.lp-pattern-ko { font-size: 0.85rem; font-weight: 400; color: var(--text-muted); margin-left: 0.4rem; }
+		.lp-pattern-ko { display: block; margin-top: 0.1rem; font-size: 0.85rem; font-weight: 400; color: var(--text-muted); }
 		.ladder-steps { display: flex; gap: 0.4rem; margin-bottom: 0.7rem; }
 		.lstep { font-size: 0.72rem; padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--code-bg); color: var(--text-muted); border: 1px solid var(--code-border); }
 		.lstep.active { background: var(--accent-color); color: #fff; border-color: transparent; font-weight: 700; }

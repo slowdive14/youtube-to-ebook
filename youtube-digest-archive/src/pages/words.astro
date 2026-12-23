@@ -1,0 +1,109 @@
+---
+// src/pages/words.astro — the 단어장: everything translated from the popup.
+// Filled entirely in the browser (scripts/words.ts keeps it in localStorage).
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="단어장 — YouTube Digest" description="기사에서 번역해 본 표현을 모아 둔 단어장">
+	<section class="words-head">
+		<h1>단어장</h1>
+		<p>기사에서 번역한 표현이 자동으로 쌓입니다. 이 브라우저에만 저장되니, 옮기거나 보관하려면 내보내기를 쓰세요.</p>
+		<div class="words-tools" id="words-tools" hidden>
+			<span id="words-total"></span>
+			<button type="button" class="expand-all-btn" id="words-hide" aria-pressed="false">뜻 가리기</button>
+			<button type="button" class="expand-all-btn" id="words-export">CSV로 내보내기</button>
+		</div>
+	</section>
+
+	<ul class="words-list" id="words-list"></ul>
+
+	<div class="search-empty" id="words-empty" hidden>
+		<strong>아직 저장된 표현이 없습니다</strong>
+		<span>기사를 읽다가 모르는 단어나 문장을 드래그하고 ‘번역’을 누르면 여기에 쌓입니다.</span>
+	</div>
+</BaseLayout>
+
+<script>
+	import { answerNodes, loadWords, onWordsChanged, removeWord, type Word } from '../scripts/words';
+
+	const list = document.getElementById('words-list')!;
+	const tools = document.getElementById('words-tools')!;
+	const empty = document.getElementById('words-empty')!;
+	const hide = document.getElementById('words-hide')!;
+
+	const node = (tag: string, className: string, ...children: (Node | string)[]) => {
+		const el = document.createElement(tag);
+		el.className = className;
+		el.append(...children);
+		return el;
+	};
+
+	/** The sentence with the saved words marked in it. */
+	function sentence(w: Word) {
+		const at = w.sentence.toLowerCase().indexOf(w.text.toLowerCase());
+		if (at === -1) return [w.sentence];
+		const end = at + w.text.length;
+		return [w.sentence.slice(0, at), node('mark', 'hit', w.sentence.slice(at, end)), w.sentence.slice(end)];
+	}
+
+	function say(text: string) {
+		const speech = new SpeechSynthesisUtterance(text);
+		speech.lang = 'en-US';
+		speech.rate = 0.9;
+		speechSynthesis.cancel();
+		speechSynthesis.speak(speech);
+	}
+
+	function row(w: Word) {
+		const listen = node('button', 'word-btn', '듣기');
+		listen.addEventListener('click', () => say(w.text));
+		const drop = node('button', 'word-btn', '삭제');
+		drop.addEventListener('click', () => removeWord(w.text));
+
+		const answer = node('div', 'word-answer', ...answerNodes(w.result));
+		// While meanings are hidden, a tap shows this one.
+		answer.addEventListener('click', () => answer.classList.toggle('is-shown'));
+
+		const from = node('a', 'word-from', `${w.issue} 호`) as HTMLAnchorElement;
+		from.href = `/issues/${w.issue}`;
+
+		const li = node('li', 'word', node('div', 'word-top', node('strong', 'word-text', w.text), listen, drop), answer);
+		if (w.sentence && w.sentence !== w.text) li.append(node('p', 'word-sentence', ...sentence(w)));
+		if (w.issue) li.append(from);
+		return li;
+	}
+
+	function render() {
+		const words = loadWords();
+		list.replaceChildren(...words.map(row));
+		tools.hidden = !words.length;
+		empty.hidden = words.length > 0;
+		document.getElementById('words-total')!.textContent = `${words.length}개`;
+	}
+
+	hide.addEventListener('click', () => {
+		const on = hide.getAttribute('aria-pressed') !== 'true';
+		hide.setAttribute('aria-pressed', String(on));
+		hide.textContent = on ? '뜻 모두 보기' : '뜻 가리기';
+		list.classList.toggle('is-quiz', on);
+		list.querySelectorAll('.is-shown').forEach((el) => el.classList.remove('is-shown'));
+	});
+
+	document.getElementById('words-export')!.addEventListener('click', () => {
+		// A cell starting with = + - @ would run as a formula in Excel.
+		const cell = (s: string) => `"${s.replace(/^([=+\-@])/, "'$1").replace(/"/g, '""')}"`;
+		const rows = loadWords().map((w) =>
+			[w.text, w.result, w.sentence, w.issue, new Date(w.at).toLocaleDateString('ko-KR')].map(cell).join(',')
+		);
+		// The BOM is what makes Excel read Korean correctly.
+		const csv = '\uFEFF' + ['표현,번역,문장,호,저장한 날', ...rows].join('\r\n');
+		const link = document.createElement('a');
+		link.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+		link.download = '단어장.csv';
+		link.click();
+		setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+	});
+
+	onWordsChanged(render);
+	render();
+</script>

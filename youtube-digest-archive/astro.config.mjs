@@ -2,6 +2,8 @@
 import { defineConfig } from 'astro/config';
 import vercel from '@astrojs/vercel';
 import rehypeCollapsibleSections from './src/plugins/rehype-collapsible-sections.mjs';
+import rehypeEpisodes from './src/plugins/rehype-episodes.mjs';
+import rehypeQuotes from './src/plugins/rehype-quotes.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -11,7 +13,11 @@ export default defineConfig({
   output: 'static',
   adapter: vercel(),
   markdown: {
-    // Summary-first reading: each section collapses behind its summary line.
-    rehypePlugins: [rehypeCollapsibleSections],
+    // Turns quotes the wrong way round in Korean; rehypeQuotes does it instead.
+    smartypants: false,
+    // In this order: collapse each section behind its summary line (which
+    // reads the raw [[...]] markers), then curl the quotes, then pair each
+    // episode's English and Korean articles.
+    rehypePlugins: [rehypeCollapsibleSections, rehypeQuotes, rehypeEpisodes],
   },
 });

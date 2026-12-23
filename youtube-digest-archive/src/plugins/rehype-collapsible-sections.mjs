@@ -11,9 +11,14 @@
  * The summary line comes from a `[[SUM]] ...` paragraph that the Python
  * pipeline injects right under each heading (see write_articles.
  * inject_section_summaries). When there is no marker — older issues that
- * predate the feature, plus the "Episode summary" block — the section's first
- * text paragraph is promoted to the summary line instead, so nothing is
- * duplicated and every section still collapses.
+ * predate the feature — the section's first text paragraph is promoted to the
+ * summary line instead, so nothing is duplicated and every section still
+ * collapses.
+ *
+ * The "Episode summary" block is different: it is already the short version,
+ * so it stays open. The article's own opening follows it with no heading of
+ * its own, after a `[[LEAD]]` line, and collapses like a section. Without that
+ * line the opening used to be folded away as if it were part of the summary.
  *
  * Headings are deliberately left OUTSIDE the <details>: the page's TOC,
  * scroll-spy IntersectionObserver, and English/한국어 section wrapper all walk
@@ -25,6 +30,10 @@ const MARKER = '[[SUM]]';
 // `[[AT:<video id>:<seconds>]]` — where this section's topic starts in the
 // original video. Written by the pipeline on its own line after [[SUM]].
 const CLIP_RE = /^\[\[AT:([\w-]{11}):(\d+)\]\]$/;
+
+// `[[LEAD]]` — where the episode summary ends and the article's opening begins.
+const LEAD = '[[LEAD]]';
+const SUMMARY_HEADINGS = new Set(['episode summary', '에피소드 요약']);
 
 const isClipMarker = (node) => isElement(node, 'p') && CLIP_RE.test(textOf(node).trim());
 
@@ -110,6 +119,16 @@ const el = (tagName, properties, children) => ({
 	children,
 });
 
+/** A summary line that opens to the full text. */
+const section = (summaryChildren, body, ...extraClasses) =>
+	el('details', { className: ['sec', ...extraClasses] }, [
+		el('summary', { className: ['sec-sum'] }, [
+			el('span', { className: ['sec-sum-text'] }, summaryChildren),
+			el('span', { className: ['sec-more'] }, []),
+		]),
+		el('div', { className: ['sec-body'] }, body),
+	]);
+
 export default function rehypeCollapsibleSections() {
 	return (tree) => {
 		const nodes = (tree.children || []).filter((n) => !isWhitespace(n));
@@ -152,6 +171,20 @@ export default function rehypeCollapsibleSections() {
 				j++;
 			}
 
+			if (SUMMARY_HEADINGS.has(norm(textOf(node)))) {
+				const cut = body.findIndex((n) => isElement(n, 'p') && textOf(n).trim() === LEAD);
+				const summary = cut === -1 ? body : body.slice(0, cut);
+				const lead = cut === -1 ? [] : body.slice(cut + 1);
+				out.push(node, el('div', { className: ['ep-summary'] }, summary));
+				if (lead.length > 1 && isTextParagraph(lead[0])) {
+					out.push(section(lead[0].children, lead.slice(1), 'sec-lead'));
+				} else {
+					out.push(...lead);
+				}
+				i = j;
+				continue;
+			}
+
 			// Pull the clip marker out first, so the no-[[SUM]] fallback below
 			// can never promote it to the summary line.
 			let clip = null;
@@ -180,16 +213,7 @@ export default function rehypeCollapsibleSections() {
 				continue;
 			}
 
-			out.push(node);
-			out.push(
-				el('details', { className: ['sec'] }, [
-					el('summary', { className: ['sec-sum'] }, [
-						el('span', { className: ['sec-sum-text'] }, summaryChildren),
-						el('span', { className: ['sec-more'] }, []),
-					]),
-					el('div', { className: ['sec-body'] }, clip ? [clip, ...body] : body),
-				])
-			);
+			out.push(node, section(summaryChildren, clip ? [clip, ...body] : body));
 			i = j;
 		}
 
@@ -201,6 +225,8 @@ export default function rehypeCollapsibleSections() {
 			}
 		}
 
-		tree.children = out.filter((node) => !isClipMarker(node));
+		tree.children = out.filter(
+			(node) => !isClipMarker(node) && !(isElement(node, 'p') && textOf(node).trim() === LEAD)
+		);
 	};
 }
