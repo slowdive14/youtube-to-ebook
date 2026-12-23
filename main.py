@@ -24,6 +24,7 @@ from select_videos import select_daily_videos, label_videos
 from write_articles import write_articles_bilingual, generate_speaking_prompt
 # from send_email import send_newsletter_bilingual  # Email disabled
 from video_tracker import filter_new_videos, mark_videos_processed, get_processed_count
+from run_state import take_lock, lock_holder, release_lock, start_log, note
 
 LOCK_FILE = PROJECT_DIR / "main.lock"
 
@@ -91,9 +92,8 @@ def run(video_url=None):
     Run the full newsletter pipeline with bilingual support.
     """
     # Prevent concurrent runs which cause duplicate emails
-    if LOCK_FILE.exists():
-        print(f"\n[!] ALERT: Another instance is already running (found {LOCK_FILE})")
-        print("    If you are sure nothing is running, delete this file manually.")
+    if not take_lock(LOCK_FILE):
+        print(f"\n[!] ALERT: Another run is in progress ({lock_holder(LOCK_FILE)})")
         return
 
     english_articles, korean_articles = [], []
@@ -101,10 +101,6 @@ def run(video_url=None):
     listening_entries = []
 
     try:
-        # Create lock file
-        with open(LOCK_FILE, "w") as f:
-            f.write(str(datetime.now()))
-            
         print("\n[DEBUG] Starting run() function...", flush=True)
         if video_url:
             print(f"  Target Video: {video_url}")
@@ -478,12 +474,8 @@ def run(video_url=None):
         raise e
     finally:
         # Always remove the lock file when finished
-        if LOCK_FILE.exists():
-            try:
-                os.remove(LOCK_FILE)
-                print("\n  [OK] Process lock released")
-            except:
-                pass
+        release_lock(LOCK_FILE)
+        print("\n  [OK] Process lock released")
 
     return english_articles, korean_articles
 
@@ -496,7 +488,7 @@ def run_podcast_listening():
     """
     if os.getenv("ENABLE_LISTENING", "true").lower() != "true" or not os.getenv("ARCHIVE_REPO_PATH"):
         return
-    if LOCK_FILE.exists():
+    if lock_holder(LOCK_FILE):
         # Another run holds the lock: leave the archive repo alone.
         print("\n[STEP 6] Skipped: another run is in progress")
         return
@@ -520,8 +512,15 @@ if __name__ == "__main__":
     parser.add_argument("--url", help="Process a specific YouTube video URL")
     args = parser.parse_args()
 
+    start_log()
+    outcome = "stopped before it finished"
     try:
-        run(video_url=args.url)
+        result = run(video_url=args.url)
+        outcome = f"done: {len(result[0])} English, {len(result[1])} Korean" if result else "nothing to publish"
+    except Exception as e:
+        outcome = f"failed: {str(e)[:200]}"
+        raise
     finally:
+        note(outcome)
         if not args.url:
             run_podcast_listening()

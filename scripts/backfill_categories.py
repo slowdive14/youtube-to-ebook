@@ -20,6 +20,7 @@ re-run to fill it.
     py scripts/backfill_categories.py --dry-run
     py scripts/backfill_categories.py
     py scripts/backfill_categories.py --issue 2026-10-02 --force
+    py scripts/backfill_categories.py --since 2026-10-28 --until 2026-11-17 --force
 """
 
 import sys
@@ -112,6 +113,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--issue", help="one issue id, e.g. 2026-10-02")
+    parser.add_argument("--since", default="", help="only issues from this id on")
+    parser.add_argument("--until", default="~", help="only issues up to this id")
     parser.add_argument("--batch", type=int, default=80, help="articles per request")
     parser.add_argument("--delay", type=float, default=5.0, help="seconds between requests")
     parser.add_argument("--force", action="store_true", help="relabel articles that have a category")
@@ -120,7 +123,9 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
-    paths = [ISSUES_DIR / f"{args.issue}.md"] if args.issue else sorted(ISSUES_DIR.glob("*.md"))
+    paths = [ISSUES_DIR / f"{args.issue}.md"] if args.issue else [
+        p for p in sorted(ISSUES_DIR.glob("*.md")) if args.since <= p.stem <= args.until
+    ]
 
     # (path, index, article) for every article that needs a label
     todo = []

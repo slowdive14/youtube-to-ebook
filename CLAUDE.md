@@ -70,7 +70,9 @@ Videos are checked against `/shorts/` URL pattern via HEAD request, not duration
 
 ### Article Generation (write_articles.py)
 - Every Gemini call goes through `gemini_models.generate()` — see the model chain below.
-- `max_output_tokens` set to 8000 for comprehensive bilingual summaries; the transcript is cut at 8,000 words for the article (5,000 for the episode summary).
+- **The whole transcript goes in** (`MAX_TRANSCRIPT_WORDS` 40,000, ~4 h of speech): the free tier counts requests, not tokens. It used to be cut at 8,000 words, which left the later part of 28 of the first 61 podcast episodes out of their articles without a word about it.
+- `max_output_tokens` is 16,000 (thinking counts against it).
+- `write_articles_bilingual` retries the articles missing in either language once at the end; an episode with one language can't be switched on the site.
 - 15-second delay between API calls with retry logic.
 
 ### Gemini Model Chain (gemini_models.py)
@@ -115,6 +117,19 @@ An issue is 6 episodes × 2 languages, so the full text is far too long to scrol
 - **No marker?** Older issues fall back to promoting the section's first paragraph. Fill them in with `py scripts/backfill_section_summaries.py [--limit N]` (resumable, skips files that already have markers).
 - Article titles (H1) and the language dividers are never collapsed; `extract_section_headings` drops them so no stray marker can render.
 - The issue page has an `전체 펼치기/접기` toggle, and TOC/hash navigation auto-opens the target section.
+
+### Issue Page: episodes, languages, markers
+The markdown holds all English articles, then all Korean ones. Three rehype plugins shape it, **in this order** (`astro.config.mjs`): `rehype-collapsible-sections` (reads the raw markers) → `rehype-quotes` → `rehype-episodes`.
+- **`rehype-episodes`** pairs each episode's two articles (by the title in the attribution quote) into `section.episode[data-lang]` with an `.ep-lang` column per language; CSS shows one. `src/scripts/issue.ts` switches it and lands at the same share of the way through, since the two articles' headings don't match one to one. A missing language just has no switch. Everything in that script works from the *visible* column — a heading of the hidden one must never count as where the reader is.
+- **`rehype-quotes`** replaces Astro's smartypants (off): it turned quotes the wrong way in Korean (`’결정적 시기(…)‘를`). Only what precedes a quote decides which way it faces.
+- **`[[LEAD]]`** (written by `_inject_summary_after_h1`) marks where the episode summary ends and the article's own opening begins; without it the opening was folded away as part of the summary.
+- ⚠️ A marker line needs a **blank line after it**. Articles don't always leave one under a heading, and the marker then merged with the text below: 661 sections had their first paragraph inside the summary line and 145 showed a raw `[[AT:…]]` (fixed 2026-12-23 in `inject_section_summaries` and in the old issues).
+- ⚠️ `[hidden] { display: none !important }` in `global.css` is load-bearing: any class that sets `display` beats the browser's own rule, which showed "읽음" on every issue and an empty streak badge.
+- **Archive list**: all issues are in the page (search and filters cover them); `PAGE` (20) are shown and "더 보기" opens more. "안 읽은 호만" uses the same localStorage key the issue page writes.
+
+### 번역 popup and 단어장
+Selecting text on an issue page offers 번역 (`/api/define`; Korean text is answered in English). Every answer is saved to the 단어장 (`/words`, `src/scripts/words.ts`, localStorage only — per browser, CSV export), which also answers a repeated lookup of the same words in the same sentence without a request. Answers are built as text nodes: they are a model's output and must never be parsed as HTML.
+- `src/lib/guard.ts` refuses AI-route calls that don't come from the site's own pages (Origin vs `x-forwarded-host`; `request.url` is localhost on Vercel) and caps a visitor at 20 a minute. It stops casual use, not a forged header.
 
 ### Section Clips ("원본 영상 MM:SS")
 Each expanded section can show a `▶ 원본 영상 18:20` row that opens the original video right where that section's topic is discussed.
@@ -170,9 +185,11 @@ Replaces the unused, recitation-style Speaking Drill with a daily **production**
 - Don't "fix" this by deleting the slowdive15 credential — it may belong to other repositories on this machine.
 - A failed push is not lost work: the next successful run pushes the backlog too. Only that day's deploy is missed, so re-run `trigger_vercel_deploy()` manually after recovering one.
 
-### Duplication & Concurrency (main.py)
+### Duplication & Concurrency (main.py, run_state.py)
 - Uses `video_tracker.py` to skip already-processed video IDs.
-- **Execution Lock**: Creates `main.lock` during runtime to prevent simultaneous executions (fixing duplicate email bug).
+- **Execution Lock**: `main.lock` names the process holding it; a lock whose process is gone (window closed, PC restarted) or older than 12 h is taken over. A bare file used to refuse every following day. ⚠️ Never check a pid with `os.kill(pid, 0)` on Windows — it ends the process.
+- **Logs**: each run writes what it prints to `logs/<date>_<time>.log` (API keys masked, kept 60 days) and a start and an end line to `logs/history.txt`. A day with no line there never started.
+- ⚠️ `run_daily.bat` must close by itself (`timeout`, not `pause`): the scheduled task is set to skip a start while the previous run is still open, so a window left waiting for a key cost the next day's issue (most likely 2026-12-07).
 
 ### EPUB Creation
 Uses `ebooklib` to create properly formatted EPUB with table of contents and CSS styling.

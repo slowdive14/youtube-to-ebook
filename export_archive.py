@@ -313,6 +313,10 @@ _FENCE_RE = re.compile(r'(```[\s\S]*?```)')
 _HEADING_RE = re.compile(r'^(#{1,6})([^\S\n].*)$', re.MULTILINE)
 
 
+# Read by the site's rehype-collapsible-sections.mjs.
+LEAD_MARKER = "[[LEAD]]"
+
+
 def _inject_summary_after_h1(article_text, summary, label='Episode summary'):
     """Insert ``### {label}`` + summary body right after the article's first H1.
 
@@ -321,6 +325,10 @@ def _inject_summary_after_h1(article_text, summary, label='Episode summary'):
     appear in the TOC. Placing it AFTER the H1 — not before — also keeps
     the mobile TOC grouping intact, because the mobile TOC treats each
     article's H1 as a group header and bins subsequent H2/H3 underneath.
+
+    The article's own opening follows with no heading of its own, so a
+    ``[[LEAD]]`` line marks where the summary ends. Without it the site folded
+    the opening away as if it were the rest of the summary.
 
     Falls back to prepending if no H1 exists (defensive — should be rare
     because ``_normalize_article_headings`` guarantees one).
@@ -340,6 +348,9 @@ def _inject_summary_after_h1(article_text, summary, label='Episode summary'):
             # buffer for clean markdown rendering
             head = "\n".join(lines[:i + 1])
             tail = "\n".join(lines[i + 1:])
+            opening = next((l.strip() for l in lines[i + 1:] if l.strip()), "")
+            if opening and not re.match(r"#{1,6}\s|-{3,}$", opening):
+                block += f"\n{LEAD_MARKER}\n"
             return f"{head}\n\n{block}\n{tail}" if tail else f"{head}\n\n{block}"
 
     # No H1 found — fallback: prepend so the summary is never lost

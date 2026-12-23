@@ -44,5 +44,7 @@ if errorlevel 1 (
 py main.py
 
 echo.
-echo Done.
-pause
+echo Done. The full log is in the logs folder.
+:: Closes by itself. "pause" kept the window waiting for a key, and Task
+:: Scheduler skips a day whose previous run is still open.
+%SystemRoot%\System32\timeout.exe /t 60

@@ -34,6 +34,19 @@ REQUEST_DELAY = 15  # seconds between requests to avoid rate limits
 MAX_RETRIES = 5
 RETRY_DELAY = 30  # seconds to wait on rate limit error (legacy, controlled by backoff now)
 
+# The free tier counts requests, not tokens, so nothing is gained by sending
+# less. Cutting at 8,000 words (5,000 for the summary) left the second half of
+# 28 of the first 61 podcast episodes out of their articles. This is ~4 hours of
+# speech, past the longest episode taken (MAX_PSYCH_MINUTES).
+MAX_TRANSCRIPT_WORDS = 40000
+
+
+def _whole_transcript(video):
+    words = (video.get('transcript') or '').split()
+    if len(words) > MAX_TRANSCRIPT_WORDS:
+        return ' '.join(words[:MAX_TRANSCRIPT_WORDS]) + "\n\n[Transcript truncated for length...]"
+    return video.get('transcript') or ''
+
 
 # ---------- Summary diagnostics helpers (Phase 1) ----------
 
@@ -127,12 +140,7 @@ def write_article(video, is_first=True, language='en', detailed=False):
     language: 'en' for English, 'ko' for Korean
     detailed: if True, generates a much longer and more comprehensive article
     """
-    # Truncate transcript if too long (to reduce token usage)
-    transcript = video['transcript']
-    max_words = 8000
-    words = transcript.split()
-    if len(words) > max_words:
-        transcript = ' '.join(words[:max_words]) + "\n\n[Transcript truncated for length...]"
+    transcript = _whole_transcript(video)
 
     if language == 'ko':
         style_guide = """매거진 스타일의 기사를 작성하세요.
@@ -171,6 +179,7 @@ def write_article(video, is_first=True, language='en', detailed=False):
 - 화자가 제시한 데이터, 연구 결과, 구체적 사례를 상세히 서술하세요
 - 복잡한 논증도 독자가 따라올 수 있도록 단계별로 쉽게 풀어쓰세요
 - 중요한 인용구는 뉘앙스를 살리되 자연스러운 한국어로 옮기세요
+- 처음부터 끝까지 전체 내용을 다루세요. 뒷부분의 주제도 앞부분만큼 비중 있게 쓰세요
 - 분량은 표준 요약보다 훨씬 길고 풍부하게 작성하세요"""
 
         prompt = f"""이 YouTube 비디오 트랜스크립트를 잘 작성된 한국어 기사로 변환하세요.
@@ -199,6 +208,7 @@ URL: {video['url']}
 - Go beyond simple summarization to maintain the core message and context in depth.
 - Provide detailed explanations of key concepts and arguments.
 - Include specific examples or anecdotes mentioned in the video.
+- Cover the whole recording from beginning to end; give its later topics as much care as the opening ones.
 - Length should be significantly longer and more comprehensive than a standard summary."""
 
         prompt = f"""Transform this YouTube video transcript into a well-written article.
@@ -227,11 +237,15 @@ TRANSCRIPT:
                 client,
                 prompt,
                 types.GenerateContentConfig(
-                    max_output_tokens=8000,
+                    # Thinking counts against this too, and a three-hour
+                    # episode makes a longer article than a half-hour one.
+                    max_output_tokens=16000,
                     temperature=0.7,
                 ),
             )
             _log_usage_metadata(response, label='Article')
+            if _is_truncated_finish(_extract_finish_reason(response)):
+                print("  [!] Article hit the output limit; its end may be missing")
             return response.text
 
         except Exception as e:
@@ -264,12 +278,7 @@ def generate_summary(video, language='en', is_first=True):
     language: 'en' or 'ko'
     Returns the summary string, or None on failure.
     """
-    transcript = video.get('transcript', '')
-    # Use only the first portion of the transcript — summary doesn't need full context
-    max_words = 5000
-    words = transcript.split()
-    if len(words) > max_words:
-        transcript = ' '.join(words[:max_words]) + "\n\n[Transcript truncated...]"
+    transcript = _whole_transcript(video)
 
     if language == 'ko':
         prompt = f"""이 YouTube 영상을 시청하지 않고도 핵심을 충분히 파악할 수 있도록 풍부하고 구체적인 요약을 작성하세요.
@@ -754,7 +763,8 @@ def inject_section_summaries(article_md, summaries, times=None, video_id=None):
     )
     out = []
     in_fence = False
-    for line in article_md.split('\n'):
+    lines = article_md.split('\n')
+    for i, line in enumerate(lines):
         out.append(line)
         if line.lstrip().startswith('```'):
             in_fence = not in_fence
@@ -772,6 +782,11 @@ def inject_section_summaries(article_md, summaries, times=None, video_id=None):
             if key in time_by_key:
                 out.append('')
                 out.append(f'[[AT:{video_id}:{int(time_by_key[key])}]]')
+            # Articles don't always leave a blank line under a heading, and
+            # without one the marker and the text below become one paragraph:
+            # the summary swallowed it, or the raw [[AT:...]] showed.
+            if i + 1 < len(lines) and lines[i + 1].strip():
+                out.append('')
     return '\n'.join(out)
 
 
@@ -860,7 +875,25 @@ def write_articles_bilingual(videos, detailed=False):
     print("=" * 60)
     korean_articles = write_articles_for_videos(videos, language='ko', detailed=detailed)
 
+    # An episode missing one language can't be read side by side on the site
+    # (2026-11-23 and 11-26 went out with one Korean article of three), and an
+    # overload that failed it has often passed by now.
+    english_articles = _write_missing(videos, english_articles, 'en', detailed)
+    korean_articles = _write_missing(videos, korean_articles, 'ko', detailed)
+
     return english_articles, korean_articles
+
+
+def _write_missing(videos, articles, language, detailed):
+    """Try once more for the videos with no article; keep the videos' order."""
+    done = {(a['title'], a['url']): a for a in articles}
+    missing = [v for v in videos if (v['title'], v['url']) not in done]
+    if not missing:
+        return articles
+    print(f"\n  [.] {len(missing)} {language.upper()} article(s) missing; trying once more...")
+    for a in write_articles_for_videos(missing, language=language, detailed=detailed):
+        done[(a['title'], a['url'])] = a
+    return [done[k] for k in ((v['title'], v['url']) for v in videos) if k in done]
 
 
 def _salvage_truncated_json(text):

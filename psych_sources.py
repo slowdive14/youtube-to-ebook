@@ -25,9 +25,11 @@ shows' back catalogues are not imported.
 import os
 import re
 import tempfile
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
+from urllib.parse import urlparse
 
 import requests
 
@@ -39,6 +41,11 @@ START_DATE = datetime(2026, 11, 19, tzinfo=timezone.utc)
 RECENT_DAYS = 14
 # Whisper runs ~18x real time on this PC: 3 hours of audio is ~10 minutes.
 MAX_MINUTES = int(os.getenv("MAX_PSYCH_MINUTES", "180"))
+
+
+# Shows whose feed links every episode to the show's front page. The episode's
+# own page is at a predictable address, checked before it is used.
+EPISODE_PAGES = {"Hidden Brain": "https://hiddenbrain.org/podcast/{slug}/"}
 
 
 def read_feeds(path=FEEDS_FILE):
@@ -146,6 +153,24 @@ def fetch_feed(url):
         return None
 
 
+def episode_page(video, get=requests.get):
+    """Where the "listen to the original" link should go: the feed's own link,
+    unless that is only a front page."""
+    if urlparse(video["url"]).path.strip("/"):
+        return video["url"]
+    pattern = EPISODE_PAGES.get(video["channel"])
+    if pattern:
+        plain = unicodedata.normalize("NFKD", re.sub(r"['’]", "", video["title"])).encode("ascii", "ignore").decode()
+        page = pattern.format(slug="-".join(re.findall(r"[a-z0-9]+", plain.lower())))
+        try:
+            r = get(page, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+            if r.status_code == 200 and "Page Not Found" not in r.text[:5000]:
+                return page
+        except requests.RequestException:
+            pass
+    return video["audio_url"]
+
+
 def fetch_psych_episodes(path=FEEDS_FILE, fetch=fetch_feed, is_processed=None, now=None):
     """One new episode per show at most, in the list's order."""
     if is_processed is None:
@@ -161,6 +186,7 @@ def fetch_psych_episodes(path=FEEDS_FILE, fetch=fetch_feed, is_processed=None, n
         show = name or feed.get("feed", {}).get("title", "")
         video = pick_episode(feed.get("entries", []), show, is_processed, now=now)
         if video:
+            video["url"] = episode_page(video)
             out.append(video)
             print(f"  [OK] {show}: {video['title'][:60]}")
     print(f"  -> {len(out)} new psychology episode(s)")
