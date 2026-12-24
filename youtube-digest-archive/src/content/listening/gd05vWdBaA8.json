@@ -1,0 +1,1488 @@
+{
+ "id": "gd05vWdBaA8",
+ "title": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
+ "show": "The Daily",
+ "channel": "New York Times Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=gd05vWdBaA8",
+ "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a536a017-8cfe-4f6f-981e-890e7e863d0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a536a017-8cfe-4f6f-981e-890e7e863d0c&feed=Sl5CSM3S",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/91/d8/c391d8be-8986-127f-7674-2ff349d170d4/mza_11500290162211136428.jpg/600x600bb.jpg",
+ "duration": 1967,
+ "releaseDate": "2026-12-24T10:45:00Z",
+ "addedAt": "2026-12-24",
+ "segments": [
+  {
+   "start": 1.1,
+   "en": "From the New York Times, I'm Natalie Kitroeff. This is The Daily.",
+   "ko": "뉴욕타임스에서 전해드리는 더 데일리, 저는 나탈리 키트로프입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 12.2,
+   "en": "Last year, a buzzy biotech startup made a spectacular claim. Winter is coming, and one creature from Game of Thrones is making a real world comeback.",
+   "ko": "지난해, 떠들썩한 바이오테크 스타트업이 놀라운 주장을 내놓았습니다. 겨울이 오고 있으며, '왕좌의 게임' 속 한 생명체가 현실 세계로 돌아온다는 것이었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 22.1,
+   "en": "It said it had used cutting-edge gene editing to bring prehistoric direwolves back from extinction.",
+   "ko": "이 업체는 최첨단 유전자 편집 기술을 이용해 멸종된 선사 시대의 다이어울프를 되살려냈다고 말했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 28.9,
+   "en": "13,000 years after the last direwolf walked the Earth, scientists say they've now brought them back.",
+   "ko": "지구상에서 마지막 다이어울프가 사라진 지 13,000년 만에, 과학자들은 이제 그들을 다시 불러왔다고 말합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 34.5,
+   "en": "These wolf pups certainly look cute, but beneath all that fur is a fascinating story.",
+   "ko": "이 늑대 새끼들은 분명 귀여워 보이지만, 그 털 속에는 매혹적인 이야기가 숨어 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 39.3,
+   "en": "The announcement grabbed the attention of the entire world. This is essentially real-life Jurassic Park.",
+   "ko": "이 발표는 전 세계의 이목을 집중시켰습니다. 이것은 본질적으로 현실판 쥬라기 공원입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 46.5,
+   "en": "But as a new Times investigation reveals, there was more to the wolf story than the company initially chose to reveal.",
+   "ko": "하지만 타임스의 새로운 조사 결과가 밝히듯, 이 늑대 이야기에는 회사가 처음에 공개하기로 선택한 것 이상의 내용이 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 54.6,
+   "en": "So today, my colleague Carl Zimmer, on what the company actually did, and what it says about our quest to reverse extinction.",
+   "ko": "그래서 오늘, 제 동료인 칼 지머와 함께 이 회사가 실제로 무엇을 했는지, 그리고 그것이 멸종을 되돌리려는 우리의 탐구에 무엇을 시사하는지에 대해 이야기해 봅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 70.8,
+   "en": "It's Thursday, December 24th. Carl Zimmer, welcome back to the Daily.",
+   "ko": "12월 24일 목요일입니다. 칼 지머, 더 데일리에 다시 오신 것을 환영합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 81.0,
+   "en": "It's great to be back.",
+   "ko": "다시 돌아오게 되어 기쁩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 82.2,
+   "en": "Okay, I want to start at the beginning of all of this. How did this pretty extraordinary line of reporting start for you?",
+   "ko": "좋습니다, 이 모든 일의 시작부터 짚어보고 싶군요. 이 꽤 이례적인 취재는 당신에게 어떻게 시작되었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 90.3,
+   "en": "Well, for me, it started back in 2012. I was invited down to Washington, D.C.",
+   "ko": "저에게는 2012년에 시작되었습니다. 저는 워싱턴 D.C.에 초대받았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 97.8,
+   "en": "to sit in on a pretty remarkable meeting of scientists, geneticists and ecologists and developmental biologists, and they thought that they had a new way to deal with our extinction crisis.",
+   "ko": "과학자, 유전학자, 생태학자, 발생 생물학자들이 모인 꽤 주목할 만한 회의에 참석했는데, 그들은 우리의 멸종 위기에 대처할 새로운 방법이 있다고 생각했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 115.2,
+   "en": "You know, we've already driven a number of species extinct and there's good reason to expect that a whole lot more species are gonna disappear as well in the decades to come.",
+   "ko": "아시다시피, 우리는 이미 수많은 종을 멸종시켰고 앞으로 수십 년 동안 훨씬 더 많은 종이 사라질 것이라고 예상할 충분한 이유가 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 126.9,
+   "en": "And at this meeting, these people discussed a pretty remarkable way to deal with the extinction crisis.",
+   "ko": "그리고 이 회의에서 이 사람들은 멸종 위기에 대처하는 아주 놀라운 방법에 대해 논의했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 136.4,
+   "en": "That is that maybe you could take some species that have become extinct and bring them back to life. And they called it de-extinction.",
+   "ko": "그것은 멸종된 종들을 가져와서 다시 살려낼 수 있을지도 모른다는 것이었습니다. 그리고 그들은 그것을 '탈멸종'이라고 불렀죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 146.7,
+   "en": "It sounds like sci-fi.",
+   "ko": "마치 공상 과학 영화처럼 들리네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 148.1,
+   "en": "It really does sound like sci-fi, but these scientists were laying out conceptually how you could actually do it.",
+   "ko": "정말 공상 과학 영화처럼 들리지만, 이 과학자들은 실제로 어떻게 할 수 있는지 개념적으로 설명하고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 155.2,
+   "en": "So, for example, in the early 2000s, cloning technology really started to ramp up, and so that you could start to think about reliably cloning animals.",
+   "ko": "예를 들어, 2000년대 초반에 복제 기술이 본격적으로 발전하기 시작하면서 동물을 안정적으로 복제하는 것을 생각할 수 있게 되었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 166.7,
+   "en": "And also, editing DNA was starting to become something that you could do on a more regular basis thanks to new technologies like CRISPR.",
+   "ko": "또한, 크리스퍼(CRISPR)와 같은 신기술 덕분에 DNA 편집도 더 정기적으로 할 수 있는 일이 되기 시작했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 175.3,
+   "en": "And so these scientists were looking forward and saying, as these tools become more powerful, could we actually use them to bring species back from extinction?",
+   "ko": "그래서 이 과학자들은 앞을 내다보며 이러한 도구들이 더 강력해짐에 따라 실제로 그것들을 사용해 종을 멸종에서 되살릴 수 있을까라고 묻고 있었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 184.0,
+   "en": "And why would they want to do it? I mean, beyond the fact that it is obviously sad to lose an entire species, what's the goal?",
+   "ko": "그런데 왜 그 일을 하고 싶어 할까요? 종 하나를 통째로 잃는 것이 분명 슬픈 일이라는 사실 외에, 목표가 무엇입니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 193.2,
+   "en": "Is it just cool, Jurassic Park style? What is it?",
+   "ko": "쥬라기 공원 스타일처럼 그냥 멋있어서인가요? 이유가 뭡니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 197.3,
+   "en": "Well, I mean, there's no question that the idea is cool. Oh, great. Stephen Spielberg proved that to us as did Michael Crichton.",
+   "ko": "글쎄요, 그 아이디어가 멋지다는 점에는 의문의 여지가 없습니다. 스티븐 스필버그와 마이클 크라이튼이 우리에게 그것을 증명했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 203.6,
+   "en": "However, the fact is that when species go extinct, they can leave behind a gap.",
+   "ko": "하지만 사실 종이 멸종하면 공백이 생길 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 210.9,
+   "en": "Species are part of ecosystems and when you take species out of those ecosystems, those whole ecosystems can suffer.",
+   "ko": "종은 생태계의 일부이며, 그 생태계에서 종을 빼내면 생태계 전체가 고통받을 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 219.9,
+   "en": "And so not only might we be able to restore some of the diversity that we've wiped out with this process, but we might actually bring some benefit to the environment, to ecosystems, to the whole planet.",
+   "ko": "따라서 이 과정을 통해 우리가 말살한 다양성의 일부를 복원할 수 있을 뿐만 아니라 환경, 생태계, 그리고 지구 전체에 어떤 이익을 가져다줄 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 237.1,
+   "en": "And after that meeting, in the years that followed, there were some efforts to try to push this idea of de-extinction forward.",
+   "ko": "그 회의 이후 몇 년 동안 이 탈멸종 아이디어를 추진하려는 몇 가지 노력이 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 247.2,
+   "en": "And things really changed in 2021 because that was a year that a for-profit company launched with the mission of de-extinction.",
+   "ko": "그리고 2021년에 상황이 정말 바뀌었습니다. 그해에 탈멸종을 사명으로 하는 영리 기업이 출범했기 때문이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 258.4,
+   "en": "Okay, tell me about the company.",
+   "ko": "좋습니다, 그 회사에 대해 말씀해 주시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 260.2,
+   "en": "So the company was called Colossal Biosciences and it was founded by someone named Ben Lamm, who was an entrepreneur, had founded a series of tech companies and sold them off.",
+   "ko": "그 회사의 이름은 콜로살 바이오사이언스였고, 벤 램이라는 사람이 설립했습니다. 그는 여러 기술 기업을 세우고 매각한 기업가였죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 274.8,
+   "en": "And he had teamed up with a Harvard biologist named George Church, who was actually, had been at that early meeting that I had sat in on.",
+   "ko": "그는 조지 처치라는 하버드 생물학자와 팀을 이루었는데, 처치 교수는 사실 제가 참석했던 그 초기 회의에도 있었던 인물입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 284.6,
+   "en": "You know, I talked to them when the company got off the ground and it was really an event like no other.",
+   "ko": "회사가 시작될 때 그들과 이야기를 나누었는데, 정말 유례없는 사건이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 292.0,
+   "en": "Here we have this company that is a for-profit company, but also says that it can be the solution to the extinction crisis.",
+   "ko": "이 회사는 영리 기업이면서도 자신들이 멸종 위기의 해결책이 될 수 있다고 말합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 303.5,
+   "en": "The way they're going to do it is to bring species back from extinction and develop the technologies to do that.",
+   "ko": "그 방법은 종을 멸종에서 되살리고 이를 위한 기술을 개발하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 312.0,
+   "en": "The first project that they really focus on in that initial launch is bringing back the woolly mammoth.",
+   "ko": "초기 출범 당시 그들이 정말 집중했던 첫 번째 프로젝트는 매머드를 되살리는 것이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 321.1,
+   "en": "And why the focus on the woolly mammoth? And also, how do they plan to make money on that?",
+   "ko": "왜 매머드에 집중했나요? 그리고 그것으로 어떻게 돈을 벌 계획이었죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 327.0,
+   "en": "Well, the idea they put forward was that you could actually use the de-extinction of woolly mammoths to fight climate change.",
+   "ko": "그들이 내놓은 아이디어는 매머드의 탈멸종을 이용해 기후 변화와 싸울 수 있다는 것이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 335.7,
+   "en": "The thing is that woolly mammoths are big grazing animals.",
+   "ko": "문제는 매머드가 몸집이 큰 초식 동물이라는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 341.3,
+   "en": "And there's an idea that if you were to put mammoths on the tundra, as they are grazing, they would actually convert the tundra to grasslands.",
+   "ko": "만약 툰드라에 매머드를 풀어놓으면, 그들이 풀을 뜯어 먹으면서 실제로 툰드라를 초원으로 바꿀 것이라는 아이디어가 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 353.3,
+   "en": "And grasslands can store a whole lot of carbon.",
+   "ko": "그리고 초원은 엄청난 양의 탄소를 저장할 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 357.1,
+   "en": "And in other words, you'd actually be sucking carbon dioxide out of the air and being able to help with climate change.",
+   "ko": "즉, 실제로 공기 중의 이산화탄소를 빨아들여 기후 변화에 도움을 줄 수 있다는 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 365.8,
+   "en": "And there are actually markets in carbon credits. So the idea is that you could actually be making money by helping to address this problem.",
+   "ko": "그리고 실제로 탄소 배출권 시장도 있습니다. 따라서 이 문제를 해결하는 데 도움을 줌으로써 실제로 돈을 벌 수 있다는 구상입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 375.8,
+   "en": "Okay, this sounds incredibly ambitious, maybe risky, scientifically, and as a business?",
+   "ko": "좋습니다, 과학적으로나 비즈니스 측면에서나 엄청나게 야심 차고, 어쩌면 위험해 보이는데요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 384.6,
+   "en": "Yes, all of the above. Yes, obviously, like there were just huge obstacles in the path and, you know, no guarantee that they would actually get over all of them.",
+   "ko": "네, 그 모든 것이 맞습니다. 분명히 그 길에는 거대한 장애물들이 있었고, 그것들을 모두 극복하리라는 보장도 없었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 397.4,
+   "en": "But despite all these obstacles, the company is undaunted and in fact goes on to announce other species that they want to bring back from extinction.",
+   "ko": "그러나 이러한 장애물에도 불구하고 회사는 굴하지 않았고, 실제로는 되살리고 싶은 다른 멸종 종들을 계속해서 발표했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 406.5,
+   "en": "So for example, the dodo, this squat flightless bird, there's an animal called the thylacine, also known sometimes as the Tasmanian tiger.",
+   "ko": "예를 들어, 작고 통통한 날지 못하는 새인 도도새가 있고, 때때로 태즈메이니아 타이거로도 알려진 틸라신이라는 동물도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 418.8,
+   "en": "And they hire scientists, they're doing research on these animals, sequencing their DNA, and so on.",
+   "ko": "그들은 과학자들을 고용하고, 이 동물들에 대한 연구를 진행하며, DNA 시퀀싱 등을 하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 426.0,
+   "en": "But nothing has actually come back from extinction. They're just making these announcements and doing the research and putting out the press releases.",
+   "ko": "하지만 실제로 멸종에서 돌아온 것은 아무것도 없습니다. 그저 이러한 발표를 하고 연구를 진행하며 보도 자료를 내놓고 있을 뿐이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 435.4,
+   "en": "Until last year, they have a big announcement to make.",
+   "ko": "그러다 작년, 그들은 중대 발표를 하게 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 440.6,
+   "en": "And it is?",
+   "ko": "그것이 무엇이죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 442.2,
+   "en": "And it is that they have brought back the dire wolves.",
+   "ko": "바로 다이어울프를 되살려냈다는 것이었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 446.8,
+   "en": "Okay. Here, I just want to pause and have you tell me what the dire wolf is.",
+   "ko": "알겠습니다. 여기서 잠깐 멈추고 다이어울프가 무엇인지 설명해 주셨으면 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 452.2,
+   "en": "Ha-ha. So, the dire wolf is a species that lived in North America until about 12 or 13,000 years ago.",
+   "ko": "하하. 다이어울프는 약 12,000년에서 13,000년 전까지 북미에 살았던 종입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 465.3,
+   "en": "It was bigger than gray wolves today. It was probably bulkier and more muscular, but it probably operated a lot like gray wolves do today in terms of being this kind of top predator and taking down grazing mammals and so on.",
+   "ko": "오늘날의 회색늑대보다 컸습니다. 아마도 더 육중하고 근육질이었을 것이지만, 최상위 포식자로서 초식 포유류를 사냥하는 등의 행동 방식은 오늘날의 회색늑대와 비슷했을 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 482.5,
+   "en": "And then it became extinct.",
+   "ko": "그러다가 멸종하게 되었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 484.9,
+   "en": "People may be familiar with it if they watched Game of Thrones because the author George Martin populates his world with dire wolves.",
+   "ko": "작가 조지 마틴이 자신의 세계관에 다이어울프를 등장시켰기 때문에 '왕좌의 게임'을 본 사람들에게는 익숙할 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 493.7,
+   "en": "And last April, Colossal announced that it had genetically modified gray wolves to, in effect, bring dire wolves back from extinction.",
+   "ko": "그리고 지난 4월, 콜로살은 회색늑대를 유전적으로 변형하여 사실상 다이어울프를 멸종에서 되살려냈다고 발표했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 506.6,
+   "en": "So can you walk us through this announcement, Carl? What is the company actually saying they did?",
+   "ko": "이 발표 내용을 좀 더 자세히 설명해 주시겠어요, 칼? 회사는 실제로 무엇을 했다고 말하고 있나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 513.3,
+   "en": "The company claims that they have carried out their first successful de-extinction.",
+   "ko": "회사는 자신들이 첫 번째 성공적인 탈멸종을 수행했다고 주장합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 518.4,
+   "en": "They present three wolves, three genetically modified gray wolves, two are males that were born in October 2024, and their names are Romulus and Remus.",
+   "ko": "그들은 세 마리의 늑대, 즉 유전적으로 변형된 세 마리의 회색늑대를 제시했습니다. 두 마리는 2024년 10월에 태어난 수컷으로, 이름은 로물루스와 레무스입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 529.7,
+   "en": "This is the names of the twin boys in Roman mythology who founded Rome.",
+   "ko": "이것은 로마를 건국한 로마 신화 속 쌍둥이 소년들의 이름이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 535.7,
+   "en": "Who were raised by wolves, right?",
+   "ko": "늑대의 젖을 먹고 자란 아이들 말이죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 537.6,
+   "en": "Exactly. And then the third wolf was a female born in 2025, and they named it Khaleesi after a character in Game of Thrones.",
+   "ko": "정확합니다. 그리고 세 번째 늑대는 2025년에 태어난 암컷이었는데, '왕좌의 게임' 캐릭터 이름을 따서 칼리시라고 이름 지었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 549.9,
+   "en": "And they describe what they did as involving sequencing ancient DNA from dire wolf fossils that are dating back tens of thousands of years and obtaining a really good look at the dire wolf genome.",
+   "ko": "그리고 그들은 자신들의 작업이 수만 년 전의 다이어울프 화석에서 고대 DNA를 시퀀싱하여 다이어울프 유전체에 대한 매우 정확한 정보를 얻는 과정을 포함했다고 설명합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 565.1,
+   "en": "And then selecting from the variants they see there a way to engineer these wolves.",
+   "ko": "그런 다음 그곳에서 발견한 변이들 중에서 이 늑대들을 엔지니어링할 방법을 선택했다는 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 573.6,
+   "en": "Got it. And so what they say is that they made 20 edits to the DNA of these wolves.",
+   "ko": "알겠습니다. 그래서 그들은 이 늑대들의 DNA에 20개의 편집을 가했다고 말하는 거군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 580.8,
+   "en": "And 15 of those edits were based on what they were finding in those fossils of dire wolves.",
+   "ko": "그리고 그중 15개의 편집은 다이어울프 화석에서 발견한 내용에 기초한 것이었고요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 587.5,
+   "en": "Crazy.",
+   "ko": "놀랍죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 589.0,
+   "en": "What about the other five edits? If there's 20 edits and 15 are inspired by this ancient dire wolf DNA, what about the other five?",
+   "ko": "나머지 다섯 개의 편집은 어떻습니까? 20개의 편집 중 15개가 이 고대 다이어울프 DNA에서 영감을 받은 것이라면, 나머지 다섯 개는요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 597.4,
+   "en": "So, Colossal said that the other five edits were drawn from the genetics of dogs and gray wolves.",
+   "ko": "콜로살은 나머지 다섯 개의 편집이 개와 회색늑대의 유전학에서 추출되었다고 말했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 603.3,
+   "en": "And those edits were picked to help create some of those dire wolf traits that I mentioned before. Their size, their musculature.",
+   "ko": "그리고 그 편집들은 제가 전에 언급한 다이어울프의 특징들, 즉 크기나 근육 상태를 만드는 데 도움이 되도록 선택되었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 613.5,
+   "en": "So if you combine those 15 ancient edits and the five edits based on living animals, you get these 20 edits that they had made.",
+   "ko": "따라서 15개의 고대 편집과 살아있는 동물을 기반으로 한 5개의 편집을 결합하면, 그들이 가한 20개의 편집이 완성됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 623.5,
+   "en": "And they are presenting this as they call it a new record for the highest number of precise genetic edits in any vertebrate species.",
+   "ko": "그들은 이것을 모든 척추동물 종 중에서 가장 많은 수의 정밀 유전자 편집이라는 새로운 기록이라고 부르며 발표하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 631.9,
+   "en": "And you can see it in these three wolves that they actually are presenting to the world, right? I mean, that's just totally remarkable.",
+   "ko": "그리고 실제로 전 세계에 공개한 이 세 마리의 늑대에서 그것을 확인할 수 있다는 거군요? 제 말은, 정말 대단한 일이라는 겁니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 641.5,
+   "en": "It was. And this is a company that, from the very start, had been big into social media, YouTube.",
+   "ko": "그랬죠. 그리고 이 회사는 처음부터 소셜 미디어와 유튜브에 아주 공을 들였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 650.1,
+   "en": "Hello there. We at Colossal Biosciences would like to make an important announcement.",
+   "ko": "안녕하세요. 저희 콜로살 바이오사이언스에서 중대 발표를 하고자 합니다.",
+   "speaker": "Ben Lamm"
+  },
+  {
+   "start": 655.4,
+   "en": "They hired Hollywood people to make their own videos.",
+   "ko": "그들은 비디오를 만들기 위해 할리우드 관계자들을 고용했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 660.1,
+   "en": "We are pleased to announce that for the first time ever in history, we have successfully resurrected a prehistoric pop culture icon.",
+   "ko": "역사상 최초로 선사 시대의 대중문화 아이콘을 성공적으로 부활시켰음을 발표하게 되어 기쁩니다.",
+   "speaker": "Rep"
+  },
+  {
+   "start": 667.2,
+   "en": "And so when they have this announcement about the dire wolf, they release this very splashy hit video.",
+   "ko": "그래서 다이어울프에 대한 이번 발표가 있었을 때, 그들은 아주 화려하고 주목받는 영상을 공개했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 674.6,
+   "en": "Colossal has successfully de-extincted this amazing species, which hasn't walked the Earth in over 10,000 years.",
+   "ko": "콜로살은 1만 년 넘게 지구상에서 사라졌던 이 놀라운 종을 성공적으로 탈멸종시켰습니다.",
+   "speaker": "Rep"
+  },
+  {
+   "start": 680.1,
+   "en": "Showing what they did and describing the process.",
+   "ko": "그들이 무엇을 했는지 보여주고 과정을 설명하면서 말이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 682.6,
+   "en": "We extracted dire wolf DNA from a 72,000 year old skull and then used that DNA to assemble and build out a reference genome.",
+   "ko": "저희는 72,000년 된 두개골에서 다이어울프 DNA를 추출한 후 그 DNA를 사용해 참조 유전체를 조립하고 구축했습니다.",
+   "speaker": "Rep"
+  },
+  {
+   "start": 689.5,
+   "en": "And, you know, they've got the soundtrack. 'She Blinded Me with Science' from Thomas Dolby.",
+   "ko": "그리고 토마스 돌비의 'She Blinded Me with Science' 같은 배경 음악도 깔았죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 694.4,
+   "en": "What do you mean?",
+   "ko": "무슨 말씀이시죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 695.7,
+   "en": "They're splicing that with footage from Game of Thrones. You actually have dire wolves?",
+   "ko": "그 음악을 '왕좌의 게임' 장면들과 교차 편집했습니다. 실제로 다이어울프가 있다고요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 701.9,
+   "en": "They actually have George Martin, the author of the Game of Thrones series in there, talking a little bit. It's all quite the package.",
+   "ko": "심지어 '왕좌의 게임' 시리즈의 저자인 조지 마틴도 등장해 짧게 이야기를 나눕니다. 아주 잘 짜인 구성이었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 710.7,
+   "en": "It really captivates people's attention in a huge way.",
+   "ko": "사람들의 관심을 엄청나게 끌어모았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 715.2,
+   "en": "You know, you have Time Magazine putting one of these wolves on the cover, announcing the return of the dire wolf.",
+   "ko": "타임지가 이 늑대 중 하나를 표지 모델로 내세워 다이어울프의 귀환을 알릴 정도였으니까요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 722.5,
+   "en": "You have the New Yorker with a big feature called 'The Dire Wolf is Back'.",
+   "ko": "뉴요커지는 '다이어울프가 돌아왔다'라는 제목의 대형 특집 기사를 실었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 727.3,
+   "en": "You even have the Secretary of the Interior, Doug Burgum, celebrating this achievement with an announcement on X.",
+   "ko": "심지어 더그 버검 내무부 장관조차 X(옛 트위터)에 글을 올려 이 성과를 축하했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 736.5,
+   "en": "He says that this is an achievement that's showcasing how the concept of de-extinction can serve as a bedrock for modern species conservation.",
+   "ko": "그는 이것이 탈멸종 개념이 어떻게 현대 종 보존의 초석이 될 수 있는지를 보여주는 성과라고 말했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 745.9,
+   "en": "And it had to have been good for Colossal's business, too, right? I mean, I'm assuming if you're an investor, this looks like a pretty attractive opportunity.",
+   "ko": "그리고 콜로살의 사업에도 분명히 좋았겠죠? 제 말은, 투자자라면 이것이 꽤 매력적인 기회로 보였을 것 같다는 겁니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 755.7,
+   "en": "This company is saying it's making good on this promise that it's had now for a long time.",
+   "ko": "이 회사는 오랫동안 해왔던 약속을 지키고 있다고 말하고 있으니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 762.8,
+   "en": "Yeah, I mean, Colossal had started back in 2021 with an initial investment of 15 million dollars.",
+   "ko": "네, 콜로살은 2021년에 1,500만 달러의 초기 투자로 시작했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 770.0,
+   "en": "By January 2025, a few months before this big dire announcement, its valuation was up to 10 billion dollars.",
+   "ko": "이 중대한 다이어울프 발표가 있기 몇 달 전인 2025년 1월까지 이 회사의 기업 가치는 100억 달러까지 치솟았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 777.8,
+   "en": "There are actually reports that they've been in talks for additional investments that could bring that up to over 20 billion dollars.",
+   "ko": "실제로 가치를 200억 달러 이상으로 끌어올릴 수 있는 추가 투자에 대해 논의 중이라는 보고도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 786.8,
+   "en": "You have to bear in mind a biotech startup. If it's really successful at raising money, it might have a valuation of 1 billion dollars.",
+   "ko": "바이오테크 스타트업이라는 점을 명심해야 합니다. 자금 조달에 정말 성공하더라도 기업 가치는 10억 달러 정도일 수 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 795.6,
+   "en": "This is gigantic. This is a huge deal in the field you cover.",
+   "ko": "이건 거대한 규모네요. 당신이 다루는 분야에서 엄청난 사건입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 799.8,
+   "en": "Oh, yeah, absolutely. Ben Lamm starts talking about Colossal as potentially a trillion-dollar company.",
+   "ko": "오, 예, 물론입니다. 벤 램은 콜로살이 잠재적으로 1조 달러 가치의 회사가 될 수 있다고 말하기 시작했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 807.9,
+   "en": "He envisions it casting off new kinds of technologies like artificial wombs, for example. So this company was dreaming big.",
+   "ko": "그는 인공 자궁과 같은 새로운 종류의 기술을 내놓는 것을 구상하고 있습니다. 이 회사는 큰 꿈을 꾸고 있었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 817.2,
+   "en": "And what did you make of all of this, Carl? I mean, you'd been covering this movement for more than a decade.",
+   "ko": "칼, 이 모든 것을 어떻게 보셨나요? 이 운동을 10년 넘게 취재해 오셨잖아요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 823.2,
+   "en": "You've been covering science for I like to think ever. What were you thinking?",
+   "ko": "거의 평생 과학 분야를 취재해 오셨다고 생각하는데요. 어떤 생각이 드셨나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 828.0,
+   "en": "Well, I was thinking a lot about all the scientists who have raised some serious objections to the whole concept that this is actually de-extinction.",
+   "ko": "글쎄요, 이것이 실제로 탈멸종이라는 전체 개념에 대해 심각한 반박을 제기한 많은 과학자들에 대해 많이 생각했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 838.8,
+   "en": "Think about it, a dire wolf and a gray wolf, if you compare their DNA, they actually have millions and millions of differences between them.",
+   "ko": "생각해 보세요, 다이어울프와 회색늑대의 DNA를 비교해 보면 실제로는 수백만 가지의 차이점이 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 848.5,
+   "en": "And so if a group of scientists says, 'Hey, we found, you know, 15 edits in ancient dire wolf DNA and we're going to mimic those in a gray wolf.'",
+   "ko": "그래서 만약 한 과학자 그룹이 '고대 다이어울프 DNA에서 15개의 편집을 발견했고 그것을 회색늑대에서 모방할 것이다'라고 한다면요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 860.2,
+   "en": "'And also we're going to make a few changes to these wolves that are based on what we know about dogs and wolves.' Is that really bringing a species back?",
+   "ko": "'그리고 개와 늑대에 대해 알고 있는 사실을 바탕으로 이 늑대들에게 몇 가지 변화를 줄 것이다'라고 한다면, 그것이 정말로 종을 되살리는 것일까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 869.8,
+   "en": "Nevertheless, as they presented what they did, it seemed like a pretty impressive technological feat.",
+   "ko": "그럼에도 불구하고, 그들이 한 일을 발표했을 때 그것은 꽤 인상적인 기술적 성과처럼 보였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 877.4,
+   "en": "Making 20 edits at once is not easy in a vertebrate animal.",
+   "ko": "척추동물에게 한 번에 20개의 편집을 가하는 것은 쉬운 일이 아닙니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 884.0,
+   "en": "And not only that, but these include 15 edits that are actually based on an animal that's been extinct for thousands of years.",
+   "ko": "그뿐만 아니라, 여기에는 수천 년 동안 멸종된 동물에 기초한 15개의 편집이 포함되어 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 890.8,
+   "en": "And so if you can successfully make these edits and these animals are alive, I think that's worth writing about. And so I covered it that way.",
+   "ko": "따라서 이러한 편집을 성공적으로 마치고 동물이 살아있다면, 그것은 기사로 쓸 가치가 있다고 생각했습니다. 그래서 그렇게 취재했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 899.8,
+   "en": "But as the months passed, you have this company that's getting bigger and bigger. Its ambitions are growing. It's becoming this phenomenon.",
+   "ko": "하지만 몇 달이 지나면서 이 회사는 점점 더 커졌습니다. 야망도 커졌죠. 하나의 현상이 되어가고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 912.4,
+   "en": "And we're still waiting for answers.",
+   "ko": "그리고 우리는 여전히 답을 기다리고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 915.0,
+   "en": "You know, there was a lot of publicity around these wolves, but not a ton of detail about just how the company had pulled this off.",
+   "ko": "이 늑대들에 대한 대대적인 홍보는 있었지만, 회사가 정확히 어떻게 이 일을 해냈는지에 대한 구체적인 세부 사항은 많지 않았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 923.2,
+   "en": "So a small team of us at the New York Times decided to go get some answers.",
+   "ko": "그래서 저희 뉴욕타임스의 소규모 팀은 해답을 찾아보기로 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 937.5,
+   "en": "We'll be right back.",
+   "ko": "잠시 후 다시 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 942.3,
+   "en": "I'm Eli Saslow. I'm a reporter at The New York Times.",
+   "ko": "저는 일라이 새슬로입니다. 뉴욕타임스 기자입니다.",
+   "speaker": "Eli Saslow",
+   "ad": true
+  },
+  {
+   "start": 945.5,
+   "en": "And I'm Erin Schaff. I'm a photojournalist at The Times.",
+   "ko": "그리고 저는 에린 샤프입니다. 타임스 사진기자입니다.",
+   "speaker": "Erin Schaff",
+   "ad": true
+  },
+  {
+   "start": 948.5,
+   "en": "Erin and I will take this national issue, like that electricity bills are rising around the country and kind of shrink it down to a living room, to one family in McAlester, Oklahoma.",
+   "ko": "에린과 저는 전국적으로 전기 요금이 오르고 있는 것과 같은 국가적 문제를 거실로 좁혀서 오클라호마주 맥칼리스터의 한 가족 이야기로 들여다봅니다.",
+   "speaker": "Eli Saslow",
+   "ad": true
+  },
+  {
+   "start": 958.0,
+   "en": "They're just living in this one 300 square foot room and trying to do everything they can to cool their house to survive the hottest summer in American history.",
+   "ko": "그들은 단 8평 남짓한 방 하나에서 생활하며 미국 역사상 가장 더운 여름을 견뎌내기 위해 집을 식히려 온 힘을 다하고 있습니다.",
+   "speaker": "Eli Saslow",
+   "ad": true
+  },
+  {
+   "start": 966.5,
+   "en": "We spent days with this family and often on the first day I won't even take photos. It's just about learning their story.",
+   "ko": "우리는 이 가족과 며칠을 보냈는데, 종종 첫날에는 사진도 찍지 않습니다. 그저 그들의 이야기를 배우는 과정이죠.",
+   "speaker": "Eli Saslow",
+   "ad": true
+  },
+  {
+   "start": 973.6,
+   "en": "We're there hanging out with their grandkids. We're there petting the dog.",
+   "ko": "우리는 거기서 그들의 손주들과 함께 어울립니다. 개를 쓰다듬기도 하고요.",
+   "speaker": "Erin Schaff",
+   "ad": true
+  },
+  {
+   "start": 977.1,
+   "en": "We're there when they go try to figure out how they can come up with money to keep their lights on.",
+   "ko": "그들이 전기료를 내기 위해 어떻게 돈을 마련할지 고민할 때도 저희는 곁에 있습니다.",
+   "speaker": "Erin Schaff",
+   "ad": true
+  },
+  {
+   "start": 981.4,
+   "en": "If you want to have an intimate look into someone's life, you have to put in the time and the effort.",
+   "ko": "누군가의 삶을 면밀히 들여다보고 싶다면 시간과 노력을 들여야 합니다.",
+   "speaker": "Eli Saslow",
+   "ad": true
+  },
+  {
+   "start": 987.4,
+   "en": "Eli and I are trying to understand national issues on a human level. We couldn't do that work without the New York Times commitment.",
+   "ko": "일라이와 저는 국가적 문제를 인간적인 차원에서 이해하려고 노력하고 있습니다. 뉴욕타임스의 헌신 없이는 이런 일을 할 수 없었을 것입니다.",
+   "speaker": "Erin Schaff",
+   "ad": true
+  },
+  {
+   "start": 994.6,
+   "en": "If you want to keep us spending the time it takes to tell these kind of important stories, you can subscribe to The New York Times.",
+   "ko": "저희가 이런 중요한 이야기를 전하는 데 필요한 시간을 계속 투자할 수 있게 하고 싶다면, 뉴욕타임스를 구독해 주세요.",
+   "speaker": "Eli Saslow",
+   "ad": true
+  },
+  {
+   "start": 1004.1,
+   "en": "All right, so let's talk about the investigation that you and that team begin.",
+   "ko": "좋습니다, 그럼 당신과 그 팀이 시작한 조사에 대해 이야기해 보죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1009.6,
+   "en": "What are your questions going in and how do you start to get answers to those questions?",
+   "ko": "어떤 질문을 가지고 시작하셨으며, 그 질문에 대한 답을 어떻게 얻기 시작하셨나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1014.8,
+   "en": "So I teamed up with two colleagues from the climate desk, Catrin Einhorn and Claire Brown.",
+   "ko": "저는 기후 데스크의 두 동료인 캐트린 아인혼, 클레어 브라운과 팀을 이뤘습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1021.1,
+   "en": "And we really wanted to understand how this company works. I mean, it's so different than any conventional biotechnology company.",
+   "ko": "그리고 우리는 이 회사가 어떻게 운영되는지 정말로 이해하고 싶었습니다. 제 말은, 이 회사는 기존의 그 어떤 바이오테크 회사와도 너무 달랐거든요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1031.6,
+   "en": "And in addition, I am still waiting for the scientific details of this incredible dire wolf project.",
+   "ko": "게다가 저는 이 놀라운 다이어울프 프로젝트에 대한 과학적 세부 사항을 여전히 기다리고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1041.2,
+   "en": "We've had a press release, but where are the details in a scientific journal?",
+   "ko": "보도 자료는 나왔지만, 과학 저널에 실린 세부 사항은 어디에 있나요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1047.1,
+   "en": "You're saying they had not yet published the results and the methods and what they'd actually done in any peer-reviewed paper? Is that what you mean?",
+   "ko": "그들이 결과나 방법, 그리고 실제로 한 일을 동료 검토를 거친 논문에 아직 발표하지 않았다는 말씀인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1056.8,
+   "en": "Yeah, that's correct. You know, if you are a company that says that you can offer a solution to the extinction crisis,",
+   "ko": "네, 맞습니다. 아시다시피, 만약 당신이 멸종 위기에 대한 해결책을 제공할 수 있다고 말하는 회사라면,",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1066.4,
+   "en": "and if you say that you have brought a species back from extinction, and if you say that you have achieved this incredible feat of genetic editing unparalleled in vertebrates,",
+   "ko": "그리고 만약 당신이 멸종된 종을 되살렸다고 말하고, 척추동물 중에서 유례없는 놀라운 유전자 편집 성과를 거두었다고 말한다면,",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1077.6,
+   "en": "you really ought to put the details forward in a way that other scientists can evaluate.",
+   "ko": "다른 과학자들이 평가할 수 있는 방식으로 세부 사항을 공개해야 마땅합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1084.7,
+   "en": "This is what all sorts of scientists and companies do, you know, when they do a big advance.",
+   "ko": "이것이 모든 종류의 과학자와 기업들이 큰 진전을 이루었을 때 하는 일입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1091.2,
+   "en": "They say, 'Hey folks, this is what we've done.' And then it gets through peer review and it gets published.",
+   "ko": "그들은 '여러분, 우리가 이런 일을 해냈습니다'라고 말합니다. 그런 다음 동료 검토를 거쳐 출판되죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1096.6,
+   "en": "But, you know, I waited month after month after month and nothing was coming. They still haven't published any scientific paper on this.",
+   "ko": "하지만 저는 몇 달을 계속 기다렸지만 아무것도 나오지 않았습니다. 그들은 여전히 이에 관한 과학 논문을 단 하나도 발표하지 않았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1104.2,
+   "en": "Okay, and it sounds like you start to try to figure out the science and what actually happened and yourself along with our colleagues, how do you get there?",
+   "ko": "좋습니다, 과학적인 부분과 실제로 일어난 일을 당신과 동료들이 파헤치기 시작한 것 같은데, 어떻게 접근하셨나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1114.0,
+   "en": "Like, what does the digging actually look like in this case?",
+   "ko": "이런 경우에 실제 조사는 어떤 식으로 이루어지나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1117.0,
+   "en": "We talked to dozens of sources. We reviewed thousands of pages of documents that let us get a window into this company and to the events that had unfolded that led to this dire wolf announcement.",
+   "ko": "우리는 수십 명의 소식통과 이야기를 나누었습니다. 이 회사와 다이어울프 발표로 이어진 사건들을 들여다볼 수 있게 해주는 수천 페이지의 문서를 검토했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1134.5,
+   "en": "And along the way during our reporting, we were even invited to Colossal's headquarters in Dallas. We visited there in June.",
+   "ko": "취재 도중에 달라스에 있는 콜로살 본사에 초대받기도 했습니다. 6월에 그곳을 방문했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1143.4,
+   "en": "Unfortunately, a few weeks later, the company told us it was no longer going to be participating in our reporting,",
+   "ko": "불행히도 몇 주 후, 회사는 더 이상 우리의 취재에 협조하지 않겠다고 말했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1151.0,
+   "en": "but we kept moving forward and we made quite a few discoveries, especially about the dire wolves.",
+   "ko": "하지만 우리는 계속 나아갔고, 특히 다이어울프에 대해 꽤 많은 발견을 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1158.4,
+   "en": "Like what? What were the discoveries?",
+   "ko": "어떤 것들이죠? 무엇을 발견하셨나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1161.0,
+   "en": "Okay. So, remember that Colossal had said that these wolves had 15 edits based on ancient dire wolf DNA.",
+   "ko": "좋습니다. 콜로살이 이 늑대들에게 고대 다이어울프 DNA에 기반한 15개의 편집이 가해졌다고 말한 것을 기억하시죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1174.4,
+   "en": "Yep.",
+   "ko": "네.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1175.5,
+   "en": "And then they also had five additional edits based on dogs and wolves and other living animals.",
+   "ko": "그리고 개와 늑대, 그리고 다른 살아있는 동물을 기반으로 한 5개의 추가 편집이 있었다고 했고요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1181.8,
+   "en": "Now, based on our reporting, it appears that Romulus and Remus do not have those 15 ancient dire wolf edits.",
+   "ko": "그런데 저희의 취재에 따르면, 로물루스와 레무스에게는 그 15개의 고대 다이어울프 편집이 없는 것으로 보입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1192.2,
+   "en": "They did not get them. They never received those edits.",
+   "ko": "그들은 그것을 받지 못했습니다. 그런 편집이 전혀 가해지지 않았던 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1196.2,
+   "en": "They were part of an initial project that put in five edits that are based on what we see in dogs, wolves, and other living animals.",
+   "ko": "그들은 개, 늑대, 그리고 다른 살아있는 동물에서 볼 수 있는 것을 기반으로 5개의 편집을 가한 초기 프로젝트의 일부였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1211.1,
+   "en": "So the story that was being told at the time that the company had kind of gone into these fossils and discovered these specific dire wolf gene variants, and then copied those, put them into the wolves.",
+   "ko": "그러니까 회사가 화석을 조사해서 특정 다이어울프 유전자 변이를 발견하고, 그것들을 복사해서 늑대들에게 넣었다고 당시 알려졌던 이야기가 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1222.2,
+   "en": "You're saying that wasn't happening. Instead, they're using dog DNA mostly?",
+   "ko": "그런 일은 일어나지 않았다는 말씀이시군요. 대신 그들은 주로 개의 DNA를 사용했다는 건가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1230.1,
+   "en": "Yeah, I'll give you an example. So there's a gene, dogs have it, we have it. It's called myostatin, and it's involved in the development of our muscles.",
+   "ko": "네, 예를 하나 들어보죠. 개도 가지고 있고 우리도 가지고 있는 유전자가 있습니다. 마이오스타틴(myostatin)이라고 불리는데, 우리 근육의 발달에 관여합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1239.8,
+   "en": "Okay. Now, if that gene gets disrupted, you end up with bigger muscles. When dogs have a disrupted myostatin gene, they look like bodybuilders.",
+   "ko": "좋습니다. 이 유전자가 교란되면 근육이 더 커지게 됩니다. 개가 마이오스타틴 유전자가 교란되면 보디빌더처럼 보이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1251.4,
+   "en": "So if you take a gray wolf and you disrupt its myostatin gene, is that a dire wolf? You could say it's a muscly gray wolf.",
+   "ko": "그렇다면 회색늑대를 가져와서 마이오스타틴 유전자를 교란시킨다면, 그것이 다이어울프일까요? 근육질 회색늑대라고 할 수 있겠죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1260.8,
+   "en": "Yeah, it definitely raises the question of whether the initial statements may have been misleading.",
+   "ko": "네, 초기의 발언들이 오해의 소지가 있었는지에 대한 의문이 분명히 생기네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1267.0,
+   "en": "I mean, Romulus and Remus, it sounds like, don't have the edits based on ancient DNA, according to your reporting, they're kind of just like souped-up wolves.",
+   "ko": "당신의 취재에 따르면, 로물루스와 레무스는 고대 DNA에 기반한 편집이 없으니 그냥 강화된 늑대 같은 거네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1278.4,
+   "en": "And what about the third one? Khaleesi, right?",
+   "ko": "그럼 세 번째는요? 칼리시 말이죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1281.5,
+   "en": "That's correct. Now, Colossal scientists were actually going into fossils, and they were getting fossil DNA of dire wolves from that.",
+   "ko": "맞습니다. 콜로살 과학자들은 실제로 화석을 조사했고, 그곳에서 다이어울프의 화석 DNA를 얻었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1290.4,
+   "en": "And eventually, they were able to use that information to engineer another two pups.",
+   "ko": "그리고 결국 그들은 그 정보를 사용하여 또 다른 두 마리의 새끼를 엔지니어링할 수 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1297.0,
+   "en": "One of those pups died after 10 days. Colossal says it died of an intestinal infection, but the second survived and that is Khaleesi.",
+   "ko": "그 새끼들 중 한 마리는 10일 만에 죽었습니다. 콜로살은 장 감염으로 죽었다고 말하지만, 두 번째는 살아남았고 그것이 칼리시입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1306.4,
+   "en": "So Khaleesi has all 20 edits, our reporting indicates.",
+   "ko": "저희 취재 결과에 따르면 칼리시는 20개의 편집을 모두 가지고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1312.3,
+   "en": "I sense there's a 'but'.",
+   "ko": "하지만 '그렇지만'이 있을 것 같은 느낌이 드네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1313.9,
+   "en": "Yes, there is. There is.",
+   "ko": "네, 있습니다. 있죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1316.0,
+   "en": "So Khaleesi was presented to the world as a female and you might have assumed that that was because Khaleesi was derived from a cell from a female wolf.",
+   "ko": "칼리시는 세상에 암컷으로 소개되었고, 여러분은 아마도 칼리시가 암컷 늑대의 세포에서 유래했기 때문이라고 생각하셨을 겁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1329.4,
+   "en": "That's not what happened. Khaleesi is derived from the same male wolf donor that Romulus and Remus came from.",
+   "ko": "그런데 실제로는 그렇지 않았습니다. 칼리시는 로물루스와 레무스가 나온 것과 동일한 수컷 늑대 기증자로부터 유래했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1336.6,
+   "en": "So Khaleesi started out as a male clone.",
+   "ko": "그러니까 칼리시는 수컷 복제견으로 시작한 거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1341.3,
+   "en": "And over the course of our reporting, we found out that actually Khaleesi had experienced a sex reversal.",
+   "ko": "그리고 취재 과정에서 저희는 실제로 칼리시가 성전환을 겪었다는 사실을 알아냈습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1349.7,
+   "en": "Her sex changed spontaneously. Is that what you're saying?",
+   "ko": "성별이 저절로 바뀌었다는 말씀인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1353.4,
+   "en": "That's correct. And in fact, the second pup, the one who died, also experienced a sex reversal.",
+   "ko": "맞습니다. 그리고 사실 죽은 두 번째 새끼도 성전환을 겪었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1360.2,
+   "en": "Now, as we were determining this in our reporting, we filed a Freedom of Information Act request with a partner of Colossal to find out more.",
+   "ko": "우리가 취재를 통해 이 사실을 확인하던 중, 더 자세한 내용을 알아보기 위해 콜로살의 파트너사에 정보공개 청구를 했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1370.0,
+   "en": "And only after that, the company shared this information. They didn't share it with us. They shared it with a couple of other publications.",
+   "ko": "그러고 나서야 회사는 이 정보를 공유했습니다. 저희에게 공유한 게 아니라 다른 몇몇 매체에 공유했죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1378.0,
+   "en": "So you have two wolves born at the same time, both with this sex reversal. Why does that matter, Carl? Just explain that for me.",
+   "ko": "동시에 태어난 두 마리의 늑대가 모두 성전환이 일어났다는 거군요. 칼, 그게 왜 중요한가요? 설명 좀 해주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1388.8,
+   "en": "Well, it matters because you want to understand why did this happen.",
+   "ko": "왜 이런 일이 일어났는지 이해해야 하기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1394.4,
+   "en": "Now the fact is that sex reversals do happen naturally, and another fact is that when dogs are cloned, they do sometimes find that sex reversals happen there as well.",
+   "ko": "성전환은 자연적으로도 발생한다는 사실이 있고, 또 다른 사실은 개를 복제할 때 그곳에서도 성전환이 일어나는 경우가 종종 발견된다는 점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1403.7,
+   "en": "But it raises the question of did perhaps the editing affect the sex reversal.",
+   "ko": "하지만 어쩌면 유전자 편집이 성전환에 영향을 미친 것은 아닌가 하는 의문이 생깁니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1411.5,
+   "en": "The company claims that this had nothing to do with the edits that they made to Khaleesi, these ancient DNA edits.",
+   "ko": "회사는 이것이 칼리시에게 가한 고대 DNA 편집과는 아무런 관련이 없다고 주장합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1420.2,
+   "en": "They could be right, but the fact that they didn't say anything about this amidst this gigantic launch and announcement about these wolves is quite striking.",
+   "ko": "그들의 말이 맞을 수도 있지만, 이 늑대들에 대한 대대적인 출시와 발표 와중에 이에 대해 아무 말도 하지 않았다는 사실은 꽤 놀랍습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1433.6,
+   "en": "And it seems to me like a pretty major omission.",
+   "ko": "제게는 꽤 중대한 누락으로 보입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1436.1,
+   "en": "And it turns out that there was something else that went wrong with these pups.",
+   "ko": "그리고 이 강아지들에게 잘못된 점이 또 있었다는 사실이 밝혀졌습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1441.6,
+   "en": "Which was?",
+   "ko": "그게 뭐였죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1442.7,
+   "en": "So both of these pups, our reporting indicates, were born with large lesions on their backs.",
+   "ko": "저희의 취재에 따르면 이 두 마리의 새끼 모두 등에 큰 병변을 가지고 태어났습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1447.7,
+   "en": "Now in Khaleesi these lesions resolved themselves, but it does raise the question, Why would you have this additional abnormality in these animals?",
+   "ko": "칼리시의 경우 이 병변이 저절로 해결되었지만, 왜 이 동물들에게 이런 추가적인 이상이 나타났는가 하는 의문은 여전히 남습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1460.9,
+   "en": "Now, the company says that its most likely explanation for this is that there was maybe a drop in the amount of fluid in the amniotic sac.",
+   "ko": "현재 회사 측은 이에 대해 아마도 양막의 양수 양이 줄어들었기 때문일 것이라는 설명을 가장 가능성 있게 내놓고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1470.9,
+   "en": "Okay, maybe. But where is the evidence and how do we evaluate this?",
+   "ko": "네, 그럴 수도 있겠죠. 하지만 증거는 어디에 있으며 우리가 이것을 어떻게 평가해야 할까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1476.2,
+   "en": "It sounds like what all of this adds up to is this company either exaggerating or misrepresenting what it had achieved in certain cases in its public statements about these wolves.",
+   "ko": "결국 이 모든 것이 시사하는 바는, 이 회사가 이 늑대들에 대한 공개적인 성명에서 자신들이 달성한 성과를 과장하거나 특정 사례에서 잘못 전달했다는 것처럼 들리네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1490.9,
+   "en": "What did Colossal say when you brought this to them? All of this?",
+   "ko": "이 모든 사실을 콜로살 측에 전달했을 때 그들은 뭐라고 하던가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1496.0,
+   "en": "So when we brought our findings to them, Colossal said that they had never presented information to the press or their investors or the public that was not factual.",
+   "ko": "저희의 조사 결과를 전달했을 때, 콜로살은 언론이나 투자자 또는 대중에게 사실이 아닌 정보를 제공한 적이 전혀 없다고 말했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1506.3,
+   "en": "And we showed them patent applications they had made where they outlined essentially how do you make a dire wolf.",
+   "ko": "그리고 우리는 그들이 기본적으로 다이어울프를 만드는 방법을 설명하며 제출한 특허 출원서를 보여주었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1513.1,
+   "en": "And in those applications, they describe Romulus and Remus being engineered with five gene edits based on dogs and other living animals, not ancient dire wolf DNA.",
+   "ko": "그 신청서에서 그들은 로물루스와 레무스가 고대 다이어울프 DNA가 아닌 개와 다른 살아있는 동물을 기반으로 한 5개의 유전자 편집으로 만들어졌다고 설명하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1523.4,
+   "en": "And they responded to us with a statement where they said that their engineering strategies, their cell lines are quote 'proprietary trade secrets'.",
+   "ko": "그러자 그들은 성명을 통해 자신들의 엔지니어링 전략과 세포주가 소위 '독점적인 영업 비밀'이라고 답했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1532.2,
+   "en": "Now, since our story came out, they released a new statement in which they dispute that Romulus and Remus only have five edits.",
+   "ko": "기사가 나간 후, 그들은 로물루스와 레무스가 단 5개의 편집만 가졌다는 사실을 부인하는 새로운 성명을 발표했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1540.6,
+   "en": "They say that each of their dire wolves carry a combination of between 9 and 28 edits from the dire wolf panel they used.",
+   "ko": "그들은 각각의 다이어울프들이 자신들이 사용한 다이어울프 패널에서 9개에서 28개 사이의 편집 조합을 가지고 있다고 말합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1549.8,
+   "en": "And again, they didn't disclose details about those edits.",
+   "ko": "그리고 역시나 그 편집들에 대한 구체적인 내용은 공개하지 않았습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1553.4,
+   "en": "Got it. So they don't really address the fact that they originally claimed that their wolves had 15 edits that were drawn from this ancient dire wolf DNA.",
+   "ko": "알겠습니다. 그러니까 그들의 늑대가 이 고대 다이어울프 DNA에서 추출한 15개의 편집을 가졌다고 원래 주장했던 사실에 대해서는 제대로 설명하지 않고 있군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1562.5,
+   "en": "They're saying they never misled anyone about anything, that all the wolves had more than five edits, and that the reason those edits aren't reflected in the patent application is that they are trade secrets.",
+   "ko": "그들은 그 누구에게도 어떤 것에 대해서도 오해를 불러일으킨 적이 없으며, 모든 늑대가 5개 이상의 편집을 가졌고, 특허 신청서에 그 편집 내용이 반영되지 않은 이유는 영업 비밀이기 때문이라고 말하고 있는 거네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1575.6,
+   "en": "That's right. That's right.",
+   "ko": "맞습니다. 바로 그거죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1577.4,
+   "en": "But look, our sources and the company documents that we saw all indicated that there were only five edits, all from living animals,",
+   "ko": "하지만 보세요, 저희 소식통과 저희가 확인한 회사 문서들은 모두 살아있는 동물로부터 온 단 5개의 편집만이 있었다는 것을 가리키고 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1586.7,
+   "en": "and one of the scientists on the project who is one of the inventors listed on the patent application gave a statement to the Times, saying that the patent application was all the edits that they did.",
+   "ko": "그리고 특허 출원서에 발명가로 기재된 이 프로젝트의 과학자 중 한 명은 타임스에 특허 출원서에 기재된 것이 그들이 한 편집의 전부라고 진술했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1598.3,
+   "en": "All right, so Carl, I just want to return to this broader quest that this company fits in, that we've been talking about, to bring extinct animals back.",
+   "ko": "좋습니다, 칼. 이제 이 회사가 속해 있는, 우리가 계속 이야기해 온 멸종된 동물을 되살리려는 더 넓은 차원의 탐구로 돌아가 보고 싶습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1612.2,
+   "en": "If Colossal is, in some way, the best set up to make that happen, what do all these questions that your reporting has raised mean for that overall project?",
+   "ko": "만약 어떤 면에서 콜로살이 그 일을 실현하기에 가장 좋은 조건을 갖추고 있다면, 당신의 취재가 제기한 이 모든 의문들은 그 전체 프로젝트에 어떤 의미가 있을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1630.9,
+   "en": "Well, I think that's a valuable question.",
+   "ko": "네, 그것은 가치 있는 질문이라고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1634.0,
+   "en": "I mean, we started this conversation talking about how we're in the midst of a biodiversity crisis with a huge number of species expected to go extinct due to human activity.",
+   "ko": "제 말은, 우리가 인간의 활동으로 인해 엄청난 수의 종이 멸종할 것으로 예상되는 생물 다양성 위기에 처해 있다는 이야기로 대화를 시작했잖아요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1644.8,
+   "en": "If we don't change course, you've got hunting, you've got invasive species being introduced in different places, you've got climate change.",
+   "ko": "우리가 방향을 바꾸지 않는다면 사냥, 여러 곳에 유입되는 외래종, 그리고 기후 변화가 계속될 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1654.9,
+   "en": "And these are all driving species extinct all over the world.",
+   "ko": "그리고 이것들은 전 세계적으로 종의 멸종을 가속화하고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1661.1,
+   "en": "And now, Colossal is putting itself forward as a solution to this crisis.",
+   "ko": "그리고 이제 콜로살은 스스로를 이 위기의 해결책으로 내세우고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1666.3,
+   "en": "And it says part of that solution is genetically engineering animals.",
+   "ko": "그리고 그 해결책의 일부는 동물을 유전적으로 엔지니어링하는 것이라고 말하죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1670.7,
+   "en": "And there's a big debate about whether this is the right approach. Is it the best use of limited time and money? Is it even possible or ethical?",
+   "ko": "그리고 이것이 올바른 접근 방식인지에 대해 큰 논쟁이 있습니다. 제한된 시간과 비용을 가장 잘 활용하는 방법일까요? 가능하기는 한 건가요, 아니면 윤리적인가요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1679.5,
+   "en": "But Colossal has put this forward as an important tool in the toolkit for addressing this massive problem.",
+   "ko": "하지만 콜로살은 이 거대한 문제를 해결하기 위한 도구 상자의 중요한 도구로서 이것을 제안해 왔습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1687.2,
+   "en": "And now our reporting shows a disconnect between what they say they are doing and what they actually did.",
+   "ko": "그런데 이제 우리의 취재는 그들이 하고 있다고 말하는 것과 실제로 한 일 사이의 단절을 보여주고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1694.4,
+   "en": "So, what we have to ask is this really a solution.",
+   "ko": "따라서 우리가 던져야 할 질문은 이것이 정말로 해결책인가 하는 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1704.0,
+   "en": "Well, Carl, thank you so much. We really appreciate it.",
+   "ko": "칼, 정말 감사합니다. 아주 유익한 시간이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1708.7,
+   "en": "Thank you for having me.",
+   "ko": "초대해 주셔서 감사합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1731.1,
+   "en": "We'll be right back.",
+   "ko": "잠시 후 다시 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1736.1,
+   "en": "I gave my brother a New York Times subscription. She sent me a year-long subscription, so I have access to all the games.",
+   "ko": "저는 형에게 뉴욕타임스 구독권을 선물했습니다. 누나가 1년 구독권을 보내줘서 모든 게임을 이용할 수 있게 됐죠.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1743.3,
+   "en": "We'll do a Wordle, Spelling Bee. It has given us a personal connection.",
+   "ko": "우리는 워들이나 스펠링 비를 같이 합니다. 그것이 우리에게 개인적인 연결 고리를 만들어 주었습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1749.0,
+   "en": "We exchange articles, and so having read the same article, we can discuss it.",
+   "ko": "기사를 서로 주고받고, 같은 기사를 읽은 뒤에 토론할 수도 있습니다.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1753.5,
+   "en": "The coverage, the options, not just news. Such a diversified gift.",
+   "ko": "단순히 뉴스뿐만 아니라 다양한 보도와 선택지가 있어요. 정말 다채로운 선물이죠.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1757.9,
+   "en": "I was really excited to give him a New York Times Cooking subscription so that we could share recipes. And we even just shared a recipe the other day.",
+   "ko": "레시피를 공유할 수 있도록 뉴욕타임스 쿠킹 구독권을 선물하게 되어 정말 기뻤습니다. 며칠 전에도 레시피를 하나 공유했죠.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1766.3,
+   "en": "The New York Times contributes to our quality time together. You have all of that information on your fingertips.",
+   "ko": "뉴욕타임스는 우리가 함께 보내는 양질의 시간에 기여합니다. 모든 정보를 손끝에서 얻을 수 있으니까요.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1772.0,
+   "en": "It enriches our relationship, broadening our horizons. It was such a cool and thoughtful gift.",
+   "ko": "우리의 관계를 풍요롭게 하고 시야를 넓혀줍니다. 정말 멋지고 사려 깊은 선물이었어요.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1778.1,
+   "en": "We're reading the same stuff, we're making the same food. We're on the same page.",
+   "ko": "우리는 같은 내용을 읽고, 같은 음식을 만듭니다. 우리는 같은 생각을 공유하게 되죠.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1784.3,
+   "en": "Connect even more with someone you care about. Learn more about giving a New York Times subscription as a gift at nytimes.com/gift.",
+   "ko": "당신이 아끼는 사람과 더 깊이 연결되세요. nytimes.com/gift에서 뉴욕타임스 구독권 선물하기에 대해 더 알아보세요.",
+   "speaker": "Guest",
+   "ad": true
+  },
+  {
+   "start": 1796.7,
+   "en": "Here's what else you need to know today.",
+   "ko": "오늘 전해드릴 다른 소식들입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1799.0,
+   "en": "On Wednesday, a federal judge temporarily paused an effort by the Trump administration to deport thousands of Somali refugees.",
+   "ko": "수요일, 연방 판사는 수천 명의 소말리아 난민을 추방하려는 트럼프 행정부의 시도를 일시적으로 중단시켰습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1807.1,
+   "en": "The judge's order bars any expulsions until January 8th, so the court can consider a legal challenge to the policy.",
+   "ko": "판사의 명령은 법원이 해당 정책에 대한 법적 이의 제기를 검토할 수 있도록 1월 8일까지 모든 추방을 금지합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1814.7,
+   "en": "Secretary of State Marco Rubio had issued an order last Friday that allowed for the deportation of Somalis who had entered the country as refugees but hadn't yet gotten permanent status or green cards.",
+   "ko": "마르코 루비오 국무장관은 지난 금요일, 난민으로 입국했으나 아직 영주권이나 그린카드를 취득하지 못한 소말리아인들의 추방을 허용하는 명령을 내린 바 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1826.9,
+   "en": "The announcement said that the group threatened, quote, 'the public safety and national interests of the United States.'",
+   "ko": "발표에 따르면 해당 집단이 '미국의 공공 안전과 국가 이익'을 위협했다고 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1834.3,
+   "en": "A coalition of nonprofits sued to stop the deportations this week, calling them, quote, 'brazen, cruel, and patently unlawful.'",
+   "ko": "이번 주 비영리 단체 연합은 이번 추방을 '뻔뻔하고 잔인하며 명백히 불법적'이라고 비난하며 중단 소송을 제기했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1844.6,
+   "en": "And investors tied to the United Arab Emirates ruling family pulled out of their financial stake in the Trump family's cryptocurrency company.",
+   "ko": "그리고 아랍에미리트 왕실과 연계된 투자자들이 트럼프 가문의 암호화폐 회사에 대한 지분을 철회했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1854.6,
+   "en": "Emirati officials saw the investment, which amounted to a 49% stake in World Liberty Financial, as potentially souring the country's relationship with the U.S.",
+   "ko": "에미리트 관리들은 '월드 리버티 파이낸셜'의 지분 49%에 달하는 이 투자가 향후 미국과의 관계를 악화시킬 가능성이 있다고 판단했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1865.6,
+   "en": "The UAE is preparing for the possibility that Democrats taking control of Congress in January are going to scrutinize its leadership's relationship with the Trump inner circle.",
+   "ko": "아랍에미리트는 1월에 의회를 장악할 민주당이 자국 지도부와 트럼프 측근 간의 관계를 면밀히 조사할 가능성에 대비하고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1876.8,
+   "en": "The value of the stake will be transferred to a trust and then distributed to American charities.",
+   "ko": "해당 지분의 가치는 신탁으로 이전된 후 미국 자선 단체들에 분배될 예정입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1884.5,
+   "en": "Today's episode was produced by Alex Dern, Caitlin O'Keefe, and Rochelle Bonja.",
+   "ko": "오늘 에피소드는 알렉스 던, 케이틀린 오키프, 로셸 본자가 제작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1890.2,
+   "en": "It was edited by Annie Minnoff and Michael Benoit, fact-checked by Susan Lee, contains music by Marian Lozano and Dan Powell, additional music by Alicia Baithutthu, and was engineered by Chris Wood, video by Patricia Sulbaran.",
+   "ko": "애니 미노프와 마이클 브누아가 편집했고, 수잔 리가 팩트체크를 맡았습니다. 매리언 로자노와 댄 파웰의 음악, 알리시아 바이투투의 추가 음악이 포함되었으며 크리스 우드가 엔지니어링을, 패트리샤 술바란이 비디오를 담당했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1907.0,
+   "en": "Our theme music is by Wonderly. Special thanks to Claire Brown, Catrin Einhorn, Chris Moore, Maddie Masiello, and Nick Pittman.",
+   "ko": "테마 음악은 원덜리(Wonderly)가 맡았습니다. 클레어 브라운, 캐트린 아인혼, 크리스 무어, 매디 마시엘로, 그리고 닉 피트먼에게 특별한 감사를 전합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1923.0,
+   "en": "That's it for the Daily. I'm Natalie Kitroeff. Merry Christmas, and we'll see you on Sunday, after the holiday.",
+   "ko": "오늘 더 데일리는 여기까지입니다. 저는 나탈리 키트로프입니다. 즐거운 크리스마스 보내시고, 연휴가 지난 일요일에 뵙겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1934.0,
+   "en": "This is Nick Kristof. I'm an opinion columnist for The New York Times, and I'm proud that for more than 100 years, the Times has conducted an annual appeal to raise money for charitable organizations.",
+   "ko": "안녕하십니까, 닉 크리스토프입니다. 저는 뉴욕타임스 오피니언 칼럼니스트이며, 타임스가 100년 넘게 자선 단체를 위한 기금 마련 연례 캠페인을 진행해 온 것을 자랑스럽게 생각합니다.",
+   "speaker": "Nick Kristof",
+   "ad": true
+  },
+  {
+   "start": 1944.8,
+   "en": "Times journalism is fundamentally about vetting the truth, and in this case about vetting organizations and selecting some of the best to help create opportunity and overcome hardship.",
+   "ko": "타임스 저널리즘의 근본은 진실을 검증하는 것입니다. 이 경우 단체를 검증하고 기회를 창출하며 고난을 극복하는 데 도움을 줄 최고의 단체들을 선정하는 것을 의미합니다.",
+   "speaker": "Nick Kristof",
+   "ad": true
+  },
+  {
+   "start": 1956.4,
+   "en": "I hope you'll consider donating to the New York Times Communities Fund to learn more, go to nytimes.com/nyt-fund. Thank you.",
+   "ko": "뉴욕타임스 커뮤니티 펀드에 기부를 고려해 주시길 바랍니다. 자세한 내용은 nytimes.com/nyt-fund에서 확인하세요. 감사합니다.",
+   "speaker": "Nick Kristof",
+   "ad": true
+  }
+ ]
+}
