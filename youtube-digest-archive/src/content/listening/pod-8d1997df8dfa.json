@@ -1,0 +1,1644 @@
+{
+ "id": "pod-8d1997df8dfa",
+ "title": "The Happiness Experts' Guide to the Holidays",
+ "show": "The Happiness Lab with Dr. Laurie Santos",
+ "channel": "Pushkin Industries",
+ "videoUrl": "",
+ "audioUrl": "https://pdrl.fm/e76c46/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/87560bcf-226f-4bdb-8bef-b526018502a9/audio.mp3?utm_source=Podcast&in_playlist=d623ef0b-3fee-4c26-b815-ae32006cd739",
+ "imageUrl": "https://www.omnycontent.com/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/87560bcf-226f-4bdb-8bef-b526018502a9/image.jpg?t=1797810315&size=Large",
+ "duration": 2465,
+ "releaseDate": "2026-12-21T08:00:00.000Z",
+ "addedAt": "2026-12-24",
+ "segments": [
+  {
+   "start": 0.0,
+   "en": "This is an iHeart podcast. Guaranteed human. Pushkin.",
+   "ko": "iHeart 팟캐스트입니다. 인간이 제작함을 보장합니다. 푸시킨.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 16.3,
+   "en": "Hey, Happiness Lab listeners. Dr. Laurie Santos here.",
+   "ko": "안녕하세요, Happiness Lab 청취자 여러분. 로리 산토스 박사입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 19.4,
+   "en": "We're taking a little break for the holiday season, but we'll be back with brand new episodes in 2027.",
+   "ko": "연말연시를 맞아 잠시 휴식기를 갖고 있지만, 2027년에 새로운 에피소드로 다시 돌아오겠습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 25.2,
+   "en": "In the meantime, I wanted to share one of my favorite episodes from the Happiness Lab archives.",
+   "ko": "그동안 Happiness Lab 아카이브에서 제가 가장 좋아하는 에피소드 중 하나를 공유해 드리고자 합니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 30.2,
+   "en": "A few years ago, I decided to throw a holiday party, but this wasn't your typical end of year get together.",
+   "ko": "몇 년 전 저는 연말 파티를 열기로 했지만, 이건 일반적인 연말 모임이 아니었습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 36.0,
+   "en": "For one thing, everyone on the guest list was a renowned behavioral scientist. And for another, we were scattered all over the country. So, we gathered on Zoom.",
+   "ko": "우선 초대 명단에 있는 모든 사람이 유명한 행동 과학자였고, 또 우리는 전국에 흩어져 있었습니다. 그래서 줌으로 모였죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 45.0,
+   "en": "I wanted these experts to share what the science says we can do to make this time of year a little happier, from giving better gifts to navigating tricky conversations around the dinner table.",
+   "ko": "더 좋은 선물을 주는 것부터 저녁 식탁에서의 까다로운 대화를 헤쳐 나가는 법까지, 연말연시를 더 행복하게 보내기 위해 과학이 제안하는 바를 전문가들이 공유해 주길 원했습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 54.6,
+   "en": "The result was a super fun and surprisingly useful conversation that became the Happiness Lab Expert Guide to the Holidays.",
+   "ko": "그 결과는 매우 재미있고 놀랍도록 유용한 대화였으며, 그것이 바로 '행복 연구소 전문가들의 연말연시 가이드'가 되었습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 61.8,
+   "en": "Hello, Happy Holidays!",
+   "ko": "안녕하세요, 즐거운 연휴 보내세요!",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 64.3,
+   "en": "Happy Holidays!",
+   "ko": "즐거운 연휴 보내세요!",
+   "speaker": "Guest"
+  },
+  {
+   "start": 65.5,
+   "en": "Here was the guest list. Dr. Jamil Zaki from Stanford University. Jamil, are you there?",
+   "ko": "초대 명단은 이랬습니다. 스탠퍼드 대학교의 자밀 자키 박사님. 자밀, 거기 있나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 70.8,
+   "en": "Yes, I can hear you now.",
+   "ko": "네, 이제 잘 들려요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 71.9,
+   "en": "Dr. Liz Dunn from the University of British Columbia. Let me try yelling at you guys. Turn it up a little bit.",
+   "ko": "브리티시 컬럼비아 대학교의 리즈 던 박사입니다. 여러분께 소리를 질러볼게요. 소리를 좀 키워보세요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 78.6,
+   "en": "And Dr. Nick Eppley from the University of Chicago Booth School of Business. I start listening to Christmas music on Labor Day. So yeah, I'm not kidding, man.",
+   "ko": "그리고 시카고 대학교 부스 경영대학원의 닉 에플리 박사님입니다. 저는 노동절부터 크리스마스 음악을 듣기 시작해요. 정말 농담 아니에요.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 87.1,
+   "en": "I wore a dumb Santa hat for the occasion.",
+   "ko": "저는 이 행사를 위해 바보 같은 산타 모자를 썼습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 89.3,
+   "en": "It's a good look, you're all set.",
+   "ko": "잘 어울려요, 준비 완료됐네요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 91.8,
+   "en": "But Liz put us all to shame by showing up in some pretty serious party duds.",
+   "ko": "하지만 리즈는 아주 제대로 된 파티 복장을 하고 나타나서 우리 모두를 부끄럽게 만들었습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 95.2,
+   "en": "I have a shirt just like that and I would have totally worn it today.",
+   "ko": "저도 그런 셔츠가 있는데 오늘 그걸 입고 올걸 그랬어요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 98.7,
+   "en": "It's a holiday party, right?",
+   "ko": "연말 파티잖아요, 그렇죠?",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 100.2,
+   "en": "It is a holiday party.",
+   "ko": "네, 연말 파티죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 102.4,
+   "en": "Nick, Liz, and Jamil are the scientists behind some of the best insights into how to stay happy this holiday season.",
+   "ko": "닉, 리즈, 자밀은 이번 연휴 시즌을 어떻게 하면 행복하게 보낼 수 있을지에 대한 최고의 통찰력을 제공하는 과학자들입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 108.2,
+   "en": "Stuff like gift-giving happiness hacks and how to keep the peace around the family dinner table.",
+   "ko": "선물 주기 행복 팁이나 가족 식탁에서 평화를 유지하는 방법 같은 것들이죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 114.0,
+   "en": "My hope is that whatever your holiday season looks like this year, you'll take away some science-backed tips to make your holidays happier and more stress-free.",
+   "ko": "올해 여러분의 연휴가 어떤 모습이든, 과학적인 팁들을 얻어가셔서 더 행복하고 스트레스 없는 연휴를 보내시길 바랍니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 121.8,
+   "en": "So, God rest ye merry, podcast fans. Get ready to rule your yule with the Happiness Lab Expert Guide to the Holidays with me, Dr. Laurie Santos and friends.",
+   "ko": "자, 팟캐스트 팬 여러분, 평안하시길 바랍니다. 저 로리 산토스 박사, 그리고 친구들과 함께하는 '행복 연구소 전문가 연말 가이드'로 여러분의 성탄절을 멋지게 보낼 준비를 하세요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 136.7,
+   "en": "So one of the big things that stress people out about the holidays is gift giving, right?",
+   "ko": "연휴에 사람들을 스트레스 받게 하는 큰 요인 중 하나가 선물 주기죠, 그렇죠?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 141.5,
+   "en": "You know, like spending money on the gifts and like what kind of gift to get and are people gonna like it and all these things.",
+   "ko": "선물에 돈을 쓰는 것, 어떤 선물을 살지, 사람들이 좋아할지 같은 모든 것들 말이죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 147.5,
+   "en": "And it strikes me that from a behavioral science perspective, one of the problems is that we get the theories of gift giving all wrong.",
+   "ko": "행동 과학의 관점에서 보면, 문제 중 하나는 우리가 선물 주기에 대한 이론을 완전히 잘못 이해하고 있다는 점이 제게 와닿았습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 152.5,
+   "en": "Nick, I take your work to basically in a broad sense be saying that like writ large, right?",
+   "ko": "닉, 당신의 연구는 기본적으로 넓은 의미에서 그것을 말하고 있다고 생각하는데, 맞나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 156.8,
+   "en": "I mean, look, there are two aspects of gift giving that create positive value. One is the act itself, as Liz has shown in a bunch of her work.",
+   "ko": "보세요, 선물 주기에는 긍정적인 가치를 창출하는 두 가지 측면이 있습니다. 하나는 리즈가 그녀의 여러 연구에서 보여주었듯 행위 그 자체입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 164.1,
+   "en": "We feel better when we are doing good things for others and you ought to embrace that at the same time. The people who get gifts like the gifts that we give them when they like the gifts.",
+   "ko": "우리는 타인을 위해 좋은 일을 할 때 기분이 좋아지고, 동시에 이를 받아들여야 합니다. 선물을 받는 사람들은 그 선물을 좋아할 때 우리가 준 선물을 좋아합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 176.1,
+   "en": "Sometimes these two things are aligned as a gift giver. We can often think that it's the thought that we put into the gift and all the things that give us value out of gift giving that the recipient will also appreciate.",
+   "ko": "때로는 선물 주는 사람 입장에서 이 두 가지가 일치할 때도 있습니다. 우리는 종종 선물을 준비하며 담은 정성과 가치를 받는 사람도 알아줄 것이라고 생각하곤 합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 187.7,
+   "en": "But the recipient can't see your thoughts, can't feel all of the time and effort and attention you put into it.",
+   "ko": "하지만 받는 사람은 당신의 생각을 볼 수 없고, 당신이 쏟은 시간과 노력, 정성을 다 느낄 수 없습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 194.6,
+   "en": "They just see you got them this cute little computer mouse and if they like the computer mouse they feel great and if they don't they're trying to rationalize how you could have given them this gift.",
+   "ko": "그들은 단지 당신이 사준 이 작고 귀여운 컴퓨터 마우스를 볼 뿐입니다. 그 마우스가 마음에 들면 기분이 좋고, 아니면 당신이 왜 이런 선물을 줬는지 이해하려 애쓰게 되죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 205.8,
+   "en": "So, yeah, I think people do misunderstand the nature of gift-giving, and I think it's a reliable egocentric bias that produces it.",
+   "ko": "그래서 네, 사람들이 선물 주기의 본질을 오해하고 있다고 생각하며, 이는 확실한 자기중심적 편향 때문에 발생하는 현상입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 215.3,
+   "en": "We assume that other people value the thought we put into a gift, and mostly we as gift-givers value the thought we put into a gift.",
+   "ko": "우리는 다른 사람들도 우리가 선물에 쏟은 정성을 소중히 여길 것이라고 가정하지만, 주로 그 정성을 소중히 여기는 것은 선물을 주는 우리 자신입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 222.4,
+   "en": "Let's dig into the first part first, right? Like how do we get the most out of that good feeling of doing something nice for others?",
+   "ko": "첫 번째 부분부터 먼저 파헤쳐 볼까요? 다른 사람을 위해 좋은 일을 할 때 느끼는 그 좋은 기분을 어떻게 극대화할 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 228.5,
+   "en": "So Liz, your work has shown that it's pretty easy if we pay attention to it, right?",
+   "ko": "리즈, 당신의 연구에 따르면 우리가 주의를 기울이기만 하면 그게 꽤 쉽다고 하던데, 맞나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 231.8,
+   "en": "Yeah, so I would say one of the big factors that can promote the joy of giving is getting to see the positive impact that you're having on the giver.",
+   "ko": "네, 주는 기쁨을 증진할 수 있는 큰 요인 중 하나는 당신이 주는 사람에게 미치는 긍정적인 영향을 직접 확인하는 것이라고 할 수 있습니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 241.1,
+   "en": "So if you can't be with your recipient when they open their gift, like getting on Zoom with them.",
+   "ko": "그래서 선물을 열어볼 때 받는 사람과 함께 있을 수 없다면, 줌으로 연결하는 것과 같은 방법을 쓰는 거죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 246.5,
+   "en": "So we go to the effort to get my dad and stepmom on Zoom and chase my eight-year-old around the house so that they can see him opening their gift.",
+   "ko": "저희는 아빠와 새어머니를 줌으로 연결하고 8살 난 아들을 집 안에서 쫓아다니며 아이가 선물을 여는 모습을 그분들이 보실 수 있게 노력합니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 257.3,
+   "en": "Because that's really like this moment of pleasure for them. And again, Nick's work suggests that's where the giver gets their juice.",
+   "ko": "왜냐하면 그것이 그분들에게 정말 즐거운 순간이기 때문입니다. 다시 말하지만 닉의 연구는 바로 거기서 주는 사람이 즐거움을 얻는다고 시사합니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 265.3,
+   "en": "What about seeing someone enjoy their gift, not just the experience of them getting it, but actually them using it?",
+   "ko": "누군가가 선물을 받는 경험뿐만 아니라 실제로 그것을 사용하며 즐거워하는 모습을 보는 건 어떨까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 272.2,
+   "en": "I mean, I guess one thing that I keep on coming back to is this idea that oftentimes one really effective gift to give someone is just money so that they can use it on whatever they want.",
+   "ko": "제 생각에 자꾸 떠오르는 것 중 하나는, 때로는 사람에게 줄 수 있는 정말 효과적인 선물 중 하나가 그냥 현금이라는 점입니다. 그래야 그들이 원하는 곳에 쓸 수 있으니까요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 282.3,
+   "en": "I know it's not romantic, but I think that when we try to invest all this time in using our gift giving as a demonstration of our mind reading capabilities, we often end up failing.",
+   "ko": "낭만적이지 않다는 건 알지만, 선물을 주는 것을 우리의 독심술 능력을 증명하는 도구로 쓰기 위해 많은 시간을 투자하려 할 때, 우리는 종종 실패하고 맙니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 293.8,
+   "en": "I mean, Nick, you've shown over and over again that people can try to put mighty amounts of effort into trying to ascertain what will make someone else happy and not necessarily get it right.",
+   "ko": "닉, 당신이 반복해서 보여주었듯 사람들은 다른 사람을 무엇이 행복하게 할지 알아내기 위해 엄청난 노력을 기울이지만, 항상 정답을 맞히는 것은 아닙니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 304.0,
+   "en": "So, I mean, sometimes when we give someone something like money, it gives them the autonomy to do whatever would make them happiest with it.",
+   "ko": "그래서 가끔 누군가에게 현금 같은 것을 주면, 그것으로 자신을 가장 행복하게 만들 수 있는 일을 할 수 있는 자율성을 주게 됩니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 310.7,
+   "en": "And I imagine that that would in turn be intensified by being able to have them share with you what they liked about it, what they did with it.",
+   "ko": "그리고 그들이 그것에 대해 무엇이 좋았는지, 무엇을 했는지 당신과 공유할 수 있다면 그 즐거움은 더욱 커질 것이라고 생각합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 319.5,
+   "en": "Maybe even share an experience with you using the money that you give them. But again, I realize it's not maybe the crux of the holiday spirit.",
+   "ko": "어쩌면 당신이 준 돈을 사용해 함께 경험을 나눌 수도 있겠죠. 하지만 다시 말하지만, 이것이 연휴 정신의 핵심은 아닐 수도 있다는 점은 이해합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 329.2,
+   "en": "Well, so that raises the question. If we're going to give somebody money, how can we do that better?",
+   "ko": "그럼 질문이 생기네요. 누군가에게 돈을 줄 거라면, 어떻게 하면 더 잘 줄 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 333.7,
+   "en": "Because sometimes we either don't have time or we have no clue. How do we do that better?",
+   "ko": "가끔은 시간이 없거나 전혀 감을 잡지 못할 때도 있으니까요. 어떻게 더 잘할 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 338.1,
+   "en": "So my dad, even though I've had like, you know, a normal adult, like paying job for many years now, my dad still gives me money for Christmas, which thank you, dad. Like it's really nice.",
+   "ko": "저희 아빠는 제가 여러 해 동안 번듯한 직업을 가진 성인인데도 여전히 크리스마스에 용돈을 주시는데, 아빠 감사해요. 정말 좋거든요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 348.3,
+   "en": "But the thing that I do being a happiness researcher is that I instead of just like sticking it in my bank account, which, you know, because I do have a real job, like it could just sort of get lost in there.",
+   "ko": "하지만 행복 연구가로서 제가 하는 일은, 그 돈을 그냥 통장에 넣어두지 않는 것입니다. 직업이 있다 보니 그냥 통장에 섞여버릴 수도 있거든요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 358.2,
+   "en": "I try to like get it out in cash and like use it for something very specific and like send him a photo of me enjoying it so that it can actually give him the kind of pleasure of giving, you know, a non-monetary gift.",
+   "ko": "저는 그것을 현금으로 인출해서 아주 특정한 일에 사용하고, 그것을 즐기는 제 사진을 아빠에게 보냅니다. 그래서 아빠가 비금전적인 선물을 줄 때와 같은 기쁨을 느끼실 수 있게 하죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 370.2,
+   "en": "So that is if we give somebody money, we should like check up on them and say like, Hey, how did you spend it so we can get the extra well-being boost on the side of like noticing how they spent it and that they spent it well and they enjoyed it. Thanks.",
+   "ko": "그러니까 누군가에게 돈을 준다면, 나중에 확인해서 '어떻게 썼어?'라고 물어봐야겠네요. 그래야 그들이 돈을 어떻게 썼는지, 잘 쓰고 즐거워했는지 확인하며 부가적인 행복감을 얻을 수 있을 테니까요. 감사해요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 381.3,
+   "en": "Yeah, I guess it could come off as a little obnoxious if you're the giver. Just think on that. You owe me. Maybe it's better on the recipient end.",
+   "ko": "글쎄요, 주는 사람 입장에서 그러면 약간 생색내는 것처럼 보일 수도 있겠네요. 잘 생각해보세요. '너 나한테 빚진 거야'처럼요. 어쩌면 받는 사람 쪽에서 먼저 말하는 게 나을 수도 있겠네요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 388.3,
+   "en": "So I think one thing that's important to unpack here is the psychology that's underlying these experiences, right?",
+   "ko": "여기서 중요한 것은 이러한 경험의 이면에 깔린 심리를 파헤쳐 보는 것이라고 생각합니다, 그렇죠?",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 394.6,
+   "en": "So we can a little bit better understand why is it that gift givers, as Jamil said, feel better when you can see the recipients action and as Liz was pointing out as well.",
+   "ko": "자밀이 말했듯이, 그리고 리즈가 지적했듯이, 왜 선물 주는 사람이 받는 사람의 행동을 볼 때 기분이 더 좋아지는지를 좀 더 잘 이해할 수 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 404.7,
+   "en": "And the reason is, is that when you do something nice for somebody else, there are a couple of things that bring you pleasure from doing those pro-social actions.",
+   "ko": "그 이유는 다른 사람을 위해 좋은 일을 할 때, 그러한 친사회적 행동을 함으로써 즐거움을 얻게 되는 몇 가지 요인이 있기 때문입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 412.9,
+   "en": "One is it draws you closer to the other person, so it satisfies some relationally. Emotions are nothing but signals that you have achieved a goal that you value, right?",
+   "ko": "하나는 상대방과 더 가까워지게 하여 관계적인 만족을 줍니다. 감정이란 당신이 소중히 여기는 목표를 달성했다는 신호일 뿐이니까요, 그렇죠?",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 422.7,
+   "en": "And so when you give somebody a gift and they say, hey, that was wonderful, I feel great about that. That draws you closer to them. I love you. That's great. You come closer. So that satisfies that.",
+   "ko": "그래서 누군가에게 선물을 줬을 때 그가 '정말 고마워요, 기분 최고예요'라고 말하면 그들과 더 가까워집니다. '사랑해요, 정말 좋아요'처럼요. 더 가까워지는 거죠. 그것이 관계적 욕구를 충족시킵니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 434.5,
+   "en": "The other goal that it satisfies is competency. That's the other thing we value a lot that Liz has pointed out in her work.",
+   "ko": "충족되는 또 다른 목표는 유능감입니다. 그것은 리즈가 자신의 연구에서 지적했듯이 우리가 매우 가치 있게 여기는 또 다른 요소입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 440.9,
+   "en": "So if I give Liz a gift and she feels bad about it, that's terrible. I feel terrible about that, which is why seeing somebody appreciate the gift feels so good.",
+   "ko": "제가 리즈에게 선물을 줬는데 리즈가 기분 나빠한다면 그건 끔찍한 일이죠. 저도 기분이 안 좋아질 겁니다. 그래서 누군가가 선물을 고마워하는 모습을 보는 게 기분이 좋은 것입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 451.2,
+   "en": "Every year when I teach my good life class to my MBA students, I have them do random acts of kindness. In general, they love it. People feel great.",
+   "ko": "매년 MBA 학생들에게 '좋은 삶' 수업을 가르칠 때, 저는 그들에게 무작위로 친절을 베풀게 합니다. 대개 학생들은 그것을 좋아하고 기분 좋아하죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 460.5,
+   "en": "But there's always like the one or two guys that just totally bomb it. They give the sandwich to the homeless person and the homeless person throws it back and says, I've gotten 10 of those sandwiches today. I don't need another sandwich, right?",
+   "ko": "하지만 항상 완전히 망치는 학생이 한두 명씩 나옵니다. 노숙자에게 샌드위치를 줬더니 노숙자가 그걸 다시 던지며 '오늘 이런 샌드위치만 10개 받았어, 이제 필요 없어'라고 말하는 식이죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 474.1,
+   "en": "And they feel terrible because they weren't competent. They didn't do the thing they were trying to do.",
+   "ko": "그러면 학생들은 유능함을 느끼지 못했기 때문에 기분이 아주 나빠집니다. 하려고 했던 일을 제대로 해내지 못한 거죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 479.7,
+   "en": "So, some of the things that are being suggested here are ways that we can think about being good gift recipients, right? Being a good receiver, which we often don't think about.",
+   "ko": "그래서 여기서 제안되는 몇 가지는 우리가 좋은 선물 수령자가 되는 법에 대해 생각해보게 합니다. 우리가 평소 잘 생각하지 않는, 잘 받는 사람이 되는 법 말이죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 490.0,
+   "en": "We think about being good givers, but we can also be good receivers. As Liz pointed out, if somebody gives you money, it's going to be hard to really feel great about that as a giver, I think, because you're not putting in a lot of thought for it that's drawing you closer to the other person.",
+   "ko": "우리는 좋은 주는 사람이 되는 것만 생각하지만, 좋은 받는 사람도 될 수 있습니다. 리즈가 지적했듯 누군가에게 돈을 주면 주는 사람 입장에서는 상대와 가까워지기 위한 정성을 많이 들이지 않기 때문에 아주 기분이 좋기는 어려울 수 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 504.6,
+   "en": "But as a receiver, we can make the giver feel great by showing that person how we actually use that money.",
+   "ko": "하지만 받는 사람으로서 우리는 그 돈을 실제로 어떻게 사용하는지 보여줌으로써 주는 사람의 기분을 좋게 만들어 줄 수 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 509.8,
+   "en": "Or showing the other person, you know, what we're doing when we're using a gift that they gave us an experience that we're having with the thing. And so we've got a lot of power, I think, as receivers to make the holidays better too.",
+   "ko": "또는 상대방이 준 선물을 사용할 때 우리가 무엇을 하고 있는지, 그 물건과 함께 어떤 경험을 하고 있는지 보여줄 수 있습니다. 그래서 받는 사람으로서도 연휴를 더 좋게 만들 큰 힘이 있다고 생각합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 522.9,
+   "en": "Another problem with our gift giving is that we seem to fall into the same biases about what we think we want that are wrong, right?",
+   "ko": "선물 주기의 또 다른 문제는 우리가 무엇을 원하는지에 대해 잘못된 편견에 빠진다는 점입니다, 그렇죠?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 529.2,
+   "en": "You know, there's so much evidence from all of your research that we kind of get the stuff that we buy for ourselves incorrect. And that means when we try to give stuff to others, we mess up too.",
+   "ko": "여러분의 모든 연구에는 우리가 자신을 위해 사는 물건조차 잘못 선택한다는 증거가 아주 많습니다. 즉, 다른 사람에게 줄 때도 실수한다는 뜻이죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 538.1,
+   "en": "So on the specific kinds of gifts you can give. Like what might be promoting happiness better than other stuff?",
+   "ko": "그렇다면 여러분이 줄 수 있는 구체적인 선물 종류에 대해서 말해봅시다. 다른 것보다 행복을 더 잘 증진할 수 있는 건 무엇일까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 543.5,
+   "en": "Well, I would suggest some of the same lessons that we know for buying things for ourselves. We can take into account for buying for others.",
+   "ko": "글쎄요, 우리가 자신을 위해 물건을 살 때 알고 있는 몇 가지 교훈을 제안하고 싶네요. 타인을 위해 살 때도 그것을 고려할 수 있습니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 550.0,
+   "en": "So for example, I think a great one around the holidays is to consider buying time. So is there someone that you know that's on your gift list that would really benefit from some extra time?",
+   "ko": "예를 들어, 연휴 기간에 아주 좋은 방법은 '시간'을 사는 것을 고려하는 것입니다. 선물 명단에 있는 사람 중에 추가적인 시간이 정말 도움이 될 만한 사람이 있나요?",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 561.3,
+   "en": "And that this can be a great one too because if you don't have a lot of money, time is something you can potentially give. So offering a single parent like a night of babysitting so that they can go out.",
+   "ko": "돈이 많지 않아도 시간은 잠재적으로 줄 수 있는 것이기에 훌륭한 선물이 될 수 있습니다. 한부모에게 외출할 수 있도록 하룻밤 아이를 봐주겠다고 제안하는 것처럼요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 570.9,
+   "en": "Or here's an idea my friends and I came up with which is to do like a dreaded task, give things change. Like we all have the thing that like we just don't get around to doing and it's like weighing on us but it doesn't bother other people.",
+   "ko": "아니면 제 친구들과 고안해낸 아이디어인데, 귀찮은 일을 대신 해주는 것입니다. 우리 모두는 미루고 있어서 마음의 짐이 되지만 다른 사람에게는 아무것도 아닌 일들이 하나씩 있잖아요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 583.1,
+   "en": "So we pass, you know, pass our own along to the next person and you just take care of it for them, you know, you like sign them up for that like program they've been meaning to do or like renew their New Yorker subscription or like whatever like dumb thing it is, right?",
+   "ko": "그래서 서로의 그런 일을 다음 사람에게 넘기고 대신 처리해 주는 거죠. 그들이 가입하고 싶어 했던 프로그램에 대신 가입해 주거나 '뉴요커' 구독을 갱신해 주는 것 같은 사소한 일이라도요, 아시겠죠?",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 597.5,
+   "en": "I love that because it highlights that a gift cannot just be an addition to someone's life. It can also be a subtraction from their life of something they might not want to do.",
+   "ko": "정말 좋네요. 선물이 누군가의 삶에 무언가를 더해주는 것뿐만 아니라, 하기 싫은 무언가를 그들의 삶에서 빼주는 것도 될 수 있다는 점을 강조하니까요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 607.6,
+   "en": "I guess one other thing that's come up for me a lot with gift-giving this holiday season is trying to give a gift of co-experiencing something together because I think unlike basically every other year of my life at least I'll be away from all of my relatives, like thousands of miles away from them.",
+   "ko": "이번 연휴 선물 주기에 대해 제가 많이 생각한 또 다른 한 가지는 무언가를 '함께 경험하는 선물'을 주려 노력하는 것입니다. 제 인생의 거의 모든 다른 해와는 달리, 친척들과 수천 마일 떨어진 곳에 있게 될 것이기 때문입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 624.2,
+   "en": "And so I'm trying to think a lot from my parents, especially about how can I give them experiences of being with me and especially with my kids.",
+   "ko": "그래서 부모님을 위해, 특히 저와 제 아이들과 함께 있는 듯한 경험을 어떻게 선물할 수 있을지 많이 고민하고 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 633.4,
+   "en": "Can we sort of try to watch a movie together or I'm going to send my mom a book by a novelist that she likes? But it's not just sending her the book. I'm going to say, I'll read it with you. We'll chat about it every week in essence.",
+   "ko": "영화를 같이 보거나, 어머니가 좋아하는 소설가의 책을 보내드리는 건 어떨까요? 그냥 책만 보내는 게 아니라 '저도 같이 읽을게요, 매주 책에 대해 이야기 나눠요'라고 말하는 거죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 646.1,
+   "en": "To try to cultivate some co-experiences in a time that I think a lot of us will be hurting for them even more than usual.",
+   "ko": "우리 중 많은 이들이 여느 때보다 그런 경험을 갈구하고 있을 이 시기에, 함께하는 경험을 만들어보려는 것이죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 653.4,
+   "en": "And I love that suggestion, Jamil, because it impacts like, it's like three different areas of psychology that we know work really well, right?",
+   "ko": "자밀, 그 제안이 정말 마음에 들어요. 왜냐하면 우리가 아주 효과적이라고 알고 있는 세 가지 다른 심리학 영역에 영향을 미치기 때문이죠, 그렇죠?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 660.0,
+   "en": "One is sharing experiences is just better than doing them by themselves, right? You're giving extra hit just because you're sharing the experience.",
+   "ko": "하나는 경험을 공유하는 것이 혼자 하는 것보다 훨씬 낫다는 점입니다. 경험을 공유한다는 것만으로도 추가적인 즐거움을 주니까요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 666.2,
+   "en": "The second is experiences at all are good, right? We know the data, we've actually talked about this on the Happiness Lab already, that experiences are just better than material possessions.",
+   "ko": "두 번째는 경험 그 자체가 좋다는 것입니다. 우리는 데이터를 알고 있고, 이미 Happiness Lab에서도 경험이 물질적 소유보다 낫다는 이야기를 나눈 적이 있죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 675.4,
+   "en": "The experience of reading a book is better than just like, I don't know, getting a mug or something or just a sort of material object that looks nice, but you're never going to use it, right? So I love that suggestion.",
+   "ko": "책을 읽는 경험은 그냥 멋져 보이지만 절대 쓰지 않을 머그잔 같은 물질적인 물건을 받는 것보다 낫죠. 그래서 그 제안이 아주 좋습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 685.8,
+   "en": "The other thing that we might think about too is segregating some of these gifts across time. One of the most interesting things about happiness or well-being or mood to me is how insensitive it can be to scope, particularly positive mood.",
+   "ko": "우리가 생각할 수 있는 또 다른 점은 이러한 선물들을 시간 차를 두고 나누는 것입니다. 행복이나 웰빙, 기분에 대해 제가 가장 흥미롭게 생각하는 것 중 하나는, 특히 긍정적인 기분이 범위에 얼마나 둔감할 수 있는가 하는 점입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 700.8,
+   "en": "When somebody does this little nice thing for you, they give you a compliment in the hall that can feel great. Like you're up to a nine on your 10-point scale and that's wonderful. You're like maxing it out for that little thing.",
+   "ko": "누군가 당신에게 복도에서 칭찬 한마디 같은 사소하고 친절한 일을 해줄 때, 기분이 최고조에 달할 수 있습니다. 10점 만점에 9점까지 올라갈 정도로 멋진 일이죠. 그 사소한 일에 감정이 극대화되는 것입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 711.1,
+   "en": "And happiness responds to the frequency of positive events, not the intensity of them.",
+   "ko": "그리고 행복은 긍정적인 사건의 강도가 아니라 빈도에 반응합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 717.3,
+   "en": "So often at holiday times, what we do is we give a lot of gifts that can be experienced like right then at that time instead of spread out across time.",
+   "ko": "그래서 연휴 기간에는 종종 시간을 두고 나누기보다는 그 순간에 바로 경험할 수 있는 선물을 많이 주곤 합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 728.4,
+   "en": "So we can think about giving people gifts to go and see a show or to go to a restaurant sometime off in the future. They could do this in the spring or in the summer.",
+   "ko": "따라서 사람들에게 공연을 보러 가거나 미래의 어느 시점에 레스토랑에 갈 수 있는 선물을 주는 것을 생각해 볼 수 있습니다. 봄이나 여름에 할 수 있는 것들 말이죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 737.8,
+   "en": "And that way they're sort of spreading out that whatever the holiday cheer is and into other points, they get to enjoy anticipating the event and then they experience it, segregated from all of these other things and we'll get a bigger boost out of it I think as a result.",
+   "ko": "그렇게 하면 연휴의 즐거움을 다른 시점까지 연장할 수 있고, 이벤트를 기다리는 즐거움을 누린 뒤 다른 일들과 분리해 경험하게 되어 결과적으로 더 큰 효과를 얻게 될 것이라고 생각합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 753.2,
+   "en": "I've done this with my dad who's like, he's really into experiences and he's really into food experiences. If you met my dad, you would understand why.",
+   "ko": "저는 경험과 미식 경험을 정말 좋아하는 저희 아빠와 이런 걸 해본 적이 있어요. 저희 아빠를 만나보신다면 왜 그런지 이해하실 겁니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 759.9,
+   "en": "But I'll often give him like, you know, like a chocolate tasting experience, but it's one of these things that happens on a particular day and that day feels really far away on Christmas, right?",
+   "ko": "저는 종종 초콜릿 시식 경험 같은 걸 선물하곤 하는데, 그건 특정 날짜에 진행되는 일이라 크리스마스 당시에는 그날이 아주 멀게 느껴지죠, 그렇죠?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 768.9,
+   "en": "Sometimes I feel bad of like, yeah, in March, you're really going to enjoy this chocolate tasting. But then when March comes around, he calls me back and he's like, the chocolate was awesome.",
+   "ko": "가끔은 '그래요, 3월에 이 초콜릿 시식을 정말 즐기게 될 거예요'라고 말하는 게 미안할 때도 있어요. 하지만 3월이 되면 아빠가 전화를 해서 초콜릿이 정말 최고였다고 말씀하시죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 777.7,
+   "en": "And he often wears a goofy Santa hat, like I'm wearing when he goes because it was a Christmas present. Then the holiday cheer extends well in time. Yeah.",
+   "ko": "그리고 아빠는 크리스마스 선물이었다는 의미로 갈 때 제가 쓴 것 같은 익살스러운 산타 모자를 쓰기도 하세요. 그러면 연휴의 즐거움이 시간적으로 훨씬 길어지죠. 네.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 786.2,
+   "en": "And then he gets to be at a nine on his 10-point scale two days instead of at a nine from two events on a single day.",
+   "ko": "그러면 하루에 두 가지 일로 9점을 받는 대신, 이틀 동안 각각 9점의 행복을 느끼게 되는 거죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 793.2,
+   "en": "Yeah. I mean, anticipation is in general a way to extend happiness and well-being, but gosh, I think many of us really need things to look forward to, right?",
+   "ko": "네. 기대감은 일반적으로 행복과 웰빙을 연장하는 방법이지만, 제 생각에 우리 중 많은 이들에게는 정말로 기대할 만한 무언가가 필요합니다, 그렇죠?",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 802.0,
+   "en": "So I think that having, giving people something to look forward to, I think maybe even not just bring happiness, but also a sense of hope and optimism.",
+   "ko": "그래서 사람들에게 기대할 만한 무언가를 주는 것은 단순히 행복을 가져다줄 뿐만 아니라 희망과 낙관주의도 심어줄 수 있다고 생각합니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 810.6,
+   "en": "Hope and optimism. That would certainly be a great holiday message to end on.",
+   "ko": "희망과 낙관주의. 그것은 확실히 마무리하기에 아주 좋은 연휴 메시지가 될 것입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 815.2,
+   "en": "But we're only getting started with the Happiness Lab Expert Guide to the holidays. After the break, we'll discuss an experiment that reveals the awful toll that buying the wrong gift can have on your relationships.",
+   "ko": "하지만 '행복 연구소 전문가 연말 가이드'는 이제 시작일 뿐입니다. 휴식 후에는 잘못된 선물을 사는 것이 관계에 얼마나 끔찍한 영향을 미칠 수 있는지 보여주는 실험에 대해 논의해 보겠습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 825.5,
+   "en": "And will bring you some shocking news about the cookie monster. Shock and awe. My mind is reeling from this new information.",
+   "ko": "그리고 쿠키 몬스터에 대한 충격적인 소식도 전해드릴게요. 충격과 공포죠. 이 새로운 정보 때문에 머릿속이 어지럽네요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 833.3,
+   "en": "The Happiness Lab Expert Guide to Holidays will be right back.",
+   "ko": "행복 연구소 전문가 연말 가이드가 곧 돌아옵니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 846.5,
+   "en": "So Laurie, can I go back to one of the things we discussed at the very beginning?",
+   "ko": "로리, 우리가 처음에 논의했던 내용 중 하나로 돌아가 봐도 될까요?",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 850.7,
+   "en": "Even though we covered a whole range of topics during our virtual party, Nick, Liz, and Jamil wanted to return to that central tradition, presents.",
+   "ko": "가상 파티 동안 다양한 주제를 다뤘음에도 불구하고, 닉, 리즈, 자밀은 그 중심 전통인 '선물'로 돌아가고 싶어 했습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 858.4,
+   "en": "And I'm glad they did, because I know firsthand that it's a topic that can cause a lot of unhappiness at this time of year.",
+   "ko": "전 그들이 그렇게 해서 기쁩니다. 이 시기에 선물이 얼마나 많은 불행을 초래할 수 있는지 저도 직접 겪어봐서 잘 알거든요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 864.9,
+   "en": "In fact, you're about to hear the awful consequences of a gift gone badly, and also some great advice on how to make the whole present process a source of real joy.",
+   "ko": "사실, 여러분은 선물이 잘못되었을 때의 끔찍한 결과와 함께, 선물하는 전 과정을 진정한 즐거움의 원천으로 만드는 방법에 대한 훌륭한 조언을 듣게 될 것입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 874.2,
+   "en": "So one of the pleasures that people derive out of giving thoughtful gifts is because they have personally spent time thinking about the other to give this gift.",
+   "ko": "사람들이 정성 어린 선물을 주는 데서 얻는 즐거움 중 하나는, 이 선물을 주기 위해 상대방에 대해 개인적으로 생각하며 시간을 보냈기 때문입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 884.0,
+   "en": "When I give my wife a Christmas gift, I experience that positively because of the time that I invested in thinking about her. Whether she likes it or not is going to be independent of the amount of thought I put into it.",
+   "ko": "제가 아내에게 크리스마스 선물을 줄 때, 아내를 생각하며 투자한 시간 때문에 긍정적인 경험을 하게 됩니다. 아내가 그것을 좋아하든 아니든 그것은 제가 쏟은 정성의 양과는 별개의 문제입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 898.2,
+   "en": "But that's one thing I think we might be able to do in creating this holiday season. It's going to give us a lot of time to think about, well, what would make my dad really happy?",
+   "ko": "하지만 그것이 이번 연휴 시즌을 보내며 우리가 할 수 있는 한 가지라고 생각합니다. '우리 아빠를 정말 행복하게 할 게 뭘까?'라고 고민할 시간을 많이 줄 테니까요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 907.8,
+   "en": "It's to Nick's point, can I shout out the card? I think that we undervalue the card that's on top of the gift.",
+   "ko": "닉의 말에 덧붙여서, 카드의 중요성을 외치고 싶네요. 저는 우리가 선물 위에 얹는 카드의 가치를 과소평가하고 있다고 생각합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 916.0,
+   "en": "That's oftentimes the best part of it because A, in writing it, you get to think about and appreciate the person that you're giving it to.",
+   "ko": "그것이 종종 선물의 가장 좋은 부분인데, 그 이유는 첫째, 카드를 쓰면서 당신이 선물을 주는 사람에 대해 생각하고 감사하게 되기 때문입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 923.2,
+   "en": "And B, even if the gift that's underneath it isn't perfectly calibrated with their preferences, that might be the most rewarding thing is to see what you think of them, what you appreciate about them, especially in these hard times.",
+   "ko": "둘째, 비록 그 아래에 있는 선물이 상대방의 취향에 완벽하게 맞지 않더라도, 특히 이 힘든 시기에 당신이 그들을 어떻게 생각하는지, 어떤 점을 감사하는지 보여주는 것이 가장 보람찬 일일 수 있기 때문입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 934.5,
+   "en": "Sometimes, you know, one really crappy thing about online gifts is that they have character limits to the notes that you can attach to them. And they're draconian. It's like 100 characters.",
+   "ko": "가끔 온라인 선물의 정말 안 좋은 점 중 하나는 첨부할 수 있는 쪽지에 글자 수 제한이 있다는 거예요. 아주 가혹하죠. 100자 정도밖에 안 돼요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 944.6,
+   "en": "You can barely say hello in that much space. So, you know, maybe we should consider whatever we send to people, whatever we give, whatever we do, bringing back the card and turning it into a letter.",
+   "ko": "그 정도 공간으로는 인사하기도 벅차요. 그러니 우리가 무엇을 보내든, 무엇을 주든, 무엇을 하든 카드를 다시 가져와 편지로 바꾸는 것을 고려해야 할지도 모릅니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 956.0,
+   "en": "You know, that's something that we can do with our time, something that we can use to focus on the people that we love, even if they're far away, and something that can remind them, how we feel about them.",
+   "ko": "그것은 우리가 시간을 내어 할 수 있는 일이며, 멀리 떨어져 있더라도 사랑하는 사람들에게 집중하고 우리가 그들을 어떻게 생각하는지 상기시켜 줄 수 있는 일입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 964.7,
+   "en": "Other people appreciate your thoughts when you reveal those thoughts to other people.",
+   "ko": "다른 사람들은 당신의 생각을 그들에게 드러낼 때 그 정성을 고마워합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 970.0,
+   "en": "One of the things that we're going to try this holiday season, which I'm kind of excited about, there's a bunch of interesting work about how we don't adapt quite as quickly to pro-social experiences as we do to pro-self, selfish kind of experiences.",
+   "ko": "이번 연휴에 저희가 시도해 보려는 것 중 하나인데 꽤 기대가 됩니다. 우리가 이기적인 경험보다는 친사회적인 경험에 훨씬 덜 빨리 적응한다는 흥미로운 연구들이 많이 있거든요.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 985.6,
+   "en": "So when you give to other people, you feel good. And when you do that over and over again, We find the same thing with compliments.",
+   "ko": "다른 사람에게 줄 때 기분이 좋아지고, 그것을 반복할 때도 그렇습니다. 칭찬에 대해서도 같은 결과를 발견했습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 993.9,
+   "en": "We ran an experiment over the summer where we had couples create sort of a compliment calendar for the person they were with just for the next week. They wrote down one compliment for each day the following week so they gave them five compliments.",
+   "ko": "지난여름에 커플들이 상대방을 위해 다음 한 주 동안의 칭찬 달력을 만드는 실험을 했습니다. 다음 주 평일 동안 매일 하나씩, 총 다섯 개의 칭찬을 적게 했죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1007.7,
+   "en": "And each day we gave the recipient one of those compliments we asked observers to separate people to read these compliments and predict how happy the recipient would feel each day.",
+   "ko": "그리고 매일 받는 사람에게 그중 하나의 칭찬을 전달했고, 별도의 관찰자들에게 이 칭찬들을 읽고 받는 사람이 매일 얼마나 행복해할지 예측하게 했습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1017.6,
+   "en": "And they thought the recipient would feel pretty great that first day. That's really nice. And then the second day, a little less, a third day, a little less, a fifth day, come on, let's knock this off. This is too much.",
+   "ko": "관찰자들은 첫날에는 받는 사람의 기분이 아주 좋을 것이라고 생각했습니다. '정말 좋네' 하고요. 그런데 둘째 날은 조금 덜하고, 셋째 날은 더 덜하고, 다섯째 날에는 '이제 그만하자, 너무 과해'라고 느낄 거라 예상했죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1029.8,
+   "en": "You know, we have these theories about adaptation, but when we looked at the recipients, they were just at 11, like they were not at the top of the scale, but every day, every compliment was new and positive and pleasant.",
+   "ko": "적응에 대한 이런 이론들이 있지만, 실제로 받는 사람들을 보니 그들은 매일 한계치를 넘는 행복을 느꼈습니다. 매일 매번의 칭찬이 새롭고 긍정적이며 즐거웠던 것이죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1043.2,
+   "en": "And because it's separated by a day, like they're fully able to adapt to the compliment from yesterday and then experience this one anew.",
+   "ko": "하루라는 간격이 있기 때문에 어제의 칭찬에 충분히 적응한 뒤 오늘 것을 새로이 경험할 수 있었던 것입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1051.3,
+   "en": "So every year since going back to when I was a kid we would have these advent calendars that raised in the Christian tradition and our advent calendars had candy in them.",
+   "ko": "제가 어렸을 때부터 매년 기독교 전통에 따라 강림절 달력을 가졌는데, 저희 달력 안에는 사탕이 들어있었습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1060.7,
+   "en": "So every day you know there's a and I don't have anything against candy for sure but we're gonna do a different thing this year in my family which is we're gonna do a compliment calendar.",
+   "ko": "매일 하나씩 꺼내 먹는 식이었죠. 물론 사탕을 싫어하는 건 아니지만, 올해 저희 가족은 '칭찬 달력'이라는 색다른 시도를 해보려고 합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1069.8,
+   "en": "We'll probably do candy too and we're gonna to except for my four-year-old, we're going to write a series of compliments to each of the other things we're grateful about, things we like about this person.",
+   "ko": "아마 사탕도 넣겠지만, 네 살짜리 아이를 제외한 우리 가족 모두가 서로에게 고마운 점, 그 사람의 좋은 점들을 칭찬으로 적어 넣을 거예요.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1081.2,
+   "en": "And then we're going to take those and we're going to roll them up into a ring and staple them together. And then we'll just create a chain. You'll just open one up every day.",
+   "ko": "그러고 나서 그것들을 돌돌 말아 고리로 만들어 스테이플러로 찍고 사슬처럼 연결할 겁니다. 그러면 매일 하나씩 뜯어서 열어보는 거죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1090.1,
+   "en": "We'll get something nice that a family member thought about us that they might not have said otherwise. I think that could be fun.",
+   "ko": "평소라면 말하지 않았을, 가족들이 우리에 대해 생각하는 좋은 말들을 듣게 될 거예요. 아주 재밌을 것 같습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1096.9,
+   "en": "I think that's a great strategy for highly functional families. I would worry that in more dysfunctional families, the compliments might be worrisome.",
+   "ko": "화목한 가족에게는 아주 좋은 전략인 것 같아요. 하지만 조금 문제가 있는 가족들의 경우에는 그런 칭찬이 오히려 걱정스러울 수도 있을 것 같네요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1105.9,
+   "en": "So here's an exercise I experienced once it's a version of that that is like more robust to problematic compliments, which is you walk around a room, you could do this in a park or something.",
+   "ko": "그래서 제가 예전에 경험했던 칭찬의 부작용을 줄일 수 있는 다른 버전의 연습이 있습니다. 방 안을 돌아다니거나 공원 같은 곳에서 할 수 있는 것인데요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1117.9,
+   "en": "And every time you look at someone, you think something nice about them, you send them a compliment, but you don't say it out loud.",
+   "ko": "누군가를 볼 때마다 그에 대해 좋은 점을 생각하고 마음속으로 칭찬을 보내는 겁니다. 하지만 소리 내어 말하지는 않죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1124.2,
+   "en": "So again, if you have a more extended family with some more fraught dynamics, I think that could be an interesting variation.",
+   "ko": "관계가 껄끄러운 대가족이라면 이런 변형된 방식이 흥미로울 것 같습니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1129.6,
+   "en": "Just to remove the actual content, well, I know the content is part of it, but just knowing that someone else is thinking something nice about you also feels surprisingly good.",
+   "ko": "실제 내용을 전달하지 않더라도—물론 내용도 중요하지만—누군가 나에 대해 좋은 생각을 하고 있다는 사실을 아는 것만으로도 놀라울 정도로 기분이 좋습니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1138.3,
+   "en": "You can also have like a someone edit, you know, like my spouse could go in and edit and take out the compliments that I don't want to see from my family members, right? So you just have a slightly shorter chain than usual.",
+   "ko": "누군가에게 편집을 맡길 수도 있겠네요. 예를 들어 제 배우자가 가족들이 쓴 내용 중 제가 보고 싶지 않은 내용을 미리 걸러내는 거죠. 그럼 사슬이 평소보다 조금 짧아지겠네요.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1149.5,
+   "en": "I love Nick's. Any other things that you all do in your own family or planning to do differently this year?",
+   "ko": "닉의 아이디어가 정말 좋네요. 여러분의 가족이 실천하고 있거나 올해 다르게 계획하고 있는 다른 것들이 있나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1153.8,
+   "en": "Liz, you had one that I think I read some holiday article that you were quoted in about hiring somebody else to wrap gifts or something like that.",
+   "ko": "리즈, 선물 포장하는 사람을 따로 고용한다는 내용으로 어떤 연말 기사에 인용된 걸 본 적이 있는 것 같은데요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1160.6,
+   "en": "Any other time-saving tips that you use to pay people to do yucky stuff, especially during the holidays?",
+   "ko": "특히 연휴 기간에 하기 싫은 일을 돈 주고 시키는 다른 시간 절약 팁이 더 있나요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1168.2,
+   "en": "I definitely think that that can be a great gift because we know in some of our research, we've seen that even though people really benefit in terms of their happiness from time-saving purchases, many people feel a lot of guilt about doing so.",
+   "ko": "그것이 아주 훌륭한 선물이 될 수 있다고 확신합니다. 저희 연구에 따르면 시간을 절약해 주는 구매가 행복에 큰 도움이 됨에도 불구하고 많은 사람이 그렇게 하는 것에 죄책감을 느끼기 때문입니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1181.4,
+   "en": "Even if I have enough money that I could afford some kind of time saving service. For some reason, it just induces a lot of guilt to pay somebody else to do something that I'm capable of doing for myself.",
+   "ko": "시간을 아껴주는 서비스를 이용할 경제적 여유가 있더라도, 스스로 할 수 있는 일을 남에게 시키는 데에는 왠지 모를 큰 죄책감이 따릅니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1192.0,
+   "en": "And this is why I think gifts come in handy, right? When you receive something as a gift, you don't feel guilty about spending the money on that thing, right?",
+   "ko": "그래서 선물이 유용하다고 생각합니다, 그렇죠? 선물을 받을 때는 그 일을 위해 돈을 쓰는 것에 대해 죄책감을 느끼지 않으니까요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1198.2,
+   "en": "So I think this is like a particularly good gift to give because it removes that guilt that otherwise might kind of get in the way of people either experiencing joy from that time saving service or even just being willing to purchase it in the first place.",
+   "ko": "그래서 이것은 아주 좋은 선물이라고 생각합니다. 시간 절약 서비스를 통해 기쁨을 얻거나 애초에 그것을 구매하는 것을 방해하는 죄책감을 없애주기 때문입니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1211.2,
+   "en": "One other thing I would say is there's this classic economics paper you guys probably know called the deadweight loss of Christmas about how like we lose so much economic value on buying gifts because givers spend so much more money on the gifts than like recipients would value these gifts that.",
+   "ko": "또 한 가지 말씀드리자면, 여러분도 아실 만한 '크리스마스의 자중 손실'이라는 고전적인 경제학 논문이 있습니다. 주는 사람이 받는 사람이 생각하는 가치보다 훨씬 많은 돈을 선물에 쓰기 때문에 막대한 경제적 가치 손실이 발생한다는 내용이죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1229.4,
+   "en": "And you know I think it's interesting because the way I think of it isn't so much just about you know how the giver experiences the gift or how the recipient experiences the gift but also about the impact on the relationship, so the sort of space between the two people, right?",
+   "ko": "전 이게 흥미로운 게, 선물에 대해 생각할 때 주는 사람이나 받는 사람이 느끼는 경험뿐만 아니라 관계에 미치는 영향, 즉 두 사람 사이의 공간에 대해서도 생각하기 때문입니다, 그렇죠?",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1244.4,
+   "en": "And you know, the most sort of like dramatic study I've ever done, or like the study that I almost wonder if it was unethical, was back in graduate school.",
+   "ko": "제가 했던 가장 극적인, 혹은 거의 비윤리적이지 않았나 싶을 정도의 연구는 대학원 시절에 있었습니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1253.3,
+   "en": "I ran a study where we had brought in romantic partners, and we had people pick out a gift for their romantic partner, each person picks out a gift for their partner, they're in separate rooms, unbeknownst to them, we of course mess with their choices.",
+   "ko": "연인들을 데려와서 서로를 위한 선물을 고르게 하는 연구를 했습니다. 각자 다른 방에서 선물을 골랐는데, 그들은 모르게 저희가 그 선택들을 조작했죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1268.2,
+   "en": "And we give each person like the second lowest ranked item as the gift from their partner. And like people freaked out, like I had to dive in between romantic partners to like debrief them before they could like get at each other.",
+   "ko": "그리고 각자에게 파트너로부터 받은 선물이라며 밑에서 두 번째로 순위가 낮은 품목을 주었습니다. 사람들은 질겁했고, 그들이 서로 싸우기 전에 제가 중간에 끼어들어 상황을 설명해야 했을 정도였죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1285.2,
+   "en": "And it was amazing. You know, we saw these pretty dramatic effects where people were actually, these were, you know, undergraduate couples who had been dating for a while.",
+   "ko": "정말 놀라웠습니다. 꽤 사귄 기간이 있는 학부생 커플들이었는데 아주 드라마틱한 효과가 나타났죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1292.2,
+   "en": "Now, after getting a bad gift, men, after the men got a bad gift from their girlfriends, they were less likely to report an interest in marrying this woman.",
+   "ko": "형편없는 선물을 받은 후, 특히 남자들은 여자친구로부터 그런 선물을 받았을 때 그 여성과 결혼하고 싶다는 의사가 줄어들었습니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1302.2,
+   "en": "So it suggests that gifts can have, or put differently, getting a good gift can be good for the relationship. And I think anthropologists have recognized this for a long time.",
+   "ko": "이는 선물이 관계에 영향을 미칠 수 있음을, 다시 말해 좋은 선물이 관계에 도움이 된다는 것을 시사합니다. 인류학자들도 오래전부터 이를 인식해 왔죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1314.7,
+   "en": "That gift giving is really important in building relationships. And so, aside from just thinking in this very individualistic way about the givers experience or about the recipients experience, I think it's important to think about the impact that the gift can have on the relationship.",
+   "ko": "선물 주기는 관계를 형성하는 데 정말 중요합니다. 그래서 주는 사람이나 받는 사람의 개인적인 경험뿐만 아니라, 선물이 관계에 미칠 영향에 대해 생각하는 것이 중요하다고 봅니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1327.1,
+   "en": "And in particular, my recommendation to people picking out gifts is always try to think about the what you have in common.",
+   "ko": "특히 선물을 고르는 분들께 드리는 제 추천은 항상 '공통점'이 무엇인지 생각해보라는 것입니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1333.5,
+   "en": "It's just so hard to pick out gifts for people that if you have, if there's something that you share in common with them picking something along those lines, I think can be helpful just because it makes you do a better job.",
+   "ko": "다른 사람을 위해 선물을 고르는 게 너무 어렵기에, 만약 공통적으로 공유하는 무언가가 있다면 그와 관련된 것을 고르는 것이 훨씬 더 좋은 선물을 할 수 있게 도와줍니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1343.1,
+   "en": "There's not as much of an egocentric gap basically because you're similar to the person and in that way. And it's really what we saw in our study is that, you know, a bad gift can call into question the perception that we are similar, right?",
+   "ko": "기본적으로 상대방과 내가 비슷하다면 자기중심적 편향의 격차가 줄어듭니다. 저희 연구에서 확인했듯, 나쁜 선물은 '우리가 닮았다'는 인식 자체를 의심하게 만들 수 있습니다, 그렇죠?",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1354.9,
+   "en": "So, you know, I think it's actually worth, you know, spending a little extra time thinking about what gift you're going to give people to choose carefully, not only because it might feel good to do so, but because I would argue gift giving really matters for our relationships, which of course are critically important for our happiness.",
+   "ko": "따라서 기분이 좋아지는 것뿐만 아니라, 우리의 행복에 결정적으로 중요한 '관계'를 위해 시간을 좀 더 들여 신중하게 선물을 고르는 것은 충분히 가치 있는 일입니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1371.1,
+   "en": "Can I suggest two follow-ups to that? It's just, it's very hard to know what's on the mind of another person. It's just shockingly hard. I mean, I'm just consistently stunned.",
+   "ko": "거기에 두 가지를 덧붙여도 될까요? 다른 사람의 마음속을 아는 것은 정말 어렵습니다. 충격적일 정도로 어렵죠. 전 매번 놀라곤 합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1381.2,
+   "en": "When you bring people together, even married couples, and you have them predict the other person's beliefs, they're just wildly overconfident. They just think they know their spouse's beliefs way better than they actually do.",
+   "ko": "사람들을 모아놓고, 심지어 부부들 사이에서도 상대방의 신념을 예측하게 하면 다들 지나치게 자신만만해합니다. 실제보다 배우자의 생각을 훨씬 더 잘 안다고 착각하는 거죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1391.0,
+   "en": "And so the only thing that we find allows you to understand what's on the mind of another person is to ask them, and then to listen.",
+   "ko": "그래서 우리가 발견한 타인의 마음을 이해할 수 있는 유일한 방법은 그들에게 직접 묻고, 그 대답을 듣는 것뿐입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1399.8,
+   "en": "That is totally unromantic. I understand, I get that. However, my wife is really happy when I just get her the things she would really like. And it turns out if I've asked her beforehand, really doesn't it doesn't matter. She still likes it. Yeah.",
+   "ko": "그건 전혀 낭만적이지 않다는 걸 압니다. 하지만 제 아내는 그냥 자신이 정말 좋아하는 걸 선물 받았을 때 아주 행복해합니다. 미리 물어봤어도 상관없어요. 여전히 좋아하거든요. 네.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1416.3,
+   "en": "Like at least I had the self awareness to ask her what she wants and then to go out and get that thing. So, so that's one strategy.",
+   "ko": "최소한 그녀가 무엇을 원하는지 물어보고 그것을 사러 가는 자기 인식은 갖추고 있었던 셈이니까요. 그게 한 가지 전략입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1423.5,
+   "en": "The other strategy is you can ask in subtler ways too. So hey Liz, if you've done anything I know what you think is fun. Then I can go out and get you that thing.",
+   "ko": "다른 전략은 좀 더 미묘하게 묻는 것입니다. '리즈, 당신이 했던 일들 중에 뭐가 재밌었나요?'라고 묻고 그 정보를 토대로 선물을 사는 거죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1435.5,
+   "en": "So we can be, to Jamil's point earlier about being more empathic, we can be better listeners around the holidays and start probing and doing more listening than guessing.",
+   "ko": "따라서 아까 자밀이 말한 더 공감하라는 점과 관련하여, 연휴 기간에 더 좋은 경청자가 되어 추측하기보다 더 많이 묻고 들어볼 수 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1446.3,
+   "en": "The other thing I would suggest is, again, this gets back to the start of our conversation. We were talking about being good givers, but I think it's also important to be a good recipient.",
+   "ko": "또 하나 제안하고 싶은 것은, 다시 우리 대화의 시작으로 돌아가서 우리가 좋은 기부자가 되는 것에 대해 이야기했지만, 좋은 수혜자가 되는 것도 중요하다고 생각합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1455.8,
+   "en": "I don't doubt Liz's recipients in her study one bit, getting the wrong gift can intuitively seem, you know, just horrifying. How could you possibly have done that?",
+   "ko": "리즈의 연구에 참여한 사람들처럼 잘못된 선물을 받는 것이 직관적으로 아주 끔찍하게 느껴질 수 있다는 점은 전혀 의심하지 않습니다. '어떻게 나한테 이럴 수 있어?' 같은 기분이죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1464.9,
+   "en": "I show when I give a talk often, I show a cartoon of Cookie Monster getting a gift from his wife and it's a box of crackers. And he's just horrified. I thought you knew me, right?",
+   "ko": "제가 강연할 때 자주 보여주는 게 있는데, 쿠키 몬스터가 아내에게 크래커 한 상자를 선물 받고 경악하는 만화입니다. '날 안다고 생각했는데!' 같은 거죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1476.1,
+   "en": "But that's where we can be good recipients as well, is to recognize this is a hard problem. And other people often try and when they get it wrong, like it's okay, it's a hard problem. we can practice forgiveness as recipients as well during the holidays.",
+   "ko": "하지만 거기서 우리가 좋은 받는 사람도 될 수 있습니다. 이것이 어려운 문제라는 걸 인정하는 거죠. 다른 사람들도 노력하지만 틀릴 수도 있습니다. 괜찮아요, 어려운 일이니까요. 연휴 동안 받는 사람으로서 용서를 실천할 수도 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1491.8,
+   "en": "Oh, I'm like, in shock and awe that Cookie Monster has a spouse. My mind is reeling from this new information.",
+   "ko": "오, 쿠키 몬스터가 배우자가 있다는 사실에 충격과 경외를 금치 못하겠네요. 이 새로운 정보에 제 머릿속이 어질어질해요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1500.8,
+   "en": "I want to see this fellow character, but, you know, I mean, I think to your point, we can be better recipients in a couple of different ways.",
+   "ko": "그 캐릭터를 보고 싶네요. 하지만 당신의 말처럼 우리는 몇 가지 다른 방식으로 더 나은 받는 사람이 될 수 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1507.7,
+   "en": "You're totally right that perspective taking is so difficult. You know, we can put ourselves in someone else's shoes, shoes, but our feet are different than theirs.",
+   "ko": "역지사지가 너무 어렵다는 당신의 말은 전적으로 맞습니다. 타인의 입장이 되어볼 수는 있겠지만, 우리의 발은 그들의 발과 다르니까요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1516.0,
+   "en": "And so they might feel different in someone else's shoes and we might totally get them wrong even if we attempt to simulate what we'd feel like in their position.",
+   "ko": "그래서 남의 신발을 신었을 때 그들의 느낌은 다를 수 있고, 우리가 그들의 입장에서 느낄 법한 것을 시뮬레이션하려 해도 완전히 틀릴 수 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1524.0,
+   "en": "And so I think what you're describing, Nick, is perspective getting, right? So sort of doing the intel, doing the work to extract a perspective from somebody else.",
+   "ko": "그래서 닉, 당신이 설명하는 것은 '관점 취하기'가 아니라 '관점 획득'인 것 같네요, 그렇죠? 타인의 관점을 이끌어내기 위해 정보를 수집하고 노력하는 것 말이죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1532.2,
+   "en": "you know, I often think that we can also be good in the language of sort of empathy and empathic accuracy. There's an observer, the person guessing, and then there's the target, the person who's being guessed about.",
+   "ko": "공감과 공감의 정확성이라는 관점에서 보면, 추측하는 사람인 관찰자와 추측의 대상인 표적이 있습니다. 우리는 보통 관찰자로서 잘하려고 노력하죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1543.4,
+   "en": "And we work so hard to be better observers. How can I be better at understanding you? I think we don't think enough about how we can be better at being understood.",
+   "ko": "우리는 더 나은 관찰자가 되기 위해 무척 노력합니다. '어떻게 하면 상대를 더 잘 이해할까?' 하지만 우리가 어떻게 하면 더 잘 '이해받을지'에 대해서는 충분히 생각하지 않는 것 같아요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1552.9,
+   "en": "Can we clarify our perspective more? Can we verbalize it more? So maybe, you know, one favor that we can do to our loved ones is drop some real clear hints about stuff that we like or might like, right?",
+   "ko": "우리의 관점을 더 명확히 할 수 있을까요? 더 많이 말로 표현할 수 있을까요? 사랑하는 사람들을 위해 우리가 좋아하거나 좋아할 법한 것들에 대해 아주 명확한 힌트를 주는 호의를 베풀 수도 있겠죠, 그렇죠?",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1566.0,
+   "en": "I mean, because that way we unburden in them from having to seem like they don't know us by asking, but nonetheless, give them the intel that they need to make a good choice.",
+   "ko": "왜냐하면 그렇게 함으로써 그들이 물어봐서 우리를 모르는 것처럼 보이게 되는 부담을 덜어주면서도, 동시에 그들이 좋은 선택을 하는 데 필요한 정보를 줄 수 있기 때문입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1576.9,
+   "en": "And another way to be a good recipient is to actually just tell people how you feel about the gift, especially when that's positive.",
+   "ko": "좋은 수혜자가 되는 또 다른 방법은 선물에 대해 당신이 어떻게 느끼는지 실제로 말해주는 것입니다. 특히 그것이 긍정적일 때 말이죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1582.5,
+   "en": "I think you don't want to tell people how you feel about the gift when that's negative. But often in the holiday season, we can just be so into getting what we're going to get and getting everybody's presence that we don't do the pause to really express gratitude in like the strong way that we know would bump up well-being.",
+   "ko": "부정적일 때는 굳이 말하고 싶지 않겠지만, 연말연시에 우리는 선물을 받고 주는 데만 너무 열중한 나머지 웰빙을 높여줄 수 있는 강력한 방식으로 감사를 표현하기 위해 잠시 멈추는 일을 하지 않곤 합니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1598.1,
+   "en": "My colleague Tim Harford, who runs the Cautionary Tales podcast here at Pushkin, has this wonderful thing that he does with his kids where every time the kid opens a present, they have to stop and write a gratitude letter before they can open another present, but before they can like interact with and play with that first present.",
+   "ko": "푸시킨에서 'Cautionary Tales' 팟캐스트를 진행하는 제 동료 팀 하포드는 아이들과 아주 멋진 일을 합니다. 아이가 선물을 하나 열 때마다 다음 선물을 열기 전, 혹은 그 선물을 가지고 놀기 전에 멈춰서 감사 편지를 써야 하죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1612.9,
+   "en": "First of all, make sure that the thank you cards get done, but it also causes the kids to like reflect on what they like about that, you know, because now it's really silly. It's like, I want to play with this toy right now.",
+   "ko": "우선 감사 카드를 확실히 쓰게 하는 것도 있지만, 아이들이 선물의 어떤 점이 좋은지 되새기게 해줍니다. 지금 당장 장난감을 가지고 놀고 싶은 상황이니까요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1622.3,
+   "en": "And I love that sort of suggestion because it's kind of just making sure the gratitude doesn't get lost in the mix.",
+   "ko": "그런 제안이 정말 마음에 듭니다. 감사의 마음이 그 소란 속에 묻히지 않도록 해주니까요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1627.1,
+   "en": "Those kids are very well behaved. They're British. They're British. Okay. So, yeah. Trying to make my four year old do that... How can we get people to like dig in and savor the moment?",
+   "ko": "그 아이들은 아주 예의가 바르네요. 영국인이군요. 아, 영국인이었죠. 제 네 살배기 아이에게 그걸 시킨다고 하면... 사람들이 어떻게 하면 그 순간에 몰입하고 만끽하게 할 수 있을까요?",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1641.2,
+   "en": "Right. Again, normal holiday season, this is terrible, right? Because I'm running from thing to thing and I've got a million things on my mind, right? It's hard to be there when I'm like making gingerbread houses with the kids, right?",
+   "ko": "맞아요. 평범한 연말 시즌은 끔찍하죠, 그렇죠? 여기저기 뛰어다니느라 머릿속이 복잡하니까요. 아이들과 진저브레드 하우스를 만들면서도 온전히 그 자리에 있기가 어렵죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1652.1,
+   "en": "like how do we have folks dig in and actually pay attention?",
+   "ko": "어떻게 하면 사람들이 실제로 집중하고 몰입하게 할 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1654.9,
+   "en": "Well, I mean, mindfulness is one clear way to increase savoring of the moment, right? I mean, it sort of brings us out of these.",
+   "ko": "음, 마음챙김은 순간을 만끽하게 하는 한 가지 확실한 방법입니다, 그렇죠? 그것은 우리를 이런 상황에서 벗어나게 해 줍니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1662.9,
+   "en": "I think one thing with the holidays, at least for me, you know, my parents have split up and so I've got multiple extended families. I'm in the car all day bouncing from one town to another in a typical holiday.",
+   "ko": "연휴에는, 적어도 제 경우에는 부모님이 헤어지셔서 여러 대가족이 있어요. 보통 연휴에는 하루 종일 차를 타고 이 마을 저 마을로 옮겨 다닙니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1675.8,
+   "en": "And wherever I am, I'm just thinking about the next place that I'm going to be and the last place that I was, it sort of intensifies this sense of existing outside of the here and now where we're anticipating and remembering and not experiencing.",
+   "ko": "어디에 있든 다음 장소나 이전 장소만 생각하게 되어, 지금 이 순간을 경험하지 못하고 예상하거나 기억만 하며 현재의 밖에 존재하는 느낌이 강해집니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1690.1,
+   "en": "So I mean, I think that any time, and this might be sort of a mundane tip, but I mean, I think any time that you could just take a couple of deep breaths, look around you, pay attention to the details of what you're seeing, hearing, feeling, tasting, smelling, just to get yourself back into your senses might be one way to sort of turn down the the volume on how hectic everything feels.",
+   "ko": "그래서 좀 평범한 팁일 수도 있겠지만, 심호흡을 몇 번 하고 주변을 둘러보며 보고, 듣고, 느끼고, 맛보고, 냄새 맡는 감각에 집중해 보는 것이 모든 것이 바쁘게 느껴지는 소란을 줄이는 한 가지 방법이 될 수 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1711.4,
+   "en": "And the key is like you have to do that very explicitly, I think in the modern age, right? You know, we all want a multitask, but the act of mono-tasking sometimes takes some work, you know, like literally like, move your phone out of the room when you're doing the gingerbread house with the kids.",
+   "ko": "중요한 건 현대 사회에서는 아주 명시적으로 그렇게 해야 한다는 점입니다. 우리 모두 멀티태스킹을 원하지만, 한 번에 한 가지 일만 하는 건 노력이 필요하죠. 아이들과 진저브레드 하우스를 만들 때 말 그대로 휴대폰을 치워두는 것처럼요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1724.3,
+   "en": "So you're not tempted to check your email and things like that. It sounds so silly, but it can completely change the experience that you're having.",
+   "ko": "그래야 이메일을 확인하고 싶은 유혹에 빠지지 않겠죠. 유치하게 들릴 수도 있지만, 그것이 당신의 경험을 완전히 바꿀 수 있습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1730.9,
+   "en": "Oh, and don't worry about taking so many pictures. Man, people take just infinite pictures. My wife's, you know, not to throw under the bus here, but my wife's camera roll is like just a, it's like a trash heap. I mean, it's just 90 pictures of every moment.",
+   "ko": "오, 그리고 사진을 너무 많이 찍으려고 걱정하지 마세요. 사람들은 정말 끝도 없이 사진을 찍죠. 제 아내도 그렇고요—아내 흉을 보려는 건 아니지만—아내의 카메라 롤은 거의 쓰레기 더미 같아요. 모든 순간마다 90장씩 찍혀 있거든요.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1746.8,
+   "en": "It's like, I'm not ever gonna look through that. And in fact, you know, with Diana Tamir, we had people take a tour of the church that's in the middle of Stanford and it was a self-paced tour.",
+   "ko": "그걸 다 들여다보지는 않게 되죠. 사실 다이애나 타미르와 함께 스탠퍼드 중심부에 있는 교회를 견학하게 하는 실험을 했습니다. 각자 알아서 둘러보는 견학이었죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1757.3,
+   "en": "And in some cases, we had students just leave their phone with us and sort of be tech free while they did the tour. And in other cases, we had them take pictures.",
+   "ko": "어떤 경우에는 학생들에게 휴대폰을 맡기고 전자기기 없이 견학하게 했고, 다른 경우에는 사진을 찍게 했습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1765.9,
+   "en": "And in a third case, we forced them to log into their social media accounts, take pictures, and then post those pictures to their accounts.",
+   "ko": "세 번째 경우에는 소셜 미디어 계정에 로그인해서 사진을 찍고 바로 포스팅하게 강요했죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1774.2,
+   "en": "And we found that people reliably remembered the event less if they documented it, especially if they documented it in order to share it later.",
+   "ko": "실험 결과, 사람들은 이벤트를 기록할 때, 특히 나중에 공유하기 위해 기록할 때 그 이벤트를 훨씬 덜 기억한다는 것을 발견했습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1782.7,
+   "en": "And it feels like that's just another super reliable way to take ourselves out of the moment is to try to turn this moment into a future memory by documenting it in some way.",
+   "ko": "순간을 기록하여 미래의 기억으로 만들려 하는 것이 우리를 그 순간에서 벗어나게 하는 아주 확실한 또 다른 방법인 셈이군요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1793.7,
+   "en": "And I think that's a huge one, right? It's not just our technology that's distracting us. Sometimes we are actively and explicitly using our technology for things that are going to make our memories and our experiences worse.",
+   "ko": "정말 중요한 지적입니다. 단순히 기술이 우리를 방해하는 것이 아니라, 때때로 우리는 기억과 경험을 더 나쁘게 만드는 일에 기술을 능동적이고 명시적으로 사용하고 있는 것이죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1804.9,
+   "en": "Yeah, all of these things make them worse, in part because they divide our attention. So happy experiences, positive experiences, need to be things that we are focused on and attentive to.",
+   "ko": "네, 이 모든 것들이 주의를 분산시키기 때문에 경험을 악화시킵니다. 행복하고 긍정적인 경험은 우리가 집중하고 주의를 기울여야 하는 것들입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1815.4,
+   "en": "That's what it means to be mindful, as Jamil was saying, and divided attention, pursuing multiple goals at once just sucks, just unpleasant.",
+   "ko": "자밀이 말했듯이 그것이 마음챙김이며, 주의가 분산되어 여러 목표를 동시에 추구하는 것은 그저 기분 나쁘고 별로인 일입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1825.1,
+   "en": "So behavioral scientists, how to fix this, right? Because I'm pretty sure everyone who's listening is like, my attention is divided naturally, right? Like how do we get it back?",
+   "ko": "행동 과학자 여러분, 이걸 어떻게 해결할까요? 듣고 계신 모든 분이 '내 주의는 자연스럽게 분산돼'라고 생각하실 텐데, 어떻게 다시 집중력을 되찾을 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1832.2,
+   "en": "So I have one idea, which is give it as a gift to somebody, right? If your spouse is always slightly annoyed by the fact that you are like checking the latest news, give them three days where you put your phone away.",
+   "ko": "한 가지 아이디어가 있는데, 그것을 누군가에게 '선물'로 주는 겁니다. 만약 배우자가 당신이 계속 뉴스를 확인하는 것에 짜증이 나 있다면, 사흘 동안 휴대폰을 치워두는 것을 선물로 주라고 하는 거죠.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1844.1,
+   "en": "And then you have to, like it just, and I think it could also be really helpful in breaking the habit, right?",
+   "ko": "그러면 당신도 그렇게 해야만 하고, 나쁜 습관을 고치는 데에도 정말 도움이 될 것 같아요, 그렇죠?",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1848.2,
+   "en": "So I know I, although I try to be pretty good about not being on my phone all the time, election season really got me in the habit of just constantly checking it. And now I'm having trouble stopping that habit.",
+   "ko": "저도 휴대폰을 너무 많이 보지 않으려고 노력하지만, 선거 기간에 끊임없이 확인하는 습관이 들었어요. 이제는 그 습관을 멈추는 게 힘드네요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1858.9,
+   "en": "And so I almost need, you know, an external force, like having promised somebody as a gift that I'm not going to look at it for three days. I need something like that as like a phone cleanse to like break me out of this habit.",
+   "ko": "그래서 누군가에게 사흘 동안 안 보겠다고 선물로 약속하는 것과 같은 외부적인 강제력이 필요합니다. 이 습관에서 벗어나기 위해 '휴대폰 클렌즈' 같은 게 필요해요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 1869.2,
+   "en": "Oh, I love that idea Liz. But I mean, I think that in many cases we think of nudges, you know, things that will change our behavior for the better and they're often focused on us. So like put the salad closer than the chocolate cake for instance.",
+   "ko": "오, 그 아이디어 좋네요, 리즈. 하지만 많은 경우에 우리는 행동을 더 좋게 바꾸는 '넛지'를 생각할 때 우리 자신에게만 집중합니다. 예를 들어 초콜릿 케이크보다 샐러드를 더 가까이 두는 것 처럼요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1882.0,
+   "en": "But sometimes some of the most powerful nudges are things that actually are serviced to other people.",
+   "ko": "하지만 때로는 가장 강력한 넛지 중 일부는 실제로 다른 사람들에게 봉사하는 것들입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1887.2,
+   "en": "So I think there've been a couple of these studies where you can have an app where like every mile you run, donate some amount of money to charity, some very small amount of money to charity.",
+   "ko": "앱을 통해 1마일을 달릴 때마다 아주 적은 금액이라도 자선 단체에 기부하게 하는 연구들이 있었던 것 같아요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1896.3,
+   "en": "And that actually prompts people to do the thing that's healthier for them by leveraging their desire to help other people.",
+   "ko": "그것은 타인을 돕고자 하는 욕구를 활용해 사람들이 자신에게 더 건강한 일을 하도록 유도합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1903.6,
+   "en": "So I love the idea of then wrapping that into the holidays as well by saying, you know, everyone would benefit. You know, my spouse, my kids, and I would all benefit if I could just get off my phone so might as well give that as a gift.",
+   "ko": "그러니 연휴에도 이를 적용해서, 내가 휴대폰을 보지 않으면 배우자와 아이들, 그리고 나까지 모두에게 이득이니 그것을 선물로 주겠다는 아이디어가 정말 마음에 듭니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1916.3,
+   "en": "Hopefully not the only gift, but it's a terrific idea.",
+   "ko": "그게 유일한 선물은 아니길 바라지만, 정말 멋진 아이디어예요.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1919.4,
+   "en": "When we return from the break, Jamil, Nick, Liz and I will tackle the thorny topic of what to do when your festive holiday celebrations don't go quite to plan.",
+   "ko": "휴식 후에 자밀, 닉, 리즈와 함께 즐거워야 할 연휴 축제가 계획대로 되지 않을 때 어떻게 해야 할지라는 까다로운 주제를 다뤄보겠습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1927.4,
+   "en": "You guys can have your compassion. I just like to yell out Christmas is ruined. Christmas is ruined.",
+   "ko": "여러분은 자비를 베푸세요. 전 그냥 '크리스마스 망쳤어! 크리스마스 망쳤어!'라고 소리 지르는 게 좋아요.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 1936.2,
+   "en": "The Happiness Lab Expert Guide to the Holidays will be right back.",
+   "ko": "행복 연구소 전문가 연말 가이드가 곧 돌아옵니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 1945.8,
+   "en": "There are so many heated, contentious, and politicized topics right now that even dinner conversation with our families can feel like a minefield.",
+   "ko": "지금은 격렬하고 논쟁적이며 정치적인 주제가 너무 많아서 가족과의 저녁 식사 대화조차 지뢰밭처럼 느껴질 수 있습니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1954.3,
+   "en": "Luckily, Jamil is a leading expert on how we can all do better at navigating this during the holiday season.",
+   "ko": "다행히 자밀은 연휴 기간에 이를 어떻게 더 잘 헤쳐 나갈 수 있을지에 대한 최고의 전문가입니다.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 1960.3,
+   "en": "For many of us, our families are some of the only people that we're really close with who have very different experiences and very different backgrounds and beliefs that we do.",
+   "ko": "우리 중 많은 이들에게 가족은 우리와 매우 다른 경험과 배경, 신념을 가졌으면서도 정말 가까운 거의 유일한 사람들입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1970.0,
+   "en": "And bridging that is always difficult, but I mean, right now it just feels impossible.",
+   "ko": "그 간극을 메우는 건 언제나 어렵지만, 지금은 거의 불가능하게 느껴지죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1974.6,
+   "en": "And we've talked about this before, Lori, but I think we often underestimate the utility of empathy in those conversations.",
+   "ko": "로리, 전에도 이야기했지만 우리는 그런 대화에서 공감의 유용성을 과소평가하곤 합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1981.9,
+   "en": "We often try to write people off or think that there's no common ground. and when we actually try to connect and share stories and listen to people who are different from us, it's not just that we listen and feel happier.",
+   "ko": "우리는 종종 사람들을 무시하거나 공통분모가 없다고 생각합니다. 하지만 실제로 소통하려 노력하고, 이야기를 나누고, 우리와 다른 사람들의 말을 경청할 때, 단지 기분이 좋아지는 것 이상의 일이 일어납니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 1994.1,
+   "en": "We're actually, we end up often finding some common ground that we didn't realize was there, and maybe even being more persuasive.",
+   "ko": "우리는 종종 존재조차 몰랐던 공통분모를 발견하게 되고, 어쩌면 더 설득력 있는 사람이 될 수도 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2000.7,
+   "en": "In fact, my graduate student, Louisa Santos, has this amazing work that she's just conducted where she convinces some group of people that, you know, actually empathy is a great tool for relating to people who are different from you.",
+   "ko": "사실 제 대학원생인 루이자 산토스가 아주 놀라운 연구를 수행했습니다. 그녀는 한 그룹의 사람들에게 공감이 자신과 다른 사람들과 관계를 맺는 데 훌륭한 도구라고 확신시켰죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2013.0,
+   "en": "And it actually can be effective in helping you represent your own position really well. She then tells a separate group of people, you know, empathy is overrated in political conversations. It doesn't really work.",
+   "ko": "그것이 실제로 자신의 입장을 아주 잘 대변하는 데 효과적일 수 있다는 점을요. 그러고 나서 다른 그룹에게는 정치적 대화에서 공감은 과대평가되었고 별 도움이 안 된다고 말했습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2024.1,
+   "en": "And then she had those people who had read one of those essays write a note to somebody who they disagreed with about an issue.",
+   "ko": "그 후 두 종류의 에세이 중 하나를 읽은 사람들에게 자신과 의견이 다른 이슈에 대해 상대방에게 쪽지를 쓰게 했습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2030.7,
+   "en": "And then we found people who actually disagreed with them and had them read the notes.",
+   "ko": "그러고 나서 실제로 그들과 의견이 다른 사람들을 찾아 그 쪽지들을 읽게 했습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2034.5,
+   "en": "And we found that when people were convinced that empathy was useful, they wrote notes that were perceived as more empathic by someone they disagreed with.",
+   "ko": "결과적으로 공감이 유용하다고 믿게 된 사람들은 반대 의견을 가진 사람들에게 더 공감 어린 것으로 받아들여지는 쪽지를 썼습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2042.0,
+   "en": "But it wasn't just that. The person they disagreed with was more persuaded and came closer to the opinion of the original note writer.",
+   "ko": "그뿐만이 아니었습니다. 반대 의견을 가졌던 사람들이 더 많이 설득되어 원래 쪽지를 쓴 사람의 의견 쪽으로 더 가까이 다가왔습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2050.6,
+   "en": "So in essence, when we know that empathy is useful, we use it and it becomes useful. And I think that we underestimate how useful it will be and therefore don't try to make connections even though there might be some to be made.",
+   "ko": "본질적으로 우리가 공감이 유용하다는 걸 알 때 그것을 사용하게 되고, 그러면 실제로 유용해집니다. 우리는 공감이 얼마나 유용할지 과소평가해서 연결 고리가 있을 수 있음에도 시도조차 하지 않는 것 같습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2064.4,
+   "en": "One critical component of empathy is listening rather than presuming, you know what's on the mind of another person, Jamil noted that we often dread these kinds of conversations, but it's important to recognize where that dread is coming from.",
+   "ko": "공감의 핵심 요소는 상대방의 마음을 안다고 짐작하기보다 경청하는 것입니다. 자밀이 언급했듯 우리는 이런 대화를 두려워하지만, 그 두려움이 어디서 오는지 아는 것이 중요합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2078.1,
+   "en": "It's not coming from the actual conversation we've just had with someone. It's not coming from the actual connection experience. It's coming from our expectation of how this is going to go.",
+   "ko": "그것은 누군가와 방금 나눈 실제 대화나 실제 소통 경험에서 오는 것이 아닙니다. 상황이 어떻게 흘러갈지에 대한 우리의 '예상'에서 오는 것이죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2090.1,
+   "en": "We are playing out this interaction, imagining all of the stupid things that they're going to say and all the hateful ideas they're going to present to us.",
+   "ko": "우리는 상대방이 할 멍청한 말들과 우리에게 내뱉을 혐오스러운 생각들을 상상하며 머릿속으로 이 상호작용을 미리 그려봅니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2099.1,
+   "en": "And usually when you then end up talking to somebody like that and you ask them, hey, I got this thing that's kind of bugging me. Maybe we should talk about or we got this kind of difficult conversation that maybe we ought to have. You often find, well, I wasn't so bad after all.",
+   "ko": "하지만 보통 그런 사람과 실제로 대화를 나누며 '요즘 이런 고민이 있는데 이야기 좀 할까?' 하고 어려운 주제를 꺼내보면, 생각보다 나쁘지 않았다는 걸 알게 됩니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2113.9,
+   "en": "At least we find that in our research because the mind that you imagine in these difficult circumstances or with these difficult relationships often isn't quite as extremely bad as you imagine.",
+   "ko": "적어도 저희 연구에서는 그렇게 나타나는데, 어려운 상황이나 힘든 관계에서 당신이 상상하는 상대방의 마음은 실제로는 당신의 상상만큼 극단적으로 나쁘지는 않기 때문입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2125.4,
+   "en": "And you don't learn that if you are just talking, you have to be listening to what the other person has to say.",
+   "ko": "그리고 당신이 혼자 말만 해서는 그걸 배울 수 없습니다. 상대방이 하려는 말을 반드시 들어야만 하죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2131.5,
+   "en": "Yeah, in fact, Mina Cikara and others have found something that I like to call phantom polarization. I mean, it's true that people are far apart on issues.",
+   "ko": "네, 사실 미나 시카라 박사 등은 제가 '유령 양극화'라고 부르는 현상을 발견했습니다. 사람들이 이슈에 대해 큰 견해 차이를 보이는 것은 사실입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2141.1,
+   "en": "It's also true that there's a lot of animosity, but even worse than that is what we imagine other people to think about us.",
+   "ko": "적대감이 많다는 것도 사실이지만, 그보다 더 심각한 것은 다른 사람들이 우리를 어떻게 생각할지 상상하는 것입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2147.5,
+   "en": "So if you ask liberals, for instance, what do you think conservatives believe about you? How do you think they feel about you? They'll say, oh my God, they hate my guts entirely. They see nothing of value in me.",
+   "ko": "예를 들어 진보주의자들에게 '보수주의자들이 당신에 대해 어떻게 생각할 것 같나요?'라고 물으면, 그들은 '그들이 저를 완전히 증오하고 제게서 아무런 가치도 못 볼 거예요'라고 대답하겠죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2158.6,
+   "en": "And if you ask conservatives, you know, how do you feel about liberals? They don't love them, but it's, they by no means feel as much animosity as liberals believe that's, and that goes in the other direction as well.",
+   "ko": "반대로 보수주의자들에게 진보주의자에 대해 어떻게 느끼냐고 물으면, 좋아하지는 않더라도 진보주의자들이 믿는 만큼의 적대감을 느끼지는 않습니다. 이건 반대 방향도 마찬가지입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2169.9,
+   "en": "So to Nick's point, I mean, we're imagining this conversation, we're making assumptions both about this person's beliefs, but also about their beliefs about us.",
+   "ko": "닉의 말처럼, 우리는 이 대화를 상상하며 상대방의 신념뿐만 아니라 우리에 대한 그들의 생각까지도 지레짐작하고 있는 것입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2177.8,
+   "en": "And we might be wrong in both cases, but we'll never know and we'll never have a chance to find any common ground unless we ask them.",
+   "ko": "두 경우 모두 우리가 틀렸을 수 있지만, 직접 묻지 않는 한 결코 알 수 없고 공통분모를 찾을 기회도 없을 것입니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2185.5,
+   "en": "So the last question before we kind of wrap up is, you know, hopefully our listeners are putting into effect all these holiday tips, but what if it's an absolute disaster?",
+   "ko": "마무리하기 전 마지막 질문입니다. 청취자분들이 이 모든 연휴 팁을 잘 실천하시길 바라지만, 만약 상황이 완전히 엉망진창이 된다면 어떻게 할까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2194.0,
+   "en": "You know, worst holiday ever, right? How do you pick yourself up afterwards and recover?",
+   "ko": "사상 최악의 연휴가 되었을 때 말이죠. 그 후에 어떻게 기운을 차리고 회복할 수 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2198.3,
+   "en": "You know, I come back to self-compassion. It's okay to focus on the struggles that we're going through, acknowledge them and be mindful of them as well.",
+   "ko": "저는 자기 자비로 돌아가야 한다고 생각합니다. 우리가 겪고 있는 어려움에 집중하고, 그것을 인정하며 마음 깊이 살피는 것은 괜찮습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2207.2,
+   "en": "I mean, that's part of what self-compassion entails is not just escaping suffering but paying attention to it and especially acknowledging that it's a part of our common humanity.",
+   "ko": "자기 자비란 단순히 고통에서 도망치는 것이 아니라 고통에 주의를 기울이고, 특히 그것이 인간 공통의 경험임을 인정하는 것을 포함합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2217.0,
+   "en": "I think in some of the self-compassion exercises that I do, for instance, you imagine something that you're struggling with, something that's causing you pain, and then you imagine a soccer stadium full of other people who are suffering in the same way right alongside you.",
+   "ko": "제가 하는 자기 자비 훈련 중에는, 자신이 겪고 있는 고통스러운 일을 떠올린 뒤 축구 경기장을 가득 메운 수많은 사람이 자신과 똑같은 고통을 겪고 있다고 상상하는 것이 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2230.5,
+   "en": "There are enough people in the world that there's probably a soccer stadium worth of us suffering in any way at any given time, but I think remembering that That's just a common experience and focusing on it in that way can take a little bit of the edge off.",
+   "ko": "세상에는 어떤 식으로든 고통받는 사람들이 축구 경기장을 채울 만큼 항상 존재합니다. 그것이 보편적인 경험임을 기억하고 그런 방식으로 바라보는 것이 고통을 조금이나마 덜어줄 수 있다고 생각합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2244.8,
+   "en": "And so I think if you're not feeling well right now, some acceptance might be a good way to treat yourself well, even when you're not feeling good.",
+   "ko": "그러니 지금 기분이 좋지 않다면, 기분이 좋지 않은 상태 그대로를 받아들이는 것이 자신을 잘 대우하는 좋은 방법이 될 수 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2254.8,
+   "en": "Can I shift gears on that just a little bit? The self-compassion part I think is a good point, but compassion towards others is also very critical.",
+   "ko": "이야기를 조금 바꿔봐도 될까요? 자기 자비도 좋은 포인트지만, 타인에 대한 자비 역시 매우 중요합니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2263.0,
+   "en": "And if you've had a really bad experience that you have been involved with, it's possible that there's something that you've done that you could apologize for.",
+   "ko": "당신이 연루된 정말 나쁜 경험이 있었다면, 당신이 한 일 중에 사과할 만한 부분이 있을 수도 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2272.7,
+   "en": "Like, look, I shouldn't have reacted that way. We're all stressed. I should have spent more time at this. And you can recover a lot by saying, I'm sorry.",
+   "ko": "'내가 그렇게 반응하지 말았어야 했어. 우리 모두 스트레스를 받았나 봐. 내가 좀 더 신경 썼어야 했는데'처럼 말이죠. '미안해'라고 말함으로써 많은 것을 회복할 수 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2286.0,
+   "en": "And so if something has gone bad, it's not likely that you are going to be the only one who's responsible for it going bad, but taking some ownership of that and writing any wrongs you may have contributed to by calling somebody up and saying you're sorry for what happened and you hope this won't happen again and here's what we're going to try to do to make things better next time.",
+   "ko": "무언가 잘못되었을 때 당신 혼자만의 책임은 아니겠지만, 자신의 책임을 인정하고 전화를 걸어 사과하며 재발 방지를 약속하고 다음에는 더 잘해보자고 말함으로써 잘못된 부분을 바로잡을 수 있습니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2308.0,
+   "en": "I think that's how you recover. And that's not just a bad holiday. That's how you recover from anything you've screwed up at is you accept responsibility for what you did.",
+   "ko": "그것이 회복하는 방법이라고 생각합니다. 단지 망친 연휴뿐만 아니라 당신이 망쳐버린 모든 일에서 회복하는 방법은 자신의 행동에 책임을 지는 것입니다.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2316.9,
+   "en": "and you grab hold of your agency and you say, I'm sorry for screwing up.",
+   "ko": "그리고 주체성을 갖고 '망쳐서 미안해'라고 말하는 것이죠.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2321.0,
+   "en": "You guys can have your compassion. I just like to yell out, Christmas is ruined.",
+   "ko": "여러분은 자비를 실천하세요. 전 그냥 '크리스마스 망쳤어!'라고 소리 지르는 게 좋아요.",
+   "speaker": "Dr. Nick Eppley"
+  },
+  {
+   "start": 2327.4,
+   "en": "So you remember the Santos family? Because I feel like we might have some. Christmas is ruined.",
+   "ko": "우리 산토스 가족 기억하시죠? 우리 집에서도 누군가 '크리스마스 망쳤어!'라고 외칠 것 같은 기분이 드네요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2337.1,
+   "en": "Well, I think that gets to the last thing is, you know, any strategies for either complaining better or doing something that's kind of instead of complaining that might be good.",
+   "ko": "그럼 마지막으로, 불평을 더 잘하거나 불평하는 대신 할 수 있는 좋은 전략이 있을까요?",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2346.0,
+   "en": "Yeah, I mean, my wife is a therapist and she says that any loss, not just the loss of people, but the loss of experiences or things that you hoped for can be mourned.",
+   "ko": "제 아내는 치료사인데, 사람을 잃는 것뿐만 아니라 바랐던 경험이나 물건을 잃는 것 또한 애도할 수 있다고 말합니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2357.2,
+   "en": "And one interesting thing about mourning is that it's intense. You really focus on it and that makes it easier to move on.",
+   "ko": "애도의 흥미로운 점은 그것이 강렬하다는 것입니다. 거기에 온전히 집중하면 오히려 털고 나아가기가 더 쉬워지죠.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2365.1,
+   "en": "So yeah, complain intentionally, rather than have this ambient thing that's floating around you, really focus on what has been lost, and then hopefully that can help one cope.",
+   "ko": "그러니 불평을 막연하게 늘어놓기보다 무엇을 잃었는지에 의도적으로 집중해서 불평해 보세요. 그러면 대처하는 데 도움이 될 수도 있습니다.",
+   "speaker": "Dr. Jamil Zaki"
+  },
+  {
+   "start": 2381.9,
+   "en": "Well, yeah, and I think this is where New Year's comes in handy. So even if the holidays don't go great, right? It does give us this fresh start.",
+   "ko": "맞아요, 그래서 새해가 유용한 것 같아요. 연휴가 잘 풀리지 않더라도 우리에게는 이 '새로운 시작'이 있으니까요.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 2389.0,
+   "en": "So no matter how badly the holidays go, we get to have that fresh start.",
+   "ko": "연휴를 아무리 망쳤더라도, 우리는 새로운 시작을 맞이할 수 있습니다.",
+   "speaker": "Dr. Liz Dunn"
+  },
+  {
+   "start": 2392.4,
+   "en": "So even if we've gotten into this complaining mode, this bitter mode, this unhappy mode, okay then, have at it throughout Christmas and everything. But then when New Year's comes, use that opportunity for that fresh start.",
+   "ko": "우리가 이런 불평하는 모드, 비통한 모드, 불행한 모드에 빠졌더라도, 좋습니다, 크리스마스와 연휴 내내 마음껏 그러세요. 하지만 새해가 오면 그 기회를 새로운 시작을 위해 활용하세요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2405.1,
+   "en": "Thank you, behavioral scientists, for making my holidays maybe a little bit better this year. I'll text you on December 26th and I'll let you know how it went.",
+   "ko": "올해 제 연휴를 조금이라도 더 행복하게 만들어 주신 행동 과학자 여러분, 감사합니다. 12월 26일에 문자 보내서 어떻게 됐는지 알려드릴게요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2413.9,
+   "en": "It was great fun.",
+   "ko": "정말 즐거웠습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2415.1,
+   "en": "It was fantastic as always.",
+   "ko": "언제나 그렇듯 환상적이었어요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2416.5,
+   "en": "We got to do this every year or every major holiday. Maybe we will make this a new tradition.",
+   "ko": "매년 혹은 매 주요 명절마다 이렇게 해야겠어요. 아마 이것을 새로운 전통으로 만들 것 같네요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2423.2,
+   "en": "I really enjoyed hosting this virtual party, but I'll let you in on a secret. It didn't go as planned.",
+   "ko": "이 가상 파티를 여는 게 정말 즐거웠지만, 비밀 하나 말씀드릴게요. 계획대로 되지는 않았어요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2429.3,
+   "en": "The wine I sent my friends as a thank-you gift never turned up, and we had some technical hiccups that really ate into the time we'd hoped to use just for goofing around.",
+   "ko": "친구들에게 감사 선물로 보낸 와인은 오지 않았고, 그냥 농담하며 보내고 싶었던 시간을 갉아먹은 기술적인 문제들도 있었죠.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2438.3,
+   "en": "And yes, we talked over each other by mistake a lot.",
+   "ko": "그리고 네, 실수로 서로 말이 겹치는 일도 많았어요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2441.7,
+   "en": "Yeah, like...",
+   "ko": "네, 이를테면...",
+   "speaker": "Liz"
+  },
+  {
+   "start": 2442.2,
+   "en": "Gosh, I love that idea Liz. But on the whole, I'm really, really glad we made the effort.",
+   "ko": "와, 그 아이디어 좋네요, 리즈. 하지만 전반적으로 우리는 노력한 것에 대해 정말 기쁘게 생각해요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2448.9,
+   "en": "And I hope you learned something that will make your holidays a little happier. And here's to a fantastic new year.",
+   "ko": "여러분의 연휴를 조금 더 행복하게 만들어 줄 무언가를 배우셨기를 바랍니다. 멋진 새해를 맞이하시길요.",
+   "speaker": "Dr. Laurie Santos"
+  },
+  {
+   "start": 2460.9,
+   "en": "This is an iHeart podcast. Guaranteed human.",
+   "ko": "이것은 iHeart 팟캐스트입니다. 인간이 제작함을 보장합니다.",
+   "speaker": "Host",
+   "ad": true
+  }
+ ]
+}
