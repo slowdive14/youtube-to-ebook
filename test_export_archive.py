@@ -107,7 +107,7 @@ class TestGenerateIssueMarkdown:
     def test_empty_articles(self):
         _, content = generate_issue_markdown([], [], [])
         assert "---" in content
-        assert "YouTube Digest" in content
+        assert "Daily Digest" in content
 
     def test_summary_renders_as_h3_after_article_h1(self):
         """Summary must be an H3 inside the article body so the site's TOC

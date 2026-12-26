@@ -101,7 +101,7 @@ def raw_text(video, today):
         f"- 공개일: {published}",
         f"- 에피소드 페이지: {video.get('url', '')}",
         f"- 원문 출처: whisper · {video.get('audio_url', '')}",
-        f"- 분량: 약 {words:,}단어 (음성 인식, YouTube Digest가 생성)",
+        f"- 분량: 약 {words:,}단어 (음성 인식, Daily Digest가 생성)",
         "",
         "## 에피소드 소개 (RSS)",
         "",
@@ -128,7 +128,7 @@ def ref_text(en, ko, raw_name, issue_url, today):
         }),
         f"# {en['title']}",
         "",
-        "> YouTube Digest(테크 블로그)가 Gemini로 쓴 기사입니다. 꼭지 준비용 참고 자료이며, "
+        "> Daily Digest(테크 블로그)가 Gemini로 쓴 기사입니다. 꼭지 준비용 참고 자료이며, "
         f"사실 근거는 원문 `output/raw/{raw_name}`에서 확인하세요.",
         "",
     ]

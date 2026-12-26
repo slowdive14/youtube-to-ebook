@@ -1,3 +1,7 @@
+// The site's name, in the masthead, footer and every page title. The pipeline
+// writes the same name itself (export_archive.py, janhyang_refs.py).
+export const SITE_NAME = 'Daily Digest';
+
 // Site-level feature switches.
 // Flip a flag back to `true` to restore the feature — no code was removed.
 export const FEATURES = {

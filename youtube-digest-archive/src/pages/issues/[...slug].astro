@@ -2,7 +2,7 @@
 // src/pages/issues/[...slug].astro
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { FEATURES } from '../../config';
+import { SITE_NAME, FEATURES } from '../../config';
 
 export async function getStaticPaths() {
 	const issues = await getCollection('issues');
@@ -25,7 +25,7 @@ const formattedDate = dateObj.toLocaleDateString('ko-KR', {
 const episodeCount = issue.data.articles?.length ?? 0;
 ---
 
-<BaseLayout title={`${issue.data.subject} — YouTube Digest`} description={`${formattedDate} · ${(issue.data.articles ?? []).map((a) => a.title).join(' / ')}`}>
+<BaseLayout title={`${issue.data.subject} — ${SITE_NAME}`} description={`${formattedDate} · ${(issue.data.articles ?? []).map((a) => a.title).join(' / ')}`}>
 	<nav id="toc-sidebar" class="toc-sidebar" aria-label="목차">
 		<div class="toc-title"><a href="/">&larr; 전체 목록</a></div>
 		<ul id="toc-list"></ul>

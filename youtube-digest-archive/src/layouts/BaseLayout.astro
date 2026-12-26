@@ -1,6 +1,7 @@
 ---
 // src/layouts/BaseLayout.astro
 import '../styles/global.css';
+import { SITE_NAME } from '../config';
 
 interface Props {
 	title: string;
@@ -8,6 +9,8 @@ interface Props {
 }
 
 const { title, description = "팟캐스트와 유튜브 영상을 영어 기사로 옮겨 영어·한국어로 읽는 아카이브" } = Astro.props;
+// The last word of the name is set in the accent italic.
+const [, first, last] = SITE_NAME.match(/^(.*\s)?(\S+)$/)!;
 ---
 
 <!doctype html>
@@ -36,7 +39,7 @@ const { title, description = "팟캐스트와 유튜브 영상을 영어 기사�
 	<body>
 		<header class="site-header">
 			<div class="masthead">
-				<a href="/" class="masthead-mark">YouTube <em>Digest</em></a>
+				<a href="/" class="masthead-mark">{first}<em>{last}</em></a>
 				<a href="/words" class="masthead-link">단어장 <span id="words-count" class="masthead-count" hidden></span></a>
 			</div>
 		</header>
@@ -46,7 +49,7 @@ const { title, description = "팟캐스트와 유튜브 영상을 영어 기사�
 		</main>
 
 		<footer class="site-footer">
-			<p>&copy; {new Date().getFullYear()} YouTube Digest</p>
+			<p>&copy; {new Date().getFullYear()} {SITE_NAME}</p>
 		</footer>
 	</body>
 </html>

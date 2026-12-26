@@ -130,7 +130,7 @@ def generate_issue_markdown(en_articles, ko_articles, audio_urls, subject=None, 
             else:
                 subject = first_title
         else:
-            subject = f"YouTube Digest {date_str}"
+            subject = f"Daily Digest {date_str}"
 
     # Build articles metadata for frontmatter (with per-episode summary)
     articles_meta = []
@@ -169,7 +169,7 @@ def generate_issue_markdown(en_articles, ko_articles, audio_urls, subject=None, 
     # Frontmatter
     frontmatter = (
         f"---\n"
-        f'title: "YouTube Digest — {date_str}"\n'
+        f'title: "Daily Digest — {date_str}"\n'
         f"date: {date_str}\n"
         f'subject: "{_escape_yaml(subject)}"\n'
         f"{audio_lines}"

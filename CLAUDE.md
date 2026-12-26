@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-YouTube to Ebook transforms YouTube videos into magazine-style articles. It fetches videos from configured channels, extracts transcripts, generates bilingual articles (English + Korean) using Google Gemini AI, and delivers them via email with dynamic subject lines.
+YouTube to Ebook transforms YouTube videos and podcast episodes into magazine-style articles. The site is called **Daily Digest** (데일리 다이제스트; it was "YouTube Digest" until 2026-12-26, and issues up to then still say so in an unused `title:`). Its name lives in `youtube-digest-archive/src/config.ts` `SITE_NAME`; the repo, folder, scheduled task and Vercel URL keep their old names because Velora and 잔향 point at them. It fetches videos from configured channels, extracts transcripts, generates bilingual articles (English + Korean) using Google Gemini AI, and delivers them via email with dynamic subject lines.
 
 ## Commands
 
@@ -236,8 +236,8 @@ All Python files wrap stdout/stderr with UTF-8 encoding to handle Unicode charac
 - **Action**: Removed local file generation and the corresponding Dashboard tab to focus on a "Lean" workflow where content is generated and delivered immediately without leaving artifacts on the server.
 
 ### 8. Dynamic Email Engagement
-- **Improvement**: Static email subjects (e.g., "YouTube Digest - Date") are less engaging and hard to search.
-- **Solution**: Constructed dynamic subjects using the title of the first video and a total count (e.g., "[Title] 외 2건 | YouTube 다이제스트").
+- **Improvement**: Static email subjects (e.g., "Daily Digest - Date") are less engaging and hard to search.
+- **Solution**: Constructed dynamic subjects using the title of the first video and a total count (e.g., "[Title] 외 2건 | 데일리 다이제스트").
 
 ## Documentation Requirements
 ... (remains same)

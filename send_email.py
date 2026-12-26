@@ -58,10 +58,10 @@ def create_epub(articles, language='en'):
     # Set metadata
     book.set_identifier(f"youtube-digest-{datetime.now().strftime('%Y%m%d%H%M%S')}-{language}")
     if language == 'ko':
-        book.set_title(f"YouTube 다이제스트 - {today}")
+        book.set_title(f"데일리 다이제스트 - {today}")
         book.set_language("ko")
     else:
-        book.set_title(f"YouTube Digest - {today}")
+        book.set_title(f"Daily Digest - {today}")
         book.set_language("en")
     book.add_author("YouTube Newsletter Bot")
 
@@ -305,7 +305,7 @@ def create_newsletter_html(articles, language='en', audio_cids=None):
     </head>
     <body>
         <header class="header">
-            <h1>{"YouTube 다이제스트" if language == 'ko' else "YOUR YOUTUBE DIGEST"}</h1>
+            <h1>{"데일리 다이제스트" if language == 'ko' else "YOUR DAILY DIGEST"}</h1>
             <p>{today}</p>
         </header>
         <main>
@@ -407,14 +407,14 @@ def send_newsletter(articles, recipient_email=None, language='en', audio_paths=N
     count = len(articles)
     if language == 'ko':
         if count > 1:
-            subject = f"{first_title} 외 {count-1}건 | YouTube 다이제스트"
+            subject = f"{first_title} 외 {count-1}건 | 데일리 다이제스트"
         else:
-            subject = f"{first_title} | YouTube 다이제스트"
+            subject = f"{first_title} | 데일리 다이제스트"
     else:
         if count > 1:
-            subject = f"{first_title} & {count-1} more | YouTube Digest"
+            subject = f"{first_title} & {count-1} more | Daily Digest"
         else:
-            subject = f"{first_title} | YouTube Digest"
+            subject = f"{first_title} | Daily Digest"
             
     msg["Subject"] = subject
     msg["From"] = GMAIL_ADDRESS
@@ -431,9 +431,9 @@ def send_newsletter(articles, recipient_email=None, language='en', audio_paths=N
 
     # Create plain text version (simple fallback)
     if language == 'ko':
-        text_content = "YouTube 다이제스트\n\n"
+        text_content = "데일리 다이제스트\n\n"
     else:
-        text_content = "Your YouTube Newsletter\n\n"
+        text_content = "Your Daily Digest\n\n"
     for article in articles:
         text_content += f"--- {article['channel']} ---\n"
         text_content += f"{article['article']}\n"

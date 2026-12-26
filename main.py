@@ -297,9 +297,9 @@ def run(video_url=None):
 
                 # Intro text
                 if language == 'ko':
-                    current_text = f"유튜브 다이제스트 {datetime.now().strftime('%Y년 %m월 %d일')}.\n\n"
+                    current_text = f"데일리 다이제스트 {datetime.now().strftime('%Y년 %m월 %d일')}.\n\n"
                 else:
-                    current_text = f"YouTube Digest for {datetime.now().strftime('%B %d, %Y')}.\n\n"
+                    current_text = f"Daily Digest for {datetime.now().strftime('%B %d, %Y')}.\n\n"
 
                 part_num = 1
                 safe_date = datetime.now().strftime('%Y%m%d')

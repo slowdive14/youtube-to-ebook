@@ -2,7 +2,7 @@
 // src/pages/index.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { FEATURES, CATEGORIES, categoryLabel } from '../config';
+import { SITE_NAME, FEATURES, CATEGORIES, categoryLabel } from '../config';
 
 const rawIssues = await getCollection('issues');
 const issues = rawIssues.sort((a, b) => {
@@ -42,7 +42,7 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 }));
 ---
 
-<BaseLayout title="YouTube Digest — 아카이브">
+<BaseLayout title={`${SITE_NAME} — 아카이브`}>
 	<section class="archive-hero">
 		<h1>보는 대신,<br />읽는 <em>영어</em>.</h1>
 		<p>

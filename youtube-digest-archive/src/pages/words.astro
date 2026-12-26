@@ -2,9 +2,10 @@
 // src/pages/words.astro — the 단어장: everything translated from the popup.
 // Filled entirely in the browser (scripts/words.ts keeps it in localStorage).
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME } from '../config';
 ---
 
-<BaseLayout title="단어장 — YouTube Digest" description="기사에서 번역해 본 표현을 모아 둔 단어장">
+<BaseLayout title={`단어장 — ${SITE_NAME}`} description="기사에서 번역해 본 표현을 모아 둔 단어장">
 	<section class="words-head">
 		<h1>단어장</h1>
 		<p>기사에서 번역한 표현이 자동으로 쌓입니다. 이 브라우저에만 저장되니, 옮기거나 보관하려면 내보내기를 쓰세요.</p>

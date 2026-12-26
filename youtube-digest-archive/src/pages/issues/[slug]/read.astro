@@ -4,6 +4,7 @@
 // No navigation, no audio player, no dictionary popup - just pure article text.
 import { getCollection } from 'astro:content';
 import { marked } from 'marked';
+import { SITE_NAME } from '../../../config';
 
 export async function getStaticPaths() {
 	const issues = await getCollection('issues');
@@ -53,7 +54,7 @@ const formattedDate = dateObj.toLocaleDateString('en-US', {
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<meta name="description" content={issue.data.subject} />
-	<title>{issue.data.subject} - YouTube Digest</title>
+	<title>{issue.data.subject} - {SITE_NAME}</title>
 	<style>
 		@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
 
@@ -178,7 +179,7 @@ const formattedDate = dateObj.toLocaleDateString('en-US', {
 </head>
 <body>
 	<header>
-		<h1>YouTube Digest</h1>
+		<h1>{SITE_NAME}</h1>
 		<time datetime={issue.data.date.toISOString().split('T')[0]}>{formattedDate}</time>
 	</header>
 
