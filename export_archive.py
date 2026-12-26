@@ -108,12 +108,12 @@ def _upload_to_r2(local_path, key, content_type):
         return None
 
 
-def generate_issue_markdown(en_articles, ko_articles, audio_urls, subject=None, frame_map=None, speaking_prompt=None):
+def generate_issue_markdown(en_articles, ko_articles, audio_urls, subject=None, frame_map=None):
     """
     Generate a markdown file with YAML frontmatter for the archive site.
 
     Returns (filename, content) tuple.
-    Frontmatter: title, date, subject, audioUrls, articles array, speakingPrompt.
+    Frontmatter: title, date, subject, audioUrls, articles array.
     Body: English articles + divider + Korean articles.
     """
     now = datetime.now()
@@ -166,9 +166,6 @@ def generate_issue_markdown(en_articles, ko_articles, audio_urls, subject=None, 
 
     articles_yaml = "articles:\n" + "\n".join(articles_meta) if articles_meta else ""
 
-    # Build speaking prompt for frontmatter (daily one-sentence speaking task)
-    speaking_lines = _build_speaking_yaml(speaking_prompt)
-
     # Frontmatter
     frontmatter = (
         f"---\n"
@@ -177,7 +174,6 @@ def generate_issue_markdown(en_articles, ko_articles, audio_urls, subject=None, 
         f'subject: "{_escape_yaml(subject)}"\n'
         f"{audio_lines}"
         f"{articles_yaml}\n"
-        f"{speaking_lines}"
         f"---\n"
     )
 
@@ -411,85 +407,6 @@ def _escape_yaml(s):
     return s.replace('"', '\\"')
 
 
-def _build_speaking_yaml(speaking_prompt):
-    """Serialize the daily speaking-prompt dict into frontmatter YAML.
-
-    Returns "" when there's no usable prompt (the page is optional).
-    """
-    if not speaking_prompt:
-        return ""
-    sp = speaking_prompt
-    question = (sp.get("question_ko") or "").strip()
-    frame = (sp.get("frame") or "").strip()
-    model = (sp.get("model") or "").strip()
-    if not question or not frame or not model:
-        return ""
-
-    lines = [
-        "speakingPrompt:",
-        f'  topic: "{_escape_yaml(sp.get("topic", ""))}"',
-        f'  question_ko: "{_escape_yaml(question)}"',
-        f'  frame: "{_escape_yaml(frame)}"',
-        f'  model: "{_escape_yaml(model)}"',
-    ]
-    def _emit_phrases(key):
-        items = sp.get(key) or []
-        if not items:
-            return
-        lines.append(f"  {key}:")
-        for e in items:
-            en = _escape_yaml((e.get("en") or "").strip())
-            ko = _escape_yaml((e.get("ko") or "").strip())
-            lines.append(f'    - en: "{en}"')
-            lines.append(f'      ko: "{ko}"')
-
-    _emit_phrases("expressions")
-    _emit_phrases("shadow")
-
-    # Connected pattern lessons (shadow -> fill -> apply around one pattern)
-    patterns = sp.get("patterns") or []
-    if patterns:
-        lines.append("  patterns:")
-        for p in patterns:
-            lines.append(f'    - pattern: "{_escape_yaml((p.get("pattern") or "").strip())}"')
-            lines.append(f'      pattern_ko: "{_escape_yaml((p.get("pattern_ko") or "").strip())}"')
-            lines.append(f'      s1_en: "{_escape_yaml((p.get("s1_en") or "").strip())}"')
-            lines.append(f'      s1_ko: "{_escape_yaml((p.get("s1_ko") or "").strip())}"')
-            lines.append(f'      s2_en: "{_escape_yaml((p.get("s2_en") or "").strip())}"')
-            lines.append(f'      s2_ko: "{_escape_yaml((p.get("s2_ko") or "").strip())}"')
-            lines.append(f'      s2_answer: "{_escape_yaml((p.get("s2_answer") or "").strip())}"')
-    return "\n".join(lines) + "\n"
-
-
-_PATTERN_LINE_RE = re.compile(r'^    - pattern: "(.*)"$', re.MULTILINE)
-
-
-def recent_speaking_patterns(issues=8):
-    """Frames used by the last N published issues, newest first.
-
-    Fed back into the speaking-prompt request so the generator can see what
-    it already used. Without it every day is generated in isolation and the
-    model converges on a handful of favourite frames.
-
-    Returns [] when the archive isn't configured — the caller just gets the
-    un-constrained prompt.
-    """
-    if not ARCHIVE_REPO_PATH:
-        return []
-    issues_dir = Path(ARCHIVE_REPO_PATH) / "src" / "content" / "issues"
-    if not issues_dir.is_dir():
-        return []
-
-    out = []
-    for path in sorted(issues_dir.glob("*.md"), reverse=True)[:issues]:
-        try:
-            text = path.read_text(encoding="utf-8")
-        except OSError:
-            continue
-        out.extend(m.group(1).strip() for m in _PATTERN_LINE_RE.finditer(text))
-    return [p for p in out if p]
-
-
 def push_to_archive_repo(content, filename, extra_dirs=None):
     """
     Save the issue markdown to the archive repo and git push.
@@ -631,7 +548,7 @@ def publish_listening(entries, extra_files=None, message=None):
     return True
 
 
-def export_newsletter_issue(en_articles, ko_articles, audio_paths_en=None, audio_paths_ko=None, frame_data=None, speaking_prompt=None, listening_entries=None):
+def export_newsletter_issue(en_articles, ko_articles, audio_paths_en=None, audio_paths_ko=None, frame_data=None, listening_entries=None):
     """
     Main entry point for archive export.
     1. Upload audio files to R2
@@ -688,7 +605,6 @@ def export_newsletter_issue(en_articles, ko_articles, audio_paths_en=None, audio
     filename, content = generate_issue_markdown(
         en_articles, ko_articles, audio_urls,
         frame_map=legacy_frame_map,
-        speaking_prompt=speaking_prompt,
     )
 
     # 3. Listening transcripts go into the same commit as the issue.

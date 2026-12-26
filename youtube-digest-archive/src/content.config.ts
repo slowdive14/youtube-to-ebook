@@ -22,35 +22,6 @@ const issues = defineCollection({
                 summary: z.string().optional().default(''),
             })
         ).optional(),
-        speakingPrompt: z.object({
-            topic: z.string().optional().default(''),
-            question_ko: z.string(),
-            frame: z.string(),
-            model: z.string(),
-            expressions: z.array(
-                z.object({
-                    en: z.string(),
-                    ko: z.string().optional().default(''),
-                })
-            ).optional().default([]),
-            shadow: z.array(
-                z.object({
-                    en: z.string(),
-                    ko: z.string().optional().default(''),
-                })
-            ).optional().default([]),
-            patterns: z.array(
-                z.object({
-                    pattern: z.string(),
-                    pattern_ko: z.string().optional().default(''),
-                    s1_en: z.string(),
-                    s1_ko: z.string().optional().default(''),
-                    s2_en: z.string(),
-                    s2_ko: z.string().optional().default(''),
-                    s2_answer: z.string().optional().default(''),
-                })
-            ).optional().default([]),
-        }).optional(),
     }),
 });
 

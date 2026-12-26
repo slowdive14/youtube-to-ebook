@@ -783,42 +783,6 @@ mark.hit {
   margin-bottom: 0;
 }
 
-/* --- Speaking CTA --- */
-.speak-cta-container {
-  margin: 0 0 24px;
-}
-
-.speak-cta-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  width: 100%;
-  padding: 15px 22px;
-  font-family: var(--font-body);
-  font-size: 15.5px;
-  font-weight: 600;
-  line-height: 1.3;
-  color: #fff;
-  text-decoration: none;
-  background: linear-gradient(135deg, var(--warm) 0%, #a83718 100%);
-  border-radius: 14px;
-  box-shadow: 0 10px 24px -14px rgba(192, 67, 29, 0.9);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.speak-cta-btn:hover {
-  transform: translateY(-1px);
-  color: #fff;
-  box-shadow: 0 14px 30px -14px rgba(192, 67, 29, 0.95);
-}
-
-.speak-cta-btn svg {
-  flex-shrink: 0;
-  width: 18px;
-  height: 18px;
-}
-
 /* --- Expand-all control --- */
 .expand-all-bar {
   display: flex;

@@ -77,20 +77,6 @@ const episodeCount = issue.data.articles?.length ?? 0;
 			</div>
 		)}
 
-		{issue.data.speakingPrompt && (
-			<div class="speak-cta-container">
-				<a href={`/speak/${issue.id}`} class="speak-cta-btn">
-					<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-						<path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
-						<path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-						<line x1="12" y1="19" x2="12" y2="23"/>
-						<line x1="8" y1="23" x2="16" y2="23"/>
-					</svg>
-					오늘의 한 마디 — 영어로 말해보기
-				</a>
-			</div>
-		)}
-
 		{FEATURES.readerMode && (
 			<div class="reader-mode-link" style="text-align: center; margin: 1.5rem 0; padding: 0.8rem; background: #f0f7ff; border-radius: 8px; border: 1px solid #d0e3f7;">
 				<a href={`/issues/${issue.id}/read`} style="color: #1a73e8; text-decoration: none; font-family: system-ui, sans-serif; font-size: 0.95rem;">

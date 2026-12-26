@@ -21,7 +21,7 @@ from get_videos import main as fetch_videos, get_video_info_by_id, YOUTUBE_API_K
 from googleapiclient.discovery import build
 from get_transcripts import get_transcripts_for_videos
 from select_videos import select_daily_videos, label_videos
-from write_articles import write_articles_bilingual, generate_speaking_prompt
+from write_articles import write_articles_bilingual
 # from send_email import send_newsletter_bilingual  # Email disabled
 from video_tracker import filter_new_videos, mark_videos_processed, get_processed_count
 from run_state import take_lock, lock_holder, release_lock, start_log, note
@@ -197,22 +197,6 @@ def run(video_url=None):
         if not english_articles and not korean_articles:
             print("No articles generated.")
             return
-
-        # Step 3a1: Generate the daily speaking-output prompt ("오늘의 한 마디")
-        print("\n[STEP 3a1] Generating daily speaking prompt...")
-        speaking_prompt = None
-        if english_articles:
-            # Feed recent frames back in so the generator stops converging on
-            # the same handful of patterns day after day.
-            from export_archive import recent_speaking_patterns
-            avoid = recent_speaking_patterns()
-            if avoid:
-                print(f"  [.] Avoiding {len(avoid)} recently used frame(s)")
-            speaking_prompt = generate_speaking_prompt(english_articles, avoid=avoid)
-            if speaking_prompt:
-                print(f"  [OK] Speaking prompt: {speaking_prompt['question_ko'][:50]}...")
-            else:
-                print("  [!] No speaking prompt generated (non-fatal)")
 
         # Step 3a2: Capture representative video frames (optional, flag-gated)
         # Selects 3-4 visually valuable moments per video, extracts frames via
@@ -451,7 +435,6 @@ def run(video_url=None):
                 export_newsletter_issue(
                     english_articles, korean_articles,
                     audio_paths_en, audio_paths_ko,
-                    speaking_prompt=speaking_prompt,
                     listening_entries=listening_entries,
                 )
             except Exception as e:

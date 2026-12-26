@@ -11,8 +11,7 @@
  *
  * A problem with the key itself — depleted prepaid credits (402), an invalid or
  * barred key (401/403, or a 400 that says so) — would fail on every model, so it
- * is reported at once. That is what took translation and speaking feedback down
- * in December 2026: Vercel held the key of a prepaid project whose credits had
+ * is reported at once. That is what took translation down in December 2026: Vercel held the key of a prepaid project whose credits had
  * run out.
  */
 const MODELS = [

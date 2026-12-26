@@ -13,9 +13,8 @@ Measured on this project's free key on 2026-10-27:
 - Lite writes much less. The same article came out at 961 words on 3.5
   Flash-Lite, 1,550 on 3.8 Flash and 1,710 on 2.5 Flash. The pipeline is a
   morning batch nobody waits on, so it starts at the newest Flash and keeps
-  Lite as the last resort. The site's routes, where a learner is waiting,
-  use 3.5 Flash-Lite (youtube-digest-archive/src/pages/api/define.ts and
-  speak-feedback.ts).
+  Lite as the last resort. The site's translation route, where a learner is
+  waiting, starts at 3.5 Flash-Lite (youtube-digest-archive/src/lib/gemini.ts).
 - Which "least thinking" setting a model takes differs by model and isn't
   documented (see FAST_SETTINGS). ⚠️ Assuming every Gemini 3 model takes
   thinking_level="minimal" broke the pipeline from 2026-10-28 to 11-16: 3.8

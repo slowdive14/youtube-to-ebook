@@ -157,7 +157,6 @@ const chips = CATEGORIES.filter((c) => catCounts.has(c.id)).map((c) => ({
 											에피소드 {articles.length}편{rest > 0 && <span data-rest>{` · 그 외 ${rest}편 더`}</span>}
 										</span>
 									)}
-									{issue.data.speakingPrompt && <span class="badge">오늘의 한 마디</span>}
 									{hasAudio && <span class="badge">오디오</span>}
 									<span class="read-more">읽기 &rarr;</span>
 								</div>
