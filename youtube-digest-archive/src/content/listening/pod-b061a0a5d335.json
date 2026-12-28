@@ -1,0 +1,2464 @@
+{
+ "id": "pod-b061a0a5d335",
+ "title": "How Handel Got His Mojo Back (Update)",
+ "show": "Freakonomics Radio",
+ "channel": "Freakonomics Radio + Stitcher",
+ "videoUrl": "",
+ "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/14c94109-64d7-460c-90ec-02521cbadc1d/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=14c94109-64d7-460c-90ec-02521cbadc1d&feed=Y8lFbOT4",
+ "imageUrl": "https://image.simplecastcdn.com/images/e9f9b26a-75bc-4751-9923-83a86baefbe2/0afd77bc-f606-426b-bda6-6cc3b2b58846/3000x3000/messiah_1.png?aid=rss_feed",
+ "duration": 3506,
+ "releaseDate": "2026-12-25T11:00:00.000Z",
+ "addedAt": "2026-12-28",
+ "segments": [
+  {
+   "start": 6.7,
+   "en": "Hey there, it's Stephen Dubner, and we are replaying a three-part series we first published last year about the making, meaning, and economics of George Frideric Handel's Messiah.",
+   "ko": "안녕하세요, 스티븐 더브너입니다. 저희는 작년에 처음 방송했던 게오르크 프리드리히 헨델의 '메시아'의 제작 과정과 의미, 그리고 경제학에 관한 3부작 시리즈를 다시 들려드리고 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 18.0,
+   "en": "One key fact about Messiah is that it was often performed to raise money for charities and was hugely successful.",
+   "ko": "메시아에 관한 한 가지 주요 사실은, 이 작품이 자선 기금을 마련하기 위해 자주 공연되었고 엄청난 성공을 거두었다는 점입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 25.5,
+   "en": "In that spirit, I would like to ask you to support a charity campaign called PODS FIGHT poverty.",
+   "ko": "그 정신을 이어받아, 여러분께 'PODS FIGHT poverty'라는 자선 캠페인을 지원해 주십사 부탁드리고 싶습니다.",
+   "speaker": "Stephen Dubner",
+   "ad": true
+  },
+  {
+   "start": 32.3,
+   "en": "It's organized by Give Directly, a nonprofit that gives money to families living in extreme poverty.",
+   "ko": "이 캠페인은 극빈층 가정에 직접 현금을 지원하는 비영리 단체인 기브 디렉틀리(Give Directly)에서 주관합니다.",
+   "speaker": "Stephen Dubner",
+   "ad": true
+  },
+  {
+   "start": 38.5,
+   "en": "A bunch of podcasters are participating and the goal is to raise $600,000 for families in Malawi.",
+   "ko": "많은 팟캐스터가 참여하고 있으며, 목표는 말라위의 가정들을 위해 60만 달러를 모금하는 것입니다.",
+   "speaker": "Stephen Dubner",
+   "ad": true
+  },
+  {
+   "start": 45.5,
+   "en": "If you would like to contribute or learn more, go to GiveDirectly.org slash Freak Radio and every donation will be boosted by a 50% match.",
+   "ko": "기부를 원하시거나 더 알고 싶으시다면 GiveDirectly.org/FreakRadio를 방문해 주세요. 모든 기부금은 50%의 매칭 펀드가 더해져 증액됩니다.",
+   "speaker": "Stephen Dubner",
+   "ad": true
+  },
+  {
+   "start": 55.4,
+   "en": "Again, that's GiveDirectly.org Thank you for considering, and as always, thanks for listening.",
+   "ko": "다시 한번 말씀드립니다. GiveDirectly.org입니다. 고려해 주셔서 감사드리며, 항상 들어주셔서 고맙습니다.",
+   "speaker": "Stephen Dubner",
+   "ad": true
+  },
+  {
+   "start": 73.1,
+   "en": "In part one of the series, we visited Dublin, the unlikely site of George Frideric Handel's first performance of Messiah.",
+   "ko": "시리즈 1부에서는 게오르크 프리드리히 헨델의 메시아 첫 공연이 열렸던 의외의 장소인 더블린을 방문했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 80.1,
+   "en": "I say unlikely because Handel lived in London, the capital of the music world. Dublin was far away and relatively provincial.",
+   "ko": "의외라고 말씀드린 이유는 헨델이 음악 세계의 중심지인 런던에 살았기 때문입니다. 더블린은 멀리 떨어진 비교적 변두리 지역이었죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 88.8,
+   "en": "And Handel was a long-time superstar, hugely popular as both composer and performer, with a royal patronage on the side.",
+   "ko": "게다가 헨델은 작곡가이자 연주자로서 엄청난 인기를 누리며 왕실의 후원까지 받는 오랜 슈퍼스타였습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 96.9,
+   "en": "So why did he decide to go all the way to Dublin to put on a series of concerts? Well, because they asked, and importantly, they offered to pay.",
+   "ko": "그런데 왜 그는 그 먼 더블린까지 가서 일련의 콘서트를 열기로 했을까요? 그들이 요청했기 때문이고, 중요하게는 보상을 제안했기 때문입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 107.3,
+   "en": "The Irish would cover all his expenses and Handel would get a cut of the ticket sales, except interestingly for Messiah.",
+   "ko": "아일랜드 측에서 그의 모든 경비를 부담하고 헨델은 티켓 판매 수익의 일부를 챙기기로 했는데, 흥미롭게도 메시아 공연만은 예외였습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 114.8,
+   "en": "That was the one new composition he was bringing to Dublin and it would be performed as a charity event.",
+   "ko": "메시아는 그가 더블린으로 가져온 유일한 신곡이었으며, 자선 행사로 공연될 예정이었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 120.0,
+   "en": "In any case, in November of 1741, an aging and not very healthy Handel left for Dublin.",
+   "ko": "어쨌든 1741년 11월, 노쇠하고 건강도 좋지 않았던 헨델은 더블린으로 떠났습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 128.6,
+   "en": "The first leg of the trip would take several days, travelling by horse-drawn coach up to Chester, an old city in the north of England.",
+   "ko": "여행의 첫 단계는 말을 끄는 마차를 타고 잉글랜드 북부의 고대 도시인 체스터까지 가는 것으로, 며칠이 소요되었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 136.2,
+   "en": "From there he would take a shorter coach ride up to a ferry port on the English coast. The ferry would take another day or three, depending on the wind, to get across the Irish sea to Dublin.",
+   "ko": "그곳에서 다시 짧게 마차를 타고 잉글랜드 해안의 페리 항구로 이동했죠. 페리를 타고 아일랜드해를 건너 더블린까지 가는 데는 바람에 따라 1~3일 정도가 더 걸릴 예정이었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 146.6,
+   "en": "But his trip didn't go exactly as planned. When he arrived in Chester, he learned that the Irish sea was so rough that he couldn't get a ferry for at least a few days.",
+   "ko": "하지만 그의 여행은 계획대로 정확히 흘러가지 않았습니다. 체스터에 도착했을 때, 아일랜드해의 파도가 너무 거세서 최소 며칠 동안은 배를 탈 수 없다는 사실을 알게 되었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 157.1,
+   "en": "So, Handel had to hunker down in Chester for a bit. We decided to go to Chester for ourselves to see what that might have been like.",
+   "ko": "그래서 헨델은 체스터에서 잠시 머물러야 했습니다. 저희는 당시의 상황이 어땠을지 확인해 보기 위해 직접 체스터로 가보았습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 167.0,
+   "en": "There was always this story about Messiah and Chester. That is Philip Rushforth.",
+   "ko": "메시아와 체스터에 얽힌 이야기는 늘 있어 왔습니다. 바로 필립 러시포스입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 172.6,
+   "en": "I lived in a house in Abbey Street here that had a school in the back garden.",
+   "ko": "저는 여기 애비 스트리트의 어느 집에 살았는데, 그 집 뒷마당에 학교가 하나 있었습니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 178.3,
+   "en": "It was a room that was rather like a chapel, and it was rumored that Handel had been in this room in order to rehearse some of Messiah.",
+   "ko": "예배당과 비슷한 방이었는데, 헨델이 메시아를 리허설하기 위해 그 방에 머물렀다는 소문이 있었습니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 187.8,
+   "en": "That rumor left an impression on Philip Rushforth. He would go on to become the organist and master of the choristers at Chester Cathedral, which is where we have met him today.",
+   "ko": "그 소문은 필립 러시포스에게 깊은 인상을 남겼습니다. 그는 나중에 체스터 대성당의 오르가니스트이자 성가대 지휘자가 되었고, 저희는 오늘 그곳에서 그를 만났습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 197.9,
+   "en": "Rushforth has worked here for a few decades, but when you consider the cathedral itself, that's not very long.",
+   "ko": "러시포스는 이곳에서 수십 년간 일해왔지만, 대성당 자체의 역사를 고려하면 그리 긴 시간은 아닙니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 203.7,
+   "en": "It was founded in 1092 as a Benedictine monastery. The current building dates back to the 1300s, and George Frideric Handel arrived here in 1741.",
+   "ko": "이곳은 1092년에 베네딕토회 수도원으로 세워졌습니다. 현재의 건물은 1300년대로 거슬러 올라가며, 게오르크 프리드리히 헨델은 1741년에 이곳에 도착했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 215.4,
+   "en": "The weather was poor, so he was delayed in Chester. He wanted some proof of his music that he'd written down.",
+   "ko": "날씨가 좋지 않아 그는 체스터에 지체되었습니다. 그는 자신이 써 내려간 음악을 직접 확인해 보고 싶어 했습니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 223.0,
+   "en": "He wanted someone to sing it, so he could hear it and see what he'd written was correct, I assume.",
+   "ko": "누군가 노래를 불러주면, 그걸 듣고 자신이 쓴 것이 맞는지 확인하려 했던 것 같습니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 227.2,
+   "en": "And he asked Edmund Baker, the organist of the Cathedral at the time, if he had someone who could sight sing.",
+   "ko": "그래서 그는 당시 대성당의 오르가니스트였던 에드먼드 베이커에게 악보를 보고 바로 노래할 수 있는 사람이 있는지 물었습니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 232.9,
+   "en": "Baker said, yes, I've got a man in the choir called Mr. Janssen. And Janssen got it wrong quite significantly, I think.",
+   "ko": "베이커는 성가대에 얀센 씨라는 분이 있다고 답했습니다. 그런데 제 생각에 얀센 씨는 꽤 크게 실수를 한 것 같아요.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 241.4,
+   "en": "Handel shouted at Janssen and said, you told me you could sing at sight. Janssen said, I can indeed, sir, but not at first sight.",
+   "ko": "헨델이 얀센에게 '악보를 보고 바로 노래할 수 있다고 하지 않았소'라고 소리치자, 얀센은 '선생님, 바로 볼 수는 있지만, 처음 보자마자는 안 됩니다'라고 했답니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 250.2,
+   "en": "I thought it was quite a good comeback. If that's indeed what happened.",
+   "ko": "만약 정말 그랬다면 꽤 괜찮은 재치였다고 생각합니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 253.4,
+   "en": "In your mind, how much was Messiah developed here in Chester?",
+   "ko": "당신이 생각하시기에, 메시아가 이곳 체스터에서 어느 정도나 발전되었나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 259.8,
+   "en": "The story is that he was still working on it and hadn't finished it when he passed through Chester on his way to Dublin, but he must have been very close to the end if he knew that the premiere was happening in Dublin.",
+   "ko": "이야기에 따르면 그는 더블린으로 가는 길에 체스터를 지나갈 때도 여전히 작업 중이었고 끝내지 못한 상태였지만, 더블린에서 초연이 열린다는 것을 알았다면 거의 완성 단계였을 겁니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 272.2,
+   "en": "There is an organist practicing in the Cathedral Sanctuary for a concert that evening, so Rushforth walks us through the sanctuary.",
+   "ko": "그날 저녁 공연을 위해 대성당 제단 구역에서 한 오르가니스트가 연습하고 있었고, 러시포스는 우리를 제단 구역으로 안내했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 283.2,
+   "en": "This is where the monks dormitory used to be. The monks would descend down those stairs to worship eight or nine times a day, you know.",
+   "ko": "여기는 옛날에 수도사들의 숙소였습니다. 수도사들은 하루에 여덟 번이나 아홉 번씩 저 계단을 내려와 예배를 드리곤 했죠.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 291.7,
+   "en": "And this is our main rehearsal space in here. You can see where the medieval wall finishes and where new begins.",
+   "ko": "그리고 여기가 저희의 주 연습실입니다. 중세 시대 벽이 끝나고 새로운 벽이 시작되는 부분을 보실 수 있습니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 301.8,
+   "en": "And now we are in a quiet, modern rehearsal room with a piano.",
+   "ko": "이제 우리는 피아노가 있는 조용하고 현대적인 연습실에 들어왔습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 306.2,
+   "en": "Shall I just play a little bit?",
+   "ko": "조금 연주해 볼까요?",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 307.4,
+   "en": "Yeah, tell us what we're going to hear.",
+   "ko": "네, 무엇을 들려주실 건지 말씀해 주세요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 308.7,
+   "en": "We're going to hear the interlude, I suppose you call it. the pastoral symphony from Handel's Messiah.",
+   "ko": "흔히 간주곡이라고 부르는 곡을 들려드릴 겁니다. 헨델 메시아의 '전원 교향곡'이죠.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 314.1,
+   "en": "No, he didn't call it pastoral symphony. He called it Pifa, correct?",
+   "ko": "아니요, 그는 '전원 교향곡'이라고 부르지 않았습니다. '피파(Pifa)'라고 불렀죠, 맞나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 316.8,
+   "en": "Pifa, that's right.",
+   "ko": "네, 피파가 맞습니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 317.4,
+   "en": "And what is Pifa? What is that derived from?",
+   "ko": "피파가 무엇인가요? 어디에서 유래한 말이죠?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 319.2,
+   "en": "I knew you were going to ask me that. I looked it up later.",
+   "ko": "그 질문을 하실 줄 알았습니다. 나중에 찾아보았는데요.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 338.8,
+   "en": "Pifa comes from the Italian word pifferari. They were the shepherd musicians who used to play in the streets of Rome, especially around Christmas time.",
+   "ko": "피파는 이탈리아어 '피페라리(pifferari)'에서 왔습니다. 로마 거리에서, 특히 크리스마스 무렵에 연주하던 목동 음악가들을 말하죠.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 347.2,
+   "en": "Shepherds are important all through Handel's Messiah as witnesses, as messengers, as allegories.",
+   "ko": "목동은 헨델의 메시아 전반에 걸쳐 목격자이자 메신저, 그리고 알레고리로서 중요한 역할을 합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 356.5,
+   "en": "When did you first hear Messiah?",
+   "ko": "메시아를 처음 들으신 게 언제였나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 359.0,
+   "en": "I would have been probably about 11, 12 years old.",
+   "ko": "아마도 11살이나 12살 정도였을 겁니다.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 363.6,
+   "en": "And what kind of impression did it make?",
+   "ko": "어떤 인상을 받았나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 365.6,
+   "en": "I just thought that there was such vitality in all of the music. And being relatively young then, I just thought that it was supremely beautiful.",
+   "ko": "음악 전체에서 엄청난 생명력이 느껴진다고 생각했습니다. 당시 상당히 어렸음에도 불구하고 정말 아름답다고 생각했죠.",
+   "speaker": "Philip Rushforth"
+  },
+  {
+   "start": 378.1,
+   "en": "Today on Freakonomics Radio, how that supremely beautiful piece of music became Handel's salvation.",
+   "ko": "오늘 프리코노믹스 라디오에서는 그토록 아름다운 음악이 어떻게 헨델의 구원이 되었는지 다룹니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 385.5,
+   "en": "He had to exercise a certain amount of entrepreneurial muscle. We'll hear how Handel got so good in the first place.",
+   "ko": "그는 어느 정도 기업가적인 수완을 발휘해야 했습니다. 헨델이 어떻게 처음부터 그렇게 훌륭해질 수 있었는지 들어보겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 394.4,
+   "en": "Scarlatti, one of his contemporaries, would always make the sign of the cross whenever Handel's name was mentioned.",
+   "ko": "그의 동시대인 중 한 명인 스카를라티는 헨델의 이름이 언급될 때마다 항상 십자 성호를 긋곤 했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 400.5,
+   "en": "We'll hear what producing operas did to him. He had 50 pounds left. He withdrew that, and he had nothing.",
+   "ko": "오페라 제작이 그에게 어떤 영향을 미쳤는지도 들어보겠습니다. 그는 50파운드만 남았을 때 그것마저 인출했고, 남은 게 아무것도 없었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 408.2,
+   "en": "And yes, we will hear about his comeback because who doesn't love a good comeback story. Part two of our series Making Messiah starts now.",
+   "ko": "그리고 네, 우리는 그의 컴백에 대해 들을 것입니다. 멋진 컴백 스토리를 싫어하는 사람은 없으니까요. '메시아 만들기' 시리즈 2부, 지금 시작합니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 429.6,
+   "en": "This is Freakonomics Radio, the podcast that explores the hidden side of everything with your host, Stephen Dubner.",
+   "ko": "여러분과 함께 모든 것의 숨겨진 이면을 탐구하는 팟캐스트, 프리코노믹스 라디오입니다. 저는 진행자 스티븐 더브너입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 447.1,
+   "en": "George Frideric Handel was born in 1685 in Halle, a city that today is in Northeast Germany, back then was part of Brandenburg, Prussia.",
+   "ko": "게오르크 프리드리히 헨델은 1685년 오늘날 독일 북동부에 위치한 도시인 할레에서 태어났습니다. 당시에는 브란덴부르크-프로이센의 일부였죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 457.5,
+   "en": "Johann Sebastian Bach was born nearby just a few weeks later.",
+   "ko": "요한 제바스티안 바흐는 불과 몇 주 뒤 근처에서 태어났습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 461.3,
+   "en": "They were exact contemporaries from the same part of Germany who tragically never met in person but they were certainly aware of one another. That is Mark Reisinger.",
+   "ko": "그들은 독일 같은 지역 출신의 완전한 동시대인이었으며, 안타깝게도 직접 만난 적은 없었지만 분명 서로에 대해 잘 알고 있었습니다. 이분은 마크 라이징거입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 471.3,
+   "en": "We met him in the previous episode. He's the one that sounds like this.",
+   "ko": "지난 에피소드에서 그를 만났었죠. 이런 소리를 들려주신 분입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 477.9,
+   "en": "Hallelujah. Hallelujah. Hallelujah. Hallelujah. Hallelujah. Hallelujah.",
+   "ko": "할렐루야. 할렐루야. 할렐루야. 할렐루야. 할렐루야. 할렐루야.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 484.3,
+   "en": "Reisinger is a musicologist and a Handel specialist who teaches in New York City.",
+   "ko": "라이징거는 뉴욕시에서 가르치고 있는 음악학자이자 헨델 전문가입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 489.3,
+   "en": "It's a bit of an axiom among singers that Bach in many cases really does almost treat the voice like an instrument.",
+   "ko": "성악가들 사이에는 바흐가 많은 경우 목소리를 거의 악기처럼 다룬다는 것이 일종의 정설로 통합니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 498.2,
+   "en": "It's hard to differentiate between the way he's writing for the violins versus the sopranos. Handel's music, by and large, that's not so much the case.",
+   "ko": "그가 바이올린을 위해 곡을 쓰는 방식과 소프라노를 위해 쓰는 방식은 차이를 구별하기 어렵습니다. 헨델의 음악은 대체로 그렇지 않습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 508.9,
+   "en": "Bach was born into a pious family of important musicians. Handel's father was a barber surgeon.",
+   "ko": "바흐는 저명한 음악가들이 있는 독실한 가정에서 태어났습니다. 반면 헨델의 아버지는 '이발사 겸 외과의'였습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 516.2,
+   "en": "He cut hair but also limbs in need of amputation. His son, George Frederick, began playing the organ when he was very young.",
+   "ko": "그는 머리카락도 잘랐지만 절단이 필요한 팔다리도 잘랐죠. 그의 아들 게오르크 프리드리히는 아주 어릴 때부터 오르간을 연주하기 시작했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 523.6,
+   "en": "Some scholars have argued that his father opposed his musical interests, but he seems to have received an excellent education.",
+   "ko": "일부 학자들은 그의 아버지가 아들의 음악적 관심을 반대했다고 주장하지만, 그는 훌륭한 교육을 받았던 것으로 보입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 531.3,
+   "en": "He was lucky because he spent the first 18 years of his life in the Halle, which was a pretty important city commercially.",
+   "ko": "그는 생애 첫 18년을 상업적으로 꽤 중요한 도시였던 할레에서 보냈기에 운이 좋았습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 540.5,
+   "en": "I heard a fascinating paper only a couple of years ago at the American Handel Society Conference from European scholar who has located some evidence about the amount of music publishing that went on And it was funneled through a Halle.",
+   "ko": "불과 몇 년 전 미국 헨델 협회 컨퍼런스에서 유럽 학자의 매혹적인 논문을 들었는데, 당시 이루어졌던 음악 출판의 규모에 대한 증거를 찾아냈더군요. 그리고 그 모든 것이 할레를 통해 유통되었습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 555.4,
+   "en": "It tells us a lot about the range of music from all over Europe that was probably available.",
+   "ko": "이것은 유럽 전역에서 이용 가능했을 음악들의 폭에 대해 많은 것을 말해줍니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 563.2,
+   "en": "More importantly though, I think his teacher, Friedrich Wilhelm Zachow, was well connected.",
+   "ko": "하지만 더 중요한 것은 그의 스승인 프리드리히 빌헬름 차호가 인맥이 넓었다는 점입니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 569.5,
+   "en": "He was a church musician who had a pretty substantial library of music himself.",
+   "ko": "그는 상당한 양의 음악 라이브러리를 직접 보유하고 있던 교회 음악가였습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 575.4,
+   "en": "And he was choosing the music to give Handel as models to imitate in his early compositions, as well as the kinds of things that he needed to learn to play on the organ.",
+   "ko": "그는 헨델의 초기 작곡 연습을 위해 모방할 모델이 될 음악들과 오르간 연주를 위해 배워야 할 것들을 골라주었습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 587.4,
+   "en": "At age 18, Handel left Halle for Hamburg. And that is an important chapter because he spent time playing in the opera orchestra as well as learning to compose and encountering older musicians who exercised a fair amount of influence on him.",
+   "ko": "18세에 헨델은 할레를 떠나 함부르크로 갔습니다. 그 시기는 그가 오페라 오케스트라에서 연주하며 작곡을 배우고, 자신에게 상당한 영향력을 미친 선배 음악가들을 만난 중요한 장입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 604.0,
+   "en": "One of the operas that he would have known there is the one that ultimately is the source First for the aria, I know my Redeemer liveth in Messiah.",
+   "ko": "그가 거기서 알게 된 오페라 중 하나는 메시아의 아리아 '내 구주가 살아계심을 아노니'의 원천이 된 작품입니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 619.5,
+   "en": "I know my Redeemer liveth is part of a lineage of melodies that can be traced back all the way to a melody by Reinhard Keiser that Handel would have encountered when he was in Hamburg as a late teenager playing in the opera orchestra there.",
+   "ko": "'내 구주가 살아계심을 아노니'는 헨델이 10대 후반 함부르크 오페라 오케스트라에서 연주할 때 접했을 라인하르트 카이저의 멜로디까지 거슬러 올라가는 멜로디 계보의 일부입니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 636.2,
+   "en": "He's trying to make you feel something. And that is Charles King, a political scientist at Georgetown and author of the book Every Valley.",
+   "ko": "그는 여러분이 무언가를 느끼게 하려 노력하고 있습니다. 이분은 조지타운 대학교의 정치학자이자 'Every Valley'라는 책의 저자인 찰스 킹입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 645.3,
+   "en": "We heard from him in part one of the series as well. He is not a singer, but he is a very good explainer.",
+   "ko": "시리즈 1부에서도 그를 만났었죠. 그는 성악가는 아니지만 설명을 아주 잘해주십니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 652.4,
+   "en": "If you listen to enough Handel, you'll hear loads of recycling, which was very common at the time, stealing other people's chord progressions and melodic lines, also very common.",
+   "ko": "헨델의 곡을 충분히 들어보면 엄청난 재활용의 흔적을 발견할 수 있는데, 이는 당시 매우 흔했습니다. 다른 사람의 화음 진행이나 멜로디 라인을 훔치는 것도 아주 흔한 일이었죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 662.4,
+   "en": "I mean, if you found something that worked, why wouldn't you use it?",
+   "ko": "제 말은, 효과가 있는 것을 발견했다면 왜 사용하지 않겠느냐는 거죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 665.6,
+   "en": "You write about the period or the moment, really, when Handel was discovered by a Medici who's come to Germany, I gather to scout, right, to scout for musicians, performers, maybe composers.",
+   "ko": "당신은 독일로 스카우트하러 온 메디치 가문의 일원이 음악가, 연주자, 어쩌면 작곡가를 찾다가 헨델을 발견한 그 시기나 순간에 대해 쓰셨더군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 678.8,
+   "en": "It reminded me of those stories used to hear about Hollywood, like Lana Turner being discovered in a coffee shop or whatever.",
+   "ko": "마치 커피숍에서 발견된 라나 터너 이야기 같은 헐리우드 일화들이 떠오르더군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 686.2,
+   "en": "But just talk about how it was that Handel came to be in Italy in the first place.",
+   "ko": "하지만 헨델이 처음에 어떻게 이탈리아로 가게 되었는지에 대해 말씀해 주시죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 690.9,
+   "en": "Handel in a way had to get to Italy, I think, because the composer that he eventually becomes and the musician he eventually becomes really depended on his time there.",
+   "ko": "헨델은 어떤 면에서 이탈리아에 가야만 했다고 생각합니다. 그가 결국 도달하게 될 작곡가와 음악가로서의 모습이 그곳에서의 시간에 달려 있었기 때문이죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 703.0,
+   "en": "We want to think of the courtly system in Italy at the time as one court trying to one up the other, to acquire the best artists, the best musicians, perhaps not exclusively, but to have them for a period of time or a season.",
+   "ko": "당시 이탈리아의 궁정 시스템은 서로를 능가하기 위해 최고의 예술가와 음악가를 확보하려고 노력하던 시스템으로 생각해야 합니다. 독점은 아니더라도 일정 기간이나 시즌 동안 그들을 고용하려 했죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 719.4,
+   "en": "And they would be paid with lodging and food and maybe in cash payments.",
+   "ko": "그들은 숙식과 함께 어쩌면 현금으로 보상을 받기도 했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 724.6,
+   "en": "And they would want someone who was not only entertaining, but who would increase the prestige of the court.",
+   "ko": "그들은 단순히 즐거움을 주는 사람뿐만 아니라 궁정의 위신을 높여줄 사람을 원했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 730.6,
+   "en": "Handel is acquired this way, likely by one of the Medici from Florence, who see him performing, and then he's invited to spend a period of time there.",
+   "ko": "헨델은 이런 식으로 피렌체의 메디치 가문 중 한 명에게 발탁되었을 가능성이 큽니다. 그의 연주를 보고는 그곳에서 일정 기간 머물도록 초대했겠죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 740.9,
+   "en": "He's composing for secular audiences, by and large, whether it's the court of a prince or in an Italian opera house.",
+   "ko": "그는 왕자의 궁정이든 이탈리아 오페라 하우스든 대체로 세속적인 청중을 위해 작곡하고 있었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 749.8,
+   "en": "And that, I think, gives a very different feel to all of Handel's music that comes after. He wants to have an effect on an audience.",
+   "ko": "그 경험이 이후 헨델의 모든 음악에 아주 다른 느낌을 준 것 같습니다. 그는 청중에게 깊은 인상을 남기길 원합니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 758.7,
+   "en": "Handel develops this incredible reputation so much so that Scarlatti, one of his contemporaries, would always make the sign of the cross whenever Handel's name was mentioned as this person who would just tear up a keyboard.",
+   "ko": "헨델은 엄청난 명성을 얻게 되었고, 동시대 인물인 스카를라티는 키보드를 화려하게 다루는 헨델의 이름이 언급될 때마다 항상 십자 성호를 긋곤 할 정도였습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 775.2,
+   "en": "Handel had been in Italy for three years when he got a better offer back to Germany to become master of the choir for Prince George of Hanover.",
+   "ko": "헨델이 이탈리아에 있은 지 3년이 지났을 때, 독일에서 하노버의 게오르크 왕자의 악장이 되어달라는 더 좋은 제안이 왔습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 783.6,
+   "en": "He took that job when he was 25, but he didn't stay long and even brighter future beckoned in London. Here's Charles King.",
+   "ko": "그는 25세에 그 직책을 맡았지만 오래 머물지 않았고, 런던에서 더 밝은 미래가 손짓했습니다. 찰스 킹입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 791.1,
+   "en": "London was just going crazy. This was the moment when the West End was developing, both as new housing for a wealthier class, but it was the thing that would eventually, of course, become the theater district.",
+   "ko": "런던은 그야말로 열광하고 있었습니다. 이때는 부유층을 위한 새로운 주택지로 웨스트엔드가 개발되던 시기이자, 결국 오늘날의 극장가가 된 곳이 탄생하던 때였습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 803.7,
+   "en": "And Handel was at the absolute center of that.",
+   "ko": "그리고 헨델은 그 한복판에 있었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 806.9,
+   "en": "He had to exercise a certain amount of entrepreneurial muscle in his work in London. That's Mark Reisinger again.",
+   "ko": "런던에서의 활동에서 그는 어느 정도 기업가적인 능력을 발휘해야 했습니다. 다시 마크 라이징거입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 817.2,
+   "en": "After he'd been in London for some time, he launched his Royal Academy in 1720 under the patronage of the King, under King George I.",
+   "ko": "런던에 온 지 얼마 지나지 않아 1720년에 국왕 조지 1세의 후원을 받아 왕립 아카데미를 설립했습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 827.0,
+   "en": "It was an opera company that was kind of a joint venture that people invested in and that the king also subsidized.",
+   "ko": "그것은 사람들이 투자하고 국왕도 보조금을 지급하는 일종의 합작 투자 성격의 오페라단이었습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 835.4,
+   "en": "As someone like you who knows this music well, and knows the history of the music well, what cultures and countries and traditions do you hear?",
+   "ko": "이 음악과 그 역사를 잘 아는 당신 같은 분은 그 안에서 어떤 문화와 국가, 전통의 소리를 들으시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 845.8,
+   "en": "In other words, do you hear someone who was young in Germany and performed and heard the kind of music he heard in Germany with the training he had and then went to Italy and did what he did there for several years and then went to London and got caught up in the culture there? or is it not so distinguishable as that?",
+   "ko": "달리 말해, 독일에서 젊은 시절을 보내며 교육을 받고 독일 음악을 들으며 공연하다가, 이탈리아로 건너가 몇 년간 활동하고, 다시 런던으로 가서 그곳 문화에 휩쓸린 한 인물의 흔적이 들리나요? 아니면 그렇게 뚜렷하게 구별되지는 않나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 863.3,
+   "en": "It's an interesting question. I think that if you were to take his first opera composed in his Hamburg years, we're talking around 1703, and compare it with the operas from the late 30s, written in London around the time that he was sort of winding down, you would notice a big difference in the fluidity of his melodic style...",
+   "ko": "흥미로운 질문이네요. 1703년경 함부르크 시절에 작곡한 그의 첫 오페라와, 그가 활동을 마무리하던 시기인 30년대 후반 런던에서 쓴 오페라를 비교해 본다면, 멜로디 스타일의 유려함에서 큰 차이를 발견하실 겁니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 888.2,
+   "en": "...the angularity of harmonic progressions in the early works, things just, they didn't have the same kind of flow of harmonic grammar and syntax until he made it to Italy and was becoming familiar with the Italian style.",
+   "ko": "초기 작품들의 화성 진행에 나타나는 각진 느낌 같은 것들이요. 그가 이탈리아에 가서 이탈리아 스타일에 익숙해지기 전까지는 화성적 문법과 구문의 흐름이 지금 같지 않았습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 906.0,
+   "en": "So he still remained himself, But his style is rather cosmopolitan.",
+   "ko": "그는 여전히 그 자신이었지만, 스타일은 꽤나 세계적인 모습을 띠게 되었습니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 915.2,
+   "en": "Handel is certainly traveling from one culture to the next and one place to the next. And without really knowing what's going to be there for him.",
+   "ko": "헨델은 확실히 이 문화에서 저 문화로, 이 장소에서 저 장소로 이동하고 있었습니다. 앞에 무엇이 기다리고 있는지 정말 알지 못한 채 말이죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 923.4,
+   "en": "So he's a risk taker in his own life, just like he's a risk taker in his art. Handel's being an outsider is really essential to the story of his life as an artist.",
+   "ko": "그래서 그는 예술에서 그랬던 것처럼 자신의 삶에서도 모험가였습니다. 헨델이 아웃사이더였다는 점은 예술가로서의 그의 삶의 이야기에서 정말 필수적인 부분입니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 934.5,
+   "en": "I think being a non-native English speaker turns out to be really critical. Of course, he's multilingual already by the time that he arrives in Britain and his English gets better and better, although he'll have this German accent throughout his life that his friends always made fun of.",
+   "ko": "영어가 모국어가 아니라는 점이 정말 결정적이었던 것 같습니다. 물론 그가 영국에 도착했을 때 이미 여러 언어를 구사했고 영어 실력도 점점 늘었지만, 친구들이 늘 놀려대던 독일어 억양은 평생 가지고 있었죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 949.4,
+   "en": "But the thing he can hear is the rhythms of the language. So if you take something like the Hallelujah chorus, just that syncopated line, forever and ever and ever, it took a non-native speaker, I think, to hear, oh, here's a natural rhythm them to this set of words that perhaps others can't hear.",
+   "ko": "하지만 그는 언어의 리듬을 들을 수 있었습니다. '할렐루야' 코러스 같은 걸 보면, 'forever and ever and ever'라는 당김음이 들어간 가사 라인이 있는데, 다른 사람들은 듣지 못한 그 단어들 속의 자연스러운 리듬을 듣기 위해서는 오히려 비원어민의 귀가 필요했을 거라 생각합니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 970.5,
+   "en": "One of the really terrific things I think in Messiah is that you have occasionally melodic lines that Handel has self-plagiarized, where he's taken something else perhaps originally composed in another language like Italian, and then he'll set it to an English text.",
+   "ko": "메시아에서 정말 대단하다고 생각하는 것 중 하나는 헨델이 자신의 곡을 표절한 멜로디 라인이 가끔 등장한다는 것입니다. 원래 이탈리아어 같은 다른 언어로 작곡했던 것을 가져와 영어 텍스트에 붙인 것이죠.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 987.0,
+   "en": "The most famous example of this is, For unto us a child is born. When you listen to it, it goes for unto us a child is born, with the emphasis on the word 'for'.",
+   "ko": "가장 유명한 예가 '우리에게 한 아기 나셨다(For unto us a child is born)'입니다. 곡을 들어보면 'for'라는 단어에 강조를 두며 진행되죠.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 996.3,
+   "en": "If you think about it for a moment, it's like, well, that's not at all the way we would speak that line. We might emphasize the word 'us' or 'a child', you know, for unto us a child is born.",
+   "ko": "잠시 생각해 보면 우리가 그 문장을 말할 때 쓰는 방식이 전혀 아닙니다. 우리는 보통 'us'나 'a child'를 강조해서 '우리에게' 한 '아기가' 태어났다고 말하겠죠.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 1011.9,
+   "en": "But because Handel had taken it from an Italian duet, the first word of which was 'no', and somebody emphasizing the word 'no' at the beginning, we get 'for' unto us a child is born.",
+   "ko": "하지만 헨델이 그것을 'no'로 시작하는 이탈리아어 2중창에서 가져왔고, 누군가 처음에 'no'를 강조했기 때문에 우리는 'For' unto us a child is born으로 듣게 되는 것입니다.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 1021.9,
+   "en": "but what could be more memorable than a mis-sung line in English that we now think of as the obvious way to write that line.",
+   "ko": "하지만 이제는 그 곡을 쓰는 당연한 방식으로 생각되는 이 영어의 '잘못 불린' 라인보다 더 기억에 남는 것이 있을까요.",
+   "speaker": "Mark Reisinger"
+  },
+  {
+   "start": 1035.2,
+   "en": "Coming up, after the break, have you ever heard follow the money? We look at the economics of being an 18th century pop star.",
+   "ko": "잠시 후, 휴식 후에 '돈의 흐름을 쫓아라'라는 말을 들어보셨나요? 18세기 팝 스타의 경제학에 대해 살펴봅니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1043.2,
+   "en": "I'm Stephen Dubner. This is Freakonomics Radio. We'll be right back.",
+   "ko": "저는 스티븐 더브너입니다. 여기는 프리코노믹스 라디오입니다. 곧 돌아오겠습니다.",
+   "speaker": "Stephen Dubner",
+   "ad": true
+  },
+  {
+   "start": 1062.7,
+   "en": "Tell me why you love Handel's music so much.",
+   "ko": "헨델의 음악을 왜 그렇게 좋아하시는지 말씀해 주세요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1066.3,
+   "en": "Well, I love it because it expresses emotion, I think, in such beautiful and humane ways. I find it difficult when I listen to Handel not to feel the emotion that he is expressing.",
+   "ko": "음, 저는 그 음악이 아주 아름답고 인간적인 방식으로 감정을 표현하기 때문에 좋아합니다. 헨델의 음악을 들으면서 그가 표현하는 감정을 느끼지 않기란 어렵죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1080.1,
+   "en": "Where does Messiah rank for you, personally?",
+   "ko": "개인적으로 메시아의 순위를 어떻게 매기시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1082.8,
+   "en": "It's a musical work of enormous beauty and power that brings you through an emotional journey that gives you peace and a feeling of redemption, it has a life spring to it.",
+   "ko": "엄청난 아름다움과 힘을 지닌 음악 작품으로, 평화와 구원의 느낌을 주는 감정의 여정으로 우리를 이끌어 줍니다. 생명력이 넘치는 곡이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1099.8,
+   "en": "That is the musicologist, Ellen Harris.",
+   "ko": "음악학자인 엘렌 해리스입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1102.9,
+   "en": "I'm a Handel scholar and have written on Handel's finances, on Handel's cantatas in Italy, on his life in London.",
+   "ko": "저는 헨델 학자로 헨델의 재정 상태, 이탈리아에서의 칸타타, 런던에서의 삶 등에 대해 글을 써왔습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1112.6,
+   "en": "I do like to joke that Handel is my man. My husband does let me, so that's okay.",
+   "ko": "가끔 헨델이 내 남자라고 농담하곤 해요. 남편도 허락해 줬으니 괜찮습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1117.2,
+   "en": "Of all the Handel researchers and biographers through the years, you seem to have taken things to a whole different level, especially trying to understand Handel's finances as an entrepreneur, which he was, and a performer, which he was, and an investor, which he was.",
+   "ko": "수년 동안의 모든 헨델 연구가와 전기 작가들 중에서 당신은 차원이 다른 수준으로 연구를 하신 것 같습니다. 특히 기업가이자 연주자, 그리고 투자자였던 헨델의 재정을 이해하려 노력하셨죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1136.0,
+   "en": "What made you pursue those avenues in addition to the music avenues?",
+   "ko": "음악적인 측면 외에 그런 길을 추구하게 된 계기는 무엇인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1141.3,
+   "en": "I did have a colleague early on state to me, why are you spending so much time at the Bank of England. And why aren't you looking at the music?",
+   "ko": "초기에 한 동료가 저에게 물었죠. 왜 영국 은행에서 그렇게 많은 시간을 보내냐고요. 왜 음악을 들여다보지 않느냐고 말이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1149.6,
+   "en": "And I said, well, have you ever heard follow the money? Essentially, if we really understood Handel's finances, you would understand much more about his life and work.",
+   "ko": "그래서 전 '돈의 흐름을 쫓아라'라는 말을 들어본 적 있냐고 했어요. 기본적으로 우리가 헨델의 재정을 정말로 이해한다면, 그의 삶과 작품에 대해 훨씬 더 많이 알게 될 테니까요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1161.8,
+   "en": "And it was also enthralling, actually, to go to the Bank of England and to sit in their archive and call up these ledgers from the 18th century that are enormous volumes.",
+   "ko": "영국 은행에 가서 아카이브에 앉아 엄청난 두께의 18세기 장부들을 요청해 보는 일은 실제로도 아주 매혹적이었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1174.2,
+   "en": "Some of them are four, even five inches thick. And there's Handel's account.",
+   "ko": "어떤 것들은 4인치, 심지어 5인치 두께에 달하죠. 그곳에 헨델의 계좌가 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1180.0,
+   "en": "Then there are transfer volumes where every transaction is registered and you need to sign. And there's Handel's signature.",
+   "ko": "모든 거래가 기록되고 서명이 필요한 이체 장부들도 있었는데, 거기에 헨델의 서명이 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1188.8,
+   "en": "There's Handel's signature in these ledgers. Describe him as a person.",
+   "ko": "이 장부들에 헨델의 서명이 있군요. 인간으로서의 그는 어떤 사람이었는지 설명해 주세요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1194.2,
+   "en": "If you and I happen to be around back then, what's his reputation? What does he look like? What does he enjoy? What does he not enjoy? How public is he, etc?",
+   "ko": "만약 당신과 제가 그 당시에 살았다면, 그의 평판은 어떠했나요? 어떻게 생겼고, 무엇을 좋아하고 싫어했나요? 대중 앞에 얼마나 나섰나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1201.8,
+   "en": "He's a big man. He's tall and unusually tall for the age. Good-looking, as one can see from his younger portraits.",
+   "ko": "그는 덩치가 컸습니다. 키도 컸고 그 시대 기준으로 유난히 컸죠. 젊은 시절 초상화를 보면 알 수 있듯이 잘생긴 편이었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1211.4,
+   "en": "He, of course, gained a good deal of weight as he got older. He's described as walking with kind of a lope.",
+   "ko": "나이가 들면서 살이 꽤 많이 찌긴 했지만요. 걸음걸이는 약간 껑충거리며 걷는 것으로 묘사되곤 합니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1218.8,
+   "en": "He was very genial with friends, but a curmudgeon frequently in regard to his music. He was known to have a short temper, so you didn't want to get on the bad side of him.",
+   "ko": "친구들에게는 아주 다정했지만, 음악에 있어서는 종종 괴팍했습니다. 성미가 급하기로 유명해서 그를 화나게 하고 싶지는 않았을 거예요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1232.7,
+   "en": "Was Handel a good time guy? Did he like a party? Did he like a drink?",
+   "ko": "헨델은 즐거운 시간을 보내는 타입이었나요? 파티를 좋아했나요? 술을 즐겼나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1236.8,
+   "en": "He seems to have, yes. There're stories about him and his friend Joseph Goupy, who was a scene painter for him and also an independent artist, going off and having drinking parties with one of their patrons, but also they went off to Europe together at one point.",
+   "ko": "그랬던 것 같습니다. 그와 그의 친구인 조셉 구피(그를 위해 무대 배경을 그리던 화가이자 독자적인 예술가였죠)가 후원자 중 한 명과 함께 술 파티를 벌였다는 이야기가 있고, 한때는 함께 유럽 여행을 떠나기도 했습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1257.2,
+   "en": "And one of Handel's admirers said that he had hoped that Handel would be going to a spa, but now there was no hope for improvements since he was traveling with Goupy.",
+   "ko": "헨델의 숭배자 중 한 명은 헨델이 요양하러 가길 바랐는데, 구피와 함께 여행을 가니 건강이 나아질 가망이 없겠다고 말하기도 했죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1267.1,
+   "en": "So that does give you some sense of their reputation.",
+   "ko": "그것만 봐도 그들의 평판이 어땠는지 어느 정도 짐작이 가실 겁니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1270.1,
+   "en": "Is your sense that he was a bachelor devoted to his work? is your sense that he was maybe gay in a time when that was not so easy, especially with his royal patronage, perhaps.",
+   "ko": "당신이 느끼기에 그는 일에 헌신적인 독신남이었나요? 아니면 어쩌면, 특히 왕실의 후원을 받던 시기에 쉽지 않았겠지만 동성애자였을 가능성도 있다고 보시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1284.9,
+   "en": "What is your sense generally of his romantic life?",
+   "ko": "일반적으로 그의 연애 생활에 대해 어떻게 느끼시나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1288.0,
+   "en": "I cannot speak to Handel's sexuality. What he did in his bedroom, I have no idea.",
+   "ko": "헨델의 성 정체성에 대해서는 말할 수 없습니다. 그의 침실에서 무슨 일이 있었는지 저는 알 길이 없으니까요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1294.3,
+   "en": "I doubt that he was actively homosexual in the sense of the homosexual clubs and things that existed in the 18th century, because he was too public a figure and that probably would be known.",
+   "ko": "18세기에 존재했던 동성애자 클럽 같은 곳에서 활발히 활동했을 것 같지는 않습니다. 그는 너무나 유명한 공인이었기에 그랬다면 아마 알려졌을 테니까요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1309.3,
+   "en": "When he chose people to be really close to in a personal way, they were men. There was a kind of community that he felt with other men, and I don't have any sense of him having any relationships with women.",
+   "ko": "그가 개인적으로 정말 가깝게 지내기로 한 사람들은 남성들이었습니다. 다른 남성들과 일종의 유대감을 느꼈던 것 같고, 여성과 어떤 관계가 있었다는 느낌은 전혀 받지 못했습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1325.7,
+   "en": "How religious, how pious was Handel?",
+   "ko": "헨델은 얼마나 종교적이었고 독실했나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1329.5,
+   "en": "Handel went to church weekly. He was a member of the St. George's, Hanover Square church.",
+   "ko": "헨델은 매주 교회에 나갔습니다. 그는 해노버 스퀘어에 있는 성 조지 교회의 신도였습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1334.6,
+   "en": "He had his own pew He was a Lutheran of course There was an attempt to convert him to Catholicism in Italy which he refused lots of people didn't but Handel refused and Apparently said that he would rather live and die in the religion to which he was born whether right or wrong",
+   "ko": "그는 개인용 좌석도 가지고 있었죠. 물론 그는 루터교도였습니다. 이탈리아에서 그를 가톨릭으로 개종시키려는 시도가 있었지만 거절했습니다. 많은 이들이 거절하지 못했지만 헨델은 거절했죠. 듣기로는 '옳든 그르든 자신이 태어난 종교 안에서 살다 죽겠다'고 말했다고 합니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1356.4,
+   "en": "The sense of maintaining his Lutheran ties. It's interesting, given there was a Lutheran chapel at St. James's Palace, because the royal family worshipped as Lutherans.",
+   "ko": "루터교와의 유대를 유지했다는 점이 흥미롭습니다. 왕실 가족이 루터교도로서 예배를 드렸기에 세인트 제임스 궁전에 루터교 예배당이 있었다는 점을 생각하면 말이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1370.6,
+   "en": "There was synergy between the royal family and Handel in their Lutheran background, which is why some of his religious works have chorales in them.",
+   "ko": "루터교 배경을 가진 왕실과 헨델 사이에는 시너지가 있었고, 그래서 그의 종교 음악 중 일부에는 코랄이 포함되어 있습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1382.2,
+   "en": "You have to always remember with Handel that he had this extraordinary benefit, which was a pension from the royal coffers.",
+   "ko": "헨델에 관해 항상 기억해야 할 점은 그가 왕실 자금으로부터 연금을 받는 엄청난 혜택을 누렸다는 것입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1390.4,
+   "en": "I think a lot of people, when they hear a pension, they think of something to take care of you in retirement. But this is basically a monthly stipend, yes?",
+   "ko": "많은 분들이 '연금'이라고 하면 은퇴 후의 생활을 보장해 주는 것을 떠올리실 텐데, 이건 기본적으로 매달 지급되는 활동비 같은 거였죠, 맞나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1396.5,
+   "en": "stipend is a good word for it. And he got his first royal stipend in 1712 from Queen Anne when George came over in 1714, continued it immediately.",
+   "ko": "활동비라는 말이 적절하네요. 그는 1712년 앤 여왕으로부터 처음 왕실 활동비를 받기 시작했고, 1714년 조지 국왕이 즉위했을 때도 즉시 지급이 계속되었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1408.8,
+   "en": "And then in 1723, added 200 additional pounds for work with the Chapel Royal and then another 200 pounds for teaching the royal children, the grandchildren.",
+   "ko": "그 후 1723년에는 왕립 예배당 업무로 200파운드가 추가되었고, 왕실의 자녀들과 손주들을 가르치는 대가로 또 200파운드가 추가되었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1424.0,
+   "en": "And that 600 pounds was continued throughout his life, even long after the royal grandchildren were grown.",
+   "ko": "그리고 그 600파운드는 왕실 손주들이 다 성장한 후에도 그의 평생 동안 계속 지급되었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1431.7,
+   "en": "And that just was sent to him directly rather than the bank?",
+   "ko": "그건 은행을 통하지 않고 그에게 직접 전달되었나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1434.9,
+   "en": "He would go and pick it up, actually.",
+   "ko": "사실 그가 직접 가서 받아오곤 했습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1437.1,
+   "en": "So that was his living expense?",
+   "ko": "그게 그의 생활비였군요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1439.0,
+   "en": "Yes, that is correct.",
+   "ko": "네, 맞습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1440.5,
+   "en": "He had the opportunity because of the pension, I think, to experiment and to say no to people that other composers did not have.",
+   "ko": "제 생각엔 그 연금 덕분에 그는 다른 작곡가들이 누리지 못한 실험을 하거나 사람들에게 '아니오'라고 말할 수 있는 기회를 가졌던 것 같습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1456.6,
+   "en": "He was trying to figure out how do I put my own art on a firmer foundation. And there were lots of things that he tried.",
+   "ko": "그는 자신의 예술을 어떻게 더 단단한 토대 위에 올려놓을 수 있을지 고민하고 있었습니다. 그리고 많은 것들을 시도했죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1464.8,
+   "en": "That again is Charles King.",
+   "ko": "다시 찰스 킹입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1466.9,
+   "en": "His day job was receiving a salary from the British court. He works for a while for what is one of the first joint stock companies to be involved in opera production.",
+   "ko": "그의 본업은 영국 궁정으로부터 급여를 받는 것이었습니다. 그는 한동안 오페라 제작에 참여한 최초의 주식회사 중 한 곳에서 일하기도 했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1478.6,
+   "en": "He was also the first composer in Britain to assert copyright to his compositions. We know from his bank receipts that he wasn't particularly good at always collecting on those rights or the rights of publication, for example, and piracy of intellectual property was sort of the norm in this period.",
+   "ko": "그는 영국에서 자신의 곡에 대한 저작권을 주장한 최초의 작곡가이기도 했습니다. 은행 영수증을 보면 그가 그러한 권리나 출판권 등을 항상 잘 챙겨 받지는 못했다는 것을 알 수 있는데, 이 시기에는 지적 재산권 침해가 거의 관행이었기 때문이죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1498.1,
+   "en": "But he did have income from the published manuscripts that he managed to put out into the world.",
+   "ko": "하지만 그는 세상에 내놓은 출판된 원고들을 통해 수입을 얻기도 했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1503.9,
+   "en": "So in all of these ways, he's figuring out how is art not only a thing that inspires or that entertains, but that also provides an income not only for himself, but for the people he cared about friends and family.",
+   "ko": "이런 모든 방식으로 그는 예술이 영감을 주거나 즐거움을 주는 것일 뿐만 아니라, 자신과 친구, 가족 등 소중한 사람들에게 수익을 가져다주는 수단이 될 수 있는 방법을 찾고 있었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1517.0,
+   "en": "Do we know anything about any financial or economic mentors?",
+   "ko": "그의 재정적 또는 경제적 멘토에 대해 알려진 것이 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1521.8,
+   "en": "Oh, that's such a good question.",
+   "ko": "오, 정말 좋은 질문입니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1523.2,
+   "en": "Because as you describe him, he's fairly sophisticated and certainly more sophisticated than most people who make music for a living.",
+   "ko": "당신이 묘사하신 대로라면, 그는 상당히 세련된 사람이고 음악을 생업으로 하는 대부분의 사람들보다 훨씬 더 영리한 것 같거든요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1531.3,
+   "en": "Well, I think this is a place where patronage and Handel's innovation really come together. He's not the one who's organizing the joint stock company or worrying about the legal instruments that will be required to set this up...",
+   "ko": "음, 이 부분이 바로 후원 제도와 헨델의 혁신이 만나는 지점이라고 생각합니다. 그가 직접 주식회사를 조직하거나 설립에 필요한 법적 수단들을 걱정한 것은 아니었지만...",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1545.4,
+   "en": "...but he is closely connected with all of the people who very much are in this world, who have the wherewithal the means and the legal contacts to create the structures that allow Handel to succeed.",
+   "ko": "...헨델이 성공할 수 있는 구조를 만들 수 있는 자금과 수단, 법적 인맥을 가진 이 세계의 사람들과 긴밀하게 연결되어 있었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1558.4,
+   "en": "Theaters had to worry about how you sell tickets. Theaters had to worry about paying the musicians, the artists, the folks who were designing the sets, the copyists who were creating the parts for the musicians in the pit or the equivalent.",
+   "ko": "극장은 티켓 판매 방식을 고민해야 했고, 음악가, 예술가, 세트 디자이너, 그리고 오케스트라 피트의 연주자들을 위한 악보를 만드는 필사가들에게 보수를 지급하는 문제를 걱정해야 했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1572.2,
+   "en": "And so Handel from very early on is acutely aware of the economic and business side of entertainment in a way that perhaps some of his contemporaries who relied on noble patronage were not.",
+   "ko": "그래서 헨델은 귀족의 후원에만 의존했던 일부 동시대인들과는 달리, 아주 일찍부터 엔터테인먼트의 경제적이고 비즈니스적인 측면을 날카롭게 인식하고 있었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1583.8,
+   "en": "Got it. Ellen Harris again.",
+   "ko": "그렇군요. 다시 엘렌 해리스입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1588.1,
+   "en": "King George had given the opera company a warrant for the production of operas for 21 years. It's 1720 to 1741. And it's clear that Handel felt he needed to fulfill this obligation.",
+   "ko": "조지 국왕은 오페라단에 21년 동안 오페라를 제작할 수 있는 권한을 부여했습니다. 1720년부터 1741년까지였죠. 헨델이 이 의무를 다해야 한다고 느꼈던 것이 분명합니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1603.3,
+   "en": "Handel's operas were popular with the London audience, but there were challenges, including a rival company, the opera of the nobility.",
+   "ko": "헨델의 오페라는 런던 청중들에게 인기가 있었지만, '귀족 오페라단'이라는 경쟁사의 등장 같은 난관도 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1611.2,
+   "en": "That one was started by King George's son, Frederick the Prince of Wales. So they had deep pockets and Handel had to compete with them over talent.",
+   "ko": "그 경쟁사는 조지 국왕의 아들인 웨일스 왕자 프레데릭이 시작한 곳이었습니다. 자금력이 풍부했기에 헨델은 그들과 인재 확보 경쟁을 벌여야 했죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1619.6,
+   "en": "Italian singers, with whom he had difficulty. They were extraordinarily expensive. They frequently didn't want to sing what he wrote for them.",
+   "ko": "이탈리아 가수들과는 어려움이 많았습니다. 몸값이 어마어마하게 비쌌고, 그가 자신들을 위해 쓴 곡을 부르려 하지 않는 경우도 잦았죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1629.4,
+   "en": "There're very funny anecdotes. He had the soprano Francesca Cuzzoni rehearsing one of the first operas that she sang with him.",
+   "ko": "재미있는 일화가 아주 많습니다. 그는 소프라노 프란체스카 쿠초니와 함께 그녀가 처음으로 부를 오페라를 리허설하고 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1638.9,
+   "en": "He rehearsed in his house. He would play the harpsichord and they would sing.",
+   "ko": "그는 집에서 리허설을 했습니다. 그가 하프시코드를 연주하면 가수가 노래를 부르는 식이었죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1643.1,
+   "en": "And she did not want to sing. This Aria, it's very beautiful.",
+   "ko": "그런데 그녀는 노래를 부르려 하지 않았습니다. 아주 아름다운 아리아였는데도 말이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1647.6,
+   "en": "It isn't an exact quote, but it's a story that he said, well, you may be the greatest she-devil, but I am Beelzebub. And threatened to throw her out the window.",
+   "ko": "정확한 인용은 아니지만 전해지는 이야기에 따르면, 그는 '당신이 최고의 암악마일지 몰라도 나는 베엘제붑(마왕)이다'라고 말하며 그녀를 창밖으로 던져버리겠다고 협박했답니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1660.4,
+   "en": "He also had a tenor once who refused to sing an Aria and said that if he was made to sing the Aria, that he would jump into the harpsichord.",
+   "ko": "한번은 어떤 테너가 아리아 부르기를 거부하며, 억지로 시키면 하프시코드 안으로 뛰어들어 버리겠다고 말한 적도 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1669.9,
+   "en": "Handel apparently responded because he had a really good sense of the entrepreneur.",
+   "ko": "헨델은 기업가적 감각이 아주 뛰어났기에 이렇게 응수했다고 합니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1675.6,
+   "en": "He said, please let me know ahead of time because I will advertise it. More people will come to see you jump than will come to hear you sing.",
+   "ko": "'뛰어내리기 전에 꼭 미리 말해주시오, 광고를 낼 테니 말이오. 당신 노래를 들으러 오는 사람보다 당신이 뛰어내리는 걸 보러 오는 사람이 더 많을 거요'라고 말이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1685.9,
+   "en": "But of course, the opera of the nobility got Farinelli, the greatest castrato of the era, and Handel had tried repeatedly to hire him and had been unable to get him.",
+   "ko": "하지만 결국 귀족 오페라단은 당대 최고의 카스트라토였던 파리넬리를 영입했고, 헨델은 그를 고용하려 반복해서 노력했지만 실패했습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1696.2,
+   "en": "But it wasn't just the singers, there were sets to build costumes to create, and because Handel was fond of spectacle, there were occasionally fireworks.",
+   "ko": "하지만 가수들뿐만 아니라 세트 제작과 의상 준비도 문제였고, 헨델이 화려한 볼거리를 좋아했기에 가끔은 불꽃놀이까지 동원되었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1706.4,
+   "en": "Running an opera company anywhere is a very difficult proposition. It's a very expensive art form.",
+   "ko": "어디서든 오페라단을 운영하는 것은 매우 어려운 일입니다. 아주 돈이 많이 드는 예술 형태니까요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1713.0,
+   "en": "It's very difficult to run one, much less two major opera companies.",
+   "ko": "하나를 운영하기도 힘든데, 두 개의 주요 오페라단을 운영하는 것은 말할 것도 없죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1717.7,
+   "en": "The opera companies he had been engaged with, the Royal Academy of Music from 1720, and then his own company from 1728 and then the Opera of the Nobility comes in and begins competing with him in 1732",
+   "ko": "그가 관여했던 오페라단인 1720년의 왕립 음악 아카데미, 1728년의 독자 회사, 그리고 1732년에 나타나 경쟁하기 시작한 귀족 오페라단까지 말이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1733.9,
+   "en": "Repeatedly the opera company was running out of money and that's primarily because opera is just so expensive to produce",
+   "ko": "오페라단은 반복적으로 자금난에 시달렸는데, 이는 근본적으로 오페라 제작비가 너무나 비싸기 때문입니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1740.0,
+   "en": "Well opera is very expensive to produce and as a result, I think he stopped receiving salary",
+   "ko": "오페라 제작비가 너무 많이 들다 보니, 결과적으로 그도 급여를 받지 못하게 된 것 같습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1745.8,
+   "en": "He was not able to build up any kind of cash fund for himself",
+   "ko": "그는 자신을 위한 현금 자산을 전혀 축적할 수 없었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1749.1,
+   "en": "During the early years of the Royal Academy, he was receiving into his annuities account at the Bank of England approximately 700 pounds a year.",
+   "ko": "왕립 아카데미 초기 몇 년 동안, 그는 영국 은행의 연금 계좌로 연간 약 700파운드를 받았습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1760.0,
+   "en": "Today, that would be the equivalent of around $165,000. I think we can take that to be his salary from the Royal Academy of Music.",
+   "ko": "오늘날 가치로 환산하면 약 16만 5천 달러 정도 됩니다. 이것을 왕립 음악 아카데미에서 받은 그의 급여로 볼 수 있겠죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1769.6,
+   "en": "In 1728, it went bankrupt and then a new company was formed, Handel continued getting 700 pounds a year for a while, but in 1732 it all ended.",
+   "ko": "1728년에 파산한 후 새로운 회사가 설립되었고, 헨델은 한동안 연간 700파운드를 계속 받았지만 1732년에 그마저도 끝났습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1781.7,
+   "en": "Suddenly he sold all of the annuity account. He opened a cash account with what he had left. That was in the vicinity of 2,000 pounds.",
+   "ko": "갑자기 그는 연금 계좌의 모든 자산을 팔았습니다. 그리고 남은 돈으로 현금 계좌를 열었는데, 약 2,000파운드 정도였습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1793.1,
+   "en": "Over the next years he kept withdrawing money. Year after year until in 1738 he had 50 pounds left, he withdrew that and he had nothing.",
+   "ko": "그 후 몇 년 동안 그는 계속 돈을 인출했습니다. 매년 조금씩 꺼내 쓰다 보니 1738년에는 50파운드만 남았고, 그것마저 인출하자 남은 게 없었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1803.0,
+   "en": "Between 1739 and 1743 he had no accounts at all in the Bank of England. He had run out of salary basically.",
+   "ko": "1739년에서 1743년 사이에는 영국 은행에 계좌 자체가 없었습니다. 기본적으로 급여가 다 떨어진 것이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1811.4,
+   "en": "Ultimately his accounts were reduced to nothing and then he had nothing in the bank. So he was in bad shape financially but that wasn't all.",
+   "ko": "결국 그의 계좌는 바닥이 났고 은행에는 아무것도 남지 않았습니다. 재정적으로 어려운 상황이었지만, 그게 다가 아니었습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1820.7,
+   "en": "He began having serious health problems in 1737. He had a major, what is called a paralytic attack.",
+   "ko": "1737년부터 그는 심각한 건강 문제를 겪기 시작했습니다. 이른바 마비 증세가 크게 찾아온 것이죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1829.5,
+   "en": "So his health, I think, was increasingly problematic. And as soon as he wrote that opera in 1741, which is Deidamia, he left town.",
+   "ko": "그래서 그의 건강은 점점 더 악화되었습니다. 1741년 오페라 '데이다미아'를 작곡하자마자 그는 마을을 떠났습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1840.8,
+   "en": "He said that he was going to Dublin and looking forward to it and not having anything to do anymore with the people who were meddling with opera.",
+   "ko": "그는 더블린으로 갈 것이고 기대가 된다며, 오페라를 방해하던 사람들과는 더 이상 엮이고 싶지 않다고 말했습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1854.7,
+   "en": "He had received an invitation to come to Dublin to do a series of concerts. He'd never been to before, but if things were going well, he might stick around to the spring, but all of this was sort of up in the air.",
+   "ko": "그는 일련의 콘서트를 위해 더블린으로 초대를 받았습니다. 한 번도 가본 적 없는 곳이었지만, 상황이 좋으면 봄까지 머물 수도 있었죠. 하지만 모든 것이 불확실한 상태였습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1866.6,
+   "en": "That again is Charles King. And the only new thing that he had with him was this composition called Messiah, which he had composed the music for on the basis of this text written by his friend Charles Jennens, Bible verses, not in the right order, set to the conventions of Italian opera.",
+   "ko": "다시 찰스 킹입니다. 그가 가져온 유일한 신곡은 '메시아'였습니다. 친구 찰스 제넨스가 성경 구절을 순서에 상관없이 편집해 쓴 텍스트를 바탕으로, 이탈리아 오페라의 관습에 맞춰 작곡한 곡이었죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1885.5,
+   "en": "This was not a recipe for success. Handel composed this thing really because he was looking for something new to offer on what amounted to a greatest hits tour.",
+   "ko": "이것은 성공을 위한 완벽한 처방은 아니었습니다. 헨델이 이 곡을 작곡한 진짜 이유는 일종의 '히트곡 모음 투어'에서 선보일 새로운 무언가가 필요했기 때문입니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1896.3,
+   "en": "When any artist starts doing a greatest hits tour, that's probably not a great sign about what the arc of their artistic career is like.",
+   "ko": "어떤 예술가가 히트곡 투어를 시작한다는 것은, 그들의 예술적 경력의 곡선이 그리 좋은 방향이 아니라는 신호일 가능성이 큽니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 1905.6,
+   "en": "Coming up after the break, how Dublin and Messiah changed everything for our friend, George Frideric Handel.",
+   "ko": "잠시 후, 더블린과 메시아가 우리의 친구 게오르크 프리드리히 헨델의 모든 것을 어떻게 바꿔 놓았는지 알아봅니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1912.3,
+   "en": "I'm Stephen Dubner. This is Freakonomics Radio. We'll be right back.",
+   "ko": "저는 스티븐 더브너입니다. 프리코노믹스 라디오, 곧 돌아오겠습니다.",
+   "speaker": "Stephen Dubner",
+   "ad": true
+  },
+  {
+   "start": 1929.1,
+   "en": "Handel's Messiah is full of melodies so rich that some people just can't help themselves.",
+   "ko": "헨델의 메시아는 멜로디가 너무나 풍부해서 어떤 사람들은 도저히 가만히 있을 수 없게 만듭니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1935.1,
+   "en": "He trusted in God that he would deliver him, let him deliver him if he delight in him.",
+   "ko": "하나님이 그를 구원하실 것을 믿었으니, 하나님이 그를 기뻐하시면 구원하시게 하라.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1945.1,
+   "en": "That again is the musicologist Ellen Harris.",
+   "ko": "다시 음악학자 엘렌 해리스입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1948.5,
+   "en": "I just think it's one of the most spectacular choruses, but it's not one that people remember. They remember the Hallelujah chorus, but I love this chorus.",
+   "ko": "정말 환상적인 합창곡 중 하나라고 생각하지만, 사람들이 기억하는 곡은 아닙니다. 다들 '할렐루야' 코러스만 기억하지만, 저는 이 합창곡을 사랑합니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1958.0,
+   "en": "I understand you gave some fairly serious consideration to becoming a professional singer when you were younger, yes?",
+   "ko": "젊었을 때 전문 성악가가 되는 것을 꽤 진지하게 고민하셨다고 들었습니다, 맞나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1963.8,
+   "en": "Yes.",
+   "ko": "네.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1964.4,
+   "en": "Tell me about that and about making the choice to become an academic as opposed to a professional singer.",
+   "ko": "그 이야기와 전문 성악가가 아닌 학자가 되기로 결심한 이유에 대해 말씀해 주세요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1970.2,
+   "en": "It's very simple, really. If you want to become a professional singer, you have to believe that you're the best. I didn't.",
+   "ko": "정말 간단해요. 전문 성악가가 되려면 자신이 최고라고 믿어야 하죠. 하지만 전 그렇지 않았습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1978.4,
+   "en": "I did have this wonderful professor at Brown University who said to me, well, Ellen, your voice is very good when you practice.",
+   "ko": "브라운 대학교의 멋진 교수님 한 분이 제게 말씀하셨죠. '엘렌, 자네 목소리는 연습할 때는 참 좋군'이라고요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1985.7,
+   "en": "You didn't love to practice, I'm guessing.",
+   "ko": "연습하는 걸 좋아하지 않으셨나 보군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 1988.1,
+   "en": "No, no, no.",
+   "ko": "아뇨, 전혀요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1989.6,
+   "en": "I sang when I felt like it. And the effort that has to go into maintaining a voice or any instrument.",
+   "ko": "저는 내킬 때만 노래를 불렀거든요. 목소리든 악기든 그것을 유지하기 위해 들여야 하는 노력이란 게 있죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 1996.8,
+   "en": "I mean, you're at it all the time. I just didn't think that that was really where I was headed, and I loved the research, the whole idea of working in an archive.",
+   "ko": "항상 매달려 있어야 하잖아요. 제가 갈 길은 그게 아니라고 생각했고, 대신 연구하고 아카이브에서 작업하는 일을 사랑했습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2008.7,
+   "en": "A lot of the work I do frequently makes me feel like a detective because you can uncover things, you discover things in the archives.",
+   "ko": "제가 하는 많은 작업이 종종 탐정처럼 느껴지게 해요. 아카이브에서 무언가를 밝혀내고 발견할 수 있기 때문이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2024.2,
+   "en": "I too like discovering things in the archives, which now brings us to London. We've made George Frideric Handel's Messiah trip in reverse.",
+   "ko": "저도 아카이브에서 무언가를 발견하는 걸 좋아하는데, 이제 우리는 런던으로 갑니다. 게오르크 프리드리히 헨델의 메시아 여행을 거꾸로 거슬러 올라왔네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2032.9,
+   "en": "We started in Dublin, then to Chester, and here we are now back in London, Handel's adopted hometown.",
+   "ko": "더블린에서 시작해 체스터를 거쳐, 이제 헨델의 제2의 고향인 런던으로 돌아왔습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2039.4,
+   "en": "He is well represented in a variety of archives here, including the British Library.",
+   "ko": "그는 영국 도서관을 포함해 이곳의 다양한 아카이브에 잘 기록되어 있습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2047.4,
+   "en": "So I'm Chris Scobee, British Library's curator for music manuscripts and archives. I've been working here since 2008 and in this role since 2017.",
+   "ko": "저는 영국 도서관의 음악 원고 및 아카이브 큐레이터인 크리스 스코비입니다. 2008년부터 이곳에서 일했고, 2017년부터 이 직책을 맡고 있습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2058.2,
+   "en": "You'll see in a moment, there's elements of it that are quite fragile and we need to be careful with. So every time it comes out of the storage where it's temperature controlled low humidity, there's things that we need to be careful with.",
+   "ko": "곧 보시겠지만, 꽤 부서지기 쉬운 부분들이 있어서 조심해야 합니다. 그래서 온도와 습도가 조절되는 저장고에서 꺼낼 때마다 주의를 기울여야 하죠.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2068.8,
+   "en": "We don't want to move it all the time. There's always risks involved in things like that.",
+   "ko": "항상 옮기고 싶지는 않아요. 그런 일에는 늘 위험이 따르니까요.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2073.0,
+   "en": "So this is the first manuscript that was created.",
+   "ko": "이것이 처음으로 만들어진 원고입니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2076.8,
+   "en": "Meaning by Handel's Hand?",
+   "ko": "헨델이 직접 쓴 친필 원고라는 뜻인가요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2077.9,
+   "en": "In Handel's hand, yeah.",
+   "ko": "헨델의 친필이죠, 맞습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2079.3,
+   "en": "So it's known as the composing manuscript. So I'll open it up.",
+   "ko": "작곡 원고라고 알려져 있습니다. 한번 열어보겠습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2083.0,
+   "en": "And can you just describe this beautiful book it's bound in?",
+   "ko": "이 원고가 제본된 아름다운 책에 대해 설명해 주실 수 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2086.0,
+   "en": "Yeah, this is a kind of red leather binding that's actually from the 1950s.",
+   "ko": "네, 이건 1950년대에 제작된 빨간색 가죽 제본입니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2091.5,
+   "en": "It's quite a modern binding. And we've got the name of the piece, Messiah, an oratorio by Handel, original score.",
+   "ko": "꽤 현대적인 제본이죠. 작품명인 '메시아, 헨델의 오라토리오, 오리지널 스코어'라고 적혀 있습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2098.6,
+   "en": "And before it was bound in this, was it bound elsewhere? Was it in loose pages?",
+   "ko": "이걸로 제본되기 전에는 다른 것으로 제본되어 있었나요? 아니면 낱장 상태였나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2101.6,
+   "en": "It would have been bound in something probably more like a marble board kind of binding, which was typical of George the Third's library bindings.",
+   "ko": "아마도 조지 3세의 도서관 제본 전형인 마블 보드 형태의 제본이었을 겁니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2111.2,
+   "en": "Got it.",
+   "ko": "알겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2111.8,
+   "en": "So it's interesting, there's three or four different languages through here. Obviously English, the text that he's writing down, there's Italian for the typical tempo markings and sometimes movement headings and things like that.",
+   "ko": "흥미로운 점은 여기에 서너 가지 언어가 섞여 있다는 겁니다. 가사인 영어는 당연하고, 전형적인 템포 표시나 악장 제목 등을 위한 이탈리아어도 있죠.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2123.5,
+   "en": "There's German, there's little bits of Latin.",
+   "ko": "독일어도 있고 라틴어도 조금씩 섞여 있습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2125.2,
+   "en": "What does this say here?",
+   "ko": "여기는 뭐라고 쓰여 있나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2126.0,
+   "en": "So we've got a note being added afterwards, here part of the overture and the beginning of the recitative Comfort ye my people are wanting.",
+   "ko": "나중에 추가된 메모가 있네요. 여기 서곡의 일부와 레치타티보 '너희는 내 백성을 위로하라'의 시작 부분이 빠져 있다는 내용입니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2141.6,
+   "en": "I'm impressed you don't use the fancy gloves.",
+   "ko": "장갑을 끼지 않으시는 게 인상적이네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2144.4,
+   "en": "Yes, so that's something we've been told specifically by conservation not to use gloves.",
+   "ko": "네, 보존팀으로부터 장갑을 사용하지 말라는 특별한 지시를 받았습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2148.9,
+   "en": "For the simple reason you lose the ability to be tactile, be careful basically.",
+   "ko": "촉각을 잃게 되면 오히려 조심성이 떨어질 수 있다는 간단한 이유 때문이죠.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2154.6,
+   "en": "Meaning you might tear it more likely with gloves.",
+   "ko": "장갑을 끼면 오히려 찢어버릴 위험이 더 크다는 뜻이군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2156.8,
+   "en": "Clean hands are better than gloves. There's just less of a risk if I just jump forwards a little bit.",
+   "ko": "깨끗한 손이 장갑보다 낫습니다. 조금 앞부분으로 넘겨보면 위험이 훨씬 적다는 걸 아실 겁니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2161.9,
+   "en": "But quite like this page from He shall purify, to see how the work is going on.",
+   "ko": "'그가 깨끗게 하시리라' 부분을 보면 작업이 어떻게 진행되었는지 알 수 있어서 참 좋습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2170.4,
+   "en": "So we've got a phrase here with lots of semi-quavers and one of these running passages. He's had to continue the stave lines off the end to capture the idea.",
+   "ko": "여기 16분음표가 아주 많은 악절과 빠른 패시지 중 하나가 있네요. 악상을 다 담기 위해 오선지를 종이 끝까지 연장해서 그려야 했습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2188.2,
+   "en": "So rather than going over the page, Wiggly bar lines not straight, not straight line.",
+   "ko": "페이지를 넘기는 대신, 삐뚤삐뚤하게 마디 선을 그었죠. 일직선이 아니에요.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2191.7,
+   "en": "So he's extending the staff.",
+   "ko": "그러니까 보표를 연장하고 있는 거군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2193.6,
+   "en": "Yeah, you kind of get the impression of working working in the moment, having to create a bit more space because this is what you've got to get down on page.",
+   "ko": "네, 그 순간의 열띤 작업 분위기가 느껴지죠. 페이지에 다 담아야 하니까 공간을 더 만들어야 했던 거예요.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2202.0,
+   "en": "There's work going on here, there's the dirt from work, there's the ink smudging across things here as well. It's moving quickly, the notes are moving quickly, we've got lots of semi-quavers.",
+   "ko": "여기에 작업의 흔적이 있고, 때가 묻어 있고, 잉크가 번진 곳도 있습니다. 아주 빠르게 진행되고 있죠. 음표들이 빠르게 움직이고 있고 16분음표가 아주 많습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2213.0,
+   "en": "So the end sound is going to sound fast, but you can almost feel the speed of the ink on the page, the way the notes are tipping over more and more. and tipping over to the right through the speed and perhaps enthusiasm of writing.",
+   "ko": "완성된 곡은 빠르게 들리겠지만, 여기 종이 위의 잉크에서도 그 속도감이 느껴집니다. 음표들이 점점 더 기울어지는 모습이죠. 작곡의 속도와 아마도 그 열정 때문에 오른쪽으로 기울어져 있습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2231.5,
+   "en": "I mean, you get the personal connection straightaway. It's not just conveying the notes here. There's personality jumps off the page.",
+   "ko": "제 말은, 즉각적으로 인간적인 연결을 느끼게 된다는 겁니다. 이건 단순히 음표를 전달하는 게 아니에요. 종이 위에서 인격이 튀어나오는 것 같습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2241.5,
+   "en": "I have to say, it's just awe-inspiring to think that I'm here with the composer's manuscript in the British Library.",
+   "ko": "영국 도서관에서 작곡가의 친필 원고와 함께 있다는 사실만으로도 정말 경외감이 드네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2248.4,
+   "en": "And I have a pen in my hand just casually because I've been taking notes. Like, yeah, I could.",
+   "ko": "그리고 전 메모를 하느라 무심결에 펜을 손에 쥐고 있네요. 마치 제가 뭐라도 할 수 있을 것처럼요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2252.6,
+   "en": "Yeah, you probably shouldn't do that.",
+   "ko": "네, 그러시면 안 될 것 같습니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2254.8,
+   "en": "Yeah, pen away. away.",
+   "ko": "네, 펜을 치울게요. 멀리 치우겠습니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2267.7,
+   "en": "Scobie now turns to the most famous page of the original Messiah manuscript, a page that is stained by a massive ink spill.",
+   "ko": "스코비는 이제 메시아 오리지널 원고에서 가장 유명한 페이지, 즉 거대한 잉크 자국이 묻은 페이지를 보여줍니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2276.7,
+   "en": "Ooh. Yeah. But it looks like they really wiped quickly and preserved what was underneath.",
+   "ko": "오, 그렇군요. 하지만 아주 빨리 닦아내서 밑에 있던 내용은 잘 보존된 것 같네요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2283.7,
+   "en": "So what's interesting about this is actually if you go to the page before, this is what's covered by the ink. It's the same music, but it's not in Handel's hand.",
+   "ko": "흥미로운 점은 이전 페이지로 가보면 잉크로 덮인 부분이 뭔지 알 수 있다는 겁니다. 같은 곡이지만 헨델의 필체는 아니죠.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2294.2,
+   "en": "And I'm reliably informed. I think you can tell from these little stainings in each corner that this copied page would have been attached over the ink spill.",
+   "ko": "신뢰할 만한 정보에 따르면, 각 모서리의 작은 자국들을 통해 알 수 있듯이, 이 필사된 페이지가 잉크가 쏟아진 곳 위에 덧붙여졌을 것이라고 합니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2305.6,
+   "en": "You're saying that the spill happened Someone wiped the music beneath it was visible, but someone recopied the page exactly.",
+   "ko": "그러니까 잉크가 쏟아졌고, 누군가 닦아내서 밑의 음악이 보였지만, 다시 그 페이지를 똑같이 필사했다는 말씀이시군요.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2313.1,
+   "en": "Yeah, and not him not him No, it's been fairly well established by various generations of Handel scholars that this isn't Handel's handwriting this bit which leads us to think that maybe the ink spill actually happened during the copying for the conducting score.",
+   "ko": "네, 그리고 헨델이 직접 한 건 아닙니다. 여러 세대의 헨델 학자들에 의해 이 부분은 헨델의 필체가 아니라는 것이 잘 입증되었죠. 그래서 아마 지휘용 악보를 필사하는 도중에 잉크가 쏟아진 게 아닌가 추측하게 됩니다.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2328.6,
+   "en": "Things like these details aren't really known for sure. It's kind of piecing together what evidence there is to make some kind of detective-like assumptions.",
+   "ko": "이런 세부적인 것들은 확실히 알 수는 없습니다. 증거들을 조각조각 모아서 탐정처럼 추론해 보는 것이죠.",
+   "speaker": "Chris Scobee"
+  },
+  {
+   "start": 2340.2,
+   "en": "Spills happened, of course.",
+   "ko": "잉크를 쏟는 일은 당연히 일어났겠죠.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2342.3,
+   "en": "And then you blot them and then you get all sorts of mess, yes.",
+   "ko": "그리고 그걸 닦아내면 온통 엉망이 되곤 하죠, 맞아요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2346.8,
+   "en": "That, again, is the musicologist Ellen Harris.",
+   "ko": "다시 음악학자 엘렌 해리스입니다.",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2350.0,
+   "en": "I mean, Messiah was written in three weeks. He would write at something of a white heat.",
+   "ko": "메시아는 단 3주 만에 완성되었습니다. 그는 거의 열광적인 상태에서 곡을 썼을 겁니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2355.6,
+   "en": "Can you describe for me how Handel composed? What instrument was he composing on, if any?",
+   "ko": "헨델이 어떻게 작곡했는지 설명해 주실 수 있나요? 어떤 악기를 사용했나요?",
+   "speaker": "Stephen Dubner"
+  },
+  {
+   "start": 2362.7,
+   "en": "If any instrument he would have used a keyboard instrument and probably a small harpsichord. He did have in the house a small harpsichord.",
+   "ko": "악기를 썼다면 건반 악기, 아마도 작은 하프시코드였을 거예요. 그의 집에는 작은 하프시코드가 하나 있었거든요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2369.6,
+   "en": "He had a large harpsichord. The large harpsichord is probably used for the rehearsals in the front music room, the small harpsichord, potentially in the back room where he could compose.",
+   "ko": "큰 하프시코드도 있었죠. 큰 것은 아마도 앞쪽 음악실에서 리허설할 때 썼을 것이고, 작은 것은 그가 작곡하던 뒤쪽 방에서 썼을 가능성이 큽니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2381.4,
+   "en": "A lot of composers simply write music. Their music is in their head and they write it down. They don't play it first necessarily.",
+   "ko": "많은 작곡가들이 단순히 음악을 써 내려갑니다. 머릿속에 음악이 있고 그걸 받아 적는 것이죠. 반드시 먼저 연주해 보는 것은 아닙니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2390.0,
+   "en": "On the other hand, Handel was an improviser and so would probably have improvised some things and maybe then written them down.",
+   "ko": "반면에 헨델은 즉흥 연주자였기 때문에, 먼저 즉흥적으로 무언가를 연주해 본 다음 그것을 기록했을 수도 있습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2398.4,
+   "en": "As he writes, he knows well enough what he wants to do that he can lay out a score.",
+   "ko": "그는 곡을 쓸 때 자신이 무엇을 하고 싶은지 충분히 잘 알고 있었기 때문에 악보를 바로 구성해 나갈 수 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2404.4,
+   "en": "But then after he finishes, he goes back and fills it up. He writes all the inner parts, depending on what the score is for any particular aria.",
+   "ko": "하지만 작곡을 마친 후에 그는 다시 돌아가서 내용을 채웁니다. 특정 아리아의 악보가 무엇이냐에 따라 모든 내부 파트를 작성하죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2414.9,
+   "en": "He is adding the inner violin parts or the viola part or he's adding some of the inner wind parts.",
+   "ko": "내부 바이올린 파트나 비올라 파트를 추가하거나, 내부 관악기 파트 일부를 추가하기도 합니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2422.4,
+   "en": "Maybe even a trumpet.",
+   "ko": "아마 트럼펫도 포함되겠죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2423.5,
+   "en": "Could be.",
+   "ko": "그럴 수도 있죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2424.3,
+   "en": "He gives his scores two dates. The first time through and then the second time through when he actually puts in all the parts and the rest of the details.",
+   "ko": "그는 악보에 두 개의 날짜를 적습니다. 처음 뼈대를 잡았을 때와, 실제로 모든 파트와 나머지 세부 사항을 채워 넣었을 때의 날짜죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2433.0,
+   "en": "That's the order of things. And of course, in the process of this makes changes. So sometimes pages get ripped out, new pages get put in.",
+   "ko": "그것이 작업 순서입니다. 물론 이 과정에서 변화도 생깁니다. 그래서 때때로 페이지를 찢어내고 새 페이지를 넣기도 하죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2441.8,
+   "en": "Did he bring in vocalists to hear how all the vocal parts would sound like as he's writing Messiah and preparing to bring it up to Dublin for its debut?",
+   "ko": "그가 '메시아'를 쓰고 더블린 데뷔를 준비하면서, 모든 성악 파트가 어떻게 들리는지 확인하기 위해 성악가들을 불렀나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2450.3,
+   "en": "Do you know if he rehearsed with any vocalists either here or there?",
+   "ko": "런던이나 더블린에서 성악가들과 리허설을 했다는 기록이 있습니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2453.1,
+   "en": "No, I do not think so.",
+   "ko": "아니요, 그렇지 않았던 것으로 보입니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2455.0,
+   "en": "When he put the two choirs together, he had, I think, 16 men and 16 boys and the men the soloist the men parts were taken from the choristers.",
+   "ko": "그가 두 합창단을 합쳤을 때 성인 남성 16명과 소년 16명이 있었고, 남성 솔로 파트는 합창단원 중에서 맡았습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2466.8,
+   "en": "I believe He had Avoglio, an Italian singer who sang with him who came with him to Dublin. That's the only person who could have rehearsed with him on the way.",
+   "ko": "이탈리아 가수인 아볼리오가 그와 함께 노래하며 더블린까지 동행했던 것으로 압니다. 가는 길에 그와 리허설을 할 수 있었던 유일한 사람일 거예요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2477.1,
+   "en": "But he caught up with Susannah Cibber in Dublin. She did not come with him.",
+   "ko": "하지만 수잔나 시버는 더블린에서 만났습니다. 그녀는 그와 함께 오지 않았죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2482.0,
+   "en": "That was happenstance.",
+   "ko": "우연한 만남이었군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2483.2,
+   "en": "It was happenstance indeed.",
+   "ko": "정말 우연이었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2486.0,
+   "en": "Susannah Cibber was a prominent young actress who had worked with Handel in London on a variety of productions.",
+   "ko": "수잔나 시버는 런던에서 헨델과 함께 다양한 작품을 했던 저명한 젊은 배우였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2492.3,
+   "en": "She was horribly abused by her husband, who set her up with another man, and then accused her of adultery publicly, ruined her career in London, at least for a short while.",
+   "ko": "그녀는 남편에게 끔찍한 학대를 당했는데, 남편은 그녀를 다른 남자와 엮이게 한 뒤 공개적으로 간통죄로 고발하여 런던에서의 경력을 잠시나마 망쳐놓았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2505.5,
+   "en": "She was in Dublin doing some theatrical things, and Handel was able to pick her up for some of his performances, and then had her sing, He Was Despised, rejected, and it's a song that works so beautifully for a theater voice.",
+   "ko": "그녀는 더블린에서 연극 활동을 하고 있었고, 헨델은 그녀를 자신의 공연에 섭외하여 '그는 멸시당했네'를 부르게 했습니다. 그 곡은 연극적인 목소리에 아주 잘 어울리는 노래죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2523.0,
+   "en": "It's not a virtuosic piece. The phrases are very short, so that you don't need a lot of breath. It speaks.",
+   "ko": "그것은 기교를 요하는 곡이 아닙니다. 악절이 매우 짧아서 숨을 많이 들이쉴 필요가 없죠. 마치 말을 거는 듯합니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2531.2,
+   "en": "A lot of Messiah has this quality where I can't imagine the words being said any other way.",
+   "ko": "'메시아'의 많은 부분은 가사가 다른 방식으로는 표현될 수 없을 것 같은 그런 특성을 가지고 있습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2537.6,
+   "en": "He was despised, despised, despised and rejected. Rejected of man.",
+   "ko": "\"그는 멸시당했네, 멸시당했네, 멸시당하고 버림받았네. 사람들에게 버림받았네.\"",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2544.3,
+   "en": "I mean, I'm tempted to sort of go into it.",
+   "ko": "제 말은, 저도 모르게 노래에 빠져들게 된다는 거예요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2547.0,
+   "en": "He was despised, despised and rejected, rejected of men, a man of, and you know, it's just like like little phrases with breaths and then you come back and you get the rejected.",
+   "ko": "\"그는 멸시당했네, 멸시당하고 버림받았네, 사람들에게 버림받았네, 고통의 사람...\" 아시다시피 숨을 들이켜는 짧은 구절들 같고, 그러고 나서 다시 '버림받았네'로 돌아오죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2567.6,
+   "en": "whereas you know, rejoice greatly, which is sung by the soprano is as virtuosic as it can possibly be.",
+   "ko": "반면에 소프라노가 부르는 '크게 기뻐하라'는 가능한 한 최고의 기교를 보여주는 곡입니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2574.6,
+   "en": "And oh, I'm not going to try to sing that for you right now. You know, with long runs and enormous demand placed on the breath.",
+   "ko": "오, 지금 그 노래를 불러드리지는 않을게요. 긴 호흡과 엄청난 폐활량을 요구하는 곡이니까요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2582.8,
+   "en": "So, the sense of drama in He Was Despised is something that was very close to Susannah Cibber's best skills.",
+   "ko": "그러니까 '그는 멸시당했네'에 담긴 극적인 감각은 수잔나 시버의 주특기와 매우 잘 맞았던 것이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2607.2,
+   "en": "In Dublin, there was great excitement over a new composition, a new kind of composition by George Frideric Handel.",
+   "ko": "더블린에서는 조지 프레데릭 헨델의 새로운 작품, 새로운 형태의 작곡에 대해 엄청난 기대감이 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2614.4,
+   "en": "There was so much demand for tickets and so little space inside the music hall that that ladies were asked to arrive without the hoops in their skirts and men without their swords.",
+   "ko": "티켓 수요는 너무 많고 공연장 공간은 협소해서, 여성들은 치마 속 버팀대를 하지 말고 남성들은 칼을 차지 말고 와달라는 요청을 받을 정도였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2624.5,
+   "en": "So how was the debut received? Here's how Charles King puts it in his book Every Valley.",
+   "ko": "데뷔 무대는 어떠했을까요? 찰스 킹이 그의 저서 '모든 골짜기'에서 서술한 내용을 들어보시죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2630.4,
+   "en": "The public reaction to Messiah was astonishment and wonder. Someone who was present of the first performance said it was a species of music like no other.",
+   "ko": "'메시아'에 대한 대중의 반응은 경악과 경이로움 그 자체였습니다. 초연에 참석했던 누군가는 이것이 다른 어떤 것과도 비교할 수 없는 종류의 음악이라고 말했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 2640.6,
+   "en": "People were just kind of flabbergasted by it.",
+   "ko": "사람들은 그저 그 음악에 압도당했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 2642.8,
+   "en": "On the way back to London from Dublin, Handel even took the time to stop into Charles Jennens' estate.",
+   "ko": "더블린에서 런던으로 돌아오는 길에, 헨델은 시간을 내어 찰스 제넨스의 저택에 들르기도 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2651.1,
+   "en": "Charles Jennens, you'll remember, was the wealthy and pious man who assembled the lyrics for Messiah from his personal collection of biblical manuscripts.",
+   "ko": "찰스 제넨스는 기억하시겠지만, 자신의 성경 필사본 컬렉션을 통해 '메시아'의 가사를 엮어낸 부유하고 경건한 사람이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2660.1,
+   "en": "Jennens unfortunately wasn't home at the time, but he wanted to tell him, as Handel put it, how well your Messiah, I was giving Jennens the credit. How well your Messiah was received there.",
+   "ko": "안타깝게도 당시 제넨스는 집에 없었지만, 헨델은 '당신의 메시아'라고 공을 돌리며 그곳에서 그 작품이 얼마나 큰 환영을 받았는지 전해주고 싶어 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2672.3,
+   "en": "Although maybe slightly disingenuous since Handel hadn't even told Jennens he'd finish the piece much less that he was going to perform it, correct?",
+   "ko": "비록 헨델이 작품을 다 썼다는 말은커녕 공연할 계획이라는 말도 제넨스에게 하지 않았으니 약간은 솔직하지 못한 행동이었을 수도 있겠죠, 그렇죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2678.6,
+   "en": "Yeah, by the time Handel was coming back from Dublin, Jennens knew that Handel had set his text to music.",
+   "ko": "네, 헨델이 더블린에서 돌아올 때쯤 제넨스는 헨델이 자신의 텍스트에 곡을 붙였다는 사실을 알고 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2686.2,
+   "en": "Jennens might have said, you know, you could have invited me to Dublin to be there too, you know. I might have liked to have been in the audience.",
+   "ko": "제넨스는 '더블린에 나도 초대해 주지 그랬나, 관객석에 있고 싶었을 텐데'라고 말했을지도 모르죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2703.9,
+   "en": "It would be hard to overstate just how valuable that trip to Dublin turned out to be for Handel.",
+   "ko": "그 더블린 여행이 헨델에게 얼마나 가치 있는 일이었는지는 아무리 강조해도 지나치지 않습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2710.1,
+   "en": "He came back as what they called the mojo, as somebody calls today.",
+   "ko": "오늘날 사람들이 말하는 '활기(mojo)'를 되찾아서 돌아왔습니다.",
+   "speaker": "Proinsias O'Duinn"
+  },
+  {
+   "start": 2713.3,
+   "en": "That's Proinsias O'Duinn, the Irish conductor we spoke with last week.",
+   "ko": "방금 목소리는 지난주에 이야기를 나눈 아일랜드 지휘자 프로인시아스 오딘입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2717.1,
+   "en": "Because the Irish temperament, I think, and the reception he got, he thoroughly enjoyed his stay and said he wanted to come back, but health didn't let him.",
+   "ko": "제 생각에 아일랜드 특유의 기질과 그가 받은 환대 덕분에 그는 체류 기간을 진심으로 즐겼고 다시 돌아오고 싶어 했지만, 건강이 허락하지 않았습니다.",
+   "speaker": "Proinsias O'Duinn"
+  },
+  {
+   "start": 2725.2,
+   "en": "He did stay nine months.",
+   "ko": "그는 9개월이나 머물렀습니다.",
+   "speaker": "Proinsias O'Duinn"
+  },
+  {
+   "start": 2726.5,
+   "en": "Nine months.",
+   "ko": "9개월요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2727.2,
+   "en": "When he was leaving, nine months later, he was so pleased to Dublin and the treatment he got here that he actually bought an organ and donated it to the hall as a gift as a thank you.",
+   "ko": "9개월 후 떠날 때 그는 더블린과 그곳에서의 대접에 매우 만족하여 오르간을 구입해 감사의 선물로 홀에 기증했습니다.",
+   "speaker": "Proinsias O'Duinn"
+  },
+  {
+   "start": 2736.7,
+   "en": "Is it either naive or maybe heretical of me to suggest that just as Messiah was a story about resurrection, that the Dublin trip for Handel was a resurrection of sorts for him?",
+   "ko": "'메시아'가 부활에 대한 이야기인 것처럼, 헨델에게 더블린 여행이 일종의 부활이었다고 제안하는 것이 너무 순진하거나 이단적인 생각일까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2748.9,
+   "en": "Well, resurrection is a strong one. We gave him back his energy.",
+   "ko": "글쎄요, 부활은 좀 강한 표현이지만, 그에게 에너지를 되찾아 준 건 맞습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2752.8,
+   "en": "He went back to London, full of energy to compose again.",
+   "ko": "그는 다시 작곡할 에너지로 가득 차서 런던으로 돌아갔습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2756.1,
+   "en": "And here is Ellen Harris, once again, following the money.",
+   "ko": "여기 다시 돈의 흐름을 쫓는 엘렌 해리스가 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2759.6,
+   "en": "When he came back to London, he opened an annuity account with the Bank of England with 1600 pounds. Wow.",
+   "ko": "그가 런던으로 돌아왔을 때, 그는 영란은행에 1,600파운드로 새로운 연금 계좌를 개설했습니다. 와우.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2766.4,
+   "en": "Where'd that come from?",
+   "ko": "그 돈이 어디서 났죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2767.7,
+   "en": "Dublin. Where else could it?",
+   "ko": "더블린이죠. 다른 어디겠어요?",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2769.5,
+   "en": "He made 1600 pounds in Dublin.",
+   "ko": "그는 더블린에서 1,600파운드를 벌었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2772.0,
+   "en": "I can't say that, but I can tell you that he had no bank account when he left for Dublin. And when he came back, he opened a new annuity account with 1600 pounds.",
+   "ko": "단정할 순 없지만, 그가 더블린으로 떠날 때는 은행 계좌가 없었다는 점은 말씀드릴 수 있습니다. 그리고 돌아왔을 때 1,600파운드가 든 새 연금 계좌를 열었죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2782.2,
+   "en": "My best guess is that he earned a great deal of money in Dublin.",
+   "ko": "제 짐작으로는 그가 더블린에서 상당한 돈을 벌었을 것 같습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2786.0,
+   "en": "For the first time in his life, he had both a cash account and an annuity account.",
+   "ko": "그의 인생에서 처음으로 현금 계좌와 연금 계좌를 모두 갖게 된 것이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2792.0,
+   "en": "What he did from 1743 is he apparently put all of the proceeds from his season into the cash account, waited until he paid all his bills, and then just moved the rest into annuity accounts.",
+   "ko": "1743년부터 그는 시즌 수익금을 모두 현금 계좌에 넣고, 모든 청구서를 지불할 때까지 기다린 다음 나머지를 연금 계좌로 옮긴 것으로 보입니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2810.0,
+   "en": "And you can watch it happen, and you can see on a day that he suddenly takes all the money out of his cash account and moves it into an annuity account.",
+   "ko": "그 과정을 지켜볼 수 있습니다. 어느 날 그가 갑자기 현금 계좌의 모든 돈을 빼서 연금 계좌로 옮기는 날을 보게 되죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2819.6,
+   "en": "Because he's feeling flush, he doesn't need that much cash on hand anymore and he's secure enough to invest. He has apparently paid his bills that he needed to pay.",
+   "ko": "자금 사정이 넉넉해져서 더 이상 많은 현금을 보유할 필요가 없고 투자할 만큼 안정적이 되었기 때문입니다. 내야 할 청구서들은 이미 다 낸 상태였고요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2828.7,
+   "en": "When he came back to London, he was importuned to write operas. And he said, no, he made it very clear that he was done.",
+   "ko": "런던으로 돌아왔을 때 오페라를 써달라는 끈질긴 요청을 받았지만, 그는 아니라고 거절하며 오페라는 끝났다는 점을 분명히 했습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2838.6,
+   "en": "He knew that doing works in English drew a large audience.",
+   "ko": "그는 영어로 된 작품을 하는 것이 많은 관객을 끌어들인다는 것을 알고 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2843.8,
+   "en": "And since the works in English were largely based on biblical texts, they were performed during Lent only.",
+   "ko": "영어로 된 작품들은 주로 성경 본문에 기초했기 때문에 사순절 기간에만 공연되었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2852.2,
+   "en": "He didn't have to worry about staging because they were not staged. He could use English singers who came much less expensively and he had a shorter season.",
+   "ko": "무대 장치를 하지 않았기 때문에 무대 연출에 신경 쓸 필요가 없었습니다. 훨씬 저렴한 비용으로 영국 가수를 쓸 수 있었고 시즌도 더 짧았죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2864.3,
+   "en": "But I would think that's a problem because you have less time for earning.",
+   "ko": "하지만 수익을 올릴 시간이 적다는 점에서 문제가 될 것 같은데요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2867.1,
+   "en": "True. He had less time for earning, but in fact, the costs were so much less that he could actually make more money.",
+   "ko": "맞습니다. 수익을 낼 시간은 적었지만, 사실 비용이 훨씬 적게 들었기 때문에 실제로는 더 많은 돈을 벌 수 있었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2874.8,
+   "en": "So it's really about cutting production costs. That seems to be the key driver.",
+   "ko": "결국 제작비를 절감하는 것이 핵심이었군요. 그것이 주요 동기였던 것 같습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2880.0,
+   "en": "I think it is the key driver.",
+   "ko": "제 생각에도 그것이 핵심 동기입니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2882.0,
+   "en": "By 1745, he's given up the subscriptions altogether and is simply taking box office.",
+   "ko": "1745년 무렵, 그는 정기 예약권 판매를 완전히 포기하고 단순히 현장 매표 수익만 챙기기 시작했습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2888.1,
+   "en": "I mean, that's also very new. The idea that you could run a company and simply take box office and not have any subscribers.",
+   "ko": "제 말은, 그것 역시 매우 새로운 방식이었다는 겁니다. 정기 구독자 없이 단순히 매표 수익만으로 회사를 운영할 수 있다는 아이디어 말이죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2896.4,
+   "en": "He found dealing with the subscribers an irritation.",
+   "ko": "그는 정기 구독자들을 상대하는 것을 번거롭게 여겼습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2901.2,
+   "en": "From 1745, he never withdraws anything from an annuity. All the annuity counts just get bigger and bigger and bigger because there are no withdrawals.",
+   "ko": "1745년부터 그는 연금에서 돈을 한 푼도 인출하지 않습니다. 인출이 없으니 모든 연금 계좌는 점점 더 커지기만 했죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2911.4,
+   "en": "This is so opposite from what was happening in the 1730s when there are only withdrawals.",
+   "ko": "인출만 있었던 1730년대에 일어난 일과는 정반대의 상황입니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2917.4,
+   "en": "Okay, so he's becoming quite wealthy, relatively late in life, and I'm happy for him.",
+   "ko": "좋아요, 그러니까 그는 인생의 비교적 후반기에 상당한 부자가 되었고, 저도 그 점이 기쁘네요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2923.0,
+   "en": "But as I understand it, when he brought Messiah back to London, it wasn't nearly as well received there as it was in Dublin?",
+   "ko": "하지만 제가 알기로는 그가 '메시아'를 다시 런던으로 가져왔을 때, 더블린만큼 큰 환영을 받지는 못했다면서요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2929.7,
+   "en": "Well, it wasn't terribly successful. It's clearly a piece that he liked.",
+   "ko": "음, 그렇게 크게 성공하지는 못했습니다. 분명 그가 좋아했던 작품이었는데도요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2933.9,
+   "en": "He kept trying to adjust it to London taste so that we get all these different messiahs, you know, the 1743 Messiah, then the 1745 Messiah.",
+   "ko": "그는 런던 사람들의 취향에 맞추려고 계속 조정했고, 덕분에 1743년판 메시아, 1745년판 메시아 등 다양한 버전의 메시아가 탄생하게 되었습니다.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2944.9,
+   "en": "The first performance in London, I think it had three performances in that season. So that's not a big hit.",
+   "ko": "런던 초연 시즌에는 공연이 세 번뿐이었던 것으로 기억합니다. 그러니 큰 히트작은 아니었죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 2952.6,
+   "en": "He didn't hit his groove in London with Messiah until it became a charity piece at the Foundling Hospital.",
+   "ko": "런던에서 '메시아'가 본궤도에 오른 것은 파운들링 병원을 위한 자선 공연이 되고 나서부터였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2961.4,
+   "en": "The first Foundling Hospital performance is 1750.",
+   "ko": "첫 번째 파운들링 병원 공연은 1750년에 열렸습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2965.5,
+   "en": "And what is the Foundling Hospital? Here again is Charles King.",
+   "ko": "파운들링 병원이란 무엇일까요? 여기 다시 찰스 킹이 설명합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2969.6,
+   "en": "The impulse behind it originally was the idea that we didn't have to live in a world in which people were just abandoned to their fate, that the wealthy, the well-connected, had both the responsibility to and the means to create an institution that could help solve the problem.",
+   "ko": "그 이면의 본래 동기는 사람들이 자신의 운명에 그저 방치되는 세상에서 살 필요가 없다는 생각, 즉 부유하고 권력 있는 사람들이 이 문제를 해결할 기관을 만들 책임과 수단을 모두 가지고 있다는 생각이었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 2989.3,
+   "en": "The Foundling Hospital was created by a man called Thomas Coram.",
+   "ko": "파운들링 병원은 토마스 코람이라는 사람에 의해 만들어졌습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 2993.0,
+   "en": "Thomas Coram was kind of the quintessential man of projects of the early 18th century.",
+   "ko": "토마스 코람은 18세기 초 전형적인 사업가 스타일의 인물이었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 2998.4,
+   "en": "He was never wealthy himself. He was always a commercial agent.",
+   "ko": "그는 스스로 부유한 적이 없었고 항상 상업 대리인으로 일했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3002.8,
+   "en": "First in the New World and the American colonies, he spent time in Boston. He married a woman from Boston, and went back and forth across the Atlantic several times in his life. But he was never particularly successful with much of anything.",
+   "ko": "처음에는 신대륙과 미국 식민지에서 활동하며 보스턴에서 시간을 보냈습니다. 보스턴 여인과 결혼했고 평생 대서양을 여러 번 오갔죠. 하지만 딱히 어떤 일에서든 특별히 큰 성공을 거두지는 못했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3016.8,
+   "en": "On one trip back to London, Coram was shocked by what he saw. Young children living on the streets in dire poverty.",
+   "ko": "런던으로 돌아온 어느 여행길에서 코람은 목격한 광경에 큰 충격을 받았습니다. 어린아이들이 극심한 가난 속에 거리에서 생활하고 있었던 것이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3023.8,
+   "en": "Coram developed a particular interest in one category of child, which at the time was called a foundling.",
+   "ko": "코람은 당시 '파운들링(기아)'이라 불리던 한 부류의 아이들에게 특별한 관심을 갖게 되었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3031.0,
+   "en": "Foundlings were different from orphans.",
+   "ko": "기아는 고아와는 달랐습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3033.2,
+   "en": "Orphans were kids who, through chance, fate, had been left without parents. And they were often already looked out for by churches and by charitable organizations of that type.",
+   "ko": "고아는 어떠한 사고나 운명에 의해 부모 없이 남겨진 아이들이었습니다. 그들은 종종 교회나 자선 단체들의 보살핌을 이미 받고 있었죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3045.8,
+   "en": "But foundlings were a real social problem because foundlings were kids who had one or both parents still living. But for some reason, the parents couldn't care for them or they decided to just abandon them on the street. This deeply affected Coram.",
+   "ko": "하지만 기아는 부모 중 한 명 또는 두 명 모두가 살아있는 아이들이었기에 진짜 사회 문제였습니다. 어떤 이유에서인지 부모가 아이를 돌볼 수 없거나 거리에서 유기하기로 결정한 것이죠. 코람은 이 사실에 깊은 영향을 받았습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3062.0,
+   "en": "And he began this long project of getting wealthy aristocratic Britons on the side of creating an institution that would be focused on foundlings.",
+   "ko": "그래서 그는 부유한 영국 귀족들을 포섭하여 기아들을 위한 기관을 만드는 장기 프로젝트를 시작했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3072.0,
+   "en": "He had all of these really terrific contacts from his time working on and in the colonies, the wealthiest people in Britain knew Thomas Coram, and also then he could marry that with this new charitable commitment that he discovered.",
+   "ko": "그는 식민지에서 일하던 시절의 훌륭한 인맥들을 가지고 있었고, 영국의 가장 부유한 사람들이 토마스 코람을 알고 있었습니다. 그는 그것을 자신이 발견한 새로운 자선적 헌신과 결합할 수 있었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3088.1,
+   "en": "How successful overall was this charitable commitment?",
+   "ko": "이 자선 사업은 전반적으로 얼마나 성공적이었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 3092.1,
+   "en": "The Foundling Hospital after struggling and struggling and struggling finally got off the ground with a royal charter and with the most important wealthiest people in Britain on its board of governors and finally broke ground to create a formal institution where they could begin to bring kids in.",
+   "ko": "파운들링 병원은 고군분투 끝에 마침내 국왕의 칙허를 얻고 영국의 가장 영향력 있고 부유한 이들을 이사진으로 영입하며 궤도에 올랐고, 마침내 정식 기관을 설립하여 아이들을 데려오기 시작했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3109.8,
+   "en": "Like any charity, they were always looking for money. They were always looking to be able to take in more children because the number of children who actually went to the Foundling Hospital and were cared for.",
+   "ko": "다른 자선 단체들과 마찬가지로 그들은 항상 자금을 찾고 있었습니다. 실제로 파운들링 병원에 와서 보살핌을 받는 아이들 수보다 더 많은 아이를 수용하고 싶어 했기 때문입니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3120.2,
+   "en": "There were tiny fractions of the foundlings who existed in London.",
+   "ko": "런던에 존재하던 전체 기아 수에 비하면 아주 적은 일부만이 혜택을 받고 있었죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3124.0,
+   "en": "But by the 1750s, when Handel is asked to begin doing annual concerts to support the Foundling Hospital, it had become arguably the most well-known child-oriented charity in Britain.",
+   "ko": "하지만 헨델이 파운들링 병원을 지원하기 위해 연례 콘서트를 시작해 달라는 요청을 받은 1750년대 무렵에는, 그곳이 영국에서 가장 잘 알려진 아동 자선 단체가 되어 있었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3140.5,
+   "en": "Describe the performances of Messiah at the Foundling Hospital early on, including Handel's not just authorship obviously, but his role there.",
+   "ko": "초기 파운들링 병원에서의 '메시아' 공연이 어땠는지 설명해 주세요. 헨델의 작곡가로서의 역할뿐만 아니라 거기서 그가 맡은 역할도 포함해서요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3148.9,
+   "en": "Throughout most of the 1750s, until his health really begins to decline, Handel is in person conducting from the organ the performances of Messiah.",
+   "ko": "건강이 정말 악화되기 전인 1750년대 대부분의 기간 동안, 헨델은 직접 오르간을 연주하며 '메시아' 공연을 지휘했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3159.2,
+   "en": "You want to go to this institution, your money is going to a good cause.",
+   "ko": "이 기관에 가고 싶어질 겁니다. 당신의 돈이 좋은 일에 쓰이니까요.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3162.9,
+   "en": "You would see the children sitting in the balcony in their uniforms, so you're seeing the beneficiaries of your good offices.",
+   "ko": "발코니에 유니폼을 입고 앉아 있는 아이들을 보게 될 것이고, 당신의 기부로 혜택을 받는 수혜자들을 직접 보게 되는 셈이죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3171.0,
+   "en": "And then you would have the chance to see this grand artistic figure who with his gigantic 18th century wig really looks like he's transported from a different era.",
+   "ko": "그리고 거대한 18세기 가발을 쓴, 마치 다른 시대에서 온 것 같은 위엄 있는 예술적 인물을 직접 볼 기회도 얻게 됩니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3181.7,
+   "en": "And you would do all of that in the company of the great and the good of London. So these were the hottest tickets of the year practically.",
+   "ko": "게다가 런던의 명사들과 함께 어울릴 수 있었죠. 그래서 이 공연들은 사실상 그해 가장 인기 있는 티켓이었습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3191.4,
+   "en": "When I think about the themes in the piece, redemption after heartbreak, joy after sorrow and so on, I think not just on a population level or a historical level, but on a personal level and Handel his reputation had been diminishing and then at a relatively late stage in his life He wrote this piece and it really set the tone for the rest of his life.",
+   "ko": "상심 뒤의 구원, 슬픔 뒤의 기쁨 같은 이 작품의 주제를 생각하면, 단지 인류 전체나 역사적 수준뿐만 아니라 개인적인 수준에서도 생각하게 됩니다. 헨델의 명성이 줄어들고 있던 인생의 후반기에 이 곡을 썼고, 그것이 그의 남은 생애를 결정지었으니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3216.4,
+   "en": "When I was talking about this with a friend of mine. She runs a museum. She was talking about all the artists who in their 70s 80s even 90s really hit their stride.",
+   "ko": "제 친구와 이 이야기를 나누고 있었습니다. 그녀는 박물관을 운영하는데, 70대, 80대, 심지어 90대에도 전성기를 맞이한 예술가들에 대해 이야기하더군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3227.4,
+   "en": "I'm just curious if you could give me a little bit about how this I don't want to say rescued Handel or rehabilitated him. I don't know. Maybe those words are appropriate. But how do you see this fitting into the arc of his life?",
+   "ko": "이것이 헨델을 '구조'했거나 '재건'했다고 말하고 싶지는 않지만, 어쩌면 그 단어들이 적절할지도 모르겠네요. 이 작품이 그의 생애 궤적에 어떻게 들어맞는다고 보십니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 3239.4,
+   "en": "How surprising was it? How fortunate was it? Etc.",
+   "ko": "얼마나 놀라운 일이었나요? 얼마나 다행이었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 3242.8,
+   "en": "Handel had no idea that the thing that he composed in 24 days in August and September of 1741 was going to be the reason we're now in 2025, talking about him.",
+   "ko": "헨델은 1741년 8월과 9월에 24일 만에 작곡한 이 곡이 2025년인 지금 우리가 그에 대해 이야기하게 될 이유가 될 줄은 전혀 몰랐을 겁니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3255.9,
+   "en": "In fact, this is one of the hardest things, I think, to talk with great Messiah fans about. Because this piece of music means so much to so many people and people experience it very deeply.",
+   "ko": "사실 이것이 '메시아'의 열성 팬들과 이야기할 때 가장 어려운 부분 중 하나입니다. 이 음악이 많은 이들에게 큰 의미가 있고 사람들이 그것을 매우 깊게 경험하기 때문이죠.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3268.6,
+   "en": "They want it to be the product of Handel's deep religious devotion. They want an angel on his shoulder.",
+   "ko": "사람들은 그것이 헨델의 깊은 종교적 헌신의 결과물이고, 그의 어깨 위에 천사가 앉아 있었기를 바랍니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3274.9,
+   "en": "I think the deeper, more profound truth to all of this is we never know what we do right now, how it's going to affect what happens tomorrow, what happens next week, or how the things we do in this moment affect the rest of our life.",
+   "ko": "제 생각에 이 모든 것의 더 깊고 심오한 진실은, 우리가 지금 하는 일이 내일이나 다음 주에 일어날 일에 어떤 영향을 미칠지, 혹은 이 순간의 행동이 우리 남은 인생에 어떤 영향을 미칠지 결코 알 수 없다는 점입니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3292.4,
+   "en": "And that in a way is also written into Messiah.",
+   "ko": "그리고 그것은 어떤 면에서 '메시아' 그 자체에도 기록되어 있습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3296.1,
+   "en": "It starts with this idea that it will seem very strange to say this in this moment, in this world, but a redeemer is coming. A revolution is at hand.",
+   "ko": "이 시점, 이 세상에서 이런 말을 하는 게 매우 이상하게 들리겠지만 구원자가 오고 있다는 생각에서 시작되죠. 혁명이 임박했습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3309.5,
+   "en": "An upturning of everything is going to come. You know, what a ridiculous thing to say. But I love the idea that Handel in a way in his own life and the composition of this piece of music is enacting the very logic that you find inside Messiah itself.",
+   "ko": "모든 것을 뒤엎는 변화가 올 것입니다. 참 터무니없는 말이죠. 하지만 헨델이 자신의 삶과 이 곡의 작곡을 통해 '메시아' 내부에 담긴 바로 그 논리를 재현하고 있다는 점이 저는 정말 좋습니다.",
+   "speaker": "Charles King"
+  },
+  {
+   "start": 3332.2,
+   "en": "Coming up next time on Freakonomics Radio.",
+   "ko": "프리코노믹스 라디오 다음 시간 예고입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3334.9,
+   "en": "We find another Handel archive.",
+   "ko": "우리는 또 다른 헨델의 기록을 발견합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3337.8,
+   "en": "I like the bit at the beginning. In the name of God, amen I, George Frideric Handel, considering the uncertainty of human life do make this my will in manner following.",
+   "ko": "전 도입부가 좋아요. \"하나님의 이름으로, 아멘. 나 조지 프레데릭 헨델은 인간 삶의 불확실성을 고려하여 다음과 같이 유언장을 작성하노라.\"",
+   "speaker": "Handel's Will"
+  },
+  {
+   "start": 3346.3,
+   "en": "We'll hear from the conductor who led last year's Messiah at Lincoln Center with the New York Philharmonic.",
+   "ko": "지난해 링컨 센터에서 뉴욕 필하모닉과 함께 '메시아'를 이끌었던 지휘자의 이야기를 들어봅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3351.8,
+   "en": "I closed the score and handed it to my assistant behind me. The concert master said, what are you doing? And I said, I don't need that now.",
+   "ko": "저는 악보를 덮고 뒤에 있는 조수에게 건넸습니다. 악장이 '뭐 하시는 거예요?'라고 물었고, 전 '이제 이건 필요 없어요'라고 대답했죠.",
+   "speaker": "Conductor"
+  },
+  {
+   "start": 3361.0,
+   "en": "And we ask, who's Messiah is it anyway? There's a sense of pride, of ownership. This is ours.",
+   "ko": "그리고 우리는 묻습니다. 도대체 '메시아'는 누구의 것인가요? 자부심과 소유권의식이 존재합니다. \"이건 우리 것이야\"라고 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3368.6,
+   "en": "We've also got a new bonus episode for you, a conversation with Jeannette Sorrell, who conducted Messiah with the New York Philharmonic this season.",
+   "ko": "이번 시즌 뉴욕 필하모닉에서 '메시아'를 지휘한 자넷 소렐과의 대담을 담은 새로운 보너스 에피소드도 준비되어 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3376.6,
+   "en": "I like to take Messiah back to what I believe its roots were and Handel's concept, which is that it is an entertainment but a spiritual one.",
+   "ko": "저는 '메시아'를 그 뿌리이자 헨델의 개념이었던 '영적인 오락'으로 되돌려놓는 것을 좋아합니다.",
+   "speaker": "Jeannette Sorrell"
+  },
+  {
+   "start": 3387.6,
+   "en": "That's next time. Until then, take care of yourself. And if you can, someone else too.",
+   "ko": "다음 시간에 뵙겠습니다. 그때까지 건강 유의하시고, 여유가 되신다면 주변 분들도 챙겨주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3392.9,
+   "en": "Freakonomics.com is produced by Renbud Radio. You can find our entire archive on any podcast app.",
+   "ko": "Freakonomics.com은 Renbud Radio에서 제작합니다. 모든 에피소드는 팟캐스트 앱에서 확인하실 수 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3398.0,
+   "en": "It's also at Freakonomics.com, where we publish complete transcripts and show notes.",
+   "ko": "전체 대본과 쇼 노트를 제공하는 Freakonomics.com에서도 보실 수 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3402.5,
+   "en": "This episode was originally produced by Zack Lipinski and edited by Ellen Frankman. It was updated with the help of Dalvin Aboagye.",
+   "ko": "이 에피소드는 원래 잭 리핀스키가 제작하고 엘렌 프랭크먼이 편집했습니다. 달빈 아보아기의 도움으로 업데이트되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3409.5,
+   "en": "It was originally mixed by Jasmine Klinger and updated by Jake Loomis.",
+   "ko": "재스민 클링거가 믹싱을 맡았고 제이크 루미스가 업데이트했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3413.9,
+   "en": "Thanks also to Rob Double of London Broadcast for field recording in Chester and London, to Regan Hutchins for recording in Dublin, to Katrine Nyland Sørensen for her help with production, and for her podcast, Handel's Messiah, the Advent Calendar.",
+   "ko": "체스터와 런던에서 현장 녹음을 도와준 런던 브로드캐스트의 롭 더블, 더블린 녹음을 도와준 리건 허친스, 제작을 도와준 카트린 나일랜드 쇠렌센과 그녀의 팟캐스트 '헨델의 메시아 강림절 달력'에 감사드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3430.0,
+   "en": "And special thanks to London Symphony Orchestra Live for allowing us to use their recording of Messiah performed in 2006 and conducted by Sir Colin Davis.",
+   "ko": "그리고 2006년 콜린 데이비스 경의 지휘로 연주된 '메시아' 녹음 사용을 허가해 준 런던 심포니 오케스트라 라이브 측에 특별히 감사드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3440.0,
+   "en": "The Freakonomics Radio staff also includes Claire Keenan Kurgan, Eleanor Osborne, Elsa Hernandez, Emma Keisner, Jeremy Johnston, Pete Madden, Tessa Troitline, and Theo Jacobs.",
+   "ko": "프리코노믹스 라디오 스태프에는 클레어 키넌 커건, 엘리너 오스본, 엘사 에르난데스, 엠마 케이스너, 제레미 존스턴, 피트 매든, 테사 트로이틀라인, 테오 제이콥스가 포함됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3449.8,
+   "en": "Our theme song is Mr. Fortune by the Hitchhikers, and our composer is Luis Guerra. As always, thanks for listening.",
+   "ko": "테마곡은 히치하이커스의 'Mr. Fortune'이며 작곡가는 루이스 게라입니다. 언제나 그렇듯 들어주셔서 감사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3459.9,
+   "en": "People are split, as you know, about whether Messiah should end with the hallelujah.",
+   "ko": "아시다시피 사람들은 '메시아'가 할렐루야로 끝나야 하는지에 대해 의견이 갈립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3467.4,
+   "en": "Oh, Pish! No, you don't. You don't end Messiah with hallelujah, of course. That's the end of part two.",
+   "ko": "오, 말도 안 돼요! 그러면 안 되죠. 당연히 '메시아'를 할렐루야로 끝내면 안 됩니다. 그건 2부의 끝일 뿐이니까요.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 3475.0,
+   "en": "You're not going to go on to part three. You're going to give up The Trumpet Shall Sound. You're going to give up I Know That My Redeemer Liveth.",
+   "ko": "3부로 넘어가지 않을 건가요? '나팔이 울리리라'를 포기할 건가요? '내 구원자가 살아계심을 아노라'를 포기할 건가요?",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 3483.3,
+   "en": "You're going to give up Blessing and Honor, Glory and Power Be Unto Him? No.",
+   "ko": "'찬양과 존귀, 영광과 능력을 그분께'를 포기할 건가요? 안 되죠.",
+   "speaker": "Ellen Harris"
+  },
+  {
+   "start": 3492.4,
+   "en": "The Freakonomics Radio Network. The hidden side of everything. Stitcher.",
+   "ko": "프리코노믹스 라디오 네트워크. 모든 것의 숨겨진 이면. 스티처.",
+   "speaker": "Host",
+   "ad": true
+  }
+ ]
+}
