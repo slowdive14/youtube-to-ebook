@@ -1,0 +1,466 @@
+{
+ "id": "E2fCvwrNzWc",
+ "title": "The new age Luddites",
+ "show": "It's Been a Minute",
+ "channel": "NPR Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=E2fCvwrNzWc",
+ "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/8ee27056-caaf-494d-9e39-8491118accfb/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=8ee27056-caaf-494d-9e39-8491118accfb&feed=eQwWJH5j&t=podcast&e=nx-s1-6085233&p=510317&d=1074&size=17192378",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0b/38/0e/0b380ed7-6f9f-56ad-751b-3ecbcb8b6a5c/mza_1827507367248924299.jpg/600x600bb.jpg",
+ "duration": 1151,
+ "releaseDate": "2026-12-30T08:00:00Z",
+ "addedAt": "2026-12-30",
+ "segments": [
+  {
+   "start": 0.0,
+   "en": "Have you decided on a New Year's resolution yet?",
+   "ko": "새해 결심하셨나요?",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 2.8,
+   "en": "What about this year? Instead of choosing a new goal, you give an old one another shot. Whether that's learning a language or lifting weights, there's probably a good reason it's still on your mind. NPR's LifeKit created a whole newsletter series to help you try again with research back tips from psychologists and other experts. Sign up at npr.org slash try again.",
+   "ko": "올해는 어때요? 새로운 목표를 고르는 대신 예전에 실패했던 목표에 다시 도전해 보세요. 언어 학습이든 웨이트 트레이닝이든 그것이 여전히 머릿속에 남아 있는 데는 다 그만한 좋은 이유가 있을 겁니다. NPR의 라이프킷은 심리학자들과 다른 전문가들의 연구 기반 팁으로 다시 도전하는 것을 돕는 전체 뉴스레터 시리즈를 만들었습니다. npr.org/tryagain에서 가입하세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 24.7,
+   "en": "Hello, hello, it's Brittany Luce here. we've nearly made it to the end of 2026. This was our first full calendar year without federal funding, but listeners like you stepped up and put your donations to work.",
+   "ko": "안녕하세요, 브리트니 루스입니다. 2026년의 끝에 거의 다다랐네요. 올해는 연방 정부 지원금 없이 보낸 첫 온전한 한 해였지만, 여러분 같은 청취자들이 나서서 기부금을 값지게 써주셨습니다.",
+   "speaker": "Brittany Luce",
+   "ad": true
+  },
+  {
+   "start": 39.5,
+   "en": "So as this year winds down, we recognize that the NPR network strength comes from the public it serves from you. Your support keeps NPR and it's been a minute going. And what this free press looks like in 2027 depends on what you do now. It's not too late to make your year-end gift. Head to donate.npr.org and thank you.",
+   "ko": "해가 저물어가는 지금, 우리는 NPR 네트워크의 힘이 그것이 섬기는 대중, 즉 여러분으로부터 나온다는 것을 깨달습니다. 여러분의 후원이 NPR과 '이츠 빈 어 미닛'을 계속 이어지게 합니다. 그리고 2027년의 이 자유 언론이 어떤 모습일지는 여러분이 지금 무엇을 하느냐에 달려 있습니다. 연말 기부를 하기에 아직 늦지 않았습니다. donate.npr.org로 가주세요. 감사합니다.",
+   "speaker": "Brittany Luce",
+   "ad": true
+  },
+  {
+   "start": 65.0,
+   "en": "So you know that on this show we are no stranger to a labor conversation. From Broadway to the baddies franchise, we've broken down on this show how labor rights overlap with so many facets of our lives.",
+   "ko": "여러분도 아시다시피 저희 방송은 노동 이야기에 낯설지 않습니다. 브로드웨이부터 '배디스' 프랜차이즈에 이르기까지, 노동권이 우리 삶의 수많은 단면과 어떻게 겹쳐지는지 이 방송에서 파헤쳐 왔죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 77.0,
+   "en": "Well today I'm passing the mic to our friends at Thruline who are going to tell us about an early labor the movement of folks fighting to save their jobs from being replaced by machines and explore what lessons we can use to keep our humanity in the face of AI.",
+   "ko": "오늘 저는 '스루라인'의 친구들에게 마이크를 넘기려 합니다. 그들은 기계로 대체되는 것으로부터 일자리를 지키기 위해 싸웠던 초기 노동 운동에 대해 이야기해 줄 것이며, 우리가 AI 시대에 인간성을 지키기 위해 어떤 교훈을 얻을 수 있을지 탐구해 줄 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 91.9,
+   "en": "The American people have not provided their consent to the complete takeover of our interpersonal relationships by artificial intelligence.",
+   "ko": "미국 국민은 인공지능에 의한 대인 관계의 완전한 장악에 동의한 적이 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 102.2,
+   "en": "What is happening? Why is this happening so fast? Why didn't I get a say in this?",
+   "ko": "무슨 일이 일어나고 있는 건가요? 왜 이렇게 빨리 진행되는 거죠? 왜 내 의견은 물어보지 않는 건가요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 106.2,
+   "en": "It's cognitive offloading. It's dangerous and it takes away thought and it takes away analysis. I feel like I'm living in a nightmare.",
+   "ko": "이것은 인지적 오프로딩입니다. 위험하고 사고력을 빼앗아가며 분석력을 빼앗아 갑니다. 악마의 꿈속에서 살고 있는 것 같아요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 113.9,
+   "en": "What's happening with AI right now is exactly why the Luddites smash the kettle. They're calling it the summer of blood inspired by the first Luddites. If this was a disease, the cure is human connection.",
+   "ko": "지금 AI에서 일어나고 있는 일은 정확히 러다이트들이 주전자(직물 기계)를 부순 이유입니다. 사람들은 최초의 러다이트들에게 영감을 받아 이를 '피의 여름'이라고 부르고 있습니다. 이것이 만약 병이라면, 치료법은 바로 인간적인 연결입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 129.4,
+   "en": "A lot of us are worried right now about how AI is changing the way we work and live. And sure, it isn't the first time in history that a new technology has upended society.",
+   "ko": "우리 중 많은 이들은 지금 AI가 우리의 일과 삶의 방식을 어떻게 바꾸고 있는지 걱정하고 있습니다. 물론 새로운 기술이 사회를 뒤집어놓은 것이 역사상 이번이 처음은 아니죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 140.1,
+   "en": "But something about this moment feels more existential, like the very core of who we are as human beings is under threat, challenging the way we think, communicate, connect. Meanwhile data centers are popping up in cities across the country, prompting pushback from local communities, which is probably why some people are now calling themselves new Luddites and trying to spark a Luddite Renaissance.",
+   "ko": "하지만 이번 순간은 왠지 더 존재론적으로 느껴집니다. 인간으로서 우리의 정체성 그 핵심이 위협받고 있는 것 같고, 우리가 생각하고 소통하고 연결되는 방식에 도전장을 내밀고 있습니다. 한편 전국 각지의 도시에는 데이터 센터가 생겨나면서 지역 사회의 반발을 불러일으키고 있는데, 아마도 이것이 요즘 일부 사람들이 스스로를 신식 러다이트라 부르며 러다이트 르네상스를 촉발하려는 이유일 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 165.8,
+   "en": "Now I've heard that word thrown around a lot. I've even been accused of being a liar at myself on occasion. And I know that it generally means people who are antiquated or resistant to change or new technology.",
+   "ko": "저는 그 단어가 이리저리 많이 쓰이는 것을 들어왔습니다. 가끔은 저 스스로도 러다이트라는 비난을 받은 적이 있죠. 그리고 그 단어가 일반적으로 구식인 사람들이나 변화 혹은 신기술에 저항하는 사람들을 의미한다는 것을 압니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 177.9,
+   "en": "But who were they really? And what was their movement actually about? That's what one through line listener, Drew Barrett, wrote to us wanting to know.",
+   "ko": "하지만 그들은 진짜 누구였을까요? 그리고 그들의 운동은 실제로 무엇에 관한 것이었을까요? 바로 그것이 스루라인 청취자인 드루 배럿이 우리에게 편지로 알고 싶어 했던 내용입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 187.6,
+   "en": "Hi.",
+   "ko": "안녕하세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 188.5,
+   "en": "Very nice to meet you.",
+   "ko": "만나서 정말 반갑습니다.",
+   "speaker": "Drew Barrett"
+  },
+  {
+   "start": 189.9,
+   "en": "Hi. Nice to meet you too.",
+   "ko": "안녕하세요. 저도 만나서 반갑습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 192.1,
+   "en": "Drew talked to me from his home in Colorado.",
+   "ko": "드루는 콜로라도에 있는 그의 집에서 저와 대화를 나누었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 194.3,
+   "en": "I live in golden but largely I'm in Denver.",
+   "ko": "저는 골든에 살지만 대개는 덴버에 있습니다.",
+   "speaker": "Drew Barrett"
+  },
+  {
+   "start": 198.0,
+   "en": "Drew considers himself a modern Luddite.",
+   "ko": "드루는 스스로를 현대의 러다이트라고 생각합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 200.7,
+   "en": "Thinking about them now, I think Luddite is synonymous with like, you know, Neanderthal or something like that, where it's like a term that's like used to as kind of disparaging, but it feels more like it was almost a labor movement.",
+   "ko": "지금 그들에 대해 생각해보면, 러다이트는 네안데르탈인 같은 것의 동의어처럼 취급되어 일종의 멸시하는 표현으로 쓰이는 것 같아요. 하지만 그보다는 거의 노동 운동에 가까웠던 것 같은 느낌이 듭니다.",
+   "speaker": "Drew Barrett"
+  },
+  {
+   "start": 216.5,
+   "en": "labor activists or Neanderthals, heroes or villains. On this episode of Through Line, we're taking on Drew's question and digging into the story of the original Luddites. That's coming up.",
+   "ko": "노동 운동가들인가 네안데르탈인인가, 영웅인가 악당인가. 이번 주 '스루라인'에서는 드루의 질문을 받아들여 오리지널 러다이트들의 이야기를 파헤쳐 봅니다. 잠시 후에 계속됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 243.8,
+   "en": "We have all abandoned goals that are still on our mind. Maybe you dreamt of becoming a runner or learning a new language, but then life got in the way. Whatever your goal is, we want to help you pick it back up again.",
+   "ko": "우리 모두는 여전히 마음속에 품고 있으면서도 포기했던 목표들이 있습니다. 어쩌면 러너가 되거나 새로운 언어를 배우는 꿈을 꾸었지만 삶이 방해했겠죠. 여러분의 목표가 무엇이든, 우리는 그것을 다시 집어 들 수 있도록 돕고 싶습니다.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 256.0,
+   "en": "But this time is going to be different because LifeKit created a whole series to help you try again with research back tips from psychologists and other experts. Listen to LifeKit wherever you get your podcasts.",
+   "ko": "하지만 이번에는 다를 것입니다. 라이프킷이 심리학자와 다른 전문가들의 연구 기반 팁으로 다시 도전할 수 있도록 돕는 전체 시리즈를 만들었으니까요. 팟캐스트를 듣는 곳 어디서나 라이프킷을 청취하세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 268.2,
+   "en": "I still love the story of an up-first listener who told me that she had cut off all of her news diet too stressful except for one up first per day. A study found that people who listened to NPR's up first walked away, better informed about the three stories covered each day. Listen to the first podcast, wherever you find podcasts only from NPR.",
+   "ko": "저는 '업 퍼스트' 청취자 한 분의 이야기가 여전히 좋습니다. 너무 스트레스를 받아 하루에 '업 퍼스트' 딱 하나만 빼고는 모든 뉴스 소비를 끊었다고 하더군요. 한 연구에 따르면 NPR의 '업 퍼스트'를 들은 사람들은 매일 다루어지는 세 가지 이야기에 대해 더 잘 알게 된 채로 자리를 뜬다고 합니다. NPR에서만 제공되는 '업 퍼스트' 팟캐스트를 팟캐스트가 있는 곳 어디서나 들어보세요.",
+   "speaker": "Host",
+   "ad": true
+  },
+  {
+   "start": 293.0,
+   "en": "I'm curious when did you first hear the word, Luddite?",
+   "ko": "궁금한 점이 있는데요, 언제 처음 '러다이트'라는 단어를 들으셨나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 297.7,
+   "en": "I'm from near Manchester in the northwest of England. That's one of the areas that the Luddites were active. So, yeah, very much from childhood, really.",
+   "ko": "저는 영국 북서부의 맨체스터 근처 출신입니다. 이곳은 러다이트들이 활동했던 지역 중 하나죠. 그래서 네, 정말 어릴 때부터 아주 잘 알고 있었습니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 307.8,
+   "en": "This is Katrina Nabikas, a history professor at the University of Hertfordshire in the UK.",
+   "ko": "이 분은 영국의 허트퍼드셔 대학교 역사학과 교수 카트리나 나비카스입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 313.0,
+   "en": "Okay. And my new book is Contested Commons, a History, Protest and Public Space in England.",
+   "ko": "네. 그리고 제 신간은 《다툼이 있는 공유지: 영국의 역사, 저항, 그리고 공공 공간》입니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 319.3,
+   "en": "Katrina thinks the OG Luddites get a bad rap.",
+   "ko": "카트리나는 원조 러다이트들이 억울한 오명을 쓰고 있다고 생각합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 322.6,
+   "en": "Hopefully I'm going to convince you that Luddite is a good word and it's a positive word because it represents a lot more than just being opposed to technology. But it's become this kind of shorthand I think that perhaps we need to correct.",
+   "ko": "바라건대 러다이트가 좋은 단어이자 긍정적인 단어라는 점을 여러분께 설득해 드리고 싶습니다. 단순한 기술 반대를 넘어 훨씬 더 많은 것을 대변하기 때문입니다. 하지만 그것은 우리가 아마도 바로잡아야 할 일종의 약칭이 되어 버렸죠.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 337.0,
+   "en": "I like this. You've now set up a wager for us here. Kenny can convince me and also the listener that Luddai is actually a good word.",
+   "ko": "마음에 드네요. 이제 우리에게 내기를 거셨군요. 카트리나가 저와 청취자들에게 러다이트가 실제로 좋은 단어라는 것을 설득할 수 있을지 말입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 355.8,
+   "en": "Okay, now imagine we're traveling back in time to Katrina's hometown near Manchester, England. Early 1800s, the country is at war with Napoleon's France. There's widespread poverty, food is hard to come by, life is hard for a lot of people. And these new, odd-looking machines start popping up all over the place.",
+   "ko": "자, 이제 우리가 영국 맨체스터 근처에 있는 카트리나의 고향으로 시간여행을 떠난다고 상상해 봅시다. 1800년대 초, 영국은 나폴레옹의 프랑스와 전쟁 중입니다. 만연한 빈곤 속에 구하기 힘든 음식, 많은 이들에게 삶은 고달픕니다. 그리고 이 새롭고 기괴하게 생긴 기계들이 곳곳에서 튀어나오기 시작합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 378.4,
+   "en": "This is the Industrial Revolution, and it's where the story of the Luddites begins. It's a time when employers are starting to introduce large factories. Skilled workers, usually skilled men, are being replaced by machinery increasingly powered by steam, the great inventions of the Industrial Revolution.",
+   "ko": "이것은 산업혁명이며, 러다이트의 이야기가 시작되는 곳입니다. 고용주들이 대규모 공장을 도입하기 시작한 시기죠. 숙련된 노동자들, 대개 숙련된 남성들이 산업혁명의 위대한 발명품인 증기력으로 점점 더 구동되는 기계로 대체되고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 401.9,
+   "en": "Big cities like Manchester, Leeds, Birmingham were booming. More and more people were flocking to them and massive factories transformed what these cities looked like. Almost brutalist buildings with mechanised processes, with set hours that you have to go in, a clock in and clock out, heavily polluted air, heavily polluted rivers.",
+   "ko": "맨체스터, 리즈, 버밍엄 같은 대도시들이 호황을 누리고 있었습니다. 점점 더 많은 사람들이 그곳으로 몰려들었고 거대한 공장들이 이 도시들의 풍경을 바꾸어 놓았습니다. 기계화된 공정에, 들어가서 출근 도장을 찍고 퇴근 도장을 찍어야 하는 정해진 시간이 있는, 거의 브루탈리즘 양식의 건물들과 심각하게 오염된 공기, 심각하게 오염된 강물들이 있었죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 425.0,
+   "en": "A lot of these factories were producing using textiles. And the workers in these textile factories were getting more and more worried about how this new technology was impacting the way they worked, how much money they could make, and the quality of life they and their families had.",
+   "ko": "이 공장들 중 상당수는 직물을 생산하고 있었습니다. 그리고 이 직물 공장의 노동자들은 이 신기술이 그들의 일하는 방식, 벌 수 있는 돈, 그리고 자신과 가족의 삶의 질에 어떤 영향을 미치는지 점점 더 걱정하게 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 440.8,
+   "en": "Eventually, it reached a boiling point. And the first attack that we know of happened on the 11th of March 1811 in a village called Arnold in the stocking industry.",
+   "ko": "결국 그것은 끓어오르는 점에 도달했습니다. 그리고 우리가 아는 최초의 습격은 1811년 3월 11일 스타킹 산업의 아놀드라는 마을에서 일어났습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 457.9,
+   "en": "Framework knitters, they gather outside the local exchange, whether the cloth is sold, and then go around attacking the new machinery. That seems to set off a wave of attacks across the Midlands in 1811, and then it spreads to West Yorkshire, where the Woolen Mills are attacked by local Woolen.",
+   "ko": "틀 편물공들이 천이 거래되는 지역 거래소 밖에 모여 신식 기계를 습격하러 돌아다닙니다. 이것이 1811년 미들랜드 전역에 습격의 물결을 촉발한 것으로 보이며, 그 후 웨스트 요크셔로 확산되어 지역 모직물 공장들이 습격을 받게 됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 481.4,
+   "en": "crappers as they're called. Not people, they're attacking only the machines. Yeah, they're attacking the machines. And then it escalates from there.",
+   "ko": "그들은 그렇게 불립니다. 사람이 아니라 오직 기계만을 공격하는 것이죠. 네, 그들은 기계만 공격합니다. 그리고 상황은 거기서 더 고조됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 491.3,
+   "en": "People have broken machines before. What's unique about them is that they all start calling themselves luddites. For the most part, the Luddites were an anonymous group. Except for their leader, General Ned Ludd. Only one known image exists of him. It's a cartoon drawing of him in a dress, standing in front of an angry mob with a factory on fire in the background.",
+   "ko": "사람들은 전에도 기계를 부순 적이 있었습니다. 그들의 독특한 점은 모두 스스로를 러다이트라고 부르기 시작했다는 것입니다. 대개 러다이트들은 익명의 집단이었습니다. 그들의 지도자인 네드 러다드 장군을 제외하고 말이죠. 그에 대해 알려진 이미지는 단 하나뿐입니다. 드레스를 입고 불타는 공장을 배경으로 성난 군중 앞에 서 있는 그의 만화 그림입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 514.6,
+   "en": "This was all the authorities had to go on, but he seemed to be everywhere. The Luddarts produced lots of written materials, so they wrote threatening letters to their employers saying, if you do not take down your machinery, we will attack your factory. Signed, General Ludd.",
+   "ko": "이것이 당국이 가진 단서의 전부였지만, 그는 어디에나 있는 것처럼 보였습니다. 러다이트들은 많은 인쇄물을 만들어냈고, 고용주들에게 '당신의 기계를 철거하지 않으면 공장을 습격하겠다'는 협박 편지를 썼습니다. 서명은 네드 러다드 장군.",
+   "speaker": "Host"
+  },
+  {
+   "start": 533.6,
+   "en": "So in April 1812, the local employer who runs West Horton Mill sort of speaks with the magistrate who's a guy called Colonel Ralph Fletcher who has a whole network of spies. This magistrate is employing spies to go into the pubs, listen to what the workers are saying and then try and stir them up into attacking the mill.",
+   "ko": "그래서 1812년 4월, 웨스트 호턴 밀을 운영하는 지역 고용주는 랄프 플레처 대령이라는 수많은 스파이 네트워크를 거느린 치안 판사와 이야기를 나눕니다. 이 치안 판사는 스파이들을 술집에 보내 노동자들이 무슨 말을 하는지 듣게 한 뒤, 그들을 선동해 공장을 습격하게 만들려고 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 561.5,
+   "en": "So on the 24th of April, West Horton Mill which 200 of these cotton looms. 50 people start gathering outside it and then there's further processions from the local villages all around. So this is hill country. People are coming down from the hills, little villages where these small workshops are and they converge on West Horton Mill and from about 5pm onwards they start breaking the windows, they start throwing burning wood into the the mill to try and set fire to the machinery there.",
+   "ko": "그래서 4월 24일, 200대의 면직 베틀이 있던 웨스트 호턴 밀 밖에 50명이 모이기 시작하고 주변의 지역 마을들로부터 행렬이 이어집니다. 이곳은 언덕 지대입니다. 언덕 위의 작은 작업장들이 있는 작은 마을들에서 사람들이 내려와 웨스트 호턴 밀로 집결하고, 오후 5시경부터 창문을 부수기 시작하며, 공장 안으로 불타는 나무를 던져 그곳의 기계에 불을 지르려고 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 594.1,
+   "en": "They get into the mill and start breaking the machinery. The Luddites and Well-Nong for having what's called Enoch, which is a big hammer, so a huge mallet thing. These machines are very large and require a lot of manpower, literally, to break them. And the riots basically go on all night.",
+   "ko": "그들은 공장 안으로 들어가 기계를 부수기 시작합니다. 러다이트들은 '에녹'이라고 불리는 큰 망치, 즉 거대한 메스를 가지고 있는 것으로 유명합니다. 이 기계들은 매우 크며 부수려면 말 그대로 엄청난 인력이 필요합니다. 그리고 폭동은 기본적으로 밤새도록 이어집니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 615.4,
+   "en": "about 45 minutes after the riots started, the military arrived. Several people were later arrested. The government then clamps down hard on this. Over the next few years, the Luddites and the government played a cat and mouse game.",
+   "ko": "폭동이 시작되고 약 45분이 지나 군대가 도착했습니다. 몇몇 사람들은 나중에 체포되었습니다. 그러자 정부는 이에 대해 강경 진압에 나섭니다. 이후 몇 년 동안 러다이트들과 정부는 고양이와 쥐의 게임을 벌였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 632.3,
+   "en": "There were major battles with hundreds of Luddites raining onto manufacturing plants where the main goal was to take down the machines. means. There were also high profile murders of company owners like William Horsefall, who had a cannon installed at his mill to prevent leadite attacks. Horsefall would be ambushed by four leadites who were hiding along the road.",
+   "ko": "수백 명의 러다이트들이 기계를 철거하는 것을 주된 목표로 삼아 제조 공장으로 쏟아져 들어가는 대규모 전투가 벌어졌습니다. 러다이트들의 공격을 막기 위해 공장에 대포를 설치했던 윌리엄 호스폴 같은 회사 소유주들에 대한 유명한 살인 사건도 있었습니다. 호스폴은 길가에 숨어 있던 네 명의 러다이트들에게 매복 공격을 당하게 됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 654.7,
+   "en": "But the government also fought back. The government passes the frame-breaking act in 1812, which makes frame-breaking a capital or offense so you can get hanged for doing it. Some of the Luddites are caught and made an example out of. There were kind of show trials after these big attacks. Several executions followed.",
+   "ko": "하지만 정부도 반격했습니다. 정부는 1812년에 틀 파괴 금지법을 통과시켰는데, 이는 틀 파괴를 사형에 처할 수 있는 중범죄로 만들어 그것을 하면 교수형에 처해질 수 있게 했습니다. 러다이트 중 일부는 체포되어 본보기로 처벌받았습니다. 이 큰 공격들 이후에는 일종의 시범 재판이 열렸습니다. 여러 차례의 사형 집행이 뒤따랐습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 678.9,
+   "en": "And during these years when the Luddites were squaring off against the machines in government courts, they were also waging a PR battle in the court of public opinion. The Luddites would create what was essentially propaganda to market their movement.",
+   "ko": "그리고 러다이트들이 정부 법정에서 기계들과 대립하던 이 수년 동안, 그들은 여론의 법정에서도 홍보전을 벌이고 있었습니다. 러다이트들은 자신들의 운동을 마케팅하기 위해 본질적으로 선전물인 것들을 만들어내곤 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 692.5,
+   "en": "So after a big attack, you'll see celebratory poetry written, songs written, it's part of folk culture, keeping the memory alive, passing the memory on to different groups of people. And many of these messages would include their leader, General Ludd.",
+   "ko": "그래서 큰 공격이 있은 후에는 축하 시가 지어지고 노래가 지어지는 것을 볼 수 있습니다. 그것은 민중 문화의 일부로서 기억을 살아있게 하고, 그 기억을 다른 집단 사람들에게 전달하는 것이죠. 그리고 이 메시지들 중 다수는 그들의 지도자인 네드 러다드 장군을 포함하곤 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 711.5,
+   "en": "She had no more of your old rhymes about bold Robin Hood. His feats I but little admire. I will sing the achievements of General Ludd. Now the hero of Nottinghamshire. The Darby is true and not in them too. Poor men to the jail they have been taking. They say that Ned Ludd as I understood a thousand wide frames has been breaking. Founderal, founderal.",
+   "ko": "용감한 로빈 후드에 대한 옛 노랫말은 이제 그만해라. 그의 업적은 별로 감탄스럽지 않으니. 나는 네드 러다드 장군의 업적을 노래하리라. 이제 노팅엄셔의 영웅인 그를. 더비는 진실하고 그들 속에도 진실은 없지. 가난한 이들이 감옥으로 끌려갔네. 내가 이해하기로 네드 러다드는 수천 개의 넓은 틀을 부수고 있다고 하네. 파운더럴, 파운더럴.",
+   "speaker": "Host"
+  },
+  {
+   "start": 735.9,
+   "en": "What's Founderal? I think it's just a kind of, you know, like doo doo doo. Oh, Founderal, Founderal. Like, yeah, something like that. Got it.",
+   "ko": "파운더럴이 뭔가요? 제 생각엔 그냥 일종의, 뭐랄까, 두두두 같은 거예요. 아, 파운더럴, 파운더럴. 네, 대충 그런 거요. 알겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 745.5,
+   "en": "This whole time, the British authorities could not find any leads on General Ludd. They don't know who General Ludd is, they're still looking for him. But they'd never find him, because, and this blew my mind when Katrina told me about it, Ned Ludd, the guy they sang songs about who the authorities were hell-bent on tracking down. Well, it turns out more than likely he wasn't even real.",
+   "ko": "이 시간 내내 영국 당국은 네드 러다드 장군에 대한 단서를 전혀 찾지 못했습니다. 그들은 네드 러다드 장군이 누군지 알지 못했고 여전히 그를 찾고 있었습니다. 하지만 그들은 결코 그를 찾지 못할 것입니다. 왜냐하면, 카트리나가 이 사실을 말해줬을 때 제 머릿속이 멍해졌지만, 당국이 혈안이 되어 추적하던 그들이 노래를 불렀던 네드 러다드라는 남자는 말이죠, 알고 보니 실제 인물이 아닐 가능성이 훨씬 더 높았기 때문입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 769.3,
+   "en": "I think it's a myth. No one could pin him down, but perhaps there was someone called Ned Ludd, And that name seemed to stick with the reputation of breaking machinery that your employer is bringing in that will reduce your wages and reduce your skill level.",
+   "ko": "제 생각엔 신화입니다. 아무도 그를 특정할 수 없었죠. 하지만 아마도 네드 러다드라고 불리는 누군가가 있었을지도 모릅니다. 그리고 그 이름은 고용주가 들여와 여러분의 임금을 깎고 숙련도를 떨어뜨릴 기계를 부순다는 평판과 함께 달라붙게 된 것으로 보입니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 787.7,
+   "en": "She says there was a power in that mythology and almost prophetic quality to him. And then General Ludd then creates his own extended universe.",
+   "ko": "그녀는 그 신화 속에는 힘이 있었고 그에게는 거의 예언자적인 자질이 있었다고 말합니다. 그리고 네드 러다드 장군은 자신만의 확장 유니버스를 창조해 냅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 797.4,
+   "en": "I'd like to see him as a kind of superhero with all the different characters involved in the extended universe. So he has a solicitor. He has lieutenants underneath him. All these characters appear as signatories to these anonymous letters. Because obviously people don't want to sign their own names because then they'll get caught.",
+   "ko": "저는 그를 확장 유니버스에 연루된 다양한 캐릭터들을 거느린 일종의 슈퍼히어로로 보고 싶습니다. 그래서 그에게는 변호사가 있습니다. 그의 밑에는 부관들도 있죠. 이 모든 캐릭터들이 익명의 편지에 서명한 이들로 등장합니다. 당연히 사람들이 자기 이름을 쓰면 잡히니까 쓰고 싶지 않아 했기 때문입니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 817.7,
+   "en": "They're chasing a ghost.",
+   "ko": "그들은 유령을 쫓고 있는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 819.0,
+   "en": "Yeah.",
+   "ko": "그렇죠.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 820.2,
+   "en": "Did people perceive the Lettites as like what we would call today? Rogue, terrorists, you know, going around destroying things? Or did they have a different view of them?",
+   "ko": "사람들은 러다이트들을 오늘날 우리가 부르는 그런 존재로 인식했나요? 악당, 테러리스트, 사방을 돌아다니며 파괴하는 사람들 말입니다. 아니면 그들에 대해 다른 시각을 가지고 있었나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 831.2,
+   "en": "Certainly most of people in power, local gentry, aristocracy, authorities are completely opposed to Luddais. But in local communities, I think opinions are a lot more mixed because local communities support these skilled workers who are making their livelihood in small workshops. And there is this idea that yes, you should have control of your working conditions.",
+   "ko": "분명 권력을 가진 대다수의 사람들, 지역 유지, 귀족, 당국은 러다이트들에게 전적으로 반대했습니다. 하지만 지역 사회에서는 의견이 훨씬 더 엇갈렸다고 생각합니다. 지역 사회는 작은 작업장에서 생계를 꾸려가는 이 숙련공들을 지지했으니까요. 그리고 노동 환경을 통제할 권리가 있어야 한다는 생각이 있었죠.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 861.5,
+   "en": "What was the goal? Were they just like, we want to destroy the technology and go back to the way things were?",
+   "ko": "목표가 무엇이었나요? 그들은 그냥 '우리는 기술을 파괴하고 예전의 방식으로 돌아가고 싶다'고 생각했던 것인가요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 869.0,
+   "en": "Basically, yes. They want to go back to their original working conditions, which is working in small workshops using hand-powered machinery that they could use with skill. Their argument is that the machines produce less good quality cloth. So by mass production, it's cheapening the quality of their products, which then cheapens their reputation.",
+   "ko": "기본적으로 그렇습니다. 그들은 자신들의 원래 노동 조건으로 돌아가기를 원했습니다. 즉 숙련된 기술을 사용하여 수동 기계를 사용하는 소규모 작업장에서 일하던 시절로요. 그들의 주장은 기계가 품질이 덜 좋은 천을 생산한다는 것입니다. 따라서 대량 생산을 통해 제품의 품질을 저하시키고, 이는 결국 그들의 명성까지 실추시킨다는 것이죠.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 890.1,
+   "en": "reputation. They want to retain their higher wages. They're paid by pieces of cloth. Whereas in factories, they were paid weekly wages. They're worried about women and children being involved in working conditions, not just for a humanitarian position, but also from a wages position that women and children automatically paid less than men. So it's also a defence of skilled male labour.",
+   "ko": "명성도 말입니다. 그들은 더 높은 임금을 유지하기를 원했습니다. 그들은 천의 분량에 따라 돈을 받았죠. 반면에 공장에서는 주급을 받았습니다. 그들은 여성과 아동이 노동 환경에 연루되는 것을 걱정했습니다. 인도주의적 입장에서뿐만 아니라, 여성과 아동이 남성보다 자동으로 더 적은 임금을 받는다는 임금 측면에서도 그랬습니다. 따라서 이는 숙련된 남성 노동에 대한 방어이기도 했습니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 919.6,
+   "en": "In a lot of ways, what you've described is a very sympathetic movement, right? I can relate to the fear that it sounds like motivated, um, a lot of them. On the other hand, you've described real acts of violence, right? There was at least a few people who were murdered by the Lettites. So if going back to the wager, we are to think of them as good. How do we square those two things?",
+   "ko": "여러 면에서 당신이 묘사한 것은 매우 동감할 수 있는 운동이군요, 그렇죠? 그들 중 많은 이들을 움직였던 것처럼 들리는 그 두려움에 공감할 수 있습니다. 반면에, 당신은 실제 폭력 행위를 묘사하기도 했습니다. 러다이트들에게 살해당한 사람이 적어도 몇 명은 있었죠. 그러니 내기로 돌아가서, 우리가 그들을 좋은 사람들이라고 생각해야 한다면, 그 두 가지를 어떻게 조화시켜야 할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 951.3,
+   "en": "As a historian, I'd say the Luddites in 1812 had no choice. The options were very limited. Violence was one of the only options available to them. Today we've got a lot more choice than agency. We have the vote. Adult men in Britain at that point didn't have democracy and they didn't have the vote. So this again was another way in which they were expressing their anger.",
+   "ko": "역사가로서 저는 1812년의 러다이트들에게는 선택의 여지가 없었다고 말하고 싶습니다. 선택지는 매우 제한적이었죠. 폭력은 그들에게 허용된 유일한 선택지 중 하나였습니다. 오늘날 우리는 훨씬 더 많은 선택권과 자율성을 가지고 있습니다. 우리에게는 투표권이 있죠. 당시 영국의 성인 남성들은 민주주의도 없었고 투표권도 없었습니다. 그래서 이것은 그들이 분노를 표출했던 또 다른 방식이기도 했습니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 977.8,
+   "en": "Today we've got a lot more options for political organisation and to express what we want to say. We've got much more freedom of expression in many respects than the Luddites had in 1812. So I'm not condoning the violence or the murders, but actually my contention that we should think about Luddite in positive ways related to that kind of defense of if you're working conditions, your skill, your worth as an individual, against a system that seems to be removing that skill and that independence.",
+   "ko": "오늘날 우리는 정치적 조직화와 우리가 하고 싶은 말을 표현할 수 있는 훨씬 더 많은 선택권을 가지고 있습니다. 우리는 여러 면에서 1812년의 러다이트들이 가졌던 것보다 훨씬 더 많은 표현의 자유를 누리고 있죠. 그러므로 저는 폭력이나 살인을 옹호하는 것은 아니지만, 노동 조건, 기술, 그리고 개인으로서의 가치를, 그 기술과 독립성을 제거하는 것으로 보이는 시스템에 맞서 방어한다는 관점에서 러다이트를 긍정적인 방식으로 생각해야 한다는 제 주장은 바로 그와 관련이 있습니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 1014.6,
+   "en": "A lot of what you're saying feels really resonant to today. You can see why there is a Luddite Renaissance quote-unquote that has emerged because when we think about AI, which arguably there's never been any technology. I mean, if they thought the steam engine was threatening, I mean, what would they think of AI, right? Like, is it truly an existential, it feels existential to not just work, but who we are as human beings.",
+   "ko": "당신이 하는 말 중 많은 부분이 오늘날에 정말 깊게 공감 가는군요. 왜 소위 '러다이트 르네상스'라는 것이 등장했는지 알 수 있습니다. 왜냐하면 AI에 대해 생각해보면, 아마도 그 어떤 기술도 이런 적이 없었을 테니까요. 말하자면, 그들이 증기 기관을 위협적으로 여겼다면, AI에 대해서는 과연 어떻게 생각할까요? 일뿐만 아니라 인간으로서의 우리 정체성 자체에 진정으로 존재론적인 위협으로 느껴지니까요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1041.4,
+   "en": "Yeah, so the Luddites you got in one are about being human, and machinery that takes away that sense of human agency is what they were opposing. Just as today, AI takes out the human from the machine. So I think that's the similarity with the fight around the unlimited or unrestrained use of AI.",
+   "ko": "네, 그렇기 때문에 여러분이 한 가지 깨달은 러다이트의 본질은 바로 인간다움에 관한 것이며, 그 인간적 주체성을 빼앗아 가는 기계에 맞서 그들이 반대했던 것입니다. 오늘날 AI가 기계에서 인간을 배제하는 것과 마찬가지죠. 그래서 그것이 바로 무제한적이거나 통제되지 않는 AI 사용을 둘러싼 싸움과의 유사점이라고 생각합니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 1066.0,
+   "en": "Yeah, forcing me to think more carefully about even if we're going to have the technology and it's here to stay, how do we incorporate into our lives rather than force humans to reshape themselves to fit the technology?",
+   "ko": "네, 기술을 갖게 되고 그것이 계속 존재할 것이라 하더라도, 인간이 기술에 맞추어 자신을 재구성하도록 강요하기보다는 그것을 어떻게 우리 삶에 통합할 것인지에 대해 더 신중하게 생각하게 만듭니다.",
+   "speaker": "Katrina Nabikas"
+  },
+  {
+   "start": 1081.4,
+   "en": "Yeah, yeah. That's exactly what the Luddarts were talking about or singing about.",
+   "ko": "그렇죠, 맞습니다. 그것이 바로 러다이트들이 이야기하고 노래하던 내용이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1088.7,
+   "en": "That's Katrina Navikas, a history professor at the University of Hertfordshire in the UK. She has a new book called Contested Commons, a history of protests and public space in England.",
+   "ko": "지금까지 영국의 허트퍼드셔 대학교 역사학과 교수 카트리나 나비카스였습니다. 그녀는 《다툼이 있는 공유지: 영국의 역사, 저항, 그리고 공공 공간》이라는 신간을 냈습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1100.9,
+   "en": "Thank you to our listener Drew Barrett, who asked us to look into the history of the Luddites. And that's it for today's show. Through line was created by me and Ramthin Adablui.",
+   "ko": "러다이트의 역사를 조사해 달라고 요청해 주신 청취자 드루 배럿에게 감사드립니다. 오늘 방송은 여기까지입니다. '스루라인'은 저와 램틴 아다블루이가 만들었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1111.6,
+   "en": "This episode was produced by me and... Devin Katiyama. Molly Marcello. Liana Simstrom. Jasmine Romero. Sarah Weiman. Julia Redpath. Amy Padula. Irene Naguchi.",
+   "ko": "이번 에피소드는 저와 데빈 카티야마, 몰리 마르첼로, 리아나 심스트롬, 재스민 로메로, 사라 와이먼, 줄리아 레드패스, 에이미 파둘라, 아이린 노구치가 제작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1124.5,
+   "en": "This episode was fact-checked by Nicolette Kahn, and mixed by Robert Rodriguez. Music by Ramtina Adablui and his band, Drop Electric.",
+   "ko": "이번 에피소드의 사실 확인은 니콜렛 칸이 맡았고, 믹싱은 로버트 로드리게스가 맡았습니다. 음악은 램틴 아다블루이와 그의 밴드 드롭 엘렉트릭이 참여했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1133.1,
+   "en": "Thanks also to Johannes Derge. I'm Randabh Dufatthath. Thanks for listening. Stay tuned for the following announcements and messages from our sponsors.",
+   "ko": "요하네스 더르게에게도 감사를 표합니다. 저는 란다브 두파타트였습니다. 들어주셔서 감사합니다. 이어지는 스폰서 광고와 안내 말씀을 계속 시청해 주세요.",
+   "speaker": "Host",
+   "ad": true
+  }
+ ]
+}
