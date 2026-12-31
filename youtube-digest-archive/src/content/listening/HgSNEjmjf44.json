@@ -1,0 +1,2295 @@
+{
+ "id": "HgSNEjmjf44",
+ "title": "The Rise of Big Philanthropy",
+ "show": "Throughline",
+ "channel": "NPR Podcasts",
+ "videoUrl": "https://www.youtube.com/watch?v=HgSNEjmjf44",
+ "audioUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/ec58b3db-eb5f-4129-80b5-4cc977775421/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=ec58b3db-eb5f-4129-80b5-4cc977775421&feed=gvAZ3nqF&t=podcast&e=nx-s1-6090678&p=510333&d=3073&size=49173800",
+ "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a9/33/de/a933de90-798a-3f98-71f9-74ea6ce03699/mza_6463737188259243870.jpeg/600x600bb.jpg",
+ "duration": 3077,
+ "releaseDate": "2026-12-31T10:39:56Z",
+ "addedAt": "2026-12-31",
+ "segments": [
+  {
+   "start": 0.9,
+   "en": "Hey, it's Ramtin with our last episode of 2026. What a year, right?",
+   "ko": "안녕하세요, 2026년의 마지막 에피소드와 함께하는 람틴입니다. 정말 다사다난한 한 해였죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 6.3,
+   "en": "One of the big conversations we've been having all year has been the mind-boggling wealth unleashed by AI companies.",
+   "ko": "올해 내내 우리가 나누었던 큰 화두 중 하나는 AI 기업들이 쏟아낸 어마어마한 부였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 13.2,
+   "en": "Take Anthropic, which since going public in November, has been valued at more than a trillion and a half dollars.",
+   "ko": "지난 11월 상장 이후 가치가 1조 5천억 달러가 넘는 것으로 평가받는 앤스로픽을 예로 들어보죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 20.3,
+   "en": "Then there's OpenAI, which is expected to go public in the new year.",
+   "ko": "그리고 내년에 상장될 것으로 예상되는 오픈AI가 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 24.7,
+   "en": "They've already launched a foundation that's now the largest charity in the US, with nearly $170 billion in assets.",
+   "ko": "그들은 이미 자산이 약 1,700억 달러에 달하는, 현재 미국에서 가장 큰 자선 단체인 재단을 설립했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 33.7,
+   "en": "How will all this new wealth impact the rest of us? Well, that's a big question.",
+   "ko": "이 모든 새로운 부가 우리 나머지 사람들에게 어떤 영향을 미칠까요? 그것은 정말 중대한 질문입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 39.3,
+   "en": "But for a lot of nonprofits, it's an opportunity that can't be ignored, including we should note NPR.",
+   "ko": "하지만 NPR을 포함한 많은 비영리 단체들에게 이것은 무시할 수 없는 기회이기도 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 47.0,
+   "en": "NPR is one of 30 organizations that's been invited into the first cohort of an OpenAI initiative called Frontier For All, aimed at helping nonprofits build their internal AI capacity.",
+   "ko": "NPR은 비영리 단체의 내부 AI 역량 강화를 돕기 위한 오픈AI의 이니셔티브인 '프런티어 포 올'의 첫 번째 그룹에 초대된 30개 조직 중 하나입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 59.5,
+   "en": "Given that, we wanted to re-up our episode about the rise of big philanthropy.",
+   "ko": "그런 맥락에서, 저희는 거대 자선 사업의 부상에 관한 에피소드를 다시 소개해 드리고자 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 64.4,
+   "en": "It traces how the millionaires of the past shaped the nonprofit world and might give us a roadmap for what to expect from this new generation of millionaires and billionaires.",
+   "ko": "이 에피소드는 과거의 백만장자들이 어떻게 비영리 세계를 형성했는지 추적하며, 새로운 세대의 억만장자들에게 무엇을 기대할 수 있을지에 대한 청사진을 제시해 줄 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 75.8,
+   "en": "I hope you enjoy it and happy 2027.",
+   "ko": "재밌게 들으시길 바라며, 즐거운 2027년 맞이하시길 바랍니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 81.3,
+   "en": "I am quite literally from another age.",
+   "ko": "저는 말 그대로 다른 시대에서 왔습니다.",
+   "speaker": "David Attenborough"
+  },
+  {
+   "start": 86.0,
+   "en": "The World Economic Forum annual meeting at Davos, Switzerland 2019.",
+   "ko": "2019년 스위스 다보스에서 열린 세계경제포럼 연례 회의.",
+   "speaker": "Host"
+  },
+  {
+   "start": 92.3,
+   "en": "An exclusive event where the world's richest and most powerful people get together to solve the world's problems.",
+   "ko": "세계에서 가장 부유하고 강력한 사람들이 모여 지구촌의 문제들을 해결하고자 하는 독점적인 행사입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 99.5,
+   "en": "I was there when David Attenborough, you know, was showing his new film.",
+   "ko": "데이비드 애튼버러가 그의 새 영화를 상영할 때 저도 그 자리에 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 105.0,
+   "en": "The garden of Italy is no more.",
+   "ko": "에덴동산은 이제 더 이상 존재하지 않습니다.",
+   "speaker": "David Attenborough"
+  },
+  {
+   "start": 108.8,
+   "en": "Beautiful, you know, absolutely beautiful stunning footage of how we're wrecking the planet, and people were literally crying while they were seeing it.",
+   "ko": "우리가 어떻게 지구를 망가뜨리고 있는지를 보여주는 정말 아름답고도 충격적인 영상이었고, 사람들은 그것을 보며 말 그대로 울고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 117.9,
+   "en": "And I was thinking, but guys, you arrived here in your private jet.",
+   "ko": "그런데 저는 이런 생각이 들더군요. '여러분, 당신들은 여기 개인용 제트기를 타고 왔잖아요.'",
+   "speaker": "Host"
+  },
+  {
+   "start": 126.4,
+   "en": "We can solve this, but we need leadership.",
+   "ko": "우리는 이것을 해결할 수 있지만, 리더십이 필요합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 131.8,
+   "en": "Well, innovation is what changed the rules. It's the thing that, you know, I'm most interested in.",
+   "ko": "글쎄요, 혁신이야말로 규칙을 바꾼 것이죠. 그것이 제가 가장 관심을 갖는 부분입니다.",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 136.7,
+   "en": "You see businesses' role in combating inequality.",
+   "ko": "불평등에 맞서는 기업의 역할에 대해 어떻게 보십니까?",
+   "speaker": "Host"
+  },
+  {
+   "start": 140.6,
+   "en": "I think business has a huge role to play in battling the issues that we're going to be talking about today And I want to thank the World Economic Forum for providing leadership",
+   "ko": "저는 오늘 우리가 이야기할 문제들과 싸우는 데 있어 기업이 큰 역할을 해야 한다고 생각하며, 리더십을 발휘해 준 세계경제포럼에 감사드리고 싶습니다.",
+   "speaker": "Robert Moritz"
+  },
+  {
+   "start": 152.4,
+   "en": "Those were the voices of former vice president Al Gore, Billionaire and philanthropist Bill Gates and investor Robert Moritz speaking at the 2019 Davos meeting",
+   "ko": "지금 들으신 목소리는 2019년 다보스 회의에서 연설한 앨 고어 전 부통령, 억만장자이자 자선가인 빌 게이츠, 그리고 투자자 로버트 모리츠였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 162.7,
+   "en": "These are some of the types of guys and yes the vast majority of attendance are men that go to Davos and they're there for a cause",
+   "ko": "다보스에 가는 사람들은 이런 부류이며, 참석자의 대다수는 남성들입니다. 그들은 어떤 대의를 위해 그곳에 모입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 169.8,
+   "en": "It's not like they're just talking.",
+   "ko": "그들이 그저 말만 늘어놓는 것은 아닙니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 172.3,
+   "en": "Maybe that's what's horrifying and disturbing about it.",
+   "ko": "어쩌면 그것이 더 소름 끼치고 불안한 점일지도 모릅니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 175.6,
+   "en": "If only it would be a conspiracy. You could just roll that up and go there and expose the selfish people.",
+   "ko": "차라리 음모라면 좋겠네요. 그냥 그것을 파헤쳐서 그 이기적인 사람들을 폭로해 버리면 되니까요.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 181.5,
+   "en": "But the disturbing truth is that when you go to Davos, you'll find a lot of lovely and friendly people who really believe they're trying to do their best to improve the world.",
+   "ko": "하지만 불편한 진실은 다보스에 가면 세상을 더 좋게 만들기 위해 최선을 다하고 있다고 진심으로 믿는 아주 사랑스럽고 친절한 사람들을 많이 만나게 된다는 것입니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 192.4,
+   "en": "This is Rutger Bregman.",
+   "ko": "럿거 브레그먼입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 194.3,
+   "en": "I'm a historian and the author of the book, Humankind, a hopeful history.",
+   "ko": "저는 역사학자이며 '휴먼카인드'라는 책을 쓴 작가입니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 199.2,
+   "en": "Rutger felt out of place at Davos. He's a young history professor from Amsterdam, the kind of guy who rides his bike to work.",
+   "ko": "럿거는 다보스에서 이질감을 느꼈습니다. 그는 암스테르담 출신의 젊은 역사학 교수이자, 자전거를 타고 출근하는 그런 사람입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 207.5,
+   "en": "And suddenly, he's in a room with some of the world's most powerful people.",
+   "ko": "그런데 갑자기 세계에서 가장 강력한 사람들과 한 방에 있게 된 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 211.4,
+   "en": "I felt like it was on another planet. I really disliked it.",
+   "ko": "마치 다른 행성에 와 있는 것 같았습니다. 정말 싫더군요.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 216.5,
+   "en": "Do we agree on what the problem is? And who is meant to fix it?",
+   "ko": "우리는 무엇이 문제인지에 대해 동의하나요? 그리고 누가 그것을 고쳐야 할까요?",
+   "speaker": "Moderator"
+  },
+  {
+   "start": 222.4,
+   "en": "Is it, ironically, a discussion valuable to be had at the World Economic Forum?",
+   "ko": "아이러니하게도, 이것이 세계경제포럼에서 논의할 가치가 있는 주제일까요?",
+   "speaker": "Moderator"
+  },
+  {
+   "start": 228.6,
+   "en": "I know there are some who'd say, but you're not sure you guys are the ones who exactly understand what this problem is.",
+   "ko": "어떤 이들은 여러분이 이 문제가 무엇인지 정확히 이해하고 있는 사람들인지 확신할 수 없다고 말할 것입니다.",
+   "speaker": "Moderator"
+  },
+  {
+   "start": 235.4,
+   "en": "So we're going to prove them wrong.",
+   "ko": "그래서 우리는 그들이 틀렸다는 것을 증명할 것입니다.",
+   "speaker": "Moderator"
+  },
+  {
+   "start": 236.9,
+   "en": "And I became more and more frustrated as the days went along with the fact that no one was talking about the elephant in the room, which was really the T word, taxes.",
+   "ko": "시간이 흐를수록 아무도 이 문제의 본질, 즉 '세금'이라는 단어를 꺼내지 않는다는 사실에 점점 더 좌절감을 느꼈습니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 246.2,
+   "en": "How can you talk about feminism and climate change and better business models and corporate responsibility blah, blah, blah, when you're evading your taxes on a massive scale?",
+   "ko": "어떻게 대규모로 탈세를 저지르면서 페미니즘과 기후 변화, 더 나은 비즈니스 모델, 기업의 책임 따위를 이야기할 수 있습니까?",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 257.0,
+   "en": "How I couldn't understand that.",
+   "ko": "전 정말 이해할 수가 없었습니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 263.8,
+   "en": "Many wealthy people at Davos are deeply committed to philanthropy. Sometimes they do this philanthropy through their own personal foundations.",
+   "ko": "다보스의 많은 부유한 이들은 자선 활동에 깊이 헌신하고 있습니다. 때때로 그들은 개인 재단을 통해 이러한 자선 활동을 펼칩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 272.2,
+   "en": "They also, on the whole, pay relatively little in taxes. So they're giving away money, but the public gets no say in where it goes.",
+   "ko": "그들은 또한 전반적으로 세금을 비교적 적게 냅니다. 돈을 기부하고는 있지만, 그 돈이 어디로 가는지에 대해 대중은 아무런 권한이 없습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 281.5,
+   "en": "So I was talking to my wife on Thursday of the conference. I had basically fled to my hotel room, and she said, what are you doing?",
+   "ko": "회의가 열리던 목요일에 아내와 이야기를 나누고 있었습니다. 전 거의 호텔 방으로 도망치다시피 했었는데, 아내가 묻더군요. \"뭐 하고 있어?\"",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 290.8,
+   "en": "You're in Davos, you're liking... This is where everything happens.",
+   "ko": "다보스에 와 있잖아, 여기가 모든 일이 일어나는 곳인데.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 294.3,
+   "en": "And she said, well, what are you going to do tomorrow? I said, tomorrow I have one last panel, and you know, I'm just going to promote my previous book.",
+   "ko": "아내가 내일은 뭘 할 거냐고 묻기에, 저는 내일 마지막 패널이 하나 있는데 그냥 제 이전 책 홍보나 하겠다고 대답했습니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 302.4,
+   "en": "I'll do the job and get back as soon as possible.",
+   "ko": "그냥 할 일만 하고 최대한 빨리 돌아오겠다고요.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 306.7,
+   "en": "And she said, come on, you're such a coward. Say what you really think. What are you doing?",
+   "ko": "그러자 아내가 말했습니다. \"에이, 당신 정말 겁쟁이구나. 당신이 진짜 생각하는 걸 말해봐. 도대체 뭐 하는 거야?\"",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 313.6,
+   "en": "How can you talk about... Bregman, you're such a coward. Taxes, you arrive here, you're such a coward.",
+   "ko": "어떻게 그런 얘길 할 수 있어... 브레그먼, 당신은 겁쟁이야. 세금에 대해, 당신은 여기까지 와서 비겁하게 굴고 있잖아.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 319.4,
+   "en": "You're such a coward. Say what you read. How much taxes?",
+   "ko": "당신은 정말 겁쟁이야. 당신이 읽은 대로 말해. 세금 말이야.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 324.6,
+   "en": "His wife's words stung. They stuck with him. So Rutger decided, I'm just gonna go for it.",
+   "ko": "아내의 말은 뼈아팠습니다. 그 말이 계속 뇌리에 남았죠. 그래서 럿거는 결심했습니다. 그냥 해버리기로요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 333.3,
+   "en": "So I prepared this short speech. I wrote it out on my iPhone. And the next day I went to this panel.",
+   "ko": "그래서 이 짧은 연설문을 준비했습니다. 아이폰에 직접 썼죠. 그리고 다음 날 그 패널에 참석했습니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 339.8,
+   "en": "He knew the panel would be livestreamed.",
+   "ko": "그는 그 토론이 생중계될 것이라는 걸 알고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 341.9,
+   "en": "The moderator asked me some question about poverty, something about my previous book, and I basically ignored the question.",
+   "ko": "사회자가 가난이나 제 이전 책에 관한 질문을 던졌지만, 저는 기본적으로 그 질문을 무시했습니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 348.5,
+   "en": "I mean, it feels like I'm at a firefighters' conference and no one's allowed to speak about water.",
+   "ko": "그러니까, 마치 소방관 회의에 왔는데 아무도 물에 대해 이야기하지 못하게 하는 것 같은 기분이 듭니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 354.7,
+   "en": "I mean, ten years ago, the World Economic Forum asked a question, what must industry do to prevent a broad social backlash?",
+   "ko": "10년 전, 세계경제포럼은 거센 사회적 반발을 막기 위해 산업계가 무엇을 해야 하는가라는 질문을 던졌습니다.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 363.2,
+   "en": "The answer is very simple. Just stop talking about philanthropy and start talking about taxes.",
+   "ko": "대답은 아주 간단합니다. 자선에 대해 말하는 것을 멈추고 세금에 대해 이야기하기 시작하십시오.",
+   "speaker": "Rutger Bregman"
+  },
+  {
+   "start": 369.3,
+   "en": "And that went viral.",
+   "ko": "그리고 그것은 급속도로 퍼져 나갔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 372.8,
+   "en": "Historian. Dutch historian. Rutger Bregman made a claim that took many attendees by surprise.",
+   "ko": "역사학자, 네덜란드의 역사학자 럿거 브레그먼은 많은 참석자들을 놀라게 한 주장을 펼쳤습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 378.6,
+   "en": "His critique of wealth inequality, of the opposition amongst the world's elite to taxation.",
+   "ko": "부의 불평등과 전 세계 엘리트들의 과세 반대에 대한 그의 비판 말입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 384.2,
+   "en": "You know, you're sort of bringing up the question of philanthropy versus taxes. Has really taken over part of the conversation.",
+   "ko": "아시다시피, 당신이 제기한 자선 대 세금의 문제는 대화의 큰 부분을 차지하게 되었습니다.",
+   "speaker": "Moderator"
+  },
+  {
+   "start": 390.8,
+   "en": "Public good coming either through the individual generosity of billionaires or through, you know, programs that are decided upon by our elected representatives, right?",
+   "ko": "공공의 이익이 억만장자 개인의 관대함을 통해 오느냐, 아니면 우리가 선출한 대표들이 결정한 프로그램을 통해 오느냐 하는 것이죠, 그렇죠?",
+   "speaker": "Moderator"
+  },
+  {
+   "start": 401.9,
+   "en": "So, tell us first of all, what do you have against philanthropy? Why don't you like philanthropy?",
+   "ko": "먼저 말씀해 주세요. 자선 활동에 대해 무엇이 불만인가요? 왜 자선 활동을 좋아하지 않으시죠?",
+   "speaker": "Moderator"
+  },
+  {
+   "start": 419.9,
+   "en": "What Rutger Bregman said at Davos in 2019 wasn't just about taxes and wealth.",
+   "ko": "2019년 다보스에서 럿거 브레그먼이 한 말은 단지 세금과 부에 관한 것만이 아니었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 426.6,
+   "en": "It's about something much deeper, questioning the very fundamentals of our economic system, a system in which a small group of people can build incredible amounts of wealth and then use that wealth to impact society through philanthropy.",
+   "ko": "그것은 훨씬 더 깊은 것, 즉 소수의 사람들이 엄청난 부를 축적하고 그 부를 자선 활동을 통해 사회에 영향을 미치는 데 사용할 수 있는 우리 경제 시스템의 근본에 의문을 제기하는 것이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 440.4,
+   "en": "In 2020, even with a pandemic, private foundations gave away $88.5 billion, a 17% increase from 2019.",
+   "ko": "2020년에는 팬데믹 상황에서도 민간 재단들이 2019년보다 17% 증가한 885억 달러를 기부했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 451.9,
+   "en": "Some, like Rutger, would argue that even if a wealthy philanthropist has good intentions, what they are doing is fundamentally undemocratic, that excessive wealth should be taxed and then used by a democratically elected government.",
+   "ko": "럿거와 같은 사람들은 부유한 자선가가 좋은 의도를 가지고 있더라도 그들의 행위가 근본적으로 비민주적이라고 주장할 것입니다. 과도한 부는 세금으로 징수되어 민주적으로 선출된 정부에 의해 사용되어야 한다는 것이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 466.9,
+   "en": "Others point to the good foundations have done.",
+   "ko": "다른 이들은 재단들이 해온 선행을 강조합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 469.1,
+   "en": "The Gates Foundation's $2 billion to combat the COVID pandemic, or the Ford Foundation's support for media and the arts.",
+   "ko": "코로나 팬데믹 퇴치를 위한 빌 게이츠 재단의 20억 달러 기부나, 미디어와 예술에 대한 포드 재단의 지원 같은 것들 말입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 477.6,
+   "en": "NPR, and even this show, is supported by many personal and family foundations.",
+   "ko": "NPR과 이 프로그램조차 많은 개인 및 가족 재단의 지원을 받고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 483.4,
+   "en": "Philanthropic foundations are a fundamental part of our society, but it wasn't always that way.",
+   "ko": "자선 재단은 우리 사회의 근간을 이루는 부분이지만, 처음부터 그랬던 것은 아닙니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 489.8,
+   "en": "In this episode of Throughline from NPR, we're going back to the beginning, the Gilded Age, to trace the birth and evolution of what many today call big philanthropy and ask what all this private wealth means for the public good.",
+   "ko": "NPR의 스루라인 이번 에피소드에서는 도금 시대로 거슬러 올라가 오늘날 '거대 자선 사업'이라 불리는 것의 탄생과 진화를 추적하고, 이 모든 사적 부가 공공의 이익에 어떤 의미인지 물어보려 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 505.4,
+   "en": "That's coming up after this short break.",
+   "ko": "잠시 광고 후에 다시 돌아오겠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 508.7,
+   "en": "This is Nancy Smith and I'm in Kiel, Germany. You're listening to Throughline from NPR. It's a great show. I love it. Keep up the good work.",
+   "ko": "독일 킬에 사는 낸시 스미스입니다. NPR의 스루라인을 듣고 계십니다. 정말 멋진 프로그램이에요. 팬입니다. 앞으로도 수고해 주세요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 531.0,
+   "en": "Part 1. Too much damn money.",
+   "ko": "제1부. 너무나도 많은 돈.",
+   "speaker": "Host"
+  },
+  {
+   "start": 542.1,
+   "en": "So what happened in the late 19th century is that for the first time we in the United States had huge industrial enterprises besides that really didn't exist before.",
+   "ko": "19세기 후반에 일어난 일은 미국 역사상 처음으로 이전에는 존재하지 않았던 거대한 산업 기업들이 생겨났다는 것입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 555.8,
+   "en": "Industrial enterprises mainly those that were finishing raw materials.",
+   "ko": "주로 원자재를 가공하는 산업 기업들이었죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 563.3,
+   "en": "Entrepreneurial geniuses like Andrew Carnegie and John D. Rockefeller Sr. were the entrepreneurs who figured out how to produce those finished products which returned huge profits.",
+   "ko": "앤드류 카네기와 존 D. 록펠러 시니어 같은 천재적인 기업가들은 막대한 이익을 안겨주는 완제품을 생산하는 방법을 알아낸 사람들이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 583.1,
+   "en": "This is Stan Katz.",
+   "ko": "스탠 카츠입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 585.7,
+   "en": "I'm a retired professor in what used to be called the Woodrow Wilson School at Princeton University, now the school of public and international affairs, but my sort of special research area has actually been philanthropy.",
+   "ko": "저는 프린스턴 대학교의 예전 우드로 윌슨 스쿨, 지금은 공공 국제 관계 대학원이라 불리는 곳의 은퇴 교수입니다. 저의 특별한 연구 분야는 자선 사업이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 602.0,
+   "en": "And the era of modern philanthropy begins with names like John D. Rockefeller Sr.",
+   "ko": "그리고 현대 자선 사업의 시대는 존 D. 록펠러 시니어와 같은 이름들과 함께 시작됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 607.3,
+   "en": "But before he was a household name, Rockefeller was just an average kid from Ohio.",
+   "ko": "하지만 그가 유명해지기 전, 록펠러는 오하이오주 출신의 평범한 아이일 뿐이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 612.2,
+   "en": "He was a hard-working Cleveland kid. He came from a modest, one would say, lower middle class family.",
+   "ko": "그는 클리블랜드에서 자란 성실한 아이였습니다. 겸손한, 말하자면 하층 중산층 가정 출신이었죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 620.3,
+   "en": "And, you know, he earned every dime he ever made, and he was made to work from a very young age.",
+   "ko": "아시다시피 그는 스스로 모든 돈을 벌었으며, 아주 어린 나이부터 일을 해야 했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 626.9,
+   "en": "He was a deeply committed Baptist, and he felt a Christian religious obligation to be charitable.",
+   "ko": "그는 독실한 침례교인이었고, 자선을 베푸는 것을 기독교적 종교 의무라고 느꼈습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 634.1,
+   "en": "Literally, the first dollar ever made, he saved 10 cents so that he could donate it to charity.",
+   "ko": "말 그대로 처음으로 번 1달러 중 10센트를 저축해 자선 단체에 기부했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 639.7,
+   "en": "As an adult, Rockefeller found his way into business. The oil business. At exactly the right time.",
+   "ko": "성인이 된 록펠러는 비즈니스의 길로 들어섰습니다. 바로 석유 사업이었죠. 기가 막힌 타이밍이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 645.6,
+   "en": "He organized a company which ultimately becomes Standard Oil.",
+   "ko": "그는 결국 스탠더드 오일이 되는 회사를 조직했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 650.1,
+   "en": "Standard Oil was basically an oil monopoly and it made Rockefeller the richest man in America, controlling 90% of all the oil in the country at the height of his career.",
+   "ko": "스탠더드 오일은 기본적으로 석유 독점 기업이었고, 록펠러는 전성기에 미국 전체 석유의 90%를 장악하며 미국 최고의 부자가 되었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 660.9,
+   "en": "This type of big business seems normal now, maybe even American, but it wasn't always like this.",
+   "ko": "이런 종류의 대기업은 이제 평범해 보이고, 어쩌면 미국적이라고 느껴질 수도 있겠지만, 항상 이랬던 것은 아닙니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 666.9,
+   "en": "When you had a normal kind of capitalist enterprise anytime from the 17th century to the late 19th century, the profits generated were relatively modest, and people could use them for the normal thing.",
+   "ko": "17세기부터 19세기 후반까지 일반적인 자본주의 기업의 경우, 발생하는 수익은 비교적 완만했고 사람들은 그것을 평범한 일에 사용할 수 있었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 680.1,
+   "en": "They built bigger houses. They purchased fancier modes of transportation and clothing and paintings and whatever, and they were charitable.",
+   "ko": "더 큰 집을 짓고, 더 화려한 운송 수단이나 옷, 그림 같은 것들을 사고, 자선을 베풀기도 했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 690.2,
+   "en": "So what was different about the late 19th century?",
+   "ko": "그렇다면 19세기 후반에 무엇이 달라졌을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 694.4,
+   "en": "There was simply too damn much money.",
+   "ko": "그저 돈이 너무나도 많았다는 겁니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 698.5,
+   "en": "John D. Rockefeller's senior advisors said to him that he had to find new ways of being, he called it charitable, he meant philanthropic, because he said, your fortune is rolling up, rolling up like an avalanche.",
+   "ko": "존 D. 록펠러의 선임 고문들은 그에게 자선적인, 즉 박애주의적인 새로운 방식을 찾아야 한다고 말했습니다. 그의 재산이 마치 눈사태처럼 굴러 들어오고 있었기 때문이죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 712.4,
+   "en": "You must keep up with it. You must distribute it faster than it grows.",
+   "ko": "당신은 그것을 따라잡아야 합니다. 재산이 늘어나는 속도보다 더 빠르게 나누어 주어야 합니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 716.9,
+   "en": "If you do not, it will crush you and your children and your children's children.",
+   "ko": "그렇지 않으면 그것이 당신과 당신의 자녀, 그리고 자손들을 짓눌러 버릴 것입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 723.6,
+   "en": "Wow. So it was literally that was the metaphor used.",
+   "ko": "와. 말 그대로 그런 비유가 사용되었군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 732.2,
+   "en": "The word philanthropy is derived from Greek. So it's love of people.",
+   "ko": "필란트로피(philanthropy)라는 단어는 그리스어에서 유래되었습니다. 사람에 대한 사랑이라는 뜻이죠.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 737.4,
+   "en": "This is Joanne Barkin.",
+   "ko": "조앤 바킨입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 738.7,
+   "en": "I spent most of my career as a freelance writer.",
+   "ko": "저는 커리어의 대부분을 프리랜서 작가로 보냈습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 742.5,
+   "en": "Who writes extensively about philanthropy.",
+   "ko": "자선 사업에 대해 폭넓게 글을 써오신 분이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 745.0,
+   "en": "The early philanthropists were interested in just handing out money to alleviate suffering.",
+   "ko": "초기 자선가들은 고통을 덜어주기 위해 그저 돈을 나누어 주는 것에 관심이 있었습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 752.5,
+   "en": "They wanted to investigate what was causing certain kinds of problems, whether it was social ills like poverty and illiteracy, or also disease.",
+   "ko": "그들은 가난과 문맹 같은 사회적 폐해나 질병 등 특정 문제의 원인이 무엇인지 조사하고 싶어 했습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 769.0,
+   "en": "And the model they took came straight out of the birth of modern medicine, especially germ theory.",
+   "ko": "그들이 채택한 모델은 현대 의학의 탄생, 특히 세균 이론에서 직접 가져온 것이었습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 776.5,
+   "en": "Always have chlorinated soda for nurses to wash their hands, especially after dressing or handling a suspicious case.",
+   "ko": "간호사들이 손을 씻을 수 있도록 항상 염소 소다를 준비하십시오. 특히 상처를 드레싱하거나 의심스러운 사례를 다룬 후에는요.",
+   "speaker": "Florence Nightingale"
+  },
+  {
+   "start": 783.0,
+   "en": "It may destroy germs at the expense of the cuticle, but if it takes off the cuticle, it must be bad for the germs.",
+   "ko": "그것이 큐티클을 상하게 하면서 세균을 파괴할 수도 있겠지만, 큐티클이 벗겨질 정도라면 세균에게도 치명적임이 분명합니다.",
+   "speaker": "Florence Nightingale"
+  },
+  {
+   "start": 789.4,
+   "en": "Florence Nightingale.",
+   "ko": "플로렌스 나이팅게일입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 792.3,
+   "en": "So the idea was, if you have a problem, you try to isolate the pathogen, and then you formulate some sort of cure for it, and then you disseminate the cure.",
+   "ko": "그러니까 아이디어는 이렇습니다. 문제가 있으면 병원균을 분리하고, 치료법을 고안한 다음, 그 치료법을 전파하는 것이죠.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 811.2,
+   "en": "So for instance, tuberculosis.",
+   "ko": "예를 들어, 결핵을 보죠.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 812.8,
+   "en": "You tried to find out what was causing tuberculosis and then you tried to cure tuberculosis and antidote of some kind of medicine and then the thing to do is you had to disseminate it.",
+   "ko": "결핵의 원인이 무엇인지 알아내려 했고, 어떤 약으로 결핵을 치료하려 했으며, 그다음 단계는 그것을 널리 퍼뜨리는 것이었습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 827.6,
+   "en": "You had to get everyone who had TB cured.",
+   "ko": "결핵에 걸린 모든 사람을 치료해야 했던 겁니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 832.3,
+   "en": "So the idea behind philanthropy was to take this medical approach and apply it to social illness.",
+   "ko": "즉, 자선 사업 이면의 아이디어는 이러한 의학적 접근 방식을 취해 사회적 질병에 적용하는 것이었습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 837.6,
+   "en": "And provably the two biggest social problems that were worked on for the latter half of the 19th century were illiteracy and poverty.",
+   "ko": "그리고 19세기 후반에 해결하려 했던 가장 큰 두 가지 사회적 문제는 문맹과 빈곤이었습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 849.3,
+   "en": "And the new mechanism for curing these problems? Foundations.",
+   "ko": "그리고 이 문제들을 해결하기 위한 새로운 메커니즘은요? 바로 재단입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 853.2,
+   "en": "Foundologically the very first one is the Russell Sage Foundation which still exists today.",
+   "ko": "재단 사상 가장 첫 번째는 오늘날까지 존재하는 러셀 세이지 재단입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 858.6,
+   "en": "Russell Sage is a less-known name than Carnegie and Rockefeller, but he was a New York railroad tycoon who when he died left his fortune to his wife, Margaret.",
+   "ko": "러셀 세이지는 카네기나 록펠러보다 덜 알려진 이름이지만, 뉴욕의 철도 거물이었고 죽으면서 아내 마거릿에게 재산을 남겼습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 868.0,
+   "en": "She started the Russell Sage Foundation in 1907 for the improvement of social and living conditions in the United States.",
+   "ko": "그녀는 1907년 미국의 사회 및 생활 환경 개선을 위해 러셀 세이지 재단을 설립했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 875.5,
+   "en": "What was different about what she set up from what had ever come before is that she got a charter just the way a corporation would have to get a charter for what it was going to do.",
+   "ko": "그녀가 세운 것이 이전과 달랐던 점은, 기업이 사업을 위해 인가증을 받아야 하는 것처럼 그녀도 재단 운영을 위한 인가증을 받았다는 것입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 890.8,
+   "en": "but at the same time it was tax exempt because it was doing charitable work and the charter purpose was just so much more general than anything that had ever come before.",
+   "ko": "동시에 자선 활동을 한다는 이유로 세금 면제 혜택을 받았으며, 인가 목적은 이전의 그 무엇보다도 훨씬 일반적이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 909.1,
+   "en": "It was a totally new structure and it caught on.",
+   "ko": "그것은 완전히 새로운 구조였고 인기를 끌었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 912.5,
+   "en": "A few years after Russell Sage Andrew Carnegie founded his foundation and a few years after after that Rockefeller became the third such foundation in America.",
+   "ko": "러셀 세이지 이후 몇 년 뒤 앤드류 카네기가 재단을 세웠고, 그 후 몇 년 뒤 록펠러가 미국의 세 번째 재단이 되었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 921.8,
+   "en": "I think that Carnegie and Rockefeller wanted to do good.",
+   "ko": "저는 카네기와 록펠러가 좋은 일을 하고 싶어 했다고 생각합니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 927.4,
+   "en": "Whether or not it was to make up for any harm they had caused or whether it was just like belated feeling of obligation that they had to put, they were both religious.",
+   "ko": "그들이 입힌 해를 보상하기 위해서였든, 혹은 뒤늦게 느낀 의무감 때문이었든, 두 사람 모두 종교적이었습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 940.2,
+   "en": "They had to put their religious beliefs into practice. That's how the idea got started.",
+   "ko": "그들은 종교적 신념을 실천에 옮겨야 했죠. 그것이 이 아이디어의 시작이었습니다.",
+   "speaker": "Joanne Barkin"
+  },
+  {
+   "start": 946.5,
+   "en": "How vast indeed is the philanthropic field?",
+   "ko": "자선 사업의 분야는 참으로 얼마나 광대합니까?",
+   "speaker": "John D. Rockefeller"
+  },
+  {
+   "start": 950.4,
+   "en": "It may be urged that the daily vocation of life is one thing, and the work of philanthropy quite another, I have no sympathy with this notion.",
+   "ko": "일상의 직업과 자선 활동이 별개라고 주장할 수도 있겠지만, 저는 그런 생각에 전혀 동조하지 않습니다.",
+   "speaker": "John D. Rockefeller"
+  },
+  {
+   "start": 959.2,
+   "en": "The man who plans to do all his giving on Sunday is a poor prop for the institutions of the country.",
+   "ko": "일요일에만 모든 기부를 하려는 사람은 국가 기관의 부실한 지지자일 뿐입니다.",
+   "speaker": "John D. Rockefeller"
+  },
+  {
+   "start": 966.1,
+   "en": "John D. Rockefeller.",
+   "ko": "존 D. 록펠러였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 970.1,
+   "en": "So far, I don't get what's not to like.",
+   "ko": "여기까지 들으면, 싫어할 이유가 없어 보입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 972.8,
+   "en": "I mean, we know now that the term Robber Baron, which is used to describe Carnegie and Rockefeller and these guys, but like, it's all American Baptist, you know, like hardworking kid from Cleveland makes it, controls the market.",
+   "ko": "카네기와 록펠러 같은 이들을 묘사할 때 '강도 귀족'이라는 용어를 쓴다는 걸 알지만, 클리블랜드 출신의 성실한 아이가 성공해서 시장을 장악한 전형적인 미국 침례교도의 이야기잖아요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 988.8,
+   "en": "What's the, why do people hate them so much?",
+   "ko": "도대체 무엇 때문에 사람들이 그들을 그렇게 미워하는 거죠?",
+   "speaker": "Host"
+  },
+  {
+   "start": 991.7,
+   "en": "Let's assume that you are a mom and pop petroleum producer.",
+   "ko": "당신이 영세한 석유 생산자라고 가정해 봅시다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 997.4,
+   "en": "Yeah, that means you got like one well. That's pumping oil.",
+   "ko": "네, 기름을 뽑아내는 유정이 하나 있는 셈이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1000.7,
+   "en": "You got one well. Yeah. And you want to produce a couple of hundred gallons of kerosene a month.",
+   "ko": "유정이 하나 있다고 치죠. 그리고 한 달에 수백 갤런의 등유를 생산하고 싶어 합니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1008.9,
+   "en": "You're making a good living.",
+   "ko": "먹고살기엔 충분하죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1010.5,
+   "en": "Yeah. But once Standard Oil comes along, you're out of business.",
+   "ko": "네. 하지만 스탠더드 오일이 나타나면 당신은 사업을 접어야 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1014.6,
+   "en": "Sounds like, have you seen the film, There Will Be Blood? I'm an oil man.",
+   "ko": "마치 영화 '데어 윌 비 블러드' 같군요. \"나는 석유 사나이다.\"",
+   "speaker": "Host"
+  },
+  {
+   "start": 1020.2,
+   "en": "You know, it's exactly what it is.",
+   "ko": "아시다시피, 정말 딱 그대로입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1021.9,
+   "en": "Ladies and gentlemen, I have numerous concerns spread across the state.",
+   "ko": "신사 숙녀 여러분, 저는 주 전역에 걸쳐 수많은 관심사를 가지고 있습니다.",
+   "speaker": "Daniel Plainview"
+  },
+  {
+   "start": 1026.8,
+   "en": "I have many wells flowing at many thousand barrels per day.",
+   "ko": "하루에 수천 배럴씩 쏟아져 나오는 유정들을 많이 가지고 있죠.",
+   "speaker": "Daniel Plainview"
+  },
+  {
+   "start": 1030.6,
+   "en": "I like to think of myself as an oilman. As an oilman, I hope.",
+   "ko": "저는 스스로를 석유 사나이라고 생각하고 싶습니다. 석유 사나이로서의 소망입니다.",
+   "speaker": "Daniel Plainview"
+  },
+  {
+   "start": 1037.5,
+   "en": "That's exactly what it is.",
+   "ko": "정확히 그렇습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1040.6,
+   "en": "And so these guys, where they were, nice Christian guys, and they were completely ruthless.",
+   "ko": "그러니까 이 사람들은 겉으로는 선량한 기독교인이었지만, 실제로는 완전히 무자비했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1047.5,
+   "en": "And an awful lot of people went bust because they could no longer earn a living doing what they used to do.",
+   "ko": "그리고 정말 많은 사람이 예전에 하던 일로 더 이상 생계를 꾸릴 수 없게 되어 파산했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1054.5,
+   "en": "So here are these robber barons putting mom and pop shops out of business and then turning around and saying they had the answers to cure poverty.",
+   "ko": "영세 상점들을 망하게 만든 이 강도 귀족들이, 돌아서서는 빈곤을 치료할 해답을 가지고 있다고 말하는 상황이군요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1062.8,
+   "en": "So how did people receive their philanthropy? The answer is badly.",
+   "ko": "그렇다면 사람들은 그들의 자선 활동을 어떻게 받아들였을까요? 대답은 '부정적이었다'입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1069.7,
+   "en": "The reaction had everything to do with who these individuals were.",
+   "ko": "그 반응은 이 인물들이 누구였느냐와 전적으로 관련이 있었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1075.0,
+   "en": "It's not like they came out of the woodwork and formed these private foundations.",
+   "ko": "그들이 갑자기 나타나서 이런 민간 재단을 만든 게 아니거든요.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1081.0,
+   "en": "They were in the news every single day of every year. There were satires.",
+   "ko": "그들은 매년, 매일 뉴스에 오르내렸습니다. 풍자도 많았죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1086.8,
+   "en": "It's during this time that political cartoons became popular in the US.",
+   "ko": "미국에서 정치 만화가 인기를 끌기 시작한 것도 바로 이 시기입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1092.0,
+   "en": "Newspapers with print depictions of robber barons exploiting the working class.",
+   "ko": "신문들은 노동 계급을 착취하는 강도 귀족들의 모습을 묘사해 실었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1097.0,
+   "en": "One cartoon shows wealthy businessmen sitting on a raft that's being kept afloat on the backs of factory workers.",
+   "ko": "한 만화는 공장 노동자들의 등에 업혀 떠 있는 뗏목 위에 부유한 기업가들이 앉아 있는 모습을 보여줍니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1103.9,
+   "en": "Another shows standard oil as an octopus whose tentacles are wrapped tightly around the Capitol building and politicians.",
+   "ko": "또 다른 만화는 스탠더드 오일을 촉수로 국회의사당과 정치인들을 꽉 움켜쥐고 있는 문어로 묘사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1111.4,
+   "en": "And the fear was primarily they would in effect buy state legislatures or ultimately they would buy Congress.",
+   "ko": "그리고 주 의회를 매수하거나 궁극적으로 의회를 통째로 살 것이라는 공포가 주를 이루었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1119.4,
+   "en": "They would have so much money that they could corrupt legislators and in effect purchase the legislation they want.",
+   "ko": "돈이 너무 많아서 의원들을 부패시키고 사실상 그들이 원하는 법안을 구매할 수 있을 정도였으니까요.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1128.9,
+   "en": "And the public deeply resented that. That's one thing.",
+   "ko": "대중은 그 점에 깊이 분노했습니다. 그것이 한 가지 이유입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1133.1,
+   "en": "The other thing they did, and this has become enormously important by the late 19th century, is they were the objects of pure hatred from the emerging classes of laborers.",
+   "ko": "그들이 한 또 다른 일은, 19세기 후반에 매우 중요해진 것으로, 신흥 노동자 계급으로부터 순수한 증오의 대상이 되었다는 것입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1147.1,
+   "en": "Because they thought the biggest enemy in the world was the labor union.",
+   "ko": "왜냐하면 그들은 노동조합을 세상에서 가장 큰 적으로 생각했기 때문입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1151.1,
+   "en": "They were called robber barons for a reason, and they didn't just make their money from being smart businessmen.",
+   "ko": "그들이 강도 귀족이라 불리는 데는 이유가 있었고, 단지 똑똑한 사업가라서 돈을 번 것만은 아니었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1157.2,
+   "en": "They made it through exploiting their workers, which created conditions for workers to strike.",
+   "ko": "그들은 노동자들을 착취해서 돈을 벌었고, 이는 노동자들이 파업할 수밖에 없는 환경을 만들었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1163.3,
+   "en": "You know the term strike breaker? Yes.",
+   "ko": "파업 파괴자(strike breaker)라는 용어를 아십니까? 네.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1166.4,
+   "en": "Well, the industrialists of that period invented strike breaking.",
+   "ko": "글쎄요, 그 시기의 산업가들이 바로 파업 파괴라는 것을 발명했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1173.0,
+   "en": "In September of 1913, the same year Rockefeller started his foundation.",
+   "ko": "록펠러가 재단을 설립한 해와 같은 1913년 9월이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1178.3,
+   "en": "About 10,000 coal miners went on strike to protest low pay and awful working conditions in Rockefeller-owned coal mines in Ludlow, Colorado.",
+   "ko": "콜로라도주 러들로에 있는 록펠러 소유의 탄광에서 약 만 명의 광부들이 낮은 임금과 끔찍한 노동 조건에 항의하며 파업에 돌입했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1187.7,
+   "en": "In response to the strike, the miners were evicted from their homes and company-owned towns.",
+   "ko": "파업에 대한 대응으로 광부들은 집과 회사 소유의 마을에서 쫓겨났습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1192.4,
+   "en": "So they built tent encampments and continued to strike.",
+   "ko": "그래서 그들은 텐트 캠프를 세우고 파업을 이어갔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1197.0,
+   "en": "The Rockefellers hired a quote-unquote private detective agency made up of what one writer later described as quote Texas desperados and thugs.",
+   "ko": "록펠러 가문은 후일 한 작가가 '텍사스의 무법자와 불한당'이라고 묘사한 사람들로 구성된 소위 '사설 탐정 기관'을 고용했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1207.8,
+   "en": "They raided the camps, sometimes firing weapons.",
+   "ko": "그들은 캠프를 습격했고, 때로는 총기를 발사했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1211.3,
+   "en": "Tensions ran so high that Colorado's governor called in the National Guard to ease the violence.",
+   "ko": "긴장이 고조되자 콜로라도 주지사는 폭력 사태를 진정시키기 위해 주방위군을 투입했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1217.1,
+   "en": "But that only made things worse.",
+   "ko": "하지만 그것은 상황을 더 악화시킬 뿐이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1218.8,
+   "en": "On Monday, April 20, 1914, seven months into the strike, the National Guard arranged themselves on a bluff overlooking the miners' makeshift homes, pointed a machine gun at them, and opened fire.",
+   "ko": "파업이 시작된 지 7개월째인 1914년 4월 20일 월요일, 주방위군은 광부들의 임시 거처가 내려다보이는 절벽에 자리를 잡고 기관총을 겨눈 뒤 발사했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1234.1,
+   "en": "The strikers were living in dugouts covered by canvas awnings, and the awnings over these dugouts caught fire.",
+   "ko": "파업 광부들은 캔버스 천막을 덮은 지하 대피소에서 생활하고 있었는데, 이 천막에 불이 붙었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1247.3,
+   "en": "The National Guard poured kerosene over the tents and set them ablaze.",
+   "ko": "주방위군은 텐트에 등유를 붓고 불을 질렀습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1252.0,
+   "en": "And many of the strikers were actually killed as a result of that fire.",
+   "ko": "그리고 많은 광부들이 그 화재로 인해 실제로 목숨을 잃었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1257.2,
+   "en": "So it became a bloody, horrible disaster.",
+   "ko": "그것은 피비린내 나는 끔찍한 참사가 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1262.1,
+   "en": "Not just strikers, entire families were living in these camps.",
+   "ko": "파업 광부들뿐만 아니라 온 가족이 이 캠프에서 생활하고 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1266.2,
+   "en": "And after 14 hours of gunfire, 25 people were dead, including three National Guardsmen, two women, and 11 children.",
+   "ko": "14시간의 총격 끝에 주방위군 3명, 여성 2명, 어린이 11명을 포함해 총 25명이 사망했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1274.1,
+   "en": "The New York Times reported, quote, the Ludlow camp is a mass of charred debris and buried beneath it is a story of horror in parallel in the history of industrial warfare.",
+   "ko": "뉴욕 타임스는 '러들로 캠프는 검게 그을린 잔해 더미이며, 그 아래에는 산업 전쟁 역사상 유례없는 공포의 이야기가 묻혀 있다'고 보도했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1289.7,
+   "en": "In the holes which had been dug for their protection against the rifles' fire, the women and children died like trapped rats when the flames swept over them.",
+   "ko": "총격을 피하려고 판 구멍 속에서 여성과 아이들은 불길이 덮치자 덫에 걸린 쥐처럼 죽어갔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1305.7,
+   "en": "The event came to be called the Ludlow Massacre and it couldn't have happened at a worse time for Rockefeller.",
+   "ko": "이 사건은 '러들로 학살'이라 불리게 되었고, 이는 록펠러에게 최악의 타이밍에 발생한 일이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1312.8,
+   "en": "As the Ludlow strike went on month after month, resulting in its bloody finale, a commission on industry relations was formed to investigate working conditions in industries across the U.S. and relations between employers and employees.",
+   "ko": "러들로 파업이 몇 달 동안 이어지며 피비린내 나는 결말을 향해 갈 때, 미국 전역 산업 현장의 노동 조건과 노사 관계를 조사하기 위한 산업 관계 위원회가 구성되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1328.4,
+   "en": "And in the middle of the commission, they watched a Ludlow massacre unfold in real-time.",
+   "ko": "그리고 위원회 활동 중에 그들은 러들로 학살이 실시간으로 일어나는 것을 목격하게 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1336.1,
+   "en": "Coming up, a labor lawyer from Kansas City leads a commission to rein in the power of big business, and the new practice of philanthropy gets put under the microscope.",
+   "ko": "이어지는 이야기에서, 캔자스시티 출신의 노동 전문 변호사가 대기업의 권력을 억제하기 위한 위원회를 이끌고, 자선 사업이라는 새로운 관행이 현미경 아래 놓이게 됩니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1386.2,
+   "en": "Part 2, reigning it in.",
+   "ko": "제2부. 권력의 억제.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1389.8,
+   "en": "A commission is hereby created to be called the Commission on Industrial Relations.",
+   "ko": "이로써 산업 관계 위원회라 명명된 위원회를 설립합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1395.2,
+   "en": "The commission shall seek to discover the underlying causes of dissatisfaction in the industrial situation and report its conclusions thereon.",
+   "ko": "위원회는 산업 현장에서 발생하는 불만의 근본 원인을 파악하고 그에 대한 결론을 보고해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1405.6,
+   "en": "The Commission on Industrial Relations, otherwise known as the Walsh Commission, started in 1913 to investigate labor relations in the U.S.",
+   "ko": "월시 위원회로도 알려진 산업 관계 위원회는 1913년 미국의 노사 관계를 조사하기 위해 시작되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1415.9,
+   "en": "And they hired a socialist labor lawyer from Kansas City named Frank Walsh to be the chair of this commission.",
+   "ko": "그리고 그들은 캔자스시티 출신의 사회주의 성향 노동 전문 변호사인 프랭크 월시를 위원장으로 영입했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1424.8,
+   "en": "He was a tough cookie. Chairman Walsh.",
+   "ko": "그는 만만치 않은 인물이었습니다. 월시 위원장 말이죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1428.2,
+   "en": "What do you think has been accomplished by the philanthropic activities of the country in reducing the suffering and want among the people?",
+   "ko": "국민의 고통과 결핍을 줄이는 데 있어 이 나라의 자선 활동이 어떤 성과를 거두었다고 생각하십니까?",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1436.9,
+   "en": "Mr. Guggenheim.",
+   "ko": "구겐하임 씨.",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1438.4,
+   "en": "There has a great deal been done.",
+   "ko": "많은 성과가 있었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1440.1,
+   "en": "If it were not for what has been done and what is being done, we would have revolution in this country.",
+   "ko": "과거와 현재의 노력이 없었다면 이 나라에는 혁명이 일어났을 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1446.0,
+   "en": "That was the main thing it did, was to put prominent people on record as to what the robber barons were doing, what their companies were doing, but also what the philanthropic foundations were doing.",
+   "ko": "그것이 이 위원회의 핵심 성과였습니다. 거물급 인사들을 기록에 남겨 강도 귀족들과 그들의 회사, 그리고 자선 재단들이 무엇을 하고 있는지 밝히는 것이었죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1458.0,
+   "en": "And the Rockefeller Foundation was the major target in terms of foundations.",
+   "ko": "그리고 재단들 중에서는 록펠러 재단이 주요 타깃이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1463.7,
+   "en": "The entrance of the foundations into the field of industrial relations through the creation of a special division by the Rockefeller Foundation constitutes a menace to the national welfare to which the attention not only of Congress but of the entire country should be directed.",
+   "ko": "록펠러 재단이 특별 부서를 만들어 산업 관계 분야에 개입하는 것은 국가 복지에 대한 위협이며, 이는 의회뿐만 아니라 온 나라의 이목이 집중되어야 할 일입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1477.7,
+   "en": "The purpose of Mr. Rockefeller to influence the public press is clearly shown by the employment of an experienced publicity expert as a member of his personal staff.",
+   "ko": "노련한 홍보 전문가를 개인 비서로 고용해 언론에 영향을 미치려 한 록펠러 씨의 의도가 명백히 드러납니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1485.9,
+   "en": "There is developing a degree of control over the teachings of professors in our colleges and universities, which constitutes a most serious menace.",
+   "ko": "우리 대학 교수들의 가르침에 대한 통제력이 커지고 있으며, 이는 매우 심각한 위협이 됩니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1494.7,
+   "en": "It would be desirable to recommend their abolition.",
+   "ko": "그것들을 폐지할 것을 권고하는 것이 바람직할 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1498.3,
+   "en": "So that's the kind of language that they were using, and it was deeply felt.",
+   "ko": "그것이 그들이 사용하던 언어였고, 이는 진심으로 우러나온 것이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1503.9,
+   "en": "My wife's grandfather was a very famous Unitarian minister at the time. His name was John Haynes Holmes.",
+   "ko": "제 아내의 할아버지는 당시 매우 유명한 유니테리언파 목사였습니다. 존 헤인즈 홈즈라는 분이었죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1512.4,
+   "en": "He was a tremendous guy. And so he was one of the people the Walsh Committee summoned to ask what he thought.",
+   "ko": "그는 훌륭한 분이셨습니다. 그래서 월시 위원회가 의견을 묻기 위해 소환한 인물 중 한 명이었죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1521.0,
+   "en": "He says, my standpoint is the whole thought of democracy.",
+   "ko": "그는 말했습니다. \"나의 관점은 전적인 민주주의 사고에 바탕을 두고 있습니다.\"",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1525.8,
+   "en": "From this standpoint, it seems to me that this foundation, the very character, must be repugnant to the whole idea of democratic society.",
+   "ko": "이런 관점에서 볼 때, 이 재단의 성격 자체가 민주 사회의 근본 사상에 반하는 것임이 분명해 보입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1537.6,
+   "en": "Zing. So he's told us they're good Christians, but look out.",
+   "ko": "정곡을 찌르는군요. 겉으로는 선량한 기독교인이라 말하지만 조심하라는 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1542.4,
+   "en": "Now remember, the Ludlow Massacre happened in 1914, which was smack in the middle of the hearings.",
+   "ko": "러들로 학살이 일어난 1914년은 청문회가 한창 진행 중이던 때였음을 기억하세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1548.4,
+   "en": "Rockefeller was already being scrutinized for labor practices and philanthropic activity, but now he had to testify against the claims that he was responsible for the deaths.",
+   "ko": "록펠러는 이미 노동 관행과 자선 활동으로 조사를 받고 있었지만, 이제는 사망 사건에 대한 책임이 있다는 주장에 맞서 증언해야 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1557.9,
+   "en": "And John D. Rockefeller Jr. had denied under oath that he knew anything about it.",
+   "ko": "그리고 존 D. 록펠러 주니어는 선서 하에 자신은 그 사건에 대해 전혀 모른다고 부인했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1564.1,
+   "en": "Mr. Walsh, in spite of the objections that have been raised by some of his commission associates to his methods, went at Mr. Rockefeller in hammer and tongs fashion.",
+   "ko": "월시 씨는 일부 위원들의 반대에도 불구하고 아주 맹렬하게 록펠러 씨를 몰아붙였습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1574.5,
+   "en": "You close your eyes to the crime at Ludlow and the evidence at the inquest.",
+   "ko": "당신은 러들로의 범죄와 검시 결과에 눈을 감고 있습니다.",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1579.3,
+   "en": "You sit back in your offices in New York and say I uphold the executives.",
+   "ko": "당신은 뉴욕 사무실에 편히 앉아 경영진을 지지한다고만 말하고 있죠.",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1585.2,
+   "en": "Walsh grilled Rockefeller as he held up a picture of a little boy killed during the massacre.",
+   "ko": "월시는 학살 중에 살해된 어린 소년의 사진을 들어 보이며 록펠러를 추궁했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1590.0,
+   "en": "Walsh, here is this boy's picture. Do you wish to see it?",
+   "ko": "월시가 묻습니다. \"여기 소년의 사진이 있습니다. 보시겠습니까?\"",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1594.9,
+   "en": "Rockefeller. No, you have described it.",
+   "ko": "록펠러가 답합니다. \"아니요, 말씀하신 것으로 충분합니다.\"",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1597.8,
+   "en": "Walsh. I will ask you the direct question.",
+   "ko": "월시가 말합니다. \"직설적으로 묻겠습니다.\"",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1601.4,
+   "en": "Were these men, mine guards, physicians, storekeepers, and others that went into Troop A, paid by you for what they did that day, were they kept on the payroll?",
+   "ko": "A부대에 투입된 광산 경비원, 의사, 상점 주인 등 그 사람들이 그날 한 일에 대해 당신이 급여를 지급했습니까? 그들이 여전히 급여 명단에 있습니까?",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1612.4,
+   "en": "Rockefeller. I do not know.",
+   "ko": "록펠러가 답합니다. \"모릅니다.\"",
+   "speaker": "Guest"
+  },
+  {
+   "start": 1614.9,
+   "en": "Do you know that afterward Troop A wantonly fired on this camp, where there were women and children, that they looted the dead, stole their property and set fire with torches and oil to the tents in which they were dwelling?",
+   "ko": "그 후 A부대가 여성과 아이들이 있던 이 캠프에 함부로 총을 쏘고, 시신을 약탈하고 재산을 훔쳤으며, 횃불과 기름으로 그들이 살던 텐트에 불을 질렀다는 사실을 알고 있습니까?",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1629.9,
+   "en": "That is one of the reports that have been circulated.",
+   "ko": "그것은 떠도는 보고들 중 하나일 뿐입니다.",
+   "speaker": "John D. Rockefeller"
+  },
+  {
+   "start": 1633.3,
+   "en": "Have you made any effort of your own as a director of the Colorado Fuel and Iron Company to bring to justice those men in your own employ who are in troop A who may have poured oil on the tents of those people and lit them with matches?",
+   "ko": "콜로라도 연료 철강 회사의 이사로서, 사람들의 텐트에 기름을 붓고 불을 붙였을지도 모르는 A부대 소속 직원들을 법정에 세우기 위해 어떤 노력이라도 해보셨습니까?",
+   "speaker": "Frank Walsh"
+  },
+  {
+   "start": 1650.3,
+   "en": "No.",
+   "ko": "아니요.",
+   "speaker": "John D. Rockefeller"
+  },
+  {
+   "start": 1661.9,
+   "en": "The Walsh Commission spent three days with Rockefeller and held 154 days of hearings total over the course of two years.",
+   "ko": "월시 위원회는 록펠러와 사흘을 보냈고, 2년 동안 총 154일간의 청문회를 열었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1669.9,
+   "en": "Along with Guggenheim, Carnegie, and Rockefeller, critics like labor activist Mother Jones, future Supreme Court justice Louis Brandeis, journalist Ida Tarbell, and Stan's grandfather-in-law took the stand.",
+   "ko": "구겐하임, 카네기, 록펠러와 더불어 노동 운동가 마더 존스, 훗날 대법관이 된 루이스 브랜다이스, 언론인 아이다 타벨, 그리고 스탠의 할아버지 장인어른 같은 비판자들이 증언대에 섰습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1682.3,
+   "en": "The outcome?",
+   "ko": "그 결과는 어땠을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1683.4,
+   "en": "If you stopped the first PhD you saw walking on the street in Manhattan and said to him, what was the Walsh Commission?",
+   "ko": "만약 맨해튼 거리에서 처음 만난 박사에게 월시 위원회가 무엇이었느냐고 묻는다면,",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1693.4,
+   "en": "He couldn't even begin to guess, right?",
+   "ko": "전혀 짐작도 못 할걸요, 그렇죠?",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1696.4,
+   "en": "I mean, had you heard of the Walsh Commission before?",
+   "ko": "그러니까, 이전에 월시 위원회에 대해 들어본 적이 있으셨나요?",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1699.6,
+   "en": "Exactly.",
+   "ko": "맞습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1700.6,
+   "en": "Does it, anyway, have an impact on shaping the way foundations operate?",
+   "ko": "어쨌든 그것이 재단들이 운영되는 방식을 형성하는 데 영향을 미쳤나요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1704.4,
+   "en": "I think it has very little, really.",
+   "ko": "정말 아주 미미하다고 생각합니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1706.4,
+   "en": "And the reason is the foundations that weren't for him any, they were just coming online.",
+   "ko": "그 이유는 당시 재단들이 이제 막 설립되어 자리를 잡기 시작하던 시기였기 때문입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1712.2,
+   "en": "They felt and they were complying with the law.",
+   "ko": "그들은 자신들이 법을 준수하고 있다고 느꼈고 실제로도 그랬습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1715.0,
+   "en": "and they felt so they were doing good and they rejected I think the notion that they were attempting or actually undermining the democracy and I'm pretty sure to the extent that they discussed it what they said to themselves was well our best move here is to keep doing good and in the long run that's gonna be our best defense and it was their best defense.",
+   "ko": "그들은 선행을 베풀고 있다고 믿었기에 민주주의를 훼손하려 한다거나 실제로 훼손하고 있다는 주장을 거부했습니다. 그들은 아마 계속 선행을 베푸는 것이 결국 최선의 방어책이 될 것이라고 생각했을 것이고, 실제로 그것이 통했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1743.1,
+   "en": "The hearings didn't lead to any regulation and the general consensus afterwards was that these foundations were a net positive to society.",
+   "ko": "청문회는 어떠한 규제로도 이어지지 않았으며, 이후 일반적인 합의는 이러한 재단들이 사회에 실질적인 이익이 된다는 것이었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1751.8,
+   "en": "In its first few years, the Rockefeller Foundation took on malaria, hookworm and yellow fever, three diseases that were killing people all over the world.",
+   "ko": "설립 초기 몇 년 동안 록펠러 재단은 전 세계적으로 사람들의 목숨을 앗아가던 말라리아, 구충, 황열병이라는 세 가지 질병과 싸웠습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1760.2,
+   "en": "They funded the advancement of modern medicine in China, funded hunger relief efforts in Europe after World War I and endowed the first school of public health at Johns Hopkins University.",
+   "ko": "그들은 중국의 현대 의학 발전을 지원했고, 제1차 세계 대전 이후 유럽의 기아 구제 활동에 자금을 댔으며, 존스 홉킨스 대학교에 최초의 공중보건 대학을 설립했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1770.5,
+   "en": "None of this would have happened when it did, if not for the work of these foundations, and their commitment to education and health worldwide.",
+   "ko": "이러한 재단들의 활동과 전 세계 교육 및 보건에 대한 헌신이 없었다면, 이 모든 일은 제때 일어나지 못했을 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1778.6,
+   "en": "But people were uncomfortable with that fact.",
+   "ko": "하지만 사람들은 그 사실을 불편하게 여겼습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1781.8,
+   "en": "And this uneasy relationship between public problem solving and the private wealth that funded it continued well into the 20th century.",
+   "ko": "공공 문제 해결과 이를 뒷받침하는 사적 부 사이의 이 불편한 관계는 20세기 내내 지속되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1790.2,
+   "en": "People are always suspicious of people with a lot of money, right? That's not new.",
+   "ko": "사람들은 돈 많은 사람들을 항상 의심하죠, 그렇죠? 새로운 일도 아닙니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1794.9,
+   "en": "And so you'll find a reason to examine what they're doing either through foundations or otherwise nevertheless no major legislation.",
+   "ko": "그래서 재단을 통해서든 아니든 그들이 하는 일을 조사할 이유를 찾게 되지만, 그럼에도 불구하고 주요한 법안은 없었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1813.4,
+   "en": "In the decades after World War II, private foundations really started to take off but there also started to be some skepticism that foundations were engaging both in self-dealing using their money to enrich themselves and in tax evasion.",
+   "ko": "제2차 세계 대전 이후 수십 년 동안 민간 재단들이 크게 성장하기 시작했지만, 동시에 재단들이 자금을 사적으로 유용해 배를 불리거나 탈세를 한다는 회의론도 나오기 시작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1828.0,
+   "en": "Remember, foundations were tax exempt since they were considered charitable giving.",
+   "ko": "기억하세요, 재단은 자선 기부로 간주되어 세금이 면제되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1833.4,
+   "en": "So putting all your money in a foundation saved you a lot of money.",
+   "ko": "그러니 모든 돈을 재단에 넣으면 엄청난 세금을 아낄 수 있었던 거죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1837.4,
+   "en": "President Harry Truman caught on to this in 1950 when he said that the tax exemption given to private foundations was being used, quote, as a cloak for speculative business ventures.",
+   "ko": "해리 트루먼 대통령은 1950년 민간 재단에 부여된 면세 혜택이 '투기적 비즈니스의 은폐 수단'으로 사용되고 있다고 말하며 이 점을 간파했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1849.0,
+   "en": "Yeah, that was common enough that both the treasury and individuals who were well informed were troubled by it.",
+   "ko": "네, 그런 일이 너무 흔해서 재무부나 정보에 밝은 사람들은 그것을 우려했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1859.0,
+   "en": "And that's basically what Congress was trying to address in 1969.",
+   "ko": "그리고 그것이 기본적으로 의회가 1969년에 다루려 했던 문제였습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1864.4,
+   "en": "1969, the year Congress embarked on the most significant investigation into private foundations since the Walsh Commission.",
+   "ko": "1969년은 의회가 월시 위원회 이후 민간 재단에 대한 가장 중대한 조사를 시작한 해입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1871.8,
+   "en": "It was particularly directed at the Ford Foundation.",
+   "ko": "그것은 특히 포드 재단을 향해 있었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1875.7,
+   "en": "The Ford Foundation was officially founded in 1936 by Henry Ford's son with an initial gift of $25,000.",
+   "ko": "포드 재단은 1936년 헨리 포드의 아들이 2만 5천 달러를 초기 기부하며 공식적으로 설립되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1883.3,
+   "en": "After both Ford and his son died in the 1940s, their fortunes turned the foundation into the largest in the world.",
+   "ko": "1940년대에 포드와 그의 아들이 모두 사망한 후, 그들의 막대한 재산은 재단을 세계 최대 규모로 만들었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1890.4,
+   "en": "Once it did get going, it sort of identified itself as an aggressively liberal, progressive, kind of foundation.",
+   "ko": "재단이 본격적으로 활동을 시작하자, 스스로를 공격적으로 자유주의적이고 진보적인 성격의 재단으로 규정했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1898.7,
+   "en": "And that raised another issue.",
+   "ko": "그 점이 또 다른 문제를 일으켰죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1900.9,
+   "en": "In the 1930s, Congress had limited the political activities of foundations.",
+   "ko": "1930년대에 의회는 재단의 정치적 활동을 제한했었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1905.6,
+   "en": "But the Ford Foundation intervened aggressively in public education reform in New York City schools, supporting the black-led movement for community control and funding new demonstration school districts.",
+   "ko": "하지만 포드 재단은 뉴욕시 학교의 공교육 개혁에 적극적으로 개입하여, 흑인들이 주도하는 지역 공동체 통제 운동을 지원하고 새로운 시범 교육구에 자금을 댔습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1917.7,
+   "en": "If it didn't go over the line that had been set in the 1930s against political limit activities it came very close to that line and it was unembarrassed.",
+   "ko": "만약 그것이 1930년대에 정해진 정치적 활동 제한선을 넘지 않았다 하더라도, 그 선에 아주 근접했으며 그들은 이를 전혀 부끄러워하지 않았습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1928.0,
+   "en": "And the man running the Ford Foundation at the time was actually a friend of mine named McGeorge Bundy.",
+   "ko": "그리고 당시 포드 재단을 이끌던 사람은 제 친구이기도 한 맥조지 번디라는 사람이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1934.2,
+   "en": "McGeorge Bundy.",
+   "ko": "맥조지 번디 말이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1935.5,
+   "en": "He was one of these Ivy League characters who came from a very good Boston area family, went to Yale, and later then became an academic political scientist.",
+   "ko": "그는 보스턴의 유서 깊은 가문 출신으로 예일대를 나온 전형적인 아이비리그 인사였고, 나중에는 학자이자 정치학자가 되었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1949.1,
+   "en": "I have one of the smartest people I ever met in my whole life.",
+   "ko": "그는 제가 평생 만난 사람 중 가장 똑똑한 사람 중 한 명입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1952.7,
+   "en": "He had been a major Kennedy administration actor in the planning of the Vietnam War, not his most glorious moment as far as I'm concerned.",
+   "ko": "그는 케네디 행정부에서 베트남 전쟁 계획을 주도한 인물이었는데, 제 생각에 그것이 그의 인생에서 가장 영광스러운 순간은 아니었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1964.3,
+   "en": "But he was at that point one of the best known academics in the United States.",
+   "ko": "하지만 그는 당시 미국에서 가장 잘 알려진 학자 중 한 명이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1969.6,
+   "en": "And one of the most widely disliked people because he was, I don't know a better way to say this, he was a smartass.",
+   "ko": "동시에 가장 널리 미움을 받는 사람이기도 했습니다. 더 나은 표현이 떠오르지 않는데, 그는 아주 건방진 수재였거든요.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 1976.6,
+   "en": "So what happens when this guy you call a smartass ends up in front of those conservative congresspeople wanting answers?",
+   "ko": "그렇다면 당신이 건방지다고 표현한 이 남자가 답을 원하는 보수적인 의원들 앞에 섰을 때 어떤 일이 일어났을까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 1985.0,
+   "en": "What happens to those hearings? Fireworks.",
+   "ko": "그 청문회는 어떻게 됐을까요? 불꽃이 튀었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 1988.2,
+   "en": "The dramatic high point of last week's hearings unquestionably came with the testimony of McGeorge Bundy, a formidable, unapologetic witness.",
+   "ko": "지난주 청문회의 극적인 정점은 의심할 여지 없이 맥조지 번디의 증언이었습니다. 그는 아주 강력하고 당당한 증인이었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2001.9,
+   "en": "From the transcript.",
+   "ko": "기록에 따르면 이렇습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2003.6,
+   "en": "Now the Ford Foundation has 3.2 billion in assets. As I understand it, is that correct, sir?",
+   "ko": "이제 포드 재단은 32억 달러의 자산을 보유하고 있습니다. 제가 이해한 게 맞습니까?",
+   "speaker": "Congressman"
+  },
+  {
+   "start": 2012.5,
+   "en": "I think it is in my mind as 3.1 billion. It is a very substantial sum.",
+   "ko": "제가 알기로는 31억 달러입니다. 아주 막대한 금액이죠.",
+   "speaker": "McGeorge Bundy"
+  },
+  {
+   "start": 2020.1,
+   "en": "May I ask you, in the interest of pluralism, do you think there is a ceiling that should be put on the size of foundations?",
+   "ko": "다원주의의 관점에서 묻겠습니다만, 재단의 규모에 상한선을 두어야 한다고 생각하십니까?",
+   "speaker": "Congressman"
+  },
+  {
+   "start": 2028.9,
+   "en": "Yes, I think there is certainly a point at which you could say this is too much money in one place.",
+   "ko": "네, 한 곳에 돈이 너무 많이 집중되어 있다고 말할 수 있는 지점은 분명히 존재한다고 생각합니다.",
+   "speaker": "McGeorge Bundy"
+  },
+  {
+   "start": 2035.4,
+   "en": "Do you have any idea where such a point would be?",
+   "ko": "그 지점이 어디쯤인지 알고 계십니까?",
+   "speaker": "Congressman"
+  },
+  {
+   "start": 2039.8,
+   "en": "I am not sure I am the most disinterested witness on the point.",
+   "ko": "제가 그 사안에 대해 가장 객관적인 증인인지는 잘 모르겠군요.",
+   "speaker": "McGeorge Bundy"
+  },
+  {
+   "start": 2044.6,
+   "en": "He treated them like he treated Harvard undergraduates, not too bright, not too fast, and not worthy of his respect entirely.",
+   "ko": "그는 의원들을 하버드 학부생들처럼 대했습니다. 머리가 좋지도 않고, 빠릿빠릿하지도 않으며, 전적으로 존중할 가치도 없는 존재들처럼 말이죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2059.1,
+   "en": "So it was really an edgy performance.",
+   "ko": "정말 아슬아슬하고 날카로운 태도였습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2063.6,
+   "en": "I was going to say that you apparently have a lot of outside trouble, because I noticed in 1966 you had an attorney's fee bill of $214,000 dollars.",
+   "ko": "외부적인 문제가 많은 것 같아 보이는데, 왜냐하면 1966년에 변호사 비용으로 21만 4천 달러를 지불했다는 기록을 보았기 때문입니다.",
+   "speaker": "Congressman"
+  },
+  {
+   "start": 2074.7,
+   "en": "I hope you don't have that much trouble every year.",
+   "ko": "매년 그만큼의 문제가 없기를 바랍니다.",
+   "speaker": "Congressman"
+  },
+  {
+   "start": 2077.2,
+   "en": "Mr. Givens, let me say that my own feelings about lawyers is like my feelings about doctors.",
+   "ko": "기븐스 씨, 변호사에 대한 제 생각은 의사에 대한 생각과 같다고 말씀드리고 싶군요.",
+   "speaker": "McGeorge Bundy"
+  },
+  {
+   "start": 2083.8,
+   "en": "When you need them, you need them very much.",
+   "ko": "필요할 때면 그들이 아주 절실하게 필요하죠.",
+   "speaker": "McGeorge Bundy"
+  },
+  {
+   "start": 2086.7,
+   "en": "And it is important to get men who have the skill, integrity and understanding to deal usefully with your problems.",
+   "ko": "그리고 문제를 유익하게 해결할 수 있는 기술과 성실함, 이해력을 가진 사람을 구하는 것이 중요합니다.",
+   "speaker": "McGeorge Bundy"
+  },
+  {
+   "start": 2093.7,
+   "en": "The foundation does not feel that it has been overcharged by its counsel.",
+   "ko": "재단은 법률 고문에게 과한 비용을 지급했다고 생각하지 않습니다.",
+   "speaker": "McGeorge Bundy"
+  },
+  {
+   "start": 2100.3,
+   "en": "And some people say, I don't actually believe this, but some people say that the legislation that came out was partly a retaliation against Bundy's performance in all this.",
+   "ko": "어떤 사람들은, 저는 정말로 믿지는 않습니다만, 당시 나온 법안이 부분적으로 번디의 그런 태도에 대한 보복이었다고 말하기도 합니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2114.3,
+   "en": "Unlike the Walsh hearings, and despite Bundy's performative defense, the 1969 hearings delivered the first real regulations for philanthropic foundations.",
+   "ko": "월시 청문회와는 달리, 그리고 번디의 화려한 방어에도 불구하고, 1969년 청문회는 자선 재단에 대한 최초의 실질적인 규제를 만들어냈습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2124.4,
+   "en": "The 1969 legislation makes some real significant changes.",
+   "ko": "1969년의 입법은 몇 가지 정말 중요한 변화를 가져왔습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2129.0,
+   "en": "One of them deals with the self-dealing problem, and it makes it clearly illegal to engage in self-dealing after that legislation has passed.",
+   "ko": "그중 하나는 자기 거래 문제를 다루는 것인데, 그 법안이 통과된 후 자기 거래에 관여하는 것을 명백히 불법으로 규정했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2138.2,
+   "en": "Most people would say that was the most important thing that it did.",
+   "ko": "대부분의 사람들은 그것이 그 법안이 한 가장 중요한 일이라고 말할 것입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2141.9,
+   "en": "But it also, for instance, establishes a distinction between a private foundation, which is now what philanthropic foundations are, and a public foundation.",
+   "ko": "또한 예를 들어, 현재 자선 재단인 민간 재단과 공공 재단을 구분하도록 했습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2153.3,
+   "en": "A public foundation or public charity typically has many donors and more public involvement.",
+   "ko": "공공 재단이나 공공 자선 단체는 일반적으로 많은 기부자와 더 많은 공적 참여를 수반합니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2159.9,
+   "en": "A private philanthropic foundation, on the other hand, usually has just one or maybe a few donors.",
+   "ko": "반면 민간 자선 재단은 대개 단 한 명 혹은 소수의 기부자만을 가집니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2167.0,
+   "en": "One of the things the 1969 Act did, by the way, was for the first time to require an annual report.",
+   "ko": "그건 그렇고, 1969년 법안이 한 일 중 하나는 처음으로 연례 보고서를 제출하도록 요구한 것이었습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2175.1,
+   "en": "The legislation also revised the 990-AR, which meant foundations now had to provide much more information to the public.",
+   "ko": "이 법안은 또한 990-AR 양식을 개정했는데, 이는 재단들이 이제 대중에게 훨씬 더 많은 정보를 제공해야 함을 의미했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2182.1,
+   "en": "So that's a huge change.",
+   "ko": "엄청난 변화인 셈이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2184.2,
+   "en": "So really I would say it's only after 1969 that sort of the modern era of the private philanthropic foundation comes into effect.",
+   "ko": "그래서 저는 1969년 이후에야 비로소 현대적인 의미의 민간 자선 재단 시대가 열렸다고 말하고 싶습니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2196.3,
+   "en": "To me, the most amazing thing is that, you know, it's 100 years old now the philanthropic foundation is.",
+   "ko": "저에게 가장 놀라운 점은, 아시다시피 자선 재단의 역사가 이제 100년이 되었다는 것입니다.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2202.2,
+   "en": "And there's been no legislation to limit it in any significant way.",
+   "ko": "그럼에도 그것을 어떤 중대한 방식으로 제한하는 법안이 거의 없었다는 사실이죠.",
+   "speaker": "Stan Katz"
+  },
+  {
+   "start": 2210.7,
+   "en": "Coming up, big philanthropy in the 21st century.",
+   "ko": "이어지는 이야기에서 21세기 거대 자선 사업에 대해 알아봅니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2228.7,
+   "en": "This is Jonathan from Falls Church, Virginia. Thanks to Ms. Wright, my history teacher for introducing me to this podcast. I love it. You're listening to Throughline from NPR.",
+   "ko": "버지니아주 폴스 처치에 사는 조나단입니다. 제 역사 선생님이신 라이트 선생님, 이 팟캐스트를 소개해 주셔서 감사합니다. 정말 좋아요. 여러분은 지금 NPR의 스루라인을 듣고 계십니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2240.4,
+   "en": "Part 3, The New Gilded Age.",
+   "ko": "제3부. 새로운 도금 시대.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2268.2,
+   "en": "In a generation.",
+   "ko": "한 세대 만에.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2270.2,
+   "en": "Imagine if you will sitting down to your morning coffee, turning on your home computer to read the day's newspaper.",
+   "ko": "상상해 보세요. 아침 커피를 마시며 자리에 앉아, 집 컴퓨터를 켜고 신문을 읽는 모습을요.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2275.9,
+   "en": "Well, it's not as far-fetched as it may seem.",
+   "ko": "그다지 허황된 이야기가 아닐 수도 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2277.9,
+   "en": "It spans the globe like a superhighway. It is called Internet.",
+   "ko": "그것은 고속도로처럼 지구를 가로지릅니다. 바로 인터넷이라 불리는 것이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2282.1,
+   "en": "The information superhighway. There was money to be made.",
+   "ko": "정보 고속도로입니다. 그곳엔 벌어들일 돈이 있었죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2285.4,
+   "en": "Investors are really trying to hitch their wagon into all things Internet.",
+   "ko": "투자자들은 인터넷과 관련된 모든 것에 편승하려 애쓰고 있습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2288.9,
+   "en": "Suddenly, the words Silicon Valley were on everyone's lips.",
+   "ko": "갑자기 모든 사람이 실리콘 밸리를 입에 올리기 시작했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2293.0,
+   "en": "The 1890s recurred in the 1990s.",
+   "ko": "1890년대가 1990년대에 다시 반복되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2296.2,
+   "en": "Tech is like the new oil. Tech is the absolute of the new oil.",
+   "ko": "기술은 새로운 석유와 같습니다. 기술은 절대적으로 새로운 석유입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2302.3,
+   "en": "And it's, but it's the new oil, steel. You name it. It's huge.",
+   "ko": "그것은 새로운 석유이자 철강입니다. 뭐라 부르든 그 규모는 어마어마합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2309.0,
+   "en": "There are fortunes that are created by specific entrepreneurs.",
+   "ko": "특정 기업가들에 의해 막대한 부가 창출되고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2318.2,
+   "en": "The last four years have seen very substantial growth in this business.",
+   "ko": "지난 4년 동안 이 사업 분야에서 매우 실질적인 성장이 있었습니다.",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 2323.5,
+   "en": "This is Bill Gates giving a speech in 1995.",
+   "ko": "1995년 빌 게이츠의 연설입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2328.2,
+   "en": "The increase is fantastic because we're at a selling rate worldwide of over 40 million PCs a year.",
+   "ko": "전 세계적으로 연간 4,000만 대 이상의 PC 판매고를 올리고 있으니 그 증가는 가히 환상적입니다.",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 2335.2,
+   "en": "Fortunately, it had never been seen before.",
+   "ko": "다행히도, 이런 광경은 일찍이 본 적이 없었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2341.6,
+   "en": "Well, you know, Bill Gates was your average Harvard dropout.",
+   "ko": "아시다시피 빌 게이츠는 평범한 하버드 중퇴자였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2345.0,
+   "en": "He was a nerd, and he spent all of his time learning how to program computers, which were a new toy.",
+   "ko": "그는 괴짜였고, 새로운 장난감이었던 컴퓨터 프로그래밍을 배우는 데 모든 시간을 보냈습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2352.6,
+   "en": "He quickly recognized that the computer was more than just a toy. It was a business opportunity.",
+   "ko": "그는 컴퓨터가 단순히 장난감 이상이라는 것을 금방 깨달았습니다. 그것은 비즈니스 기회였죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2359.6,
+   "en": "In 1975, he co-founded Microsoft, and in 1985, Microsoft released an operating system that made computers user-friendly, even for people who knew nothing about them.",
+   "ko": "1975년 그는 마이크로소프트를 공동 창립했고, 1985년에 마이크로소프트는 컴퓨터를 전혀 모르는 사람들도 쉽게 사용할 수 있게 해주는 운영 체제를 출시했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2371.4,
+   "en": "It was called Windows.",
+   "ko": "그것이 바로 윈도우였습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2374.3,
+   "en": "How much do you think this advanced operating environment is worth?",
+   "ko": "이 진보된 운영 환경의 가치가 얼마나 된다고 생각하십니까?",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 2377.9,
+   "en": "Wait just one minute before you answer. This really is a great product.",
+   "ko": "대답하시기 전에 잠깐만요. 이건 정말 훌륭한 제품입니다.",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 2383.1,
+   "en": "We put our hearts and souls into it. Wait until she wins Write and wins us Paint.",
+   "ko": "우리는 여기에 영혼을 쏟아부었습니다. 윈도우용 워드패드와 그림판을 써보실 때까지 기다려 보세요.",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 2388.5,
+   "en": "And then listen to what else you get, no extra charge, DMS.",
+   "ko": "그리고 추가 비용 없이 제공되는 다른 혜택들, 즉 데이터 관리 시스템에 대해서도 들어보시죠.",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 2391.8,
+   "en": "We didn't hesitate at any time to put more people on to it and really make it what we wanted to be.",
+   "ko": "우리는 더 많은 인력을 투입해 우리가 원하는 모습으로 만드는 데 단 한 순간도 주저하지 않았습니다.",
+   "speaker": "Bill Gates"
+  },
+  {
+   "start": 2398.7,
+   "en": "So, all for just how much did you guess? 500, 1000, even more? No, it's just $99. $29.",
+   "ko": "그래요, 다 해서 얼마라고 예상하셨나요? 500달러, 1,000달러, 아니면 그 이상인가요? 아닙니다, 단돈 99달러입니다. 29달러요.",
+   "speaker": "Bill Gates (Clip)"
+  },
+  {
+   "start": 2409.2,
+   "en": "That's right. Now, the retail package of Microsoft Windows. Thank you, ladies and gentlemen. It's here.",
+   "ko": "맞습니다. 이제 마이크로소프트 윈도우의 소매용 패키지입니다. 신사 숙녀 여러분, 감사합니다. 드디어 출시되었습니다.",
+   "speaker": "Bill Gates (Clip)"
+  },
+  {
+   "start": 2420.0,
+   "en": "Windows was a massive success. It quickly became the dominating operating system for computers. And soon Gates was the youngest billionaire in America.",
+   "ko": "윈도우는 엄청난 성공을 거두었습니다. 빠르게 컴퓨터 시장을 지배하는 운영 체제가 되었죠. 그리고 곧 게이츠는 미국 최연소 억만장자가 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2431.0,
+   "en": "By 1994, Microsoft was doing well enough for him to afford to splash out more than $30 million on Leonardo da Vinci's Leicester Codex. In 1995, he was named the richest person in the world.",
+   "ko": "1994년 무렵, 마이크로소프트는 그가 레오나르도 다 빈치의 레스터 코덱스를 3,000만 달러 넘게 주고 살 수 있을 정도로 잘 나갔습니다. 1995년, 그는 세계 최고의 부자로 선정되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2445.8,
+   "en": "When it became clear how personally successful he had become, there got to be criticism that he wasn't being philanthropic.",
+   "ko": "그가 개인적으로 얼마나 성공했는지가 분명해지자, 그가 자선 활동을 하지 않는다는 비판이 일기 시작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2455.3,
+   "en": "Now, see, that didn't happen to John D. Rockefeller Sr. because there was no such thing at the time.",
+   "ko": "보세요, 존 D. 록펠러 시니어에게는 그런 일이 일어나지 않았는데, 당시에는 그런 개념 자체가 없었기 때문입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2461.8,
+   "en": "But there had been Rockefeller and Carnegie and Rosenwald and all of these other people. That wasn't the only criticism.",
+   "ko": "하지만 록펠러, 카네기, 로젠왈드 같은 사람들이 이미 존재했었습니다. 비판은 그것뿐만이 아니었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2470.1,
+   "en": "Gates was forced to testify in front of Congress when there were accusations that Microsoft was basically acting like a monopoly.",
+   "ko": "마이크로소프트가 기본적으로 독점 기업처럼 행동하고 있다는 비난이 일자 게이츠는 의회에서 증언을 해야만 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2478.1,
+   "en": "In the case of the United States vs. Microsoft, the US Justice Department contended that the software giant had breached anti-trust laws by competing unfairly against Netscape Communications in the Internet browser market, effectively creating a monopoly.",
+   "ko": "미국 정부 대 마이크로소프트 사건에서 미 법무부는 이 소프트웨어 거물이 인터넷 브라우저 시장에서 넷스케이프 커뮤니케이션즈와 불공정하게 경쟁함으로써 반독점법을 위반하고 사실상 독점 체제를 구축했다고 주장했습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2495.6,
+   "en": "So Bill Gates was rich and powerful, but not necessarily beloved. And beginning in the early 1990s, he started to give away some of the money he'd made.",
+   "ko": "빌 게이츠는 부유하고 강력했지만, 반드시 사랑받는 인물은 아니었습니다. 그리고 1990년대 초반부터 그는 자신이 번 돈의 일부를 기부하기 시작했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2505.1,
+   "en": "He donated millions to causes he cared about. By the year 2000, Gates had become more focused on philanthropy.",
+   "ko": "그는 자신이 관심을 가진 대의를 위해 수백만 달러를 기부했습니다. 2000년 즈음, 게이츠는 자선 활동에 더 집중하게 되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2512.8,
+   "en": "That year, along with his then-wife Melinda, he established the Bill and Melinda Gates Foundation. And a few years later, he announced that he was actually going to step away from Microsoft and he and Melinda were going to devote themselves full time to philanthropy.",
+   "ko": "그해, 그는 당시 아내였던 멜린다와 함께 빌 앤 멜린다 게이츠 재단을 설립했습니다. 그리고 몇 년 후, 그는 마이크로소프트를 떠나 자신과 멜린다가 자선 활동에 전념할 것이라고 발표했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2529.4,
+   "en": "His vocal and financial support of the Live 8 campaign to make poverty history exemplified the software supreme's shift in focus from amassing billions of dollars to giving them away.",
+   "ko": "빈곤을 과거의 일로 만들려는 라이브 8 캠페인에 대한 그의 목소리와 재정적 지원은, 수십억 달러를 모으는 것에서 그것을 나누어 주는 것으로 소프트웨어 황제의 관심사가 완전히 바뀌었음을 보여주었습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2542.1,
+   "en": "According to the Gates Foundation website, they are, quote, fighting poverty, disease, and inequity around the world. It has an endowment of nearly $100 billion.",
+   "ko": "게이츠 재단 웹사이트에 따르면, 그들은 전 세계의 '빈곤, 질병, 불평등과 싸우고' 있습니다. 이 재단은 거의 1,000억 달러에 달하는 기금을 보유하고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2554.4,
+   "en": "That's bigger than the GDP of many different countries. The Bill and Melinda Gates Foundation wants to make American kids among the best educated on Earth, and while they're doing that, the Gates also intend to save millions of lives worldwide.",
+   "ko": "이는 많은 나라들의 GDP보다 큰 규모입니다. 빌 앤 멜린다 게이츠 재단은 미국 아이들을 지구상에서 가장 교육을 잘 받은 아이들로 만들고자 하며, 동시에 전 세계 수백만 명의 생명을 구하려는 의도를 가지고 있습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2570.9,
+   "en": "Now known as the Gates Foundation, it's successful in many ways. There are very few experts who would disagree that the Foundation's investment in public health has saved lives.",
+   "ko": "현재 게이츠 재단으로 알려진 이 재단은 여러 면에서 성공적입니다. 재단의 공중 보건 투자가 많은 생명을 구했다는 사실에 동의하지 않는 전문가는 거의 없습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2581.2,
+   "en": "Well, if you have money, what are you going to do with it? You can spend it on yourself. You can have thousands of people holding fans and cooling you off. You can build pyramids and things.",
+   "ko": "글쎄요, 돈이 있다면 무엇을 하시겠습니까? 자신을 위해 쓸 수도 있겠죠. 수천 명의 사람을 고용해 부채질을 시켜 시원하게 할 수도 있습니다. 피라미드 같은 것을 지을 수도 있고요.",
+   "speaker": "Warren Buffett (Clip)"
+  },
+  {
+   "start": 2593.1,
+   "en": "And if you don't think it's a favor to your kids to have them start with gigantic wealth, then you gotta pick a cause.",
+   "ko": "자녀에게 거대한 부를 물려주는 것이 자녀를 돕는 일이 아니라고 생각한다면, 당신은 어떤 대의를 선택해야 할 것입니다.",
+   "speaker": "Warren Buffett (Clip)"
+  },
+  {
+   "start": 2604.8,
+   "en": "Bill Gates' public transformation from billionaire businessman to the world's most well-known philanthropist is also the story of big philanthropy's transition from being criticized to celebrated.",
+   "ko": "억만장자 사업가에서 세계에서 가장 잘 알려진 자선가로 변모한 빌 게이츠의 대외적 이미지는, 거대 자선 활동이 비판의 대상에서 찬양의 대상으로 바뀌어 온 과정이기도 합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2618.0,
+   "en": "What Bill and Melinda French Gates have done with their fortune is incredible. They've opted against spending it on things and instead on causes they believe in.",
+   "ko": "빌과 멜린다 프렌치 게이츠가 자신들의 재산으로 한 일은 놀랍습니다. 그들은 물건을 사는 대신 자신들이 믿는 대의에 돈을 쓰기로 했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2628.2,
+   "en": "They've committed themselves to the work and have achieved real results. In some ways, they took the original Rockefeller style of philanthropy and brought it into the 21st century.",
+   "ko": "그들은 그 일에 헌신했고 실질적인 결과를 이뤄냈습니다. 어떤 면에서 그들은 독창적인 록펠러식 자선 활동을 계승하여 21세기로 가져왔습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2639.6,
+   "en": "Yet, it's natural to ask the same question now that people asked about the Rockefeller Foundation a century ago. Is this much power in the hands of so few people dangerous for our society?",
+   "ko": "하지만 한 세기 전 사람들이 록펠러 재단에 대해 가졌던 것과 똑같은 질문을 지금 던지는 것은 자연스러운 일입니다. 이토록 막강한 권력이 소수의 손에 쥐어져 있는 것이 우리 사회에 위험할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2652.8,
+   "en": "If we want to live in a democracy, what does it mean that we also concentrate so much funding power in the hands of so few people.",
+   "ko": "우리가 민주주의 사회에 살기를 원한다면, 이토록 막대한 자금력이 소수의 손에 집중되어 있다는 것이 무엇을 의미할까요?",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2661.4,
+   "en": "The Gates Foundation now spends about $9 billion a year. That's three times more than the World Health Organization's budget. But what does that mean?",
+   "ko": "게이츠 재단은 현재 연간 약 90억 달러를 지출합니다. 이는 세계보건기구(WHO) 예산의 세 배에 달하는 금액입니다. 하지만 그것은 무엇을 의미할까요?",
+   "speaker": "Host"
+  },
+  {
+   "start": 2671.4,
+   "en": "What it means is that decisions as to investment policy in public health by the Gates Foundation, in effect, drive what the World Health Organization does because there's all this money going into it.",
+   "ko": "그것이 의미하는 바는, 게이츠 재단의 공중 보건 투자 정책에 관한 결정이 사실상 세계보건기구가 하는 일을 주도한다는 것입니다. 그 막대한 자금이 그곳으로 흘러 들어가기 때문이죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2686.6,
+   "en": "In other words, because the Gates Foundation controls so much of the international funding for public health initiatives, they, by default, drive the agenda.",
+   "ko": "다시 말해, 게이츠 재단이 국제적인 공중 보건 사업 자금의 상당 부분을 통제하고 있기 때문에, 그들이 당연하게 의제를 주도하게 된다는 것입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2697.0,
+   "en": "So if the Gates Foundation is interested in funding an issue, then it's more likely that more people will work on that issue.",
+   "ko": "따라서 게이츠 재단이 어떤 문제에 자금을 지원하는 데 관심이 있다면, 더 많은 사람들이 그 문제를 해결하기 위해 일하게 될 가능성이 커집니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2703.8,
+   "en": "And unlike other private personal foundations like the Rockefeller Foundation or the Carnegie Corporation, the Gates Foundation wasn't set up with a big set of trustees that functions like a board of directors.",
+   "ko": "그리고 록펠러 재단이나 카네기 재단과 같은 다른 사립 개인 재단들과 달리, 게이츠 재단은 이사회처럼 기능하는 대규모 신탁 관리 위원회를 두고 시작하지 않았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2715.4,
+   "en": "That huge foundation had a board of trustees of three people. Bill, Melinda, and Bill Sr. his father.",
+   "ko": "그 거대한 재단의 신탁 관리 위원회는 세 명으로 구성되어 있었습니다. 빌, 멜린다, 그리고 그의 아버지인 빌 시니어였죠.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2725.2,
+   "en": "And then finally they added Warren Buffett to the group. The great Warren Buffett, the mega billionaire who ran one of the biggest investment firms in the world.",
+   "ko": "그러다 마침내 워런 버핏을 위원으로 추가했습니다. 세계 최대 투자 회사 중 하나를 운영했던 거대 억만장자인 위대한 워런 버핏 말입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2735.4,
+   "en": "He generously gave the Gates Foundation billions before stepping down from the board. And after the Gates divorced, Melinda stepped down too.",
+   "ko": "그는 이사회에서 물러나기 전 게이츠 재단에 수십억 달러를 기부했습니다. 그리고 게이츠 부부가 이혼한 후, 멜린다도 물러났습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2744.5,
+   "en": "As a result, the Foundation has brought in a few more trustees. But still, this means a small group of hand-picked people are making decisions about funding that will impact millions of lives.",
+   "ko": "결과적으로 재단은 신탁 위원을 몇 명 더 영입했습니다. 하지만 여전히 이는 엄선된 소수의 사람들이 수백만 명의 삶에 영향을 미칠 자금 지원 결정을 내리고 있음을 의미합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2757.2,
+   "en": "The Gates Foundation provides funding to NPR. They declined to comment for this episode.",
+   "ko": "게이츠 재단은 NPR에 자금을 지원하고 있습니다. 재단 측은 이 에피소드에 대한 언급을 거절했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2762.4,
+   "en": "On their website, they describe their work as filling gaps and solving problems that neither the private nor public sectors can address on their own.",
+   "ko": "그들은 웹사이트에서 자신들의 활동을 민간 부문이나 공공 부문이 독자적으로 해결할 수 없는 격차를 메우고 문제를 해결하는 것이라고 설명합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2771.3,
+   "en": "And of course, this conversation isn't just about the Gates Foundation. The reality is that their work came out of a new wave of wealth generated at the start of the Internet age.",
+   "ko": "물론 이 대화는 비단 게이츠 재단에 국한된 이야기는 아닙니다. 사실 그들의 활동은 인터넷 시대의 시작과 함께 창출된 새로운 부의 물결에서 비롯되었습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2784.2,
+   "en": "There are now dozens of foundations with endowments of over a billion dollars. So it's easy to ask, will the foundations of the new Gilded Age receive the same scrutiny their predecessors did?",
+   "ko": "현재 기금이 10억 달러가 넘는 재단이 수십 개에 달합니다. 그러니 새로운 도금 시대의 재단들이 이전 세대의 재단들이 받았던 것과 같은 엄격한 감시를 받게 될지 묻는 것은 당연합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2795.5,
+   "en": "For now, not much scrutiny. It's pretty much status quo.",
+   "ko": "현재로서는 감시가 심하지 않습니다. 거의 현상 유지 수준이죠.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2800.8,
+   "en": "Though Congress did tweak the rules when it passed the One Big Beautiful Bill Act in 2025. Everyday givers actually got a boost with a higher tax deduction for cash donations.",
+   "ko": "의회는 2025년에 '원 빅 뷰티풀 빌(One Big Beautiful Bill)' 법안을 통과시키며 규정을 일부 수정하기는 했습니다. 일반 기부자들은 현금 기부에 대한 세금 공제 혜택이 늘어나는 도움을 받았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2812.6,
+   "en": "Big donors got a small hurdle. Their donations only became tax deductible if they exceeded a certain percentage of their income. 1% for corporations, half a percent for individuals.",
+   "ko": "거액 기부자들에게는 작은 장애물이 생겼습니다. 기부금이 소득의 일정 비율을 초과해야만 세금 공제를 받을 수 있게 된 것입니다. 법인은 1%, 개인은 0.5%입니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 2824.4,
+   "en": "And I think that on the whole, people who run congressional committees believe that philanthropic institutions are the goose that lays golden eggs.",
+   "ko": "그리고 전반적으로 의회 위원회를 운영하는 사람들은 자선 단체들이 황금 알을 낳는 거위라고 믿고 있다고 생각합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2836.4,
+   "en": "And they've got to be very careful about doing something which creates disincentives to private philanthropic investment.",
+   "ko": "따라서 그들은 민간 자선 투자를 저해하는 조치를 취하는 것에 대해 매우 조심스러워해야 합니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2849.0,
+   "en": "The question of intent is just something that is absolutely irrelevant. I don't know what's in their hearts. I don't really know what's in their minds. You can't really talk about intent.",
+   "ko": "의도가 무엇인가 하는 질문은 절대적으로 무의미합니다. 그들의 마음속에 무엇이 있는지 저는 모릅니다. 정말로 그들이 무슨 생각을 하는지 알 수 없죠. 의도에 대해서는 정말로 논할 수 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2861.0,
+   "en": "You can talk about two things. You can talk about the quality of the projects they do, how they use their money, what are the results.",
+   "ko": "두 가지에 대해 이야기할 수 있습니다. 그들이 하는 프로젝트의 질, 돈을 어떻게 쓰는지, 그리고 그 결과가 무엇인지에 대해 말입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2872.6,
+   "en": "And you can talk about the role of private foundations in a democracy. Does this enhance or undermine a democracy? Those are the two things that you can really critique.",
+   "ko": "그리고 민주주의 사회에서 사립 재단의 역할에 대해 이야기할 수 있습니다. 이것이 민주주의를 강화하는가 아니면 훼손하는가? 그 두 가지가 여러분이 정말로 비판할 수 있는 지점입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2884.6,
+   "en": "I would describe philanthropy as a necessary evil. I would prefer to live in a socialist society, in which the resources of the society were available to the public authorities, and in which the basic needs of everybody were all right.",
+   "ko": "저는 자선 활동을 필요악이라고 설명하고 싶습니다. 저는 사회의 자원이 공공 기관에 의해 관리되고 모든 사람의 기본적인 필요가 충족되는 사회주의 사회에서 사는 것을 선호할 것입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2905.7,
+   "en": "But we live in a society in which we only acknowledge negative rights. We don't have a right to health care or to housing or the income, or the clothing, or the food.",
+   "ko": "하지만 우리는 오직 소극적 권리만을 인정하는 사회에 살고 있습니다. 우리에게는 의료나 주거, 소득, 의복, 식량에 대한 권리가 없습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2920.5,
+   "en": "Well, it's hard to change that. In fact, we can't change that in the short term. So what we do instead is we have workarounds. I view philanthropy as a necessary workaround.",
+   "ko": "글쎄요, 그것을 바꾸기는 어렵습니다. 사실 단기적으로는 바꿀 수 없죠. 그래서 대신 우리는 우회적인 방법을 찾습니다. 저는 자선 활동을 필요한 우회로라고 봅니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2936.4,
+   "en": "You can't vote out the foundations that are all the money and the political influence and the popular influence behind these programs. They really do exert influence on public policy, but with no public input.",
+   "ko": "이런 프로그램들 뒤에 있는 막대한 자금과 정치적 영향력, 대중적 영향력을 가진 재단들을 투표로 퇴출시킬 수는 없습니다. 그들은 실제로 공공 정책에 영향력을 행사하지만, 대중의 의견 수렴 과정은 거치지 않습니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2955.4,
+   "en": "The challenge of people who care about it then is to make sure that philanthropy chooses to devote as much of itself as possible to the elevation of basic human needs. So that's the challenge.",
+   "ko": "이 문제에 관심을 가진 사람들의 과제는 자선 활동이 가능한 한 인간의 기본적 필요를 증진하는 데 전념하도록 만드는 것입니다. 그것이 바로 과제입니다.",
+   "speaker": "Guest"
+  },
+  {
+   "start": 2986.1,
+   "en": "That's it for today's show. I'm Rund Abdelfatah, and you've been listening to Throughline from NPR.",
+   "ko": "오늘 순서는 여기까지입니다. 저는 룬드 압델파타이고, 지금까지 NPR의 '스루라인'을 들으셨습니다.",
+   "speaker": "Rund Abdelfatah"
+  },
+  {
+   "start": 2992.5,
+   "en": "Throughline was created by me and Ramtin Arablouei. This episode was produced by me and Ramtin and...",
+   "ko": "스루라인은 저와 람틴 아라블루이가 만들었습니다. 이번 에피소드는 저와 람틴, 그리고...",
+   "speaker": "Rund Abdelfatah"
+  },
+  {
+   "start": 2998.9,
+   "en": "Lawrence Wu. Lane Kaplan-Levinson. Julie Caine. Victor Ivez. Mansi Khurana. Yolanda Sangweni. Casey Miner. Kumari Devarajan.",
+   "ko": "로렌스 우, 레인 카플란-레빈슨, 줄리 케인, 빅터 이베즈, 만시 쿠라나, 욜란다 상웨니, 케이시 마이너, 쿠마리 데바라잔이 제작에 참여했습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3009.8,
+   "en": "Fact-checking for this episode was done by Kevin Volkl. Thank you to Lawrence Wu, Victor Ivez, Lane Kaplan-Levinson, Michael Gotwald, Eve Abrams, Avi Wolfman-Arent, Tom McGovern, Bill and Turner Ross, and Robbie and Alejandro Flores for their voiceover work.",
+   "ko": "이번 에피소드의 팩트 체크는 케빈 보클이 담당했습니다. 성우 연기를 맡아주신 로렌스 우, 빅터 이베즈, 레인 카플란-레빈슨, 마이클 갓월드, 이브 에이브람스, 아비 울프먼-아렌트, 톰 맥거번, 빌과 터너 로스, 그리고 로비와 알레한드로 플로레스에게 감사드립니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3027.7,
+   "en": "An additional thanks to Gerry Holmes, Tamara Charney, and Anya Grundmann. This episode was mixed by Josh Newell.",
+   "ko": "제리 홈즈, 타마라 차니, 그리고 아냐 그룬드만에게도 감사의 마음을 전합니다. 이번 에피소드 믹싱은 조쉬 뉴웰이 맡았습니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3034.6,
+   "en": "Music for this episode was composed by Ramtin and his band, Drop Electric, which includes Anya Mizani, Navid Marvi, Sho Fujiwara, and finally, if you have an idea or like something you heard on the show, drop us an email at throughline at NPR.org.",
+   "ko": "음악은 람틴과 그의 밴드 드롭 일렉트릭이 작곡했으며, 아냐 미자니, 나비드 마르비, 쇼 후지와라가 멤버로 활동 중입니다. 끝으로, 아이디어가 있거나 방송 내용이 마음에 드셨다면 throughline@npr.org로 이메일을 보내주세요.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3053.1,
+   "en": "Thanks for listening.",
+   "ko": "청취해 주셔서 감사합니다.",
+   "speaker": "Host"
+  },
+  {
+   "start": 3073.2,
+   "en": "Stay tuned for the following announcements and messages from our sponsors.",
+   "ko": "이어서 광고주들의 소식과 안내가 이어지니 채널 고정해 주세요.",
+   "speaker": "Host",
+   "ad": true
+  }
+ ]
+}
